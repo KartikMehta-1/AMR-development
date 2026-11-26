@@ -1,0 +1,35 @@
+{
+  "status": "PROPOSED_NOT_APPLIED",
+  "mode": "placement_only",
+  "revision": "silk_refinement_2; replace only C12/C13/C15 poses after the initial seven-part copy pilot",
+  "board_sha256": "a66a48c92734ac0137cbce4112dca64888c50b07bf94f0e7b67bc0a0c4e3ca77",
+  "snapshot": "PCB/_library_partnumber_cleanup_20261014/native-main-reopened-20261017.json",
+  "netlist": "PCB/_library_partnumber_cleanup_20261014/canonical-after-metadata.net",
+  "outline_export": "PCB/_library_partnumber_cleanup_20261014/native-main-copper-mask-paste-20261017.svg",
+  "outline_mm": [20, 20, 260, 200],
+  "units": "mm; KiCad PCB x/y; positive angles use x'=x*cos(a)+y*sin(a), y'=-x*sin(a)+y*cos(a)",
+  "allowlist": [
+    {"reference":"U3", "x":145.0, "y":177.0, "rotation":0.0, "layer":"F.Cu", "reason":"LM2596 regulator; pins face left into the local diode/inductor/input cluster; exposed ground tab remains right with thermal area held open."},
+    {"reference":"D10", "x":131.5, "y":175.3, "rotation":90.0, "layer":"F.Cu", "reason":"Catch diode cathode pad1 aligns with U3 switch pad2; ground anode pad2 lies above toward the input capacitor return."},
+    {"reference":"L4", "x":126.5, "y":184.75, "rotation":180.0, "layer":"F.Cu", "reason":"Switch pad1 faces right toward U3/D10; output pad2 faces left toward C14/C15; body stays below the hot input loop."},
+    {"reference":"C12", "x":144.0, "y":159.5, "rotation":180.0, "layer":"F.Cu", "reason":"Input bulk; positive pad1 is right, negative pad2 left toward diode anode; shifted2mm upward to clear its reference from U3 reference."},
+    {"reference":"C13", "x":137.4, "y":168.8, "rotation":180.0, "layer":"F.Cu", "reason":"Input HF bypass above U3 input pin region; shifted1mm upward to clear its reference from U3 pin1 silkscreen triangle."},
+    {"reference":"C14", "x":113.4, "y":184.75, "rotation":180.0, "layer":"F.Cu", "reason":"Output bulk positive pad1 faces right toward L4 output; negative pad2 is left, away from switching node."},
+    {"reference":"C15", "x":117.4, "y":179.5, "rotation":90.0, "layer":"F.Cu", "reason":"Output HF bypass above the output capacitor/inductor gap; rotated reference faces left and lies outside C14 installed body, avoiding L4 pad2."}
+  ],
+  "held_set": "ALL 204 other footprint references, all board/footprint graphics, outline, mechanical features, source values, footprint IDs, pad IDs/nets/local geometry, project rules, copper/layers and all native schematic/library inputs.",
+  "pre_apply_requirements": [
+    "Primary sole writer confirms the seven selected references are not KiCad-locked; lock state is unavailable in component-list export.",
+    "Primary inspects score/DRC and current IPC board identity; apply only if source identity still matches.",
+    "No replacement, flip, refresh, add/delete, copper, zone, netclass or source change is included.",
+    "Re-query exact live positions/angles/layers, pads and graphics after bounded moves; save/reopen and compare the held set and local geometry.",
+    "Run resulting-board placement score and DRC; a geometric proposal is not completion evidence."
+  ],
+  "limitations": [
+    "Provisional floorplan only; not a placement freeze, current/thermal qualification, EMC approval or manufacturing release.",
+    "Axial D10 has 15.24mm pitch; this pilot reduces the old long switch connections but does not establish a minimum-area qualified switching loop.",
+    "C13 input-HF pad-center distance is about4.903mm; C15.1-to-L4.2 is about5.576mm. Manufacturer routing review and actual copper return loop remain required before routing.",
+    "F7 and downstream U4/U5/U6/R28/R29/C16/C17/C18/C20/C22/testpoints stay in staging; later routing must not connect the current scattered arrangement wholesale.",
+    "Fabricator stackup/copper/current/thermal inputs, U3 stability and C14 ESR/ripple, D10 thermal mounting, mounting/corner reservations and full-board fit remain held."
+  ]
+}

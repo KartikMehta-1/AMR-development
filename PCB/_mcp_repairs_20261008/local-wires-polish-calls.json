@@ -1,0 +1,167 @@
+[
+  {
+    "name": "move_schematic_net_label",
+    "args": {
+      "netName": "CLEAR_INVALID_BASE",
+      "currentPosition": {
+        "x": 349.25,
+        "y": 154.94
+      },
+      "newPosition": {
+        "x": 361.95,
+        "y": 154.94
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved net label 'CLEAR_INVALID_BASE' from (349.25, 154.94) to (361.95, 154.94)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_net_label",
+    "args": {
+      "netName": "OPTO_DRIVER_GATE",
+      "currentPosition": {
+        "x": 285.75,
+        "y": 248.92
+      },
+      "newPosition": {
+        "x": 290.83,
+        "y": 248.92
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved net label 'OPTO_DRIVER_GATE' from (285.75, 248.92) to (290.83, 248.92)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R74",
+      "fieldPositions": {
+        "Reference": {
+          "x": 356.87,
+          "y": 177.8,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 356.87,
+          "y": 180.975,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R74: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "#FLG04",
+      "position": {
+        "x": 213.36,
+        "y": 59.69
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved #FLG04 from (133.35, 175.26) to (213.36, 59.69)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "MOD3",
+      "fieldPositions": {
+        "Reference": {
+          "x": 170.18,
+          "y": 58.42,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 170.18,
+          "y": 61.595,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated MOD3: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 200.66,
+        "y": 96.52
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          200.66,
+          96.52
+        ],
+        [
+          176.53,
+          96.52
+        ],
+        [
+          176.53,
+          91.44
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  }
+]

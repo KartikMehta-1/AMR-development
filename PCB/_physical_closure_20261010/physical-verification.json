@@ -1,0 +1,36 @@
+{
+  "components": 194,
+  "nets": 137,
+  "erc_violations": 0,
+  "exact_nets_unchanged": true,
+  "hierarchy_wires_labels_unchanged": true,
+  "assigned_footprints": 190,
+  "blank_footprints": [
+    "J11",
+    "J7",
+    "K2",
+    "RPRE1"
+  ],
+  "dnp": [
+    "J11",
+    "J7",
+    "K2",
+    "RPRE1"
+  ],
+  "F8_intended_population": true,
+  "source_sha256": {
+    "01_pack_entry.kicad_sch": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+    "02_branch_fuses.kicad_sch": "2b8dd45aeb6032be900bbc288e4da03eb50a195698ae01ac58bf3aeb813d84cc",
+    "03_drive_safety.kicad_sch": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72",
+    "04_arm_safety.kicad_sch": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce",
+    "05_current_monitoring.kicad_sch": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442",
+    "06_regulators_logic.kicad_sch": "a98b31e00a1cdf5a9d8a4c38e3e2fdf358dc7ecc06b508293c22d49fca7b4f81",
+    "07_connectors.kicad_sch": "3d4ff472a1391a548a946758182ef6460f98a0bb763ab394acde5fdb9915de64",
+    "AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6"
+  },
+  "netlist_sha256": "6b56adae3676fa36318fccba599570870f8d6aff0a39cd08648b2f5ac15ee77b",
+  "visual_gate": "PENDING final manual inspection",
+  "hardware": "NOT RUN",
+  "simulation": "NOT RUN",
+  "fabrication_release": false
+}

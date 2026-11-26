@@ -1,0 +1,7 @@
+{
+  "chunk_id": "f67546",
+  "wall_time_seconds": 1.0497621,
+  "exit_code": 1,
+  "original_token_count": 106,
+  "output": "Traceback (most recent call last):\r\n  File \"D:\\Kartik\\Projects\\AMR\\PCB\\_direct_converter_integration_20261013\\verify_label_repair.py\", line 54, in <module>\r\n    assert changed == allowed and checked == 55, (changed, checked)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError: ({'AMR_Power_Safety_A.kicad_pro', '09_usb_converter.kicad_sch', '08_orin_converter.kicad_sch', 'AMR_Power_Safety_A.kicad_prl'}, 55)\r\n"
+}

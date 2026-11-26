@@ -1,0 +1,159 @@
+{
+  "method": "independent deterministic interval corners, not Monte Carlo or device simulation",
+  "selected_Q6_MPN": "Nexperia BSS138BK,215",
+  "pinmap": {
+    "1": "G",
+    "2": "S",
+    "3": "D"
+  },
+  "retained_R47_R48_ohm": [
+    1000,
+    100000
+  ],
+  "preferred_candidate_R47_R48_ohm": [
+    330,
+    10000
+  ],
+  "R47_R48_proposed_tolerance": "1%; gate screen +1% TCR allocation over100K",
+  "monitor_preserved_allocations": {
+    "reference_relative": 0.0008,
+    "comparator_offset_V": 0.00407,
+    "input_bias_abs_A": 1.2e-09,
+    "U9_and_HiZ_signed_A": 1.001e-07,
+    "sense_R_relative": 0.0015,
+    "other_monitor_R_relative": 0.0035,
+    "hysteresis_R_ohm": 2210000
+  },
+  "raw_converter_DC_V": [
+    4.982006161892897,
+    5.16873752071444
+  ],
+  "raw_with_allocated_AC_V": [
+    4.967006161892897,
+    5.183737520714439
+  ],
+  "previous_Q6_excluded_screen": {
+    "corners": 4096,
+    "q6_sink_A": [
+      0.0,
+      0.0
+    ],
+    "rising_V": [
+      5.197616127202516,
+      5.240063953704982
+    ],
+    "falling_V": [
+      5.191058531759173,
+      5.2346204752602
+    ],
+    "released_EN_V": [
+      1.3243655141510544,
+      1.3975111939384024
+    ],
+    "EN_margin_above_U9_max_1p23V": 0.09436551415105443,
+    "static_reset_margin_V": 0.007321011044733261,
+    "normal_peak_to_earliest_OV_V": 0.013878606488076706,
+    "rising_sensitivity_V_per_Q6_sink_A": [
+      -34.834488370887364,
+      -34.00545639609668
+    ]
+  },
+  "Q6_hot10uA_VGS0_screen": {
+    "corners": 8192,
+    "q6_sink_A": [
+      0.0,
+      1e-05
+    ],
+    "rising_V": [
+      5.19727066309536,
+      5.240063953704982
+    ],
+    "falling_V": [
+      5.191058531759173,
+      5.2346204752602
+    ],
+    "released_EN_V": [
+      1.2514633758126672,
+      1.3975111939384024
+    ],
+    "EN_margin_above_U9_max_1p23V": 0.021463375812667218,
+    "static_reset_margin_V": 0.007321011044733261,
+    "normal_peak_to_earliest_OV_V": 0.013533142380920182,
+    "rising_sensitivity_V_per_Q6_sink_A": [
+      -34.834488370887364,
+      -34.00545639609668
+    ]
+  },
+  "legacy_gate_screen": {
+    "R47_R48_ohm": [
+      1000,
+      100000
+    ],
+    "nominal3p3V_driver_gate_V": [
+      3.2559119369824274,
+      3.2783025830258303
+    ],
+    "minimum_VOH_for_VGS2p5_V": 2.5362204081632655,
+    "STM_VDD_assumed_min_V": 3.135,
+    "STM_VOH_screen_V": 2.735,
+    "gate_at_minVDD_and_ST_VOH_bound_V": [
+      2.696731973338719,
+      2.7186793552146047
+    ],
+    "gate_margin_above2p5V_at_minVDD_V": 0.19673197333871917,
+    "minimum_STM_VDD_with0p4V_drop_V": 2.9362204081632655,
+    "max_DC_GPIO_source_A": 4.490806223479491e-05,
+    "instantaneous_gate0_step_upper_A": 0.0035357142857142857,
+    "HiZ_gate_10uA_injection_upper_V": 1.02,
+    "brownout_VDD2p7_VOH2p3V_meets2p5_gate": false
+  },
+  "preferred_candidate_gate_screen": {
+    "R47_R48_ohm": [
+      330,
+      10000
+    ],
+    "nominal3p3V_driver_gate_V": [
+      3.1871646508691276,
+      3.2017206226124637
+    ],
+    "minimum_VOH_for_VGS2p5_V": 2.5892333469387756,
+    "STM_VDD_assumed_min_V": 3.135,
+    "STM_VOH_screen_V": 2.735,
+    "gate_at_minVDD_and_ST_VOH_bound_V": [
+      2.640926267190182,
+      2.654083927247848
+    ],
+    "gate_margin_above2p5V_at_minVDD_V": 0.14092626719018186,
+    "minimum_STM_VDD_with0p4V_drop_V": 2.9892333469387755,
+    "max_DC_GPIO_source_A": 0.00035195685244087955,
+    "instantaneous_gate0_step_upper_A": 0.010714285714285714,
+    "HiZ_gate_10uA_injection_upper_V": 0.10200000000000001,
+    "brownout_VDD2p7_VOH2p3V_meets2p5_gate": false
+  },
+  "Q6_25C_RDS6p5ohm_screen": {
+    "effective_R_ohm": 6.5,
+    "max_EN_V": 0.005478481689454052,
+    "max_Q6_sink_A": 0.000842843336839085,
+    "shutdown_margin_V": 0.534521518310546
+  },
+  "Q6_hot_acceptance_100ohm_NOT_catalog_guarantee": {
+    "effective_R_ohm": 100.0,
+    "max_EN_V": 0.0832213644449654,
+    "max_Q6_sink_A": 0.0008322136444496541,
+    "shutdown_margin_V": 0.4567786355550346
+  },
+  "absolute_effective_hot_R_limit_from0p9mA_0p54V_ohm": 600.0,
+  "qualification_holds": [
+    "BSS138BK 2.5V RDS6.5ohm guaranteed at25C only; no hot2.5V RDS maximum",
+    "100ohm hot effective sink ceiling is proposed bench acceptance, not extrapolated maker guarantee",
+    "10uA IDSS at150C/60V assumes VGS0; even candidateHiZ gate~0.102V is not that test condition",
+    "gate IGSS10uA catalog test is25C/20V, not guaranteed hotHiZ gate injection",
+    "STM VDD3.135Vmin, pushpull <=4mA VOH=VDD-0.4 screen assumes actual pin/grade and PCB-B supply qualify",
+    "candidate 330ohm initial gate step~10.7mA is transient estimate, not a guaranteed settling-time or GPIO compliance result",
+    "comparator HiZ0.1nA is TYP, MAX blank: retained allocation is not a catalog bound or POR/poweroff qualification",
+    "aging, solder shift, thermal hysteresis, ground offset and extra resistor drift excluded",
+    "AC15mV allocation, converter fault slew, comparator/reference POR and U9 turnoff delay unqualified",
+    "raw-input/U9 fault voltage limited to23V in sink calculation; transient qualification still required",
+    "no5.25V clamp, no6A continuous guarantee, no fabrication readiness"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "date": "2026-10-13",
+  "user_reported_native_updates_complete": true,
+  "source": "KiCad 10.0.6 saved-file ERC/DRC/export; exact reopened disposable board IPC readback",
+  "erc": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "drc": {
+    "design_rule_violations": 0,
+    "schematic_parity": 0,
+    "unconnected_items": 4,
+    "warnings": 0,
+    "errors": 4
+  },
+  "rules": {
+    "library_mismatch": "warning",
+    "symbol_field_mismatch": "warning",
+    "unconnected_items": "error",
+    "exclusions": [],
+    "severity_map_unchanged": true
+  },
+  "graph": {
+    "components": 4,
+    "nets": 3,
+    "identical_to_final_explicit_path_fixture": true,
+    "membership": [
+      [
+        "C1.1",
+        "J1.1",
+        "R1.1"
+      ],
+      [
+        "D1.2",
+        "R1.2"
+      ],
+      [
+        "C1.2",
+        "D1.1",
+        "J1.2"
+      ]
+    ]
+  },
+  "board_info": {
+    "company": "",
+    "copper_layer_count": 2,
+    "date": "",
+    "file": "D:/Kartik/Projects/AMR/PCB/_mcp_evaluation_20261013/MCP_Trial.kicad_pcb",
+    "layer_count": 18,
+    "net_count": 3,
+    "paper": "A4",
+    "paper_size_mm": null,
+    "revision": "",
+    "source": "ipc",
+    "title": ""
+  },
+  "components": [
+    {
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "layer": "F.Cu",
+      "reference": "C1",
+      "rotation": 0,
+      "value": "100nF",
+      "x": 55,
+      "y": 60
+    },
+    {
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "layer": "F.Cu",
+      "reference": "R1",
+      "rotation": 0,
+      "value": "2.2k",
+      "x": 60,
+      "y": 50
+    },
+    {
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "layer": "F.Cu",
+      "reference": "D1",
+      "rotation": 180,
+      "value": "LED",
+      "x": 70,
+      "y": 50
+    },
+    {
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "layer": "F.Cu",
+      "reference": "J1",
+      "rotation": 0,
+      "value": "Conn_01x02",
+      "x": 50,
+      "y": 50
+    }
+  ],
+  "traces": [
+    {
+      "layer": "F.Cu",
+      "net": "Net-(D1-A)",
+      "uuid": "d75d774d-fe1f-4162-93d7-9c6fd6d24d79",
+      "width": 0.25,
+      "x1": 60.912499,
+      "x2": 69.0625,
+      "y1": 50,
+      "y2": 50
+    }
+  ],
+  "comparison": {
+    "components_identical": true,
+    "traces_identical": true
+  },
+  "pad_comparison": [
+    {
+      "reference": "J1",
+      "source": "ipc",
+      "pad_count": 2,
+      "changes_vs_original": [],
+      "pad_nets_identical": true,
+      "pad_uuids_preserved_vs_mcp_refresh": true
+    },
+    {
+      "reference": "R1",
+      "source": "ipc",
+      "pad_count": 2,
+      "changes_vs_original": [
+        {
+          "pad": "1",
+          "field": "size",
+          "original": {
+            "x": 1.024999,
+            "y": 1.4
+          },
+          "after_native": {
+            "x": 1.025,
+            "y": 1.4
+          }
+        },
+        {
+          "pad": "1",
+          "field": "copper_layers",
+          "original": [
+            {
+              "chamfer_ratio": 0.2,
+              "corner_rounding_ratio": 0.243902,
+              "layer": "F.Cu",
+              "offset": {
+                "x": 0,
+                "y": 0
+              },
+              "shape": "roundrect",
+              "size": {
+                "x": 1.024999,
+                "y": 1.4
+              }
+            }
+          ],
+          "after_native": [
+            {
+              "chamfer_ratio": 0.2,
+              "corner_rounding_ratio": 0.243902,
+              "layer": "F.Cu",
+              "offset": {
+                "x": 0,
+                "y": 0
+              },
+              "shape": "roundrect",
+              "size": {
+                "x": 1.025,
+                "y": 1.4
+              }
+            }
+          ]
+        },
+        {
+          "pad": "2",
+          "field": "x",
+          "original": 60.912499,
+          "after_native": 60.9125
+        },
+        {
+          "pad": "2",
+          "field": "size",
+          "original": {
+            "x": 1.024999,
+            "y": 1.4
+          },
+          "after_native": {
+            "x": 1.025,
+            "y": 1.4
+          }
+        },
+        {
+          "pad": "2",
+          "field": "copper_layers",
+          "original": [
+            {
+              "chamfer_ratio": 0.2,
+              "corner_rounding_ratio": 0.243902,
+              "layer": "F.Cu",
+              "offset": {
+                "x": 0,
+                "y": 0
+              },
+              "shape": "roundrect",
+              "size": {
+                "x": 1.024999,
+                "y": 1.4
+              }
+            }
+          ],
+          "after_native": [
+            {
+              "chamfer_ratio": 0.2,
+              "corner_rounding_ratio": 0.243902,
+              "layer": "F.Cu",
+              "offset": {
+                "x": 0,
+                "y": 0
+              },
+              "shape": "roundrect",
+              "size": {
+                "x": 1.025,
+                "y": 1.4
+              }
+            }
+          ]
+        }
+      ],
+      "pad_nets_identical": true,
+      "pad_uuids_preserved_vs_mcp_refresh": true
+    },
+    {
+      "reference": "D1",
+      "source": "ipc",
+      "pad_count": 2,
+      "changes_vs_original": [],
+      "pad_nets_identical": true,
+      "pad_uuids_preserved_vs_mcp_refresh": true
+    },
+    {
+      "reference": "C1",
+      "source": "ipc",
+      "pad_count": 2,
+      "changes_vs_original": [],
+      "pad_nets_identical": true,
+      "pad_uuids_preserved_vs_mcp_refresh": true
+    }
+  ],
+  "visual": {
+    "sheet": "MCP_Trial root only",
+    "status": "PASS for bounded test readability",
+    "png": "trial-after-native.png",
+    "all_amr_sheets_reviewed": false
+  },
+  "source_audit": {
+    "canonical_files_checked": 72,
+    "canonical_changed": 0
+  },
+  "sha256": {
+    "schematic": "93024ED70BCA427CA78011D1534A862EB4C3C3602BC855090F6C42BB2600F25C",
+    "board": "20DC2ECA7F6D19FE13B71B9AE05CB2935935A01F0C2477AB07FF06E3B20ABE95",
+    "project": "A0DE33D179B8F4705F41E2891560F1268E2B36C6EE9B94B9CB186946E45A63AC"
+  },
+  "verdict": "PASS: bounded native synchronization workaround. Not a fully routed board, exact original pad geometry, a fully automatic Konnect sync pass, or whole-AMR migration.",
+  "reader_lifecycle": "Opened only disposable pcbnew for readback, made no edits, gracefully closed exact owned PID 553176; helper exited0.",
+  "next_gate": "Native field update/save of isolated PCB-A copy, then new source/connectivity/placement/DRC checks. No active promotion or bulk footprint refresh."
+}

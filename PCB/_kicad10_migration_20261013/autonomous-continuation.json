@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-13",
+  "scope": "Isolated KiCad 10 copies only; no active promotion",
+  "user_workflow": "Continue without asking Kartik to operate the GUI",
+  "audit": {
+    "canonical_source_files_checked": 72,
+    "canonical_source_differences": [],
+    "net_exports": [
+      {
+        "converter": "orin",
+        "identical_except_export_timestamp_and_library_uri": true,
+        "differences": [
+          {
+            "line": "\t\t(date \"2026-10-13T18:36:38\")",
+            "side": "=>"
+          },
+          {
+            "line": "\t\t\t(uri \"${KIPRJMOD}/Frozen_KiCad9/Device.kicad_sym\")",
+            "side": "=>"
+          },
+          {
+            "line": "\t\t(date \"2026-10-13T14:30:10\")",
+            "side": "<="
+          },
+          {
+            "line": "\t\t\t(uri \"C:/Users/Kartik/AppData/Local/Programs/KiCad/10.0/share/kicad/symbols/Device.kicad_sym\")",
+            "side": "<="
+          }
+        ]
+      },
+      {
+        "converter": "usb",
+        "identical_except_export_timestamp_and_library_uri": true,
+        "differences": [
+          {
+            "line": "\t\t(date \"2026-10-13T18:36:51\")",
+            "side": "=>"
+          },
+          {
+            "line": "\t\t\t(uri \"${KIPRJMOD}/Frozen_KiCad9/Device.kicad_sym\")",
+            "side": "=>"
+          },
+          {
+            "line": "\t\t(date \"2026-10-13T14:31:02\")",
+            "side": "<="
+          },
+          {
+            "line": "\t\t\t(uri \"C:/Users/Kartik/AppData/Local/Programs/KiCad/10.0/share/kicad/symbols/Device.kicad_sym\")",
+            "side": "<="
+          }
+        ]
+      }
+    ],
+    "partial_3d_archive_files": [
+      "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9_3D\\Capacitor_SMD.3dshapes\\C_0805_2012Metric.step",
+      "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9_3D\\Capacitor_SMD.3dshapes\\C_1206_3216Metric.step",
+      "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9_3D\\Capacitor_THT.3dshapes\\CP_Radial_D12.5mm_P5.00mm.step",
+      "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9_3D\\Capacitor_THT.3dshapes\\CP_Radial_D5.0mm_P2.00mm.step",
+      "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9_3D\\Capacitor_THT.3dshapes\\CP_Radial_D8.0mm_P3.50mm.step"
+    ],
+    "copy_schematic_hashes": [
+      {
+        "Path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Orin_12V_Daughtercard_DRAFT.kicad_sch",
+        "Hash": "B1A635A16F452131C8DD1B8ABD4E153635EC5A9F97CFD5B74B86177BE85F3D48"
+      },
+      {
+        "Path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\USB_5V_Daughtercard_DRAFT.kicad_sch",
+        "Hash": "497FF5DF2F7D84FFB007317A6E938C0609674ACF5F916307CE071FC180AF798B"
+      }
+    ]
+  },
+  "main_copy_native_save": {
+    "applied": true,
+    "saved_board_generator": "10.0",
+    "schematic_generator": "9.0",
+    "whole_project_conversion": false,
+    "reopen_not_yet_verified": true,
+    "board_sha256": "BE7856E08C367DE4207C86752302F297B030F94257BF6059533244AE79713611",
+    "component_count": 190,
+    "all_component_identity_value_footprint_pose_fields_preserved": true,
+    "tracks_before": 0,
+    "tracks_after": 0,
+    "drc": {
+      "design_rule_and_library": 0,
+      "schematic_parity": 194,
+      "unconnected": 439,
+      "report": "copy-main-after-native-save-drc.json"
+    },
+    "save_response_decode_failed_after_applied_write": true,
+    "save_was_not_repeated": true
+  },
+  "synchronization": {
+    "mode": "dry_run_only",
+    "applied": false,
+    "reference_identity_conflicts": 190,
+    "root_uuid": "ce804f79-e15c-4ae5-a49b-e4a5c7e46a65",
+    "upstream_issue": "https://github.com/mixelpixx/Konnect/issues/723",
+    "unsafe_relink_and_root_stripping_not_applied": true
+  },
+  "visual_review": {
+    "main_pages": 8,
+    "main_pages_verdict": "PASS from independent reviewer",
+    "converter_pages_verdict": "FINDINGS; flag text repair failed and not claimed complete",
+    "reviewed_initial_source_sha256": {
+      "orin": "f8fbb5d6b3cfd289ced3c0082a02e3b548ed43cf7d193bdd8d712fc2751f1c65",
+      "usb": "497ff5df2f7d84ffb007317a6e938c0609674acf5f916307ce071fc180af798b"
+    }
+  },
+  "converter_presentation": {
+    "orin_return_label": {
+      "applied": true,
+      "net": "COMMON_RETURN",
+      "from": {
+        "x": 78.74,
+        "y": 139.7
+      },
+      "to": {
+        "x": 64.77,
+        "y": 139.7
+      }
+    },
+    "flag_field_edits": {
+      "applied": false,
+      "error": "Missing node: kicad_sch",
+      "tool": "edit_schematic_component"
+    },
+    "component_inventory_preserved": {
+      "orin": true,
+      "usb": true
+    },
+    "erc": {
+      "orin": 0,
+      "usb": 0
+    },
+    "current_native_pngs": [
+      "visual-review/Orin/Orin_12V_Daughtercard_DRAFT-current.png",
+      "visual-review/USB/USB_5V_Daughtercard_DRAFT-current.png"
+    ]
+  },
+  "models": {
+    "unique_footprint_groups_inspected": 38,
+    "with_model": 27,
+    "without_model": 11,
+    "inventory": "main-copy-model-inventory.json",
+    "partial_archive_count": 5,
+    "archive_rebinding_applied": false,
+    "missing_exact_source": "${KICAD9_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30PW-M_1x02_P2.50mm_Horizontal.step"
+  },
+  "architecture_question": {
+    "answer": "Daughtercards are optional packaging/qualification choices; direct PCB-A integration is technically possible subject to layout, assembly, thermal and interface checks.",
+    "architecture_change_applied": false
+  },
+  "verdict": "Migration incomplete; no fabrication or hardware readiness claim"
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-09",
+  "reviewer": "relay_selection_safety",
+  "mode": "read-only bounded source and candidate review",
+  "initial_finding": "K5 vertical contact slots incorrectly copied CP 2.0 mm length",
+  "repair": "K5 vertical slots corrected to 0.9 x 2.5 mm; proposed copper enlarged; regenerated and rechecked",
+  "final": "SCOPED PASS after correction",
+  "remaining_material_findings_in_scope": 0,
+  "verified": ["top-view transform", "physical leg counts", "project pad numbering", "duplicate K5 NO pad 4", "current logical nets", "K1 9.5 mm coil column", "14 unchanged native hashes", "corrected actual candidate artifacts"],
+  "held": ["fabrication and current capability", "K1 rectangular openings", "sample fit and current CAD revision", "K5 sourcing", "connector physical cavity numbering"],
+  "hardware_approval": false,
+  "manufacturing_release": false
+}

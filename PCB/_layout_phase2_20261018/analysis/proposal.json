@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_OFFLINE_SCREEN_PASS_NOT_APPLIED",
+  "date": "2026-10-18",
+  "mode": "placement_only",
+  "source": {
+    "board": "PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pcb",
+    "board_sha256": "7e632e0e1033b88c4aeed3ee967e691d7f6b04edd95f1c6fb5c7c8bca8107d64",
+    "snapshot": "PCB/_layout_phase1_20261017/native-main-reopened.json",
+    "snapshot_sha256": "28a7415e4ea4d705e96f51c9594339bc854c72f7005a62dbfb900f20570f93ba",
+    "reference_glyph_svg": "PCB/_layout_phase1_20261017/native-main-front.svg",
+    "reference_glyph_svg_sha256": "4c17f93f8d81584136fe12bbe3b1d3e04c902e8f8853192f6b7919cce79485dd"
+  },
+  "units": "mm; native KiCad PCB x/y; x'=x*cos(a)+y*sin(a), y'=-x*sin(a)+y*cos(a)",
+  "outline_mm": [
+    20,
+    20,
+    260,
+    200
+  ],
+  "allowlist": [
+    {
+      "reference": "U4",
+      "x": 100,
+      "y": 180,
+      "rotation": 180,
+      "layer": "F.Cu",
+      "reason": "AP2112 monitoring regulator on quiet left output side of the accepted U3 power core; 180deg puts LOGIC_5V input toward C14 and LOGIC_3V3 output toward C17."
+    },
+    {
+      "reference": "C16",
+      "x": 104.7,
+      "y": 181,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Input bypass with pad1 LOGIC_5V about2.088mm from U4.1; reference stays above the part and clear of the C14 installed body."
+    },
+    {
+      "reference": "C17",
+      "x": 96.5,
+      "y": 180.3,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "Output bypass with pad1 LOGIC_3V3 about2.502mm from U4.5; 90deg places its reference left of the body, outside MOD1 actual body/silk."
+    },
+    {
+      "reference": "R30",
+      "x": 99,
+      "y": 171,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "3V3 divider top beside R31 in the quiet area above U4, avoiding the held MOD1 adapter courtyard."
+    },
+    {
+      "reference": "R31",
+      "x": 104,
+      "y": 171,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Divider bottom aligned with R30; its sense pad faces R30 sense pad and its return remains PACK_NEG."
+    },
+    {
+      "reference": "C19",
+      "x": 104,
+      "y": 176,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Sense filter below R31; same divided-sense node, short local branch and reference clear of R31/U4/C16."
+    },
+    {
+      "reference": "TP9",
+      "x": 97,
+      "y": 190,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Accessible 3V3 rail probe below the quiet cluster, clear of MOD1 and the accepted C14 body."
+    },
+    {
+      "reference": "TP13",
+      "x": 102.5,
+      "y": 190,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Accessible divided-sense probe beside TP9; independent3mm courtyard and reference spacing retained."
+    }
+  ],
+  "held_set": {
+    "footprint_count": 203,
+    "references": "ALL other references; includes accepted U3,D10,L4,C12,C13,C14,C15 and all connectors/fuses.",
+    "invariants": [
+      "No value/net/library/footprint replacement, flip, add/delete, copper/zone/outline/rule change.",
+      "Preserve all pad and footprint UUIDs, pad net/local geometry, units/unit/pins, models, attributes, graphics and field local offsets/style/visibility.",
+      "TP1-TP20 position-file exclusions remain; TP9/TP13 are probe pads, not assembly parts.",
+      "No change to hardwired emergency cuts, UI permissions, PCB-B/C pin contracts or source schematics/libraries."
+    ]
+  },
+  "geometry_findings": {
+    "coverage": "Offline211footprint inventory/graphics/pads; all211F.SilkS reference glyph groups; only8poses transformed. No live IPC calls.",
+    "method": "Courtyard/F.Fab/F.SilkS bounds from snapshot-local graphics with exact native rigid transforms; circle radius and rectangular corners included. Courtyard envelopes expanded0.03mm. Reference glyph strokes from SVG F.SilkS color#F2EDA1 only, excluding duplicate F.Fab %{REFERENCE}; glyph envelopes expanded0.20mm. Pad envelopes expanded0.10mm. Conservative AABB screen, not native DRC.",
+    "courtyard_ordered_comparisons": 1680,
+    "courtyard_overlap_pairs": [],
+    "minimum_screened_courtyard_gap_mm": 0.24,
+    "minimum_gap_pair": [
+      "U4",
+      "C17"
+    ],
+    "raw_courtyard_gap_mm": 0.3,
+    "reference_body_pad_silk_envelope_hits": [],
+    "moved_reference_glyph_coverage": [
+      "C16",
+      "C17",
+      "C19",
+      "R30",
+      "R31",
+      "TP13",
+      "TP9",
+      "U4"
+    ],
+    "proposed_total_courtyard_envelope_mm": [
+      95.32,
+      170.02,
+      107.03,
+      191.53
+    ],
+    "outline_screen": "All eight expanded courtyard envelopes inside proven20,20..260,200 rectangle.",
+    "near_pad_distances_mm": {
+      "C16.1_U4.1": 2.08809871653619,
+      "C17.1_U4.5": 2.5024050931054203
+    },
+    "per_reference_bounds": {
+      "U4": {
+        "courtyard": [
+          97.92,
+          178.27,
+          102.08,
+          181.73
+        ],
+        "ref": [
+          98.9429,
+          182.8452,
+          100.9619,
+          184.2928
+        ],
+        "body": [
+          99.17,
+          178.52,
+          100.83,
+          181.48
+        ]
+      },
+      "C16": {
+        "courtyard": [
+          102.37,
+          179.82,
+          107.03,
+          182.18
+        ],
+        "ref": [
+          103.2381,
+          177.4798,
+          106.16190000000003,
+          178.8798
+        ],
+        "body": [
+          103.07000000000001,
+          180.17,
+          106.33,
+          181.83
+        ]
+      },
+      "C17": {
+        "courtyard": [
+          95.32,
+          177.97,
+          97.68,
+          182.63000000000002
+        ],
+        "ref": [
+          92.9798,
+          178.7905,
+          94.3798,
+          181.7619
+        ],
+        "body": [
+          95.67,
+          178.67000000000002,
+          97.33,
+          181.93
+        ]
+      },
+      "R30": {
+        "courtyard": [
+          97.28999999999999,
+          170.02,
+          100.71000000000001,
+          171.98
+        ],
+        "ref": [
+          97.58569999999999,
+          167.67980000000003,
+          100.4619,
+          169.0798
+        ],
+        "body": [
+          97.97,
+          170.345,
+          100.03,
+          171.655
+        ]
+      },
+      "R31": {
+        "courtyard": [
+          102.28999999999999,
+          170.02,
+          105.71000000000001,
+          171.98
+        ],
+        "ref": [
+          102.5857,
+          167.67980000000003,
+          105.4619,
+          169.0798
+        ],
+        "body": [
+          102.97,
+          170.345,
+          105.03,
+          171.655
+        ]
+      },
+      "C19": {
+        "courtyard": [
+          102.27,
+          174.99,
+          105.73,
+          177.01
+        ],
+        "ref": [
+          102.5381,
+          172.64980000000003,
+          105.46190000000001,
+          174.0498
+        ],
+        "body": [
+          102.97,
+          175.345,
+          105.03,
+          176.655
+        ]
+      },
+      "TP9": {
+        "courtyard": [
+          95.47,
+          188.47,
+          98.53,
+          191.53
+        ],
+        "ref": [
+          95.5381,
+          186.12980000000002,
+          98.3667,
+          187.5298
+        ],
+        "body": null
+      },
+      "TP13": {
+        "courtyard": [
+          100.97,
+          188.47,
+          104.03,
+          191.53
+        ],
+        "ref": [
+          100.5619,
+          186.12980000000002,
+          104.3429,
+          187.5298
+        ],
+        "body": null
+      }
+    },
+    "rejected_first_candidate": "R30/R31/C19/TP13 left of x93 collided with MOD1 second courtyard. MOD1 origin38.985,164.055 does not describe its full envelope; actual right courtyard reaches x93.065/y192.075. Final divider is above U4 and both probes stay right of MOD1.",
+    "electrical_intent": [
+      "U4.1 andU4.3 remain LOGIC_5V; U4.2PACK_NEG; U4.4NC; U4.5LOGIC_3V3.",
+      "C16.1LOGIC_5V/C16.2PACK_NEG; C17.1LOGIC_3V3/C17.2PACK_NEG.",
+      "R30.1LOGIC_3V3; R30.2,R31.1,C19.1,TP13.1MON_3V3_SENSE_DIV; R31.2,C19.2PACK_NEG; TP9.1LOGIC_3V3.",
+      "LOGIC_3V3 is PCB-A monitoring power, not the Nucleo local3V3 regulator."
+    ],
+    "limits": [
+      "Reference glyph rigid transform is an offline prediction; native keep-upright field behavior and final readability require fresh native rendering.",
+      "AABB screens are conservative geometry checks, not routing/thermal/stability/protection/manufacturing qualification.",
+      "No physical probe/tool clearance or future enclosure/mechanical release is claimed.",
+      "Input/output capacitor ground routing still needs deliberate short common return; pad-center distances are not routed loop length."
+    ]
+  },
+  "primary_acceptance_required": [
+    "Bind exact main/copy/preimage and sole native writer; use current explicitly authorized metadata-preserving GUI fallback.",
+    "Apply only8allowlisted poses on verified copy; preserve203held references and all unrelated native/dependency files.",
+    "Targeted8part pose/pad/net/field readback plus offline full-preservation comparison; do not mechanically repeat211IPCpad calls.",
+    "Save before native DRC/export; require no new courtyard/physical/silk finding and fresh readable close-view review.",
+    "Save/reopen persistence and metadata preservation, including unit maps, before guarded canonical promotion.",
+    "Report global placement still incomplete:23converter/support parts outside outline and474unrouted remain."
+  ],
+  "follow_on": [
+    {
+      "block": "Logic input fuse",
+      "references": [
+        "F7"
+      ],
+      "intent": "SYS_BUS_POS through F7 to LOGIC_CONV_FUSED_POS and accepted U3/C12/C13 input core.",
+      "dependency": "Fuse handling/removal access and upstream trunk path; rating remains provisional. No pose in this batch."
+    },
+    {
+      "block": "PCB-B normally-on protected5V",
+      "references": [
+        "U5",
+        "C20",
+        "C21",
+        "R32"
+      ],
+      "intent": "C20 input bypass on LOGIC_5V; U5 output PCB_B_5V_PROT with C21; R32 ILIM to PACK_NEG; EN tied LOGIC_5V, FAULT intentionally unconnected.",
+      "dependency": "Use actual pads, output destination/J10 interface and appropriate return; no threshold/rating change."
+    },
+    {
+      "block": "Panel normally-on protected5V",
+      "references": [
+        "U6",
+        "C22",
+        "C23",
+        "R34"
+      ],
+      "intent": "C22 input bypass on LOGIC_5V; U6 output PANEL_5V_PROT with C23; R34 ILIM to PACK_NEG; EN tied LOGIC_5V, FAULT intentionally unconnected.",
+      "dependency": "Panel connector/harness return and service access; no endpoint/protection change."
+    },
+    {
+      "block": "Remaining5V sense/probe",
+      "references": [
+        "R28",
+        "R29",
+        "C18",
+        "TP8",
+        "TP12"
+      ],
+      "intent": "Compact LOGIC_5V divider/filter and accessible rail/divided probes after protected-branch placement.",
+      "dependency": "Keep source divider quiet and reconcile ADC/interface filtering assumptions; no pose in this batch."
+    }
+  ],
+  "checks": {
+    "context_memory": "FAIL22existing source-snapshot changes; current handoff/protocol/harness refreshed; no snapshots rewritten",
+    "native_source_hash": "MATCH7e632e...7d64",
+    "native_snapshot_hash": "MATCH28a741...f93ba",
+    "offline_geometry": "PASS as bounded conservative screen",
+    "native_execution": "NOT_PERFORMED_BY_THIS_WORKER",
+    "native_drc": "REQUIRED_PRIMARY",
+    "rendered_visual_gate": "REQUIRED_PRIMARY"
+  }
+}

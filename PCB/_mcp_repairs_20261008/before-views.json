@@ -1,0 +1,10 @@
+{"id":"before-views","operations":[
+{"name":"get_schematic_view","sheet":"AMR_Power_Safety_A.kicad_sch","args":{"width":3200,"height":2263},"image":"before-root.png"},
+{"name":"get_schematic_view","sheet":"01_pack_entry.kicad_sch","args":{"width":3200,"height":2263},"image":"before-01.png"},
+{"name":"get_schematic_view","sheet":"02_branch_fuses.kicad_sch","args":{"width":2800,"height":1980},"image":"before-02.png"},
+{"name":"get_schematic_view","sheet":"03_drive_safety.kicad_sch","args":{"width":3200,"height":2263},"image":"before-03.png"},
+{"name":"get_schematic_view","sheet":"04_arm_safety.kicad_sch","args":{"width":3200,"height":2263},"image":"before-04.png"},
+{"name":"get_schematic_view","sheet":"05_current_monitoring.kicad_sch","args":{"width":3200,"height":2263},"image":"before-05.png"},
+{"name":"get_schematic_view","sheet":"06_regulators_logic.kicad_sch","args":{"width":3200,"height":2263},"image":"before-06.png"},
+{"name":"get_schematic_view","sheet":"07_connectors.kicad_sch","args":{"width":4400,"height":3111},"image":"before-07.png"}
+]}

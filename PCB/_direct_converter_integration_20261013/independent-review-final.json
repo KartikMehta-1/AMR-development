@@ -1,0 +1,77 @@
+{
+  "task": "PCB-A direct Orin/USB converter integration",
+  "scope": [
+    "root",
+    "06_regulators_logic",
+    "08_orin_converter",
+    "09_usb_converter"
+  ],
+  "verdict": {
+    "electrical_preservation": "PASS",
+    "schematic_readability": "PASS",
+    "physical_pcb_integration": "NOT APPLIED",
+    "project_configuration_compatibility": "HOLD"
+  },
+  "source_hashes": {
+    "root": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3",
+    "06": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2",
+    "08": "61e680cd0707bec86ea502e9c96d7a5dec32da7b1663658cd72b8b311ee9ba13",
+    "09": "a5da4d7cb345bd747feb6afed6dee5d425212e6f43a8fd969ed8b0761e952c0d"
+  },
+  "reviewed_render_manifest": "label-repair-crop-manifest.json",
+  "overviews": 4,
+  "close_views": 10,
+  "untouched_pages_not_rereviewed": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "07"
+  ],
+  "exact_graph": {
+    "components": 215,
+    "nets": 146,
+    "retained_component_identities": 192,
+    "retained_legacy_net_names": 133,
+    "intentional_raw_output_aliases": 2,
+    "converter_identities_and_pin_partitions_match": true
+  },
+  "findings_resolved": [
+    "Orin input label/#FLG0901 collision",
+    "USB input label/#FLG0903 collision",
+    "Wrong Sheet06 crop scale and 11-vs-10 evidence count"
+  ],
+  "reviewer_exports": {
+    "netlist": "reviewer-label-repair-final.net",
+    "sha256": "f3bcf1f16be6505d9e62b63c6cd4bf2eabd87bce44f90b117dc1b74dfb1d0a0f",
+    "erc": "reviewer-label-repair-erc.json",
+    "erc_errors": 0,
+    "erc_warnings": 0
+  },
+  "coordinator_erc": "coordinator-final-erc.json",
+  "physical_transfer": {
+    "source": "live_kicad_ipc",
+    "status": "conflict",
+    "reference_identity_conflicts": 190,
+    "changes": 0,
+    "applied": 0,
+    "report": "live-pcb-sync-dryrun.json",
+    "current_footprints": 190,
+    "target_footprints": 211,
+    "custom_pad_placement_support": "NOT REACHED / NOT VERIFIED"
+  },
+  "canonical_board_sha256": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4",
+  "editor_lifecycle": {
+    "isolated_temp_connection_failure_observed": true,
+    "host_local_launch_restored_ipc": true,
+    "host_viewer_pid": 575356,
+    "closed_normally": true,
+    "helper_exit": 0,
+    "no_board_save_or_sync_apply": true,
+    "incidental_project_and_local_session_files_changed": true
+  },
+  "byte_audit": "coordinator-final-byte-audit.json",
+  "strict_byte_preservation_checker": "FAIL on incidental .pro/.prl changes, not silently exempted",
+  "release": "NOT FABRICATION / HARDWARE READY"
+}

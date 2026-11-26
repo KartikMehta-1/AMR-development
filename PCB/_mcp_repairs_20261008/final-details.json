@@ -1,0 +1,316 @@
+{
+  "id": "final-details",
+  "operations": [
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C13",
+        "fieldPositions": {
+          "Reference": {
+            "x": 66.04,
+            "y": 48.26,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 66.04,
+            "y": 50.8,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C12",
+        "fieldPositions": {
+          "Reference": {
+            "x": 66.04,
+            "y": 53.34,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 66.04,
+            "y": 55.88,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "L4",
+        "fieldPositions": {
+          "Reference": {
+            "x": 140.97,
+            "y": 48.26,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 140.97,
+            "y": 50.8,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C15",
+        "fieldPositions": {
+          "Reference": {
+            "x": 140.97,
+            "y": 53.34,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 140.97,
+            "y": 55.88,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C16",
+        "fieldPositions": {
+          "Reference": {
+            "x": 20.32,
+            "y": 95.25,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 20.32,
+            "y": 97.79,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C17",
+        "fieldPositions": {
+          "Reference": {
+            "x": 20.32,
+            "y": 102.86999999999999,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 20.32,
+            "y": 105.41,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C19",
+        "fieldPositions": {
+          "Reference": {
+            "x": 62.23,
+            "y": 110.49,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 62.23,
+            "y": 113.03,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "C18",
+        "fieldPositions": {
+          "Reference": {
+            "x": 203.2,
+            "y": 48.26,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 203.2,
+            "y": 50.8,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "edit_schematic_component",
+      "args": {
+        "reference": "D10",
+        "fieldPositions": {
+          "Value": {
+            "x": 100.33,
+            "y": 60.96,
+            "angle": 90,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "sheet": "03_drive_safety.kicad_sch",
+      "name": "delete_schematic_wire",
+      "args": {
+        "start": {
+          "x": 212.09,
+          "y": 88.9
+        },
+        "end": {
+          "x": 212.09,
+          "y": 143.51
+        }
+      }
+    },
+    {
+      "sheet": "03_drive_safety.kicad_sch",
+      "name": "add_schematic_wire",
+      "args": {
+        "waypoints": [
+          [
+            212.09,
+            88.9
+          ],
+          [
+            203.2,
+            88.9
+          ],
+          [
+            203.2,
+            140.97
+          ],
+          [
+            212.09,
+            140.97
+          ],
+          [
+            212.09,
+            143.51
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "sheet": "07_connectors.kicad_sch",
+      "name": "add_schematic_wire",
+      "args": {
+        "waypoints": [
+          [
+            48.26,
+            214.63
+          ],
+          [
+            66.04,
+            214.63
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "sheet": "07_connectors.kicad_sch",
+      "name": "delete_schematic_net_label",
+      "args": {
+        "netName": "ESTOP_AUX_LOOP",
+        "position": {
+          "x": 66.04,
+          "y": 214.63
+        }
+      }
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "get_schematic_view_region",
+      "args": {
+        "x1": 55,
+        "y1": 10,
+        "x2": 265,
+        "y2": 65,
+        "width": 2000,
+        "height": 1100
+      },
+      "image": "after-06-buck.png"
+    },
+    {
+      "sheet": "06_regulators_logic.kicad_sch",
+      "name": "get_schematic_view_region",
+      "args": {
+        "x1": 10,
+        "y1": 58,
+        "x2": 170,
+        "y2": 140,
+        "width": 2000,
+        "height": 1100
+      },
+      "image": "after-06-ldo.png"
+    },
+    {
+      "sheet": "03_drive_safety.kicad_sch",
+      "name": "get_schematic_view_region",
+      "args": {
+        "x1": 175,
+        "y1": 50,
+        "x2": 291,
+        "y2": 154,
+        "width": 2000,
+        "height": 1100
+      },
+      "image": "after-03-divider.png"
+    },
+    {
+      "sheet": "07_connectors.kicad_sch",
+      "name": "get_schematic_view_region",
+      "args": {
+        "x1": 15,
+        "y1": 170,
+        "x2": 410,
+        "y2": 275,
+        "width": 2000,
+        "height": 1100
+      },
+      "image": "after-07-aux-2.png"
+    },
+    {
+      "sheet": "AMR_Power_Safety_A.kicad_sch",
+      "name": "run_erc",
+      "args": {}
+    }
+  ]
+}

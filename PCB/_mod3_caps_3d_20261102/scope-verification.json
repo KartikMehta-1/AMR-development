@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "backed_up_files_checked": 62,
+  "changed": [
+    "09_usb_converter.kicad_sch",
+    "AMR_Power_Safety_A.kicad_pcb",
+    "AMR_CostMigration.pretty\\Connfly_DS1013_20SSIB1_B_0_ProjectGrid.kicad_mod",
+    "AMR_CostMigration.pretty\\Connfly_DS1013_40SSIB1_B_0_ProjectGrid.kicad_mod",
+    "AMR_CostMigration.pretty\\Keystone_3557-2_ATO_19.81x6.73mm.kicad_mod",
+    "AMR_CostMigration.pretty\\TI_RPA0010A_VQFN-HR_3x3mm.kicad_mod",
+    "AMR_CostMigration.pretty\\Wurth_744325330_WE-HCI1050.kicad_mod",
+    "AMR_Orin_Input.pretty\\TI_RGE0024M_QFN24_4x4mm_2EP.kicad_mod",
+    "AMR_Terminals.pretty\\MOD1_2xWuerth691137710002_4Node.kicad_mod",
+    "AMR_Terminals.pretty\\Wuerth_691137710002_1x02_P5.00mm_Horizontal.kicad_mod",
+    "AMR_Terminals.pretty\\Wuerth_691218410002_1x02_P7.62mm_Horizontal.kicad_mod"
+  ],
+  "unexpected": [],
+  "missing_expected": []
+}

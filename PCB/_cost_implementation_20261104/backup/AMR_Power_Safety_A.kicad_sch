@@ -1,0 +1,3340 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ce804f79-e15c-4ae5-a49b-e4a5c7e46a65")
+	(paper "A2")
+	(lib_symbols)
+	(text "UI MOTION / AUTOMATIC ACTUATOR POWER\n\nDESIGN IN PROGRESS - NOT FOR FABRICATION\n\nPanel: Main, E-stop, STM Reset, Orin request. UI controls MOTION only.\nSTM owns drive; Orin owns arm. IDEC XW1E-BV412MR mushroom: Sheet 07.\n\nMain ON + emergency released + inhibits LOW restores actuator POWER.\nEmergency removes power independently; release never grants permission.\nFresh acknowledged UI Enable required; no stale replay after reset/reconnect.\n\nK4/K6 self-hold/start removed; J9.5/.8 unused. Reset pair J8 -> J10 retained.\nU13 health buffer, 470-ohm remote EOL; physical qualification remains open.\nExisting STM boots enabled: firmware commissioning HOLD, deferred by user."
+		(exclude_from_sim no)
+		(at 350 313 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "1e9fea8b-7b60-4ead-91b6-7162c10c2031")
+	)
+	(text "PCB-A HIERARCHY - matching local labels connect sheet ports; detailed circuits remain in child sheets."
+		(exclude_from_sim no)
+		(at 25.4 12.7 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "4ab6ccc1-fc6b-4191-9275-76550e6710af")
+	)
+	(text "Qualified labels preserve existing net names; their prefixes do not assign physical-board ownership."
+		(exclude_from_sim no)
+		(at 25.4 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "726bb06c-47b9-44af-9ae1-31482bf10522")
+	)
+	(wire
+		(pts
+			(xy 63.5 355.6) (xy 55.88 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "036661c6-3bff-4072-a7d9-91e938717c75")
+	)
+	(wire
+		(pts
+			(xy 190.5 55.88) (xy 198.12 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "051e400b-9517-4324-b4d7-678d51985949")
+	)
+	(wire
+		(pts
+			(xy 63.5 345.44) (xy 55.88 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073cc32b-3b8f-454e-ba93-fa016b33e612")
+	)
+	(wire
+		(pts
+			(xy 190.5 335.28) (xy 198.12 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a1db18-7727-4c72-8e3a-23c7f84e3aad")
+	)
+	(wire
+		(pts
+			(xy 190.5 213.36) (xy 198.12 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "088fde5e-90c9-41a4-8172-bf9b6ff758ad")
+	)
+	(wire
+		(pts
+			(xy 190.5 299.72) (xy 198.12 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b06c6e3-fe46-42ee-9fee-b2f7683f11b9")
+	)
+	(wire
+		(pts
+			(xy 63.5 213.36) (xy 55.88 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e8e3fea-2d66-4657-a1ae-1e56772682b9")
+	)
+	(wire
+		(pts
+			(xy 349.25 238.76) (xy 341.63 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11cce7b9-5070-4498-9f1f-1c052a582d89")
+	)
+	(wire
+		(pts
+			(xy 190.5 228.6) (xy 198.12 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12165149-97b6-4f94-8d58-99c9641778f5")
+	)
+	(wire
+		(pts
+			(xy 63.5 162.56) (xy 55.88 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1221e086-6740-401c-86af-acc9fc781f58")
+	)
+	(wire
+		(pts
+			(xy 190.5 309.88) (xy 198.12 309.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13693f06-3037-4a38-9a27-60b2079497c4")
+	)
+	(wire
+		(pts
+			(xy 63.5 208.28) (xy 55.88 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "180072f6-4b8b-42ed-b598-ad3fd8ebb64f")
+	)
+	(wire
+		(pts
+			(xy 190.5 330.2) (xy 198.12 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b22b794-b34d-4a38-bcb9-4aaac7d29bfe")
+	)
+	(wire
+		(pts
+			(xy 190.5 238.76) (xy 198.12 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c5d9736-e91c-430a-964f-1a2084eb34d4")
+	)
+	(wire
+		(pts
+			(xy 349.25 193.04) (xy 341.63 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dbf6310-1647-44b1-957d-c03135f3d12e")
+	)
+	(wire
+		(pts
+			(xy 349.25 264.16) (xy 341.63 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23dfd0be-19ee-439b-b965-020f351c79ff")
+	)
+	(wire
+		(pts
+			(xy 63.5 325.12) (xy 55.88 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31b72b2b-4154-4a52-8fad-a4fc1cbc4c30")
+	)
+	(wire
+		(pts
+			(xy 349.25 223.52) (xy 341.63 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "329bac57-240c-414d-bf73-23368845c4d1")
+	)
+	(wire
+		(pts
+			(xy 63.5 299.72) (xy 55.88 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38340a77-849f-4976-b2c2-aa13d76199be")
+	)
+	(wire
+		(pts
+			(xy 349.25 248.92) (xy 341.63 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41503c3e-a446-45af-9c81-ecb01a577583")
+	)
+	(wire
+		(pts
+			(xy 63.5 203.2) (xy 55.88 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42a3e24d-a9ac-4dc6-a3a6-628069939f90")
+	)
+	(wire
+		(pts
+			(xy 190.5 325.12) (xy 198.12 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4541a853-dfc1-4ad7-9da1-c51b82e86877")
+	)
+	(wire
+		(pts
+			(xy 190.5 162.56) (xy 198.12 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4573a0fb-3006-4610-9ed0-c474516eda26")
+	)
+	(wire
+		(pts
+			(xy 190.5 119.38) (xy 198.12 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ac75d43-2c36-40a6-9d12-b5149a3d1d6f")
+	)
+	(wire
+		(pts
+			(xy 190.5 203.2) (xy 198.12 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc1ea75-aed1-4e03-a1bd-7b3cbb1d3443")
+	)
+	(wire
+		(pts
+			(xy 190.5 314.96) (xy 198.12 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "553d1f19-22a5-4662-aa8d-6f6b57c663ef")
+	)
+	(wire
+		(pts
+			(xy 476.25 35.56) (xy 483.87 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d6a660-bfc3-4906-820e-b16050472d9a")
+	)
+	(wire
+		(pts
+			(xy 63.5 119.38) (xy 55.88 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cc6273a-275b-459d-aae5-3d29d14d0616")
+	)
+	(wire
+		(pts
+			(xy 349.25 35.56) (xy 341.63 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d78cff9-c482-4818-8384-8d0bb8c948b9")
+	)
+	(wire
+		(pts
+			(xy 349.25 243.84) (xy 341.63 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f278665-6d24-4d0a-9522-2e97f4fe3552")
+	)
+	(wire
+		(pts
+			(xy 190.5 60.96) (xy 198.12 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66584533-233a-4ca3-87de-be249c7d60ce")
+	)
+	(wire
+		(pts
+			(xy 190.5 304.8) (xy 198.12 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6951e82c-33b7-4003-b71b-59b532d9dbe2")
+	)
+	(wire
+		(pts
+			(xy 190.5 218.44) (xy 198.12 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3a1035-2a89-4776-b200-409cc6de9c16")
+	)
+	(wire
+		(pts
+			(xy 190.5 248.92) (xy 198.12 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a866c20-f569-4811-92f2-887b6beb5a9f")
+	)
+	(wire
+		(pts
+			(xy 63.5 360.68) (xy 55.88 360.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a93a666-2427-43a6-a843-fec5ea5fed70")
+	)
+	(wire
+		(pts
+			(xy 63.5 365.76) (xy 55.88 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c7b6d40-7bb4-4e5e-807e-a762118fb1f6")
+	)
+	(wire
+		(pts
+			(xy 476.25 124.46) (xy 483.87 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ddcda16-d032-4364-9ef0-686e73c402e4")
+	)
+	(wire
+		(pts
+			(xy 190.5 198.12) (xy 198.12 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6edb97e7-b136-414d-a5ce-df4dc7ff0228")
+	)
+	(wire
+		(pts
+			(xy 476.25 40.64) (xy 483.87 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7088e762-c9b9-452b-9d8d-8aa62f933122")
+	)
+	(wire
+		(pts
+			(xy 63.5 330.2) (xy 55.88 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c08d10-adfc-4c58-b655-eab4efd01d69")
+	)
+	(wire
+		(pts
+			(xy 63.5 335.28) (xy 55.88 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "760f5c9b-a31a-4b09-b483-be3f5b3d2e1f")
+	)
+	(wire
+		(pts
+			(xy 63.5 375.92) (xy 55.88 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76862b30-6238-4c2b-935f-cf127f0149b7")
+	)
+	(wire
+		(pts
+			(xy 476.25 119.38) (xy 483.87 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "799fcc4e-6434-42e3-8b3a-c6dbb218d2cf")
+	)
+	(wire
+		(pts
+			(xy 190.5 40.64) (xy 198.12 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c6ac542-8e22-4ad8-8bf8-d76f380014d2")
+	)
+	(wire
+		(pts
+			(xy 349.25 198.12) (xy 341.63 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c9498ba-5b37-422a-820b-a104bc57ffe5")
+	)
+	(wire
+		(pts
+			(xy 63.5 370.84) (xy 55.88 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7caad316-c4fe-4d57-98e6-82d821483734")
+	)
+	(wire
+		(pts
+			(xy 63.5 350.52) (xy 55.88 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8224eb49-8679-40e0-9521-2b3c6af6347c")
+	)
+	(wire
+		(pts
+			(xy 349.25 218.44) (xy 341.63 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86e4cae1-f2c0-48e8-ad20-5a86b4b31832")
+	)
+	(wire
+		(pts
+			(xy 349.25 228.6) (xy 341.63 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a706639-241d-4ff0-b049-30e62dca96c8")
+	)
+	(wire
+		(pts
+			(xy 190.5 50.8) (xy 198.12 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d38f7af-96ec-4db8-b027-4e476f1a130c")
+	)
+	(wire
+		(pts
+			(xy 63.5 304.8) (xy 55.88 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91cd1f71-26cf-4f92-9877-1d4e9cfcef61")
+	)
+	(wire
+		(pts
+			(xy 476.25 198.12) (xy 483.87 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92782600-a5fa-4506-a55d-c7f60bd6e211")
+	)
+	(wire
+		(pts
+			(xy 476.25 162.56) (xy 483.87 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93f0a68c-232f-4c28-a983-24583d380c12")
+	)
+	(wire
+		(pts
+			(xy 190.5 193.04) (xy 198.12 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94bcd1be-d7ee-4aa4-9479-eefd8210bf2a")
+	)
+	(wire
+		(pts
+			(xy 63.5 167.64) (xy 55.88 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9530e455-1d17-4c56-8dee-bcf1c5da167d")
+	)
+	(wire
+		(pts
+			(xy 190.5 223.52) (xy 198.12 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96120a6f-6b91-41b4-8de0-f3b53dc15760")
+	)
+	(wire
+		(pts
+			(xy 190.5 233.68) (xy 198.12 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a34ddf5-566c-4e4c-b1eb-3d95c319fd2e")
+	)
+	(wire
+		(pts
+			(xy 190.5 320.04) (xy 198.12 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc6f9fd-559e-40d2-ac30-97e38bdfcc5b")
+	)
+	(wire
+		(pts
+			(xy 190.5 114.3) (xy 198.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cca0ce7-44a6-481f-bef7-d656fd6c8875")
+	)
+	(wire
+		(pts
+			(xy 190.5 208.28) (xy 198.12 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f1fa006-ba1a-4727-a084-d049d6d438ef")
+	)
+	(wire
+		(pts
+			(xy 63.5 35.56) (xy 55.88 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a230536b-783d-44b9-9c23-91a1853b4946")
+	)
+	(wire
+		(pts
+			(xy 476.25 50.8) (xy 483.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a68d6a13-259a-43a1-954e-ac8e850a4e5c")
+	)
+	(wire
+		(pts
+			(xy 63.5 386.08) (xy 55.88 386.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8a710f2-2793-4170-a061-8ca926a8aa3d")
+	)
+	(wire
+		(pts
+			(xy 349.25 259.08) (xy 341.63 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93ef94c-2037-45af-a2f9-47f1ba893eec")
+	)
+	(wire
+		(pts
+			(xy 349.25 167.64) (xy 341.63 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaf5d0c8-5de8-47d1-a6a6-bc568b40c6d0")
+	)
+	(wire
+		(pts
+			(xy 63.5 218.44) (xy 55.88 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac629c63-b8eb-41a3-b3f6-47381612788f")
+	)
+	(wire
+		(pts
+			(xy 63.5 314.96) (xy 55.88 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeed09f0-ed2b-48b1-b0dd-8ce26701b04b")
+	)
+	(wire
+		(pts
+			(xy 349.25 213.36) (xy 341.63 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0dd5b91-f04a-4d0a-a484-7cd6f0908ff3")
+	)
+	(wire
+		(pts
+			(xy 476.25 193.04) (xy 483.87 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1683978-4b29-46ee-a710-784fd3a13cac")
+	)
+	(wire
+		(pts
+			(xy 63.5 309.88) (xy 55.88 309.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf660b9e-727e-4933-814f-76e2764772c0")
+	)
+	(wire
+		(pts
+			(xy 63.5 198.12) (xy 55.88 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1339f56-5c57-4cff-b011-e35c9aa2106c")
+	)
+	(wire
+		(pts
+			(xy 63.5 193.04) (xy 55.88 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4458248-4431-490e-83d6-e963cf93ba1f")
+	)
+	(wire
+		(pts
+			(xy 63.5 124.46) (xy 55.88 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6b2e476-e7e8-454c-9667-188a6032f72c")
+	)
+	(wire
+		(pts
+			(xy 349.25 203.2) (xy 341.63 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d337f61d-ea27-4102-aa7d-94a085825c45")
+	)
+	(wire
+		(pts
+			(xy 349.25 254) (xy 341.63 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6569ee7-b4a6-4fb8-9df1-8a80aacce9be")
+	)
+	(wire
+		(pts
+			(xy 190.5 45.72) (xy 198.12 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6c131cf-cf07-4223-b908-ef5609c42947")
+	)
+	(wire
+		(pts
+			(xy 476.25 60.96) (xy 483.87 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e9f97f-a4e3-4414-9439-45b957210b51")
+	)
+	(wire
+		(pts
+			(xy 349.25 129.54) (xy 341.63 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da388549-7c44-4c5d-be3e-e0421f0412ca")
+	)
+	(wire
+		(pts
+			(xy 190.5 254) (xy 198.12 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db3da8ad-e2f2-4bd1-9e2e-5da248a64edb")
+	)
+	(wire
+		(pts
+			(xy 63.5 340.36) (xy 55.88 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e24ef1c7-b32f-4893-97d5-6f9345ecd145")
+	)
+	(wire
+		(pts
+			(xy 476.25 45.72) (xy 483.87 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3497665-eb6f-4801-9e32-dfe4f586d1d2")
+	)
+	(wire
+		(pts
+			(xy 349.25 114.3) (xy 341.63 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c40cf0-19af-4127-aa2c-c0edfe8187c6")
+	)
+	(wire
+		(pts
+			(xy 476.25 203.2) (xy 483.87 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e402c6f9-24ba-4c0a-98f6-144bc27cef5c")
+	)
+	(wire
+		(pts
+			(xy 349.25 208.28) (xy 341.63 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6506054-779b-4456-b1d5-a3f3a2f5b876")
+	)
+	(wire
+		(pts
+			(xy 190.5 243.84) (xy 198.12 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a9f124-e00a-4324-9ce5-2ea862498aab")
+	)
+	(wire
+		(pts
+			(xy 349.25 119.38) (xy 341.63 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e717eb85-9dc9-4b17-9839-51e237d639af")
+	)
+	(wire
+		(pts
+			(xy 190.5 35.56) (xy 198.12 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eac5c468-782f-4655-98ec-0bf4289207f1")
+	)
+	(wire
+		(pts
+			(xy 63.5 129.54) (xy 55.88 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c02299-90de-461d-a1b0-f9ecacec5a35")
+	)
+	(wire
+		(pts
+			(xy 63.5 320.04) (xy 55.88 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c81c40-a1bd-4033-8d01-600bd8327330")
+	)
+	(wire
+		(pts
+			(xy 63.5 114.3) (xy 55.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4fc1279-1571-431b-a30a-157d19199cdb")
+	)
+	(wire
+		(pts
+			(xy 63.5 381) (xy 55.88 381)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9b2f9c3-3b1f-4a7b-9cce-49d523edc86c")
+	)
+	(wire
+		(pts
+			(xy 349.25 162.56) (xy 341.63 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa4d78fc-6092-4a25-823e-8e5a0f07733f")
+	)
+	(wire
+		(pts
+			(xy 476.25 114.3) (xy 483.87 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa55a3c5-206e-4013-b09b-8d7abccce8a9")
+	)
+	(wire
+		(pts
+			(xy 349.25 124.46) (xy 341.63 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa9718f1-85ed-4e01-919e-d193a59fb1bf")
+	)
+	(wire
+		(pts
+			(xy 349.25 233.68) (xy 341.63 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf24ca4-9688-435a-bb91-443d93fd4d08")
+	)
+	(wire
+		(pts
+			(xy 476.25 55.88) (xy 483.87 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe2b8263-f557-4262-b9de-0e85ac9315cc")
+	)
+	(label "Regulators Logic/USB_5V"
+		(at 483.87 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05a1ca72-d30c-4c9f-bfc2-52541f252a9a")
+	)
+	(label "Connectors/I2C_SCL"
+		(at 198.12 309.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "089fa4f5-7592-41f6-89e8-0a86e740d033")
+	)
+	(label "Branch Fuses/DRIVE_FUSED_POS"
+		(at 483.87 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ead95e8-6e00-4bfa-8f7f-9b08c8c82034")
+	)
+	(label "Connectors/USB_HUB_OFF_REQ"
+		(at 198.12 320.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16719426-17f8-449c-b48f-3de58e139599")
+	)
+	(label "Connectors/MON_3V3_SENSE_DIV"
+		(at 198.12 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18cb5d3d-a4a2-483a-8ac5-de7552b69575")
+	)
+	(label "SYS_BUS_POS"
+		(at 341.63 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1cf5110d-c21a-40ad-a24a-b91f35994def")
+	)
+	(label "Connectors/PANEL_5V_PROT"
+		(at 198.12 218.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e7e3f29-c20c-40a4-b473-f5937da292d8")
+	)
+	(label "SYS_BUS_POS"
+		(at 341.63 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "23fa5a8b-4d0f-41d5-9ef5-b6c86084d9d8")
+	)
+	(label "Current Monitoring/ORIN_SHUNT_KELVIN_P"
+		(at 341.63 248.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25060d0e-0164-4969-b395-cd443f073a6a")
+	)
+	(label "Connectors/HUB_5V_PROT"
+		(at 55.88 340.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26498e6d-3cb7-4c3f-a1fb-a9873966511e")
+	)
+	(label "Arm Safety/ARM_INHIBIT_HI"
+		(at 198.12 335.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b9f93b1-a179-4c74-baf9-ef505855949c")
+	)
+	(label "Branch Fuses/LOGIC_CONV_FUSED_POS"
+		(at 483.87 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bf104de-94d6-4904-babd-5a6ef7b16cb9")
+	)
+	(label "Pack Entry/MAIN_CTRL_FUSED_POS"
+		(at 198.12 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2cb3b0f4-e839-4b3a-ac4a-c30ce63f2cdc")
+	)
+	(label "Connectors/I2C_SCL"
+		(at 341.63 223.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2db4e5dc-316a-487c-bac4-ca489fdb1998")
+	)
+	(label "Connectors/PCB_B_5V_PROT"
+		(at 198.12 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2dcd27cc-2a69-4c08-9547-2d9dc47de60b")
+	)
+	(label "Arm Safety/ARM_7V5_UNSW_POS"
+		(at 198.12 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f0ec36f-133c-4772-8846-b14b8a76709a")
+	)
+	(label "Regulators Logic/USB_5V"
+		(at 55.88 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2fe9091f-7fff-4561-86dd-d83a6855b602")
+	)
+	(label "Current Monitoring/ORIN_SHUNT_KELVIN_P"
+		(at 198.12 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "376aad28-d1bd-455a-b2ff-24a33146fb93")
+	)
+	(label "Connectors/MAIN_SW_CMD_POS"
+		(at 198.12 325.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39706ce2-eb30-490e-947c-523a51f893dc")
+	)
+	(label "Arm Safety/ARM_PWR_OUT_POS"
+		(at 341.63 243.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3b178e05-d0ee-4d16-9cc0-e3b9f0547eee")
+	)
+	(label "Connectors/I2C_SDA"
+		(at 483.87 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c81bb53-62f1-4068-948d-9f25bd62177c")
+	)
+	(label "Connectors/SYS_BUS_SENSE_DIV"
+		(at 198.12 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ea19d29-cb59-47bd-a2f2-0f5b4945d757")
+	)
+	(label "Connectors/PANEL_5V_PROT"
+		(at 55.88 355.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4016c44b-4215-4345-ac70-5d86e0b6a472")
+	)
+	(label "Branch Fuses/USB_AUX_FUSED_POS"
+		(at 483.87 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41135927-042d-40f3-84fc-d785f1f70a1f")
+	)
+	(label "Current Monitoring/USB_HUB_SHUNT_KELVIN_P"
+		(at 341.63 259.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "43c1e00b-8006-4ba7-9d4e-acee3aa261a7")
+	)
+	(label "Arm Safety/ARM_PWR_OUT_POS"
+		(at 483.87 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "49539cba-09f9-4181-b53b-5b5e10f4a4d4")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 55.88 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4b9d8b01-2c64-410c-95e5-13d3c36d10d0")
+	)
+	(label "Connectors/USB_HUB_FAULT_N"
+		(at 55.88 370.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4cc9f1fc-db69-4e3f-86ca-8206dd676ea3")
+	)
+	(label "Connectors/DRIVE_INHIBIT_HI"
+		(at 55.88 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4cf03ddd-d7b9-4cdf-9127-09643676c26a")
+	)
+	(label "Connectors/PCB_B_5V_PROT"
+		(at 55.88 350.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5129ef0c-8431-4411-966e-48a3e58b0932")
+	)
+	(label "Connectors/DRIVE_INHIBIT_HI"
+		(at 198.12 304.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "517d2d47-04cc-47bf-9052-bdc304c3a126")
+	)
+	(label "Branch Fuses{slash}ORIN_INP_FUSED_POS"
+		(at 55.88 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "538ab1d7-b523-44d5-9a2b-d35e7ab732d2")
+	)
+	(label "Arm Safety/ARM_SHUNT_KELVIN_N"
+		(at 483.87 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53d85fa0-a637-4184-bbee-520726d2ef72")
+	)
+	(label "Drive Safety/DRIVE_ESTOP_OK_POS"
+		(at 55.88 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "542bea68-63ba-4c98-8b21-bad8485bf952")
+	)
+	(label "Connectors/SAFETY_MON_FUSED_POS"
+		(at 55.88 309.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "55680e2c-d055-4e0c-917c-a81e2cb4c581")
+	)
+	(label "Connectors/ORIN_PWR_POS"
+		(at 55.88 345.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "56b18bb9-ad24-4df8-a5a0-bf6c5f13520c")
+	)
+	(label "Connectors/DRIVE_SW_POS"
+		(at 198.12 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58578ba6-62a0-4a3b-830c-ec48aaa78795")
+	)
+	(label "Arm Safety/ARM_SHUNT_KELVIN_N"
+		(at 341.63 238.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5b2d5f10-a673-4176-8d88-daf70f35f30a")
+	)
+	(label "Regulators Logic{slash}ORIN_OUT_POS"
+		(at 55.88 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f0c4218-ce4d-4212-8a71-e568d94c0cca")
+	)
+	(label "Connectors/USB_HUB_FAULT_N"
+		(at 198.12 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60b1e6e3-fe04-483c-a120-314cff0d34dc")
+	)
+	(label "Connectors/ORIN_PWR_POS"
+		(at 341.63 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6746a0a6-fe9a-4959-ae35-a032a2318e45")
+	)
+	(label "Connectors/SAFETY_MON_FUSED_POS"
+		(at 483.87 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c825b0f-4dd1-42ef-b218-d0ca8962312c")
+	)
+	(label "Connectors/MAIN_SW_CMD_POS"
+		(at 55.88 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f02d7ad-e137-4aa6-9ffe-04f59c2b714a")
+	)
+	(label "Connectors/DRIVE_SW_POS"
+		(at 55.88 330.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "705f19ff-1062-4810-b114-a40ead1dbd2e")
+	)
+	(label "Connectors/MON_3V3_SENSE_DIV"
+		(at 55.88 381 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "713fee39-808c-4e30-b769-d1518a08afa0")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 55.88 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "738b8b9f-b1ef-43a2-9404-1a4fe210f36d")
+	)
+	(label "Connectors/PACK_MON_ALERT_N"
+		(at 483.87 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "765c0a3b-68ef-4f2c-a0da-004f7d597ef7")
+	)
+	(label "Arm Safety/ARM_7V5_UNSW_POS"
+		(at 341.63 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d1fbd96-a6b7-4121-b39a-ae6a9c0d9c78")
+	)
+	(label "SYS_BUS_POS"
+		(at 198.12 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81aa8640-cc14-4f75-8d59-05c70547fa9d")
+	)
+	(label "Connectors/USB_HUB_OFF_REQ"
+		(at 55.88 218.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "82f8bd58-6055-4da6-bba8-87a6f592a385")
+	)
+	(label "Connectors/ARM_MON_ALERT_N"
+		(at 55.88 325.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "831ce2b8-36b2-487a-bea1-32b498f45057")
+	)
+	(label "LOGIC_3V3"
+		(at 198.12 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8524bc35-ab6f-4aef-b7b0-64046403f891")
+	)
+	(label "LOGIC_3V3"
+		(at 341.63 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "87fd217a-4859-42f8-9937-98ed235acd8f")
+	)
+	(label "Branch Fuses{slash}ORIN_INP_FUSED_POS"
+		(at 483.87 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88b05c7f-b96d-4bd4-acc0-194c5ed64941")
+	)
+	(label "Drive Safety/DRIVE_ESTOP_OK_POS"
+		(at 198.12 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88ef0575-c53d-425b-891c-c5023ada02f8")
+	)
+	(label "Branch Fuses/DRIVE_FUSED_POS"
+		(at 55.88 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a61cf8b-55c6-4c75-b475-bd5b42bf17a3")
+	)
+	(label "Branch Fuses/ARM_CONV_FUSED_POS"
+		(at 55.88 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b54718b-efe1-42ac-ae94-7c385f9900e8")
+	)
+	(label "Connectors/HUB_5V_PROT"
+		(at 341.63 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8e055b38-14c9-4fa7-8a9c-7c83f5a7be27")
+	)
+	(label "Current Monitoring/USB_HUB_SHUNT_KELVIN_P"
+		(at 198.12 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f447419-12c6-4ed9-8ad4-cfe4affb9dd8")
+	)
+	(label "Branch Fuses/ARM_CONV_FUSED_POS"
+		(at 483.87 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9050cda6-9a32-4ca7-a223-bec5786683e3")
+	)
+	(label "Branch Fuses/USB_AUX_FUSED_POS"
+		(at 341.63 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "911fd4b8-c4c9-4a48-b7d6-9dedc1141a9d")
+	)
+	(label "Current Monitoring/PACK_SHUNT_KELVIN_N"
+		(at 198.12 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "927c9d22-ca12-49bc-b899-14627db297fe")
+	)
+	(label "Connectors/LOGIC_5V_SENSE_DIV"
+		(at 55.88 375.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "92ae8f08-58b3-4103-ae8a-49190d1f9eff")
+	)
+	(label "Current Monitoring/USB_HUB_SHUNT_KELVIN_N"
+		(at 341.63 264.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "987891c5-b0f9-434c-98b1-87ef1308bd52")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 341.63 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99850367-3847-4cb6-948e-4cf16f9e7bd6")
+	)
+	(label "Pack Entry/MAIN_CTRL_FUSED_POS"
+		(at 55.88 299.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c2ae9fe-e653-4cd5-8946-2621031b45c1")
+	)
+	(label "Regulators Logic{slash}ORIN_OUT_POS"
+		(at 198.12 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a198ba4f-72bf-455e-9e51-50c55fce5203")
+	)
+	(label "Arm Safety/ARM_INHIBIT_HI"
+		(at 341.63 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a2988695-97e8-4199-bfe8-9c7bae7c9c30")
+	)
+	(label "Drive Safety/DRIVE_BUS_SENSE_DIV"
+		(at 55.88 335.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5ce0124-e968-4381-a8da-8d3bdd294173")
+	)
+	(label "Connectors/SYS_BUS_SENSE_DIV"
+		(at 55.88 304.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5d51b7b-e362-4e17-a6e4-7d306e38e44c")
+	)
+	(label "Current Monitoring/PACK_SHUNT_KELVIN_P"
+		(at 198.12 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7586294-802c-467a-887d-a6e56a1f51e5")
+	)
+	(label "Arm Safety/ARM_ESTOP_OK_POS"
+		(at 198.12 330.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b075a27d-73bd-4a75-af9b-8293ba84726b")
+	)
+	(label "Connectors/I2C_SDA"
+		(at 198.12 314.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b104fe32-f0d2-4090-86a0-819aa6d261ab")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 55.88 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b199b958-dde6-40c3-b2bf-c2393e61a2fa")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 198.12 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2ebaa69-6e9d-4015-9345-fea40b125b26")
+	)
+	(label "Current Monitoring/USB_HUB_SHUNT_KELVIN_N"
+		(at 198.12 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8c20a23-6c22-4a7c-8486-d560dffbd481")
+	)
+	(label "Connectors/HUB_5V_PROT"
+		(at 198.12 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb80e88c-6a2c-48ba-8852-26fbc9757095")
+	)
+	(label "Connectors/LOGIC_5V_SENSE_DIV"
+		(at 198.12 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c25153b7-4350-400b-8bf2-d83d84e4893b")
+	)
+	(label "Drive Safety/DRIVE_BUS_SENSE_DIV"
+		(at 198.12 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9f1466d-cfeb-4cb3-ab92-6c7aeb0cbeca")
+	)
+	(label "Arm Safety/ARM_SHUNT_KELVIN_P"
+		(at 483.87 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd43bdc4-e08a-47c3-8243-a38d3e79a631")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 55.88 386.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce7f0845-070c-44dd-a070-6b5279275007")
+	)
+	(label "Branch Fuses/LOGIC_CONV_FUSED_POS"
+		(at 55.88 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3978977-bf40-45be-86d4-4453d44cdd75")
+	)
+	(label "Connectors/ARM_MON_ALERT_N"
+		(at 483.87 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4ad36c9-dd8d-4d32-93e0-efe8bd65091a")
+	)
+	(label "Connectors/PACK_MON_ALERT_N"
+		(at 55.88 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d75e5c4e-f42b-409d-a608-09cd114244dc")
+	)
+	(label "LOGIC_3V3"
+		(at 55.88 360.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d7900da0-7a28-484b-bdce-ca053c74ea9a")
+	)
+	(label "Arm Safety/ARM_SHUNT_KELVIN_P"
+		(at 341.63 233.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df75e6ce-72cb-4060-a1a7-5aa9127537b5")
+	)
+	(label "SYS_BUS_POS"
+		(at 55.88 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e25e4877-f29c-4a90-a103-7a461463d979")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 341.63 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e485747b-5472-49a5-8e97-e65a39d48e58")
+	)
+	(label "Arm Safety/ARM_PWR_OUT_POS"
+		(at 55.88 314.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e4b9077a-5626-4709-b4e0-a7d7557ce657")
+	)
+	(label "Current Monitoring/PACK_SHUNT_KELVIN_N"
+		(at 341.63 228.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e655f6cb-9dfe-40d9-a06f-c65a1cbbb093")
+	)
+	(label "Current Monitoring/ORIN_SHUNT_KELVIN_N"
+		(at 341.63 254 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eafc04c0-47ef-4898-9286-7b7781849564")
+	)
+	(label "Arm Safety/PACK_NEG"
+		(at 341.63 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eca871f4-35a1-4cfc-a383-4149d7faab43")
+	)
+	(label "Arm Safety/ARM_ESTOP_OK_POS"
+		(at 341.63 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ecf6a46b-6e7f-4d2b-9f7c-7b36ffa3d914")
+	)
+	(label "Current Monitoring/ORIN_SHUNT_KELVIN_N"
+		(at 198.12 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0ee25b3-ac70-40d9-bf9b-1739d67db999")
+	)
+	(label "Connectors/ORIN_PWR_POS"
+		(at 198.12 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f55f70a4-2eab-4e6a-a7ae-bbf04c26bccf")
+	)
+	(label "Current Monitoring/PACK_SHUNT_KELVIN_P"
+		(at 341.63 218.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffe35a76-306f-4dfe-b897-e36eeabb2b49")
+	)
+	(sheet
+		(at 349.25 187.96)
+		(size 127 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "246bdcef-e331-40d8-bb51-7bce83312ff7")
+		(property "Sheetname" "Current Monitoring"
+			(at 349.25 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_current_monitoring.kicad_sch"
+			(at 349.25 278.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LOGIC_3V3" input
+			(at 349.25 203.2 180)
+			(uuid "f0d06d03-095d-4876-b619-b73b94e60ea6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_NEG" input
+			(at 349.25 213.36 180)
+			(uuid "e4631988-85f7-45d9-a505-016b23690003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 476.25 193.04 0)
+			(uuid "a1c6edd2-2890-458b-a6e5-cf1f1ddb48c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_SHUNT_KELVIN_N" input
+			(at 349.25 238.76 180)
+			(uuid "4a9ef7f9-a72c-4df5-8e8a-26be1ddb213c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_SHUNT_KELVIN_N" input
+			(at 349.25 228.6 180)
+			(uuid "d62916b9-ee04-44fe-a9eb-3ef24af521d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM_MON_ALERT_N" output
+			(at 476.25 203.2 0)
+			(uuid "a609c9d2-3443-42ce-b060-2032be41e3b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PACK_MON_ALERT_N" output
+			(at 476.25 198.12 0)
+			(uuid "7827b22e-89bf-49d5-b221-0f59925bfc35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_PWR_OUT_POS" input
+			(at 349.25 243.84 180)
+			(uuid "3693e587-b7c7-4096-8d31-02e02c4f31f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_SHUNT_KELVIN_P" input
+			(at 349.25 218.44 180)
+			(uuid "50979e9d-7202-49fe-ae8f-c869b7149162")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 349.25 223.52 180)
+			(uuid "c40a2217-3ae3-48f7-95ca-c144be0eb60a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM_SHUNT_KELVIN_P" input
+			(at 349.25 233.68 180)
+			(uuid "97c48b6e-dc09-4aae-b9a0-25893f5cee24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SYS_BUS_POS" input
+			(at 349.25 193.04 180)
+			(uuid "eb9df985-dc7d-4618-b283-6e770dbedef6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_SHUNT_KELVIN_P" input
+			(at 349.25 248.92 180)
+			(uuid "3f31fd58-6de8-48f0-ac77-1f438b73e586")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_SHUNT_KELVIN_N" input
+			(at 349.25 254 180)
+			(uuid "328fb0dd-c718-47fb-bce9-6e0aec79f5f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_HUB_SHUNT_KELVIN_P" input
+			(at 349.25 259.08 180)
+			(uuid "5ffe43bc-5554-4478-a243-df159b37d254")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_HUB_SHUNT_KELVIN_N" input
+			(at 349.25 264.16 180)
+			(uuid "14069c51-4fb1-48cc-8fc5-a912b2ed013b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HUB_5V_PROT" input
+			(at 349.25 198.12 180)
+			(uuid "3a92cd3f-2717-4110-bfbd-1cfdfebbba4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_PWR_POS" input
+			(at 349.25 208.28 180)
+			(uuid "d0595627-dde4-43c1-a7df-17b95ec4cdb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 349.25 30.48)
+		(size 127 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5ff7424b-817e-4b1c-a765-80421459327a")
+		(property "Sheetname" "Branch Fuses"
+			(at 349.25 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_branch_fuses.kicad_sch"
+			(at 349.25 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LOGIC_CONV_FUSED_POS" output
+			(at 476.25 40.64 0)
+			(uuid "1c0c0e9f-f323-43a3-9969-b9d701671dbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_AUX_FUSED_POS" output
+			(at 476.25 50.8 0)
+			(uuid "cc73e35d-5a61-478c-9c81-e495b95f512f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SAFETY_MON_FUSED_POS" output
+			(at 476.25 60.96 0)
+			(uuid "5971fe7d-7219-4a06-bb55-e01c49a914b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_CONV_FUSED_POS" output
+			(at 476.25 35.56 0)
+			(uuid "7b26dc0d-d2e6-41f6-990d-e1ea948976fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SYS_BUS_POS" input
+			(at 349.25 35.56 180)
+			(uuid "b8348dad-4f00-4faf-824e-6afd5f6643b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_FUSED_POS" output
+			(at 476.25 55.88 0)
+			(uuid "460a7fa1-5024-4eee-8424-f8180f4a688d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ORIN_INP_FUSED_POS" output
+			(at 476.25 45.72 0)
+			(uuid "1afefd97-0db9-4b8b-8145-d54d01399f4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 349.25 109.22)
+		(size 127 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "74d21aaf-6860-4a67-9b42-381c6335c06b")
+		(property "Sheetname" "Arm Safety"
+			(at 349.25 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_arm_safety.kicad_sch"
+			(at 349.25 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ARM_SHUNT_KELVIN_P" output
+			(at 476.25 114.3 0)
+			(uuid "0e446357-fcc6-496c-bdb3-0b3e1bffabc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_INHIBIT_HI" input
+			(at 349.25 119.38 180)
+			(uuid "3bd1f65e-29c5-4693-94fd-6bdd42017d27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_NEG" input
+			(at 349.25 114.3 180)
+			(uuid "d4581b83-584e-44bf-ab0d-7b1a1a8e9f30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM_SHUNT_KELVIN_N" output
+			(at 476.25 119.38 0)
+			(uuid "0f7b77d4-1fda-477f-99f4-07cedfdcc65e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_ESTOP_OK_POS" input
+			(at 349.25 124.46 180)
+			(uuid "4a9655c1-5083-47d4-9c0a-0a70462f4df9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM_PWR_OUT_POS" output
+			(at 476.25 124.46 0)
+			(uuid "a0316150-8072-4f9f-ae35-28d81604cf1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_7V5_UNSW_POS" input
+			(at 349.25 129.54 180)
+			(uuid "c28a9550-3818-46f0-ac94-39e4ffbe061a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 294.64)
+		(size 127 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "850c3a96-b8e4-4d08-a0c9-92ef68f35d5d")
+		(property "Sheetname" "Connectors"
+			(at 63.5 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_connectors.kicad_sch"
+			(at 63.5 400.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ARM_ESTOP_OK_POS" output
+			(at 190.5 330.2 0)
+			(uuid "5549499f-5bb8-47eb-94f5-8fcbf875a851")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DRIVE_ESTOP_OK_POS" output
+			(at 190.5 299.72 0)
+			(uuid "6fd57213-4eb5-41ed-93f4-9a042f52effd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SCL" output
+			(at 190.5 309.88 0)
+			(uuid "5a008974-d4dc-4759-9a9e-4a170a2af32e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_INHIBIT_HI" output
+			(at 190.5 335.28 0)
+			(uuid "57d06959-b8ec-4dcc-aefb-bd87315a5857")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DRIVE_INHIBIT_HI" output
+			(at 190.5 304.8 0)
+			(uuid "0fe5a2c7-daf1-49e6-8637-3c8f23f62955")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MAIN_SW_CMD_POS" output
+			(at 190.5 325.12 0)
+			(uuid "4bddbf24-da39-4674-a00b-6a84088a311c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 190.5 314.96 0)
+			(uuid "54e38122-661a-4cdb-8db8-bea2924254a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MAIN_CTRL_FUSED_POS" input
+			(at 63.5 299.72 180)
+			(uuid "ae2035e2-046f-4fa3-b1f8-5ae5395d5dd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SAFETY_MON_FUSED_POS" input
+			(at 63.5 309.88 180)
+			(uuid "b088e8bd-8f01-4b0b-a080-1ce128b141fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PANEL_5V_PROT" input
+			(at 63.5 355.6 180)
+			(uuid "73d90814-9483-4439-bedb-334c4f4bce34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HUB_5V_PROT" input
+			(at 63.5 340.36 180)
+			(uuid "490cb13f-0ed6-4db8-a410-1440604f8323")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCB_B_5V_PROT" input
+			(at 63.5 350.52 180)
+			(uuid "0d81df64-fab5-484d-a938-5e6bd63d2a9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM_MON_ALERT_N" input
+			(at 63.5 325.12 180)
+			(uuid "195c998a-5290-4c84-8e9e-8adae33484a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_NEG" input
+			(at 63.5 386.08 180)
+			(uuid "761eb498-6e7c-42c3-b28f-88544a4f417c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_SW_POS" input
+			(at 63.5 330.2 180)
+			(uuid "9c6921a4-cfd0-4e37-9df6-33dc3aa0fb3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ARM_PWR_OUT_POS" input
+			(at 63.5 314.96 180)
+			(uuid "293f986d-3fd3-435b-b419-a3430c8d711e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_PWR_POS" input
+			(at 63.5 345.44 180)
+			(uuid "b5e52dce-8ec3-4788-ac93-0ae2e8ccf5b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_MON_ALERT_N" input
+			(at 63.5 320.04 180)
+			(uuid "fa189ad2-f78c-4d54-81e1-aa9a7af330a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SYS_BUS_SENSE_DIV" input
+			(at 63.5 304.8 180)
+			(uuid "b07f45f1-0129-4afe-bbbc-c69f16113e6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MON_3V3_SENSE_DIV" input
+			(at 63.5 381 180)
+			(uuid "15b20efd-1250-478f-b4a5-a74ec17dbd62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_BUS_SENSE_DIV" input
+			(at 63.5 335.28 180)
+			(uuid "a60d498f-77d3-4044-9cd0-eb43e74d45dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOGIC_5V_SENSE_DIV" input
+			(at 63.5 375.92 180)
+			(uuid "cda98372-50f8-4f4d-83cb-b9830296f01c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_HUB_FAULT_N" input
+			(at 63.5 370.84 180)
+			(uuid "f889c372-6430-4833-aafd-0f57b5402309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_HUB_OFF_REQ" output
+			(at 190.5 320.04 0)
+			(uuid "26e91d35-5667-411a-ba62-56b311f63bf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LOGIC_3V3" input
+			(at 63.5 360.68 180)
+			(uuid "e1ec7a10-2026-4008-a001-000000000328")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SYS_BUS_POS" input
+			(at 63.5 365.76 180)
+			(uuid "e1ec7a10-2026-4008-a001-000000000331")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 30.48)
+		(size 127 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a7b0dbf4-b4de-4305-a58d-5de0afa32578")
+		(property "Sheetname" "Pack Entry"
+			(at 63.5 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_pack_entry.kicad_sch"
+			(at 63.5 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PACK_SHUNT_KELVIN_P" output
+			(at 190.5 40.64 0)
+			(uuid "cd1cde71-1b5a-4740-a36f-6be7d631c184")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MAIN_SW_CMD_POS" input
+			(at 63.5 35.56 180)
+			(uuid "fb01feed-8a01-4c80-9a24-7d4bbcf362af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_NEG" output
+			(at 190.5 60.96 0)
+			(uuid "beba9f0f-93f3-4c2d-9723-4cc0f482c471")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SYS_BUS_POS" output
+			(at 190.5 35.56 0)
+			(uuid "c3d56a3b-9d7e-4998-8e9d-41d0be26db30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PACK_SHUNT_KELVIN_N" output
+			(at 190.5 45.72 0)
+			(uuid "3d59d2d3-387f-467e-ac4f-a9152b6efe9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SYS_BUS_SENSE_DIV" output
+			(at 190.5 50.8 0)
+			(uuid "cba8a86a-b515-4a6a-8276-c29027e1f93a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MAIN_CTRL_FUSED_POS" output
+			(at 190.5 55.88 0)
+			(uuid "ad497b1e-9975-45c1-9d84-0abe3a516b87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 109.22)
+		(size 127 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b3f0395d-dca5-4110-be60-aee1fcf1fffe")
+		(property "Sheetname" "Drive Safety"
+			(at 63.5 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_drive_safety.kicad_sch"
+			(at 63.5 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DRIVE_SW_POS" output
+			(at 190.5 114.3 0)
+			(uuid "1be64fc4-2369-4418-8aee-307a1260c545")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DRIVE_INHIBIT_HI" input
+			(at 63.5 114.3 180)
+			(uuid "3d885547-8bcc-462d-9b41-8bc6badeee1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_BUS_SENSE_DIV" output
+			(at 190.5 119.38 0)
+			(uuid "e7d4f2f5-0e76-42dd-8859-cb9e1af44306")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PACK_NEG" input
+			(at 63.5 119.38 180)
+			(uuid "8b960b02-07a2-45d2-bc5f-c12ded9a8548")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_FUSED_POS" input
+			(at 63.5 124.46 180)
+			(uuid "24493931-921c-4dfd-97fe-ea6677810e70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_ESTOP_OK_POS" input
+			(at 63.5 129.54 180)
+			(uuid "36a79d97-7df5-44c5-a3d4-cbe172de1654")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 349.25 152.4)
+		(size 127 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c3df002b-662d-41f8-9cbe-2c31e65eb51d")
+		(property "Sheetname" "USB Converter"
+			(at 349.25 151.765 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "09_usb_converter.kicad_sch"
+			(at 349.25 178.435 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_AUX_FUSED_POS" input
+			(at 349.25 162.56 180)
+			(uuid "5bdf178c-b694-422c-b614-b9695d58ec3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PACK_NEG" passive
+			(at 349.25 167.64 180)
+			(uuid "e21d00fd-353f-4e45-8632-fa32f683f3d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_5V" output
+			(at 476.25 162.56 0)
+			(uuid "3c469af6-6d0a-4234-89af-d1edc6a056f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 152.4)
+		(size 127 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d72efa89-0a3d-489b-ab95-a7285390ef71")
+		(property "Sheetname" "Orin Input Protection"
+			(at 63.5 151.765 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_orin_converter.kicad_sch"
+			(at 63.5 178.435 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PACK_NEG" passive
+			(at 63.5 167.64 180)
+			(uuid "4239a500-fc5d-44cf-853f-96619a5feb0f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_INP_FUSED_POS" input
+			(at 63.5 162.56 180)
+			(uuid "0ebcfc22-377a-44ca-a5a4-78d54f9647e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_OUT_POS" output
+			(at 190.5 162.56 0)
+			(uuid "5038b6c4-721f-4fc3-901d-ce1525a54050")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 187.96)
+		(size 127 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ec8c3de3-5daa-4857-8577-9c1af2728d5d")
+		(property "Sheetname" "Regulators Logic"
+			(at 63.5 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_regulators_logic.kicad_sch"
+			(at 63.5 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ARM_7V5_UNSW_POS" output
+			(at 190.5 213.36 0)
+			(uuid "a2df375c-a613-4278-b2f9-4a95b808eb70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LOGIC_3V3" output
+			(at 190.5 228.6 0)
+			(uuid "4fefde9a-9833-43d4-a145-572c84905e1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ARM_CONV_FUSED_POS" input
+			(at 63.5 193.04 180)
+			(uuid "d9cbabad-1426-43ef-b2ba-0181bf65ea7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOGIC_5V_SENSE_DIV" output
+			(at 190.5 198.12 0)
+			(uuid "918e83df-4543-4a00-8062-59155bf3cd14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LOGIC_CONV_FUSED_POS" input
+			(at 63.5 198.12 180)
+			(uuid "88a4e493-0dcc-4669-879d-84d283c9be10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MON_3V3_SENSE_DIV" output
+			(at 190.5 203.2 0)
+			(uuid "3f454c77-ad2b-4c0c-bf80-67a1da5da44c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ORIN_PWR_POS" output
+			(at 190.5 193.04 0)
+			(uuid "e27bce94-6e73-4f3d-85b3-4d87ea15c4f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PACK_NEG" input
+			(at 63.5 213.36 180)
+			(uuid "8ef9199c-762c-4794-a826-1e15637fc69f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_5V" input
+			(at 63.5 208.28 180)
+			(uuid "115f429f-4e16-441c-bd25-f020ee70135a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_SHUNT_KELVIN_N" output
+			(at 190.5 233.68 0)
+			(uuid "026a3ef1-8888-410b-b6c2-e3709a37b91b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCB_B_5V_PROT" output
+			(at 190.5 238.76 0)
+			(uuid "12c6402f-11b9-4e77-83bc-4e2e81e6e445")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PANEL_5V_PROT" output
+			(at 190.5 218.44 0)
+			(uuid "fc6ab879-a500-4d67-8e6e-0436c3cf5850")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HUB_SHUNT_KELVIN_N" output
+			(at 190.5 248.92 0)
+			(uuid "3ff6b672-cb34-4d02-9fe7-e5fb1da4d032")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ORIN_SHUNT_KELVIN_P" output
+			(at 190.5 223.52 0)
+			(uuid "5e0463ed-0d1b-4593-b803-7f88932002dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HUB_5V_PROT" output
+			(at 190.5 254 0)
+			(uuid "61591143-384a-4ad5-9803-a9b20df39f12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HUB_SHUNT_KELVIN_P" output
+			(at 190.5 243.84 0)
+			(uuid "61abdab3-153d-4ed8-9c7e-fa776b96a5bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HUB_FAULT_N" output
+			(at 190.5 208.28 0)
+			(uuid "5b4b79c1-1794-4fce-8234-27004503d0f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HUB_OFF_REQ" input
+			(at 63.5 218.44 180)
+			(uuid "edb8673c-6cb6-442a-838d-ec20b89ebf57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ORIN_OUT_POS" input
+			(at 63.5 203.2 180)
+			(uuid "21f2224f-a406-4f28-b073-f4eafadbf02d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

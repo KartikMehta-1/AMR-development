@@ -1,0 +1,6 @@
+const {inv,box,hit}=require('./find-branch-poses.cjs');
+const proposed={F6:{x:152,y:163,rotation:0},F8:{x:214,y:155,rotation:0},RSH3:{x:180,y:193,rotation:180},J4:{x:160,y:185,rotation:180}};
+const all={...inv,...proposed};let hits=[],min={gap:Infinity};for(const ref of Object.keys(proposed)){let a=box(ref,all[ref]);for(const r of Object.keys(all)){if(r===ref)continue;let b=box(r,all[r]);if(hit(a,b,.35))hits.push([ref,r]);let gap=Math.hypot(Math.max(0,b.l-a.r,a.l-b.r),Math.max(0,b.t-a.b,a.t-b.b));if(gap<min.gap)min={refs:[ref,r],gap};}}
+function pt(p,x,y){let a=p.rotation*Math.PI/180;return{x:p.x+x*Math.cos(a)+y*Math.sin(a),y:p.y-x*Math.sin(a)+y*Math.cos(a)}}function d(a,b){return Math.hypot(a.x-b.x,a.y-b.y)}
+function lengths(p){let source={x:73.85,y:98.625},orin={x:180.5,y:178.5},usb={x:234.5,y:167.15};return{SYS_to_F6:d(source,pt(p.F6,0,0)),F6_to_MOD2:d(pt(p.F6,9.92,0),orin),SYS_to_F8:d(source,pt(p.F8,0,0)),F8_to_MOD3:d(pt(p.F8,9.92,0),usb),MOD2_to_RSH3:d({x:200.82,y:186.12},pt(p.RSH3,-2.985,-.635)),RSH3_to_J4:d(pt(p.RSH3,2.985,.635),pt(p.J4,-5,0))};}
+console.log(JSON.stringify({proposed,hits,minimumGap:min,boxes:Object.fromEntries(Object.keys(proposed).map(r=>[r,box(r,all[r])])),before:lengths(inv),after:lengths(all),checks:'courtyard only; reference text and mating envelope not fully represented'},null,2));

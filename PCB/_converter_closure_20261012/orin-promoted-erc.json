@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-12T22:09:45+0530",
+    "kicad_version": "9.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/94eb484c-d247-5d71-b9b2-e33ab5ea6fd4",
+            "violations": []
+        }
+    ],
+    "source": "Orin_12V_Daughtercard_DRAFT.kicad_sch"
+}

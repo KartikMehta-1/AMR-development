@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "AMR_CostMigration") (type "KiCad") (uri "D:/Kartik/Projects/AMR/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_CostMigration.kicad_sym") (options "") (descr "")))

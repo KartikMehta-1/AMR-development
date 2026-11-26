@@ -1,0 +1,12 @@
+{
+  "status": "PASS changed-item readability only",
+  "reviewer": "primary coordinator",
+  "scope": "Fresh native PDF full pages 2,4,5 and MCP close views of K1A/B, K3A/B and K5A/B; changed notes inspected in full-page images. Unchanged sheets are not newly certified.",
+  "findings": "No overlap or clipping found in changed relay references, values, pin numbers or changed notes. Existing pin endpoints and routing retained.",
+  "source_hashes": {
+    "01_pack_entry.kicad_sch": "b049cc61861398bc7fd74f9d0d489edfcd809d7e2d98c0970ea5b2c8e337f8fa",
+    "03_drive_safety.kicad_sch": "a067e2d18b85205c6e5c80ca3d1588ce3531184f015b26f4ae8eb358a523e585",
+    "04_arm_safety.kicad_sch": "afb0e9ff09174ae88256713b49172292ead5d8d2f883bfec77376f49b2487c9c",
+    "AMR_Power.kicad_sym": "c83181ca7d1b25203667fdf2c1d5bbdf579b0ea5a23c9fed3175973776f25e26"
+  }
+}

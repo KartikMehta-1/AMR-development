@@ -1,0 +1,54 @@
+{
+  "status": "PASS_LABEL_GRAPH_ONLY",
+  "exported_graph_and_component_UUIDs_unchanged": true,
+  "electrical_components": 215,
+  "nets": 146,
+  "native_files_checked": 55,
+  "exact_changed_native_files": [
+    "08_orin_converter.kicad_sch",
+    "09_usb_converter.kicad_sch",
+    "AMR_Power_Safety_A.kicad_prl",
+    "AMR_Power_Safety_A.kicad_pro"
+  ],
+  "native_byte_preservation": "FAIL_EXTRA_METADATA_DELTA",
+  "extra_changes": [
+    "AMR_Power_Safety_A.kicad_prl",
+    "AMR_Power_Safety_A.kicad_pro"
+  ],
+  "configuration_classification": "COMPATIBILITY_HOLD",
+  "label_readback": {
+    "orin": {
+      "label_anchor_mm": [
+        66.04,
+        93.98
+      ],
+      "wire_UUIDs_preserved": 43,
+      "all_components_and_flags_unchanged": true,
+      "hierarchical_labels_unchanged": true
+    },
+    "usb": {
+      "label_anchor_mm": [
+        53.34,
+        66.04
+      ],
+      "wire_UUIDs_preserved": 92,
+      "all_components_and_flags_unchanged": true,
+      "hierarchical_labels_unchanged": true
+    }
+  },
+  "native_hashes": {
+    "01_pack_entry.kicad_sch": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+    "02_branch_fuses.kicad_sch": "2b8dd45aeb6032be900bbc288e4da03eb50a195698ae01ac58bf3aeb813d84cc",
+    "03_drive_safety.kicad_sch": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72",
+    "04_arm_safety.kicad_sch": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce",
+    "05_current_monitoring.kicad_sch": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442",
+    "06_regulators_logic.kicad_sch": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2",
+    "07_connectors.kicad_sch": "3d4ff472a1391a548a946758182ef6460f98a0bb763ab394acde5fdb9915de64",
+    "08_orin_converter.kicad_sch": "61e680cd0707bec86ea502e9c96d7a5dec32da7b1663658cd72b8b311ee9ba13",
+    "09_usb_converter.kicad_sch": "a5da4d7cb345bd747feb6afed6dee5d425212e6f43a8fd969ed8b0761e952c0d",
+    "AMR_Power_Safety_A.kicad_pcb": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4",
+    "AMR_Power_Safety_A.kicad_pro": "c738c9bc640cc6d85e2e9aa3fc19824d9cd155d71422a6e45927867e8c6b7642",
+    "AMR_Power_Safety_A.kicad_sch": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3"
+  },
+  "after_export_sha256": "e0be17fcd9c5c25b04a9910988dc9b52f33effca80effa774e3c2569bbf4ed6b"
+}

@@ -1,0 +1,6 @@
+#VRML V2.0 utf8
+# PROVISIONAL manufacturer-drawing envelope; visualization only, not exact supplier CAD.
+Transform { translation 0.000000 0.000000 0.393701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.08 0.08 0.08 } } geometry Box { size 14.098425 2.299213 0.787402 } } ] }
+Transform { translation -4.139764 0.000000 1.574803 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 2.362205 2.299213 2.362205 } } ] }
+Transform { translation 4.139764 0.000000 1.574803 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 2.362205 2.299213 2.362205 } } ] }
+Transform { translation 0.000000 0.000000 6.299213 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.55 0.18 } } geometry Box { size 11.496063 3.503937 5.905512 } } ] }

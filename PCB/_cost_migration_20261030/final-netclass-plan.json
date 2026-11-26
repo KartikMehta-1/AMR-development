@@ -1,0 +1,279 @@
+{
+  "status": "PLAN_ONLY_NOT_APPLIED",
+  "canonical_netlist": "canonical-final.net",
+  "existing_class_count": 20,
+  "new_connected_net_count": 27,
+  "assignments": [
+    {
+      "net_name": "/Orin Converter/ORIN_BIAS",
+      "netclass": "CONTROL_SIGNAL",
+      "reason": "Filtered IC bias supply; local capacitor placement and bias-current check remain",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_BIAS"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_COMP",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_COMP"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_CS",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_CS"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_DVDT",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_DVDT"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_EF_OVP",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_EF_OVP"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_EF_PGTH",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_EF_PGTH"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_EF_UVLO",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_EF_UVLO"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_FB",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_FB"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_GATE",
+      "netclass": "SWITCH_LOCAL_UNSIZED",
+      "reason": "Gate pulse loop;0.20mm existing class is UNSIZED placeholder, compact geometry and peak gate current must be reviewed",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_GATE"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_ILIM",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_ILIM"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_RAW_19V",
+      "netclass": "PWR_ORIN_OUT_UNSIZED",
+      "reason": "Raw boost output bank / rectifier / eFuse input; conservative power class, hot and startup rating HOLD",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_RAW_19V"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_RT",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_RT"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_SENSE_HI",
+      "netclass": "PWR_ORIN_IN_UNSIZED",
+      "reason": "MOSFET-source / 8mohm sense-resistor power path; separate Kelvin sense pickup",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_SENSE_HI"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_SS",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_SS"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_SW",
+      "netclass": "PWR_ORIN_IN_UNSIZED",
+      "reason": "High-current switched node, not logic; compact broad copper and actual neck-down review required",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_SW"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_UVLO",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet analog control / sense node; route away from switch and power loops",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_UVLO"
+    },
+    {
+      "net_name": "/Orin Converter/ORIN_VCC",
+      "netclass": "SWITCH_LOCAL_UNSIZED",
+      "reason": "Local gate-driver supply/capacitor pulse loop; UNSIZED width is not routing approval",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/Orin Converter/ORIN_VCC"
+    },
+    {
+      "net_name": "/USB Converter/USB_EN",
+      "netclass": "CONTROL_SIGNAL",
+      "reason": "Local enable divider only",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/USB Converter/USB_EN"
+    },
+    {
+      "net_name": "/USB Converter/USB_FB",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Quiet Kelvin output feedback / feed-forward",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/USB Converter/USB_FB"
+    },
+    {
+      "net_name": "/USB Converter/USB_MODE",
+      "netclass": "CONTROL_SIGNAL",
+      "reason": "Local MODE configuration only",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/USB Converter/USB_MODE"
+    },
+    {
+      "net_name": "/USB Converter/USB_SS",
+      "netclass": "CONTROL_SIGNAL",
+      "reason": "Local soft-start capacitor only",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "/USB Converter/USB_SS"
+    },
+    {
+      "net_name": "Net-(C63-Pad1)",
+      "netclass": "SWITCH_LOCAL_UNSIZED",
+      "reason": "USB bootstrap-capacitor /0R pulse loop; short local route, not long signal trace",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "Net-(C63-Pad1)"
+    },
+    {
+      "net_name": "Net-(C80-Pad1)",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Orin compensation R/C series midpoint",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "Net-(C80-Pad1)"
+    },
+    {
+      "net_name": "Net-(MOD2-GATE)",
+      "netclass": "SWITCH_LOCAL_UNSIZED",
+      "reason": "Boost gate-driver output pulse loop, local/UNSIZED",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "Net-(MOD2-GATE)"
+    },
+    {
+      "net_name": "Net-(MOD3-BOOT)",
+      "netclass": "SWITCH_LOCAL_UNSIZED",
+      "reason": "USB bootstrap pulse loop, local/UNSIZED",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "Net-(MOD3-BOOT)"
+    },
+    {
+      "net_name": "Net-(MOD3-SW)",
+      "netclass": "SWITCH_LOCAL_UNSIZED",
+      "reason": "HIGH CURRENT USB switch node:0.20mm is placeholder only. Full8A reserve/peak current requires short broad copper and explicit neck-down review before routing",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "Net-(MOD3-SW)"
+    },
+    {
+      "net_name": "Net-(R115-Pad2)",
+      "netclass": "SENSE_ANALOG",
+      "reason": "Two-series-resistor OVP upper-leg midpoint",
+      "status": "PROPOSED_NOT_APPLIED",
+      "pattern": "Net-(R115-Pad2)"
+    }
+  ],
+  "new_intentional_NC_stay_Default": [
+    "unconnected-(MOD2-PGOOD-Pad11)",
+    "unconnected-(MOD3-PG-Pad4)",
+    "unconnected-(U14-B_GATE-Pad3)",
+    "unconnected-(U14-DRV-Pad4)",
+    "unconnected-(U14-IMON-Pad13)",
+    "unconnected-(U14-MODE-Pad11)",
+    "unconnected-(U14-NC-Pad19)",
+    "unconnected-(U14-NC-Pad20)",
+    "unconnected-(U14-NC-Pad21)",
+    "unconnected-(U14-NC-Pad22)",
+    "unconnected-(U14-NC-Pad23)",
+    "unconnected-(U14-NC-Pad24)",
+    "unconnected-(U14-PGOOD-Pad16)",
+    "unconnected-(U14-~{FLT}-Pad14)",
+    "unconnected-(U14-~{SHDN}-Pad12)"
+  ],
+  "retired_net_patterns_review_only_do_not_prune_blindly": [
+    "/USB Converter/FB_LOCAL",
+    "Net-(MOD2-ON{slash}OFF_N)",
+    "Net-(MOD3-CBOOT)",
+    "Net-(MOD3-RBOOT)",
+    "Net-(MOD3-RT)",
+    "Net-(MOD3-SYNC_MODE)",
+    "Net-(R91-Pad2)",
+    "unconnected-(MOD2-TRIM-Pad5)",
+    "unconnected-(MOD3-NC-Pad16)",
+    "unconnected-(MOD3-PG-Pad13)",
+    "unconnected-(MOD3-SW-Pad4)"
+  ],
+  "new_references": [
+    "C65",
+    "C66",
+    "C70",
+    "C71",
+    "C72",
+    "C73",
+    "C74",
+    "C75",
+    "C76",
+    "C77",
+    "C78",
+    "C79",
+    "C80",
+    "C81",
+    "C82",
+    "C83",
+    "C84",
+    "C85",
+    "D14",
+    "L5",
+    "L6",
+    "Q14",
+    "R100",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R118",
+    "R119",
+    "R96",
+    "R97",
+    "U14"
+  ],
+  "retired_references": [
+    "R90",
+    "R92"
+  ],
+  "board_transfer_notes": "Apply only after final native PCB update and clean save/close of editors/manager. Re-query actual saved board names before assigning patterns. Preserve all20class definitions and existing assignments; no global refresh or settings rewrite. SWITCH_LOCAL_UNSIZED0.20mm is an unqualified placeholder, especially MOD3-SW high-current power. Existing broad power-class widths are old conservative long-path screens, not forced IC pad neck widths."
+}

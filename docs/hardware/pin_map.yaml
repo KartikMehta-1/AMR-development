@@ -5,13 +5,81 @@ board:
   name: Nucleo-F401RE
   clock_hz: 84000000
 
+# Revision-A design intent only; does not change active firmware GPIO assignments.
+pcb_revision_a_plan:
+  status: planned_not_hardware_validated
+  simplification_plan: PCB/PCB_A_REV_A_SIMPLIFICATION_PLAN.md
+  baseline_date: '2026-10-08'
+  control_architecture: PCB/PCB_CONTROL_ARCHITECTURE.md
+  panel_plan: PCB/PCB_C_OPERATOR_PANEL_PLAN.md
+  connector_plan: PCB/PCB_A_CONNECTOR_PLAN.md
+  pcb_a_to_b:
+    drive_power_connector: J2
+    logic_power_control_connector: J10_PCB_B_POWER_CONTROL
+    former_logic_power_connector: J5_retired_function_merged_into_J10
+    logic_supply_net: PCB_B_5V_PROT
+    dedicated_load_return_net: PACK_NEG
+    separate_signal_references: required_same_electrical_ground
+    combined_pinout_and_contact_ratings: TBD
+    hot_plug_supported: false
+  boards:
+    pcb_a: power_safety_monitoring_and_panel_drivers
+    pcb_b: stm_motor_interfaces_sensors_and_display_data
+    pcb_c: operator_controls_leds_and_display_interconnect
+  panel:
+    main_switch: maintained_low_current_PCB_terminal_panel_supported
+    estop: latching_positive_opening_NC_PCB_terminal_panel_supported
+    estop_part: TBD_SELECT_FRPVKOOIP_is_candidate_only
+    drive_enable: UI_fresh_motion_permission_not_power_switch
+    drive_disable: UI_stop_and_reject_motion_supply_remains_on
+    arm_enable: UI_fresh_motion_permission_enforced_by_Orin_arm_owner
+    arm_disable: UI_stop_and_hold_torque_on_supply_remains_on
+    physical_control_target: [main_on_off, emergency_mushroom, stm_reset, orin_power_request]
+    emergency_power_rearm: automatic_power_return_motion_latched_disabled_fresh_UI_enable_required
+    emergency_status: separate_auxiliary_contact_conditioned_to_STM_then_reported_to_Orin
+    estop_aux_contact_pair: J8_17_18_draft_window_remote_PCB_C_10k_EOL_NO_contact_unqualified
+    estop_status_receiver: J10_19_HIGH_only_valid_released_LOW_pressed_invalid_unavailable
+    estop_receiver_bias: J10_39_B_LOCAL3V3_RX_BIAS_never_tie_A_LOGIC_3V3
+    estop_receiver_pulldown: mandatory_PCB_B_local_2200_ohm_at_input_not_built
+    stm_reset: recessed_momentary_service_only_not_fault_clear
+    stm_reset_contact_pair: wired_J8_12_13_to_J10_31_32_PCB_B_conditioning_TBD
+    indicators: [main_bus_present, drive_rail_present, arm_rail_present, estop_invalid, fault_request_only]
+    status_drivers: PCB_A_draft_discrete_sinks_common_anode_PCB_C_470_ohm_per_LED_not_qualified
+    indicator_supply: J8_11_PANEL_5V_PROT_not_LED_ground_return
+    missing_controller_indicator: watchdog_deferred_UI_stale_state_required
+    display_host: PCB_B_STM_planned
+    display_connection: single_UI_connection_to_PCB_A_data_pass_through_to_PCB_B
+    whole_panel_combined_connector: undecided_J8_UI_J9_safety_provisional
+    additional_panel_mcu: not_assumed
+    stm_power_button: removed_no_independent_stm_power_off
+    stm_supply: normally_on_with_main_autonomous_branch_protection
+    stm_shutdown_request_ack: removed_old_spares_now_wired_as_isolated_reset_contact_pair
+    stm_alive: J10_33_reserved_health_interlock_TBD_not_implemented
+    orin_power_button: graceful_request_wake_exact_carrier_interface_TBD_no_automatic_cutoff
+    fault_reset: confirmation_required_UI_action_no_automatic_enable
+    gpio_assignments: TBD_no_new_pins_allocated
+  usb_hub_control:
+    power_path: USB_5V_to_protected_electronic_switch_to_HUB_5V_PROT
+    owner: PCB_B_STM_guarded_UI_planned
+    physical_service_switch: false
+    estop_alone_removes_hub_power: false
+    circuit_status: U9_support_control_and_feedback_drawn_provisional_not_qualified
+    defaults_feedback_and_backfeed: normally_ON_return_ON_after_STM_reset_fault_and_backfeed_qualification_pending
+    separate_pgood: optional_deferred_J10_29_text_reservation
+  simplified_interfaces:
+    pcb_b_and_panel_software_power_switching: not_required
+    duplicate_digital_rail_status: deferred_J10_20_21_22_reserved_use_existing_telemetry
+    hardware_rail_estop_leds: retained_independent_of_display
+    safety_closure: reset_brownout_disconnect_power_rearm_servo_startup_and_fresh_UI_enable_after_fault_clear
+    active_firmware_changed: false
+
 power:
   battery:
     chemistry: LiFePO4
     nominal_volts: 12.8
     series_cells: 4
     capacity_ah: 18
-    connector: nylon_t
+    connector: xt60
   bms:
     model: internal_basic
     continuous_amps: null
@@ -19,17 +87,56 @@ power:
     protections: [OVP, UVP, OCP, SCP]    # basic protections; telemetry limited
     auxiliary_connector: unverified_5_or_6_pin
     notes: Pack includes built-in BMS. Main output is P+/P-. An unused 5/6-pin connector is present but its pinout is unverified; treat it as possibly balance, temperature, or BMS telemetry and do not connect to STM/Jetson until measured and identified. Add protected pack-voltage sense if host telemetry is needed.
+  fusing:
+    status: provisional_pending_measurement_and_bms_label
+    requirements: Fuse rating must not exceed the ampacity of the lowest-rated downstream wire, connector, switch, relay contact, PCB path, or converter. Use DC-rated fuses at 32 V or higher and validate inrush against manufacturer time-current curves.
+    main:
+      rating_amps: 30
+      style: MIDI_or_AMI_bolt_down_32V
+      placement: bolt_down_holder_mechanically_on_PCB_A_within_150_mm_of_battery_XT60_positive
+      conditional_upper_candidate_amps: 40
+      notes: Do not increase unless BMS, XT60 harness, main switch, shunt, wiring, distribution bus, and measured combined peaks support it.
+    main_control:
+      rating_amps: 1
+      style: PCB_or_replaceable_32V_fuse
+      placement: after_main_fuse_before_master_power_contact
+      loads: [panel_main_switch, master_relay_coil_driver, optional_precharge_control]
+      notes: This feed must remain available while the master contact is open. The master power path is hardware controlled and independent of firmware.
+    branches:
+      drive_mdd20a:
+        rating_amps: 15
+        style: ATO_or_ATC_32V
+      arm_xl4016_input:
+        rating_amps: 7.5
+        style: ATO_or_ATC_32V
+      arm_7v5_output:
+        rating_amps: 7.5
+        style: ATO_or_ATC_32V_or_inline
+      orin_converter_input:
+        rating_amps: 15
+        style: ATO_or_ATC_32V
+        status: placeholder_until_converter_selected
+      logic_lm2596_input:
+        rating_amps: 3
+        style: ATO_or_ATC_32V
+      powered_usb_input:
+        rating_amps: 5
+        style: ATO_or_ATC_32V
+        status: reserved_optional
+      safety_display_monitoring:
+        rating_amps: 2
+        style: ATO_or_ATC_32V
   voltage_monitoring:
     status: planned
     preferred_path: INA226_I2C_external_shunt
     source: battery_pack_after_main_fuse
     shunt:
-      type: external
+      type: bolt_down_assembled_on_PCB_A
       minimum_rating_amps: 50
       preferred_rating_amps: 75_or_100
       typical_full_scale_drop_mv: 75
       placement: after_main_switch_and_main_fuse_before_power_distribution
-      notes: Main battery current must pass through the external shunt, not through the INA226 PCB. Use bolted/crimped high-current wiring and Kelvin sense leads to INA226 IN+/IN-.
+      notes: Main battery current passes through the bolt-down shunt and PCB-A busbar/studs, never through INA226 pins or small signal copper. Route independent Kelvin traces from the shunt sense points to INA226 IN+/IN-.
     monitor:
       ic: INA226
       interface: i2c
@@ -47,10 +154,10 @@ power:
         scl_series_ohms: 22_to_100_optional
         sda_series_ohms: 22_to_100_optional
       connector_to_power_path:
-        in_plus: external_shunt_battery_fuse_side_kelvin
-        in_minus: external_shunt_robot_load_side_kelvin
+        in_plus: PCB_A_pack_shunt_battery_fuse_side_kelvin
+        in_minus: PCB_A_pack_shunt_robot_load_side_kelvin
         vbus: robot_load_positive_after_shunt_fused_current_limited
-      notes: Use a module that exposes I2C and supports external shunt wiring. STM ownership is planned on PB8/PB9, sharing the STM I2C bus with the IMU. Only low-current Kelvin/sense wires should reach the INA226; main battery current must not pass through the STM carrier or INA226 PCB. STM firmware/CubeMX must enable I2C before wiring this as an active interface.
+      notes: INA226 and its filters are integrated on PCB-A. STM ownership is planned on PB8/PB9, sharing the STM I2C bus with the IMU. Only independent Kelvin traces reach INA226; main battery current remains in the PCB-A shunt/busbar path and must not pass through the STM carrier or INA226 pins. STM firmware/CubeMX must enable I2C before wiring this as an active interface.
     fallback_voltage_only:
       path: STM32_ADC_pack_voltage_divider
       adc_pin_candidate: TBD
@@ -60,19 +167,65 @@ power:
       - /amr_stm/battery_voltage_mv
       - /amr_stm/battery_current_ma
       - /amr_stm/battery_power_mw
-    display_module: DSN-DVM_or_DUM-368_panel_meter
-    notes: Existing panel meter is currently display-only unless the exact module proves it exposes a telemetry output. Typical 2-wire/3-wire LED voltmeters provide power/sense wiring, not a microcontroller-safe data output. Firmware/ROS telemetry path will be implemented later together with proximity and IMU work.
+    display_module: PCB_C_replaceable_graphical_module_TBD
+    legacy_display_module: DSN-DVM_or_DUM-368_panel_meter_DNP_option
+    display_host: stm32_planned
+    display_link: differential_serial_TBD_RS485_or_CAN_preferred
+    display_update_hz: 5_to_10_planned
+    display_safety_role: informational_only
+    rail_health_inputs:
+      - {net: SYS_BUS_SENSE_DIV, source: PCB_A_after_master_contact, destination: STM_ADC_or_external_ADC_TBD}
+      - {net: DRIVE_BUS_SENSE_DIV, source: PCB_A_after_drive_relay, destination: STM_ADC_or_external_ADC_TBD}
+      - {net: ARM_7V5_UNSW_SENSE_DIV, source: PCB_A_XL4016_output_before_arm_relay, destination: STM_ADC_or_external_ADC_TBD, status: deferred_rev_a_use_TP7_and_post_relay_INA226}
+      - {net: LOGIC_5V_SENSE_DIV, source: PCB_A_LM2596_output, destination: STM_ADC_or_external_ADC_TBD}
+      - {net: MON_3V3_SENSE_DIV, source: PCB_A_AP2112_output, destination: STM_ADC_or_external_ADC_or_supervisor_TBD}
+      - {net: ORIN_PWR_SENSE_DIV_or_ORIN_PGOOD, source: PCB_A_Orin_converter_output, destination: TBD_after_converter_selection}
+    notes: Existing panel meter is retained only as a prototype/DNP display-only fallback. The graphical display receives aggregated STM telemetry and is not part of e-stop or actuator-power removal. Direct main/e-stop/drive/arm/fault LEDs remain hardware driven. Exact slow-ADC pins are intentionally unassigned until the complete PCB-B pin budget is reconciled; PB0 and PC1 remain reserved for left/right motor current.
   dc_dc:
     jetson_5v:
+      status: legacy_nano_fallback_not_orin_pcb_a
       input: battery_pack
       output_volts: 5.0
       current_max_amps: 8.0   # target ~6-8 A for Jetson + USB
       notes: Jetson Nano and powered USB hub; consider Mean Well RSD-60G-5 or equivalent wide-input buck
     logic_5v:
+      model: LM2596S_integrated_PCB_A_stage
       input: battery_pack
       output_volts: 5.0
       current_max_amps: TBD   # 1-2 A typical
+      allocated_load_amps: 1.28   # design allowance, NOT measured
+      design_target_continuous_amps: 2.0   # requires PCB thermal validation
+      budget_document: PCB/PCB_A_DEVICE_POWER_BUDGET.md
       notes: STM32 and proximity sensors
+    usb_peripheral_5v:
+      model: TBD_PCB_A_MOD3_boundary_drawn_converter_not_selected
+      input: USB_AUX_FUSED_POS
+      output_net: USB_5V
+      output_volts: 5.0
+      allocated_load_amps: 4.60   # includes 2 A audio reservation; NOT measured
+      future_audio_reserve_amps: 2.0   # 5 V equivalent; exact device voltage TBD
+      unallocated_headroom_amps: 3.40
+      design_target_continuous_amps: 8.0
+      status: proposed_pending_exact_hub_and_converter
+      notes: Separate from LOGIC_5V and Orin input. Existing F8 remains DNP and its 5 A input-fuse placeholder needs low-battery/inrush/thermal review. Plan protected STM/UI-controlled hub switching with no physical USB service switch and independent spare J7 output within the combined 8 A target. E-stop keeps USB powered. Safe stopped cycling, backfeed, port limits, defaults and feedback require design. Audio intended via compatible powered hub; display remains on provisional logic budget.
+    arm_7v5:
+      model: REES52_XL4016E1_PCB_A_carrier_then_integrated_stage
+      input: battery_pack
+      output_volts: 7.5
+      manufacturer_advertised_max_amps: 8.0
+      provisional_continuous_ceiling_amps: 5.0
+      status: planned_single_SO101_arm_supply
+      notes: Buck-only module. REES52 recommends operation below 5 A for long-term use and forced airflow for sustained high load. Measure arm current, rail droop, and module temperature before freezing the converter and fuse.
+    orin_compute:
+      model: TBD_dedicated_boost_or_buck_boost
+      input: battery_pack
+      output_volts: TBD_verify_exact_carrier
+      reference_target_volts: 19.0
+      assembly_allocation_watts: 63.0   # excludes independently powered USB loads
+      converter_target_continuous_watts: 75.0
+      converter_transient_reserve_watts: 90.0   # not a measured startup peak
+      status: planned
+      notes: Neither XL4016E1 nor LM2596S can raise the 12.8 V nominal battery bus to the 19 V reference-carrier target.
     sensors_12v:
       input: battery_pack
       output_volts: 12.0

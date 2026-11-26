@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "component_count": 221,
+  "net_count": 149,
+  "allowed_pin_changes": [
+    "K3.4->K3.5",
+    "K5.4->K5.5",
+    "unused NC4 added"
+  ],
+  "errors": [],
+  "net_delta": {}
+}

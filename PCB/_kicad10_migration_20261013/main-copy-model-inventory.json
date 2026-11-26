@@ -1,0 +1,1372 @@
+[
+  {
+    "footprint": "AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT",
+    "references": [
+      "MOD1",
+      "MOD2",
+      "MOD3"
+    ],
+    "applied": false,
+    "kiid": "3137afdb-23ed-52eb-be29-375ac5a49499",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "bda62ae8dccea7f45cb7a204a89f044ed9abcbe9e0473e8476dbc29f9ba5b1b2",
+    "reference": "MOD1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012",
+    "references": [
+      "J2"
+    ],
+    "applied": false,
+    "kiid": "cae309ef-7239-5ba8-ac5a-69f6ed96ea33",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "c512f2f80ea99a6dc7d1d1fb2e6eef4d9486382ac806cb7aad492832b37051b1",
+    "reference": "J2",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4",
+    "references": [
+      "J10"
+    ],
+    "applied": false,
+    "kiid": "8e4372ec-070f-530c-b7c1-a55152a7aaeb",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "ccaea749b676d35e9b215d80c30078d1f968b7cd9572841c2cfb247c77c78266",
+    "reference": "J10",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal",
+    "references": [
+      "J9"
+    ],
+    "applied": false,
+    "kiid": "43b503d5-d694-5487-9ba5-b5fbebac714d",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "0e1b85b00fa92bf74055dfc569b24fa5f6e8a509c88e0131dbd3d0f66a84f0f6",
+    "reference": "J9",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4",
+    "references": [
+      "J8"
+    ],
+    "applied": false,
+    "kiid": "6c6d8cc5-a06d-5fbf-9923-299c1697bcdb",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "a8eafda5959269616e3039ce74994b52a5f78024a5c2009059bf0ec70495d1a8",
+    "reference": "J8",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+    "references": [
+      "J1"
+    ],
+    "applied": false,
+    "kiid": "e4985d7f-c6e4-5d77-ac65-bd533bbf5c89",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "f3d24d0df76eba069e93766a112d93fae9f015f36cbb182e6ae20031f6748260",
+    "reference": "J1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD",
+    "references": [
+      "J4"
+    ],
+    "applied": false,
+    "kiid": "9ffe1ae7-5365-5675-9e86-8f2e4a9dafa7",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30PW-M_1x02_P2.50mm_Horizontal.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "859b0f2856646663f52b081a9252db0ef0689ebda83de8e232363a5141727c98",
+    "reference": "J4",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+    "references": [
+      "J6"
+    ],
+    "applied": false,
+    "kiid": "cd60a89b-8d5e-5971-94f2-6202dd1ffafb",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "cdc6bfdc362f7744813ccd3ea3a4714eb699f73d2415002643316fb64ae36f5b",
+    "reference": "J6",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical",
+    "references": [
+      "J3"
+    ],
+    "applied": false,
+    "kiid": "6e5a2d4b-75a1-5389-aa94-fbf4fe4ac50a",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "c6b937051a18cadf90db81f8b49952edf8b05127c9e3255acab911d383572b28",
+    "reference": "J3",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Fuse:Fuseholder_Blade_Mini_Keystone_3568",
+    "references": [
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9"
+    ],
+    "applied": false,
+    "kiid": "edca617b-bc44-5db0-a2fb-48b2b9c83b6d",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "e3f12184216800f9ad6b7fa966fbec62dcf0c4def7107af175fbcb3cbecdada6",
+    "reference": "F2",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT",
+    "references": [
+      "K1"
+    ],
+    "applied": false,
+    "kiid": "9c611622-af2f-5714-ad78-49e132b36b7e",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "6b5acc906fad43ae02bbaca256747657359e8938fba870d6f9d5340fbc272cd8",
+    "reference": "K1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT",
+    "references": [
+      "RSH1"
+    ],
+    "applied": false,
+    "kiid": "12f1ca29-46a5-5356-8286-109bfae54f4f",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "3853677af3a77579a371a406a31f77074788a98014df50eaa48d68c87b7b6db1",
+    "reference": "RSH1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Diode_SMD:D_SMC",
+    "references": [
+      "D2"
+    ],
+    "applied": false,
+    "kiid": "529eea1e-9fd5-5ec8-be71-6cefe0ee9522",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "717600f28f144bfaed3909a91b9403df67a0ba6cf127ab443b96704050f6607f",
+    "reference": "D2",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+    "references": [
+      "C3"
+    ],
+    "applied": false,
+    "kiid": "cc768825-c326-5d5e-bdcd-085a15e2e771",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.00mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "5c7b2273f03c153f1f48c63d858614bb348c3372916137863b36ef57e0be5fd8",
+    "reference": "C3",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Diode_SMD:D_SMA",
+    "references": [
+      "D1",
+      "D4",
+      "D7"
+    ],
+    "applied": false,
+    "kiid": "ac02755c-f699-584d-9aec-97884e3c07b2",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "383a7217cb3dd0a24872d9eb14101fec383255eec891863363770a8b52a3482f",
+    "reference": "D1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "references": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q7",
+      "Q8",
+      "Q9",
+      "U11"
+    ],
+    "applied": false,
+    "kiid": "0a4d88c9-16bd-58ab-b2b0-ef6078ac2415",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "ee9363ca47419ee0c059b05d4f5b239f55783832774d7a96769868725e6e2215",
+    "reference": "Q1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "references": [
+      "R1",
+      "R5",
+      "R12"
+    ],
+    "applied": false,
+    "kiid": "aaac0fb0-2f6c-59ef-88ba-acb0eae23784",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "dd3ea334c6e0acf8d8405667829fec6e9daeb619480ee8b9c110d89daf1fa9d5",
+    "reference": "R1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Diode_SMD:D_SOD-123F",
+    "references": [
+      "D3",
+      "D5",
+      "D8"
+    ],
+    "applied": false,
+    "kiid": "18d5a28a-cb07-5094-b2fa-8b52274a06fd",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "6c679c8173adedd9f18b7f054c8c9c8fb4d2b950f2f3a3731b4d04b377c0bea3",
+    "reference": "D3",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "references": [
+      "C1",
+      "C2",
+      "C4",
+      "C10",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C13",
+      "C15",
+      "C18",
+      "C19",
+      "C20",
+      "C22",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "applied": false,
+    "kiid": "1c4e76ae-6206-58cb-b491-a9b8a90831dd",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "e33621eec0641236563824e63b8807b962d488e3cd965e33aeb2e3afd29b99a1",
+    "reference": "C1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "references": [
+      "R2",
+      "R3",
+      "R4",
+      "R10",
+      "R11",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R36",
+      "R37",
+      "R38",
+      "R39",
+      "R28",
+      "R29",
+      "R30",
+      "R31",
+      "R32",
+      "R34",
+      "R42",
+      "R49",
+      "R43",
+      "R44",
+      "R45",
+      "R46",
+      "R47",
+      "R48",
+      "R50",
+      "R51",
+      "R52",
+      "R53",
+      "R54",
+      "R55",
+      "R56",
+      "R57",
+      "R58",
+      "R59",
+      "R60",
+      "R63",
+      "R64",
+      "R65",
+      "R66",
+      "R67",
+      "R68",
+      "R69",
+      "R70",
+      "R71",
+      "R72",
+      "R73",
+      "R74"
+    ],
+    "applied": false,
+    "kiid": "5bf32748-72fb-58e9-a928-6bc8cbc95c8b",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "e5145dd46dd527fc543ed48dd5f154d823f31a3cb5cfebb2df5b02f68595ab4f",
+    "reference": "R2",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:Panasonic_CP1a_ACP331_DRAFT",
+    "references": [
+      "K3",
+      "K5"
+    ],
+    "applied": false,
+    "kiid": "967cf2b1-c45c-5ca3-b025-c12db06c5ced",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "fcf0b407fd5489d272dc521d305373e3fb43b43c5fb4bb001fbc60f839c3c86a",
+    "reference": "K3",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "LED_SMD:LED_0805_2012Metric",
+    "references": [
+      "D6",
+      "D9"
+    ],
+    "applied": false,
+    "kiid": "696cd015-d5b3-5e46-b6eb-039b5c58ff51",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "e2ce0fb7ad6706e41cc4d60031c5dbe6b1bf725a5189d5777e414e28089d1ee6",
+    "reference": "D6",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm",
+    "references": [
+      "RSH2",
+      "RSH3",
+      "RSH4"
+    ],
+    "applied": false,
+    "kiid": "0509df72-5222-5282-893f-81b9b99c1ea5",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "1ef2505fb73449ab342de374fd35713b4d48bd006e7980ff5365c842de6c82c7",
+    "reference": "RSH2",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Resistor_SMD:R_2512_6332Metric",
+    "references": [
+      "R22",
+      "R23",
+      "R40",
+      "R41"
+    ],
+    "applied": false,
+    "kiid": "1bc92c05-922c-55ae-ba2f-aa85e919d87d",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "f84d28e57594e8d4450097c333bcc42fb67bdc4f2782533275f37c70afadf110",
+    "reference": "R22",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+    "references": [
+      "U1",
+      "U2",
+      "U7",
+      "U8"
+    ],
+    "applied": false,
+    "kiid": "5d0b4ae1-b58b-5188-a1b6-3124720587f9",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-10_3x3mm_P0.5mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "7d8fe4de4b369f8f438399d1a2cb8da00e29f77dd2ab743f75fccedd94f67d4f",
+    "reference": "U1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "references": [
+      "C11",
+      "C16",
+      "C17",
+      "C21",
+      "C23",
+      "C30",
+      "C31"
+    ],
+    "applied": false,
+    "kiid": "57c03e9e-4e16-5131-80cd-718d18dce794",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "d207f62a35aae157d54d4384003aff6fc3ef624f4842210e6aa9dbdb89c44cbe",
+    "reference": "C11",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "references": [
+      "TP15",
+      "TP16",
+      "TP17",
+      "TP18",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "TP5",
+      "TP6",
+      "TP10",
+      "TP11",
+      "TP12",
+      "TP13",
+      "TP14",
+      "TP19",
+      "TP20",
+      "TP7",
+      "TP8",
+      "TP9"
+    ],
+    "applied": false,
+    "kiid": "2f6d20fe-a837-5627-bfcc-c722003d4e7d",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "bc9d5e7d4f46750f670a7cc6fedc15cd0e8d6ef0375ddda8a31615aac68be1d5",
+    "reference": "TP15",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:L_Bourns_SRP1265A",
+    "references": [
+      "L4"
+    ],
+    "applied": false,
+    "kiid": "025a0a26-a6cd-5598-a5ea-6278369dc16d",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "a07023cc6c241636d1ac071d801c4e689a7443f6104e7ebaf0b683a2783a7fb2",
+    "reference": "L4",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+    "references": [
+      "U3"
+    ],
+    "applied": false,
+    "kiid": "d70c8718-16f4-5393-aa9a-00b920f5bf5e",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-263-5_TabPin3.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "efd596be6a49428fd64660a7933529ab1f42a3a25e20e86c1838b85924e82cbc",
+    "reference": "U3",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+    "references": [
+      "C12"
+    ],
+    "applied": false,
+    "kiid": "48f30076-417f-5b8e-9a47-54768fc1141e",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D12.5mm_P5.00mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "1b7a850b00b06eed1a4d094077ea5dec272124fea9c0e913526dc73c57772099",
+    "reference": "C12",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Diode_THT:D_DO-201AD_P15.24mm_Horizontal",
+    "references": [
+      "D10"
+    ],
+    "applied": false,
+    "kiid": "d3463376-b39a-54e9-aeac-72d31c5fb9f8",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-201AD_P15.24mm_Horizontal.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "720e076d7f1aa00709b20b29f1a9b2bb81d0446fffd71f2f43afc3e7fc5bf338",
+    "reference": "D10",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+    "references": [
+      "C14"
+    ],
+    "applied": false,
+    "kiid": "fc666dd2-83fe-5ea1-85b7-2a6fca5978dd",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "c2a2bb7f9257fa727578be309b360881c4ef06623e69a68717d9bcb614e74483",
+    "reference": "C14",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "references": [
+      "U4",
+      "U13"
+    ],
+    "applied": false,
+    "kiid": "82026b73-8033-52e1-9a85-dcee645c8c1d",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "7d3f36904d4cc923e61e91ab4a10e613b7a5c744cfc54eb4de108edc39e45f77",
+    "reference": "U4",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "references": [
+      "U5",
+      "U6"
+    ],
+    "applied": false,
+    "kiid": "87ff7997-c97f-5d34-b668-2b2f72c302f3",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "09bde25ca8e40fe29291fac83c9bf6f9e6554189a2aca202fde7bb294608fdf3",
+    "reference": "U5",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_SO:SSOP-4_4.4x2.6mm_P1.27mm",
+    "references": [
+      "U12"
+    ],
+    "applied": false,
+    "kiid": "8ccecd77-23e5-5c93-b22d-1829b6849e5f",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SSOP-4_4.4x2.6mm_P1.27mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "71c1470cfabcdf57bf8289ef91e253157e22ba774f94983c9a12b4136316ecda",
+    "reference": "U12",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "Package_SO:VSSOP-8_3x3mm_P0.65mm",
+    "references": [
+      "U10"
+    ],
+    "applied": false,
+    "kiid": "22a90f90-cf7c-5484-b75b-fac823cf767b",
+    "model_count": 1,
+    "models": [
+      {
+        "index": 0,
+        "model": {
+          "filename": "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-8_3x3mm_P0.65mm.step",
+          "offset_mm": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "opacity": 1,
+          "rotation_degrees": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "visible": true
+        }
+      }
+    ],
+    "models_revision": "1d5702bfd7492f90782a7210e5a765fb24989b66cfc5a73ff265b9552208156f",
+    "reference": "U10",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:TI_YWP0012A",
+    "references": [
+      "U9"
+    ],
+    "applied": false,
+    "kiid": "52169109-ccbc-5e26-89a6-7883dd0f8099",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "d8abd03c1438aac6da7245fa16b66107f1bcae0cceac866fa412358606f375c0",
+    "reference": "U9",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  },
+  {
+    "footprint": "AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT",
+    "references": [
+      "F1"
+    ],
+    "applied": false,
+    "kiid": "221ebdfe-1a31-5649-8648-227ae977d75b",
+    "model_count": 0,
+    "models": [],
+    "models_revision": "add1362edd3a091a999095cf5207ce9381a7b11295d89d520dcdc0c6bfbe5977",
+    "reference": "F1",
+    "source": "ipc",
+    "status": "inspected",
+    "undo": null
+  }
+]

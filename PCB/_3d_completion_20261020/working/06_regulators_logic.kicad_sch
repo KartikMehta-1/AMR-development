@@ -1,0 +1,10848 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1827df7a-b6fb-42cd-87b1-92e7032c2cff")
+	(paper "A3")
+	(lib_symbols
+		(symbol "AMR_Power:TPS2553DBVR-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TPS2553DBVR-1_0_1"
+				(rectangle
+					(start -6.35 6.35)
+					(end 6.35 -7.62)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPS2553DBVR-1_1_1"
+				(pin power_in line
+					(at -8.89 3.81 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 -5.08 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 3.81 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "FAULT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -5.08 180)
+					(length 2.54)
+					(name "ILIM"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMR_Power:TPS259480LYWPR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TPS259480LYWPR_0_1"
+				(rectangle
+					(start -8.89 13.335)
+					(end 8.89 -13.335)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPS259480LYWPR_1_1"
+				(pin power_in line
+					(at -11.43 10.16 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 6.35 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 2.54 0)
+					(length 2.54)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -2.54 0)
+					(length 2.54)
+					(name "OVLO"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -11.43 -6.35 0)
+					(length 2.54)
+					(name "DVDT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -11.43 -10.16 0)
+					(length 2.54)
+					(name "ILM"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 11.43 10.16 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 6.35 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 11.43 2.54 180)
+					(length 2.54)
+					(name "SPLYGD"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 11.43 -2.54 180)
+					(length 2.54)
+					(name "FLT"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -6.35 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -10.16 180)
+					(length 2.54)
+					(name "ITIMER"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x06"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x06_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286)
+						(xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794)
+						(xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635)
+						(xy -1.905 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy -0.635 -1.27)
+						(xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Shunt"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at -2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Shunt"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Shunt resistor with Kelvin connections"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res shunt resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*Shunt*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Shunt_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54)
+						(xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Shunt_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 2.54 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -2.54 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Linear:AP2112K-3.3"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AP2112K-3.3"
+				(at 0 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AP2112K-3.3_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP2112K-3.3_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Switching:LM2596S-5"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -10.16 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LM2596S-5"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+				(at 1.27 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "5V 3A Step-Down Voltage Regulator, TO-263"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Step-Down Voltage Regulator 5V 3A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO?263*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LM2596S-5_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM2596S-5_1_1"
+				(pin power_in line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "~{ON}/OFF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:2N7002"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2N7002"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "N-Channel Switching MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "2N7002_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0)
+						(xy 2.032 0.381)
+						(xy 2.032 -0.381)
+						(xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 96.52 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03791674-5af2-4df9-a8ed-cf7a486c5a4b")
+	)
+	(junction
+		(at 232.41 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12d7cec4-92e6-4692-ad53-6350bbe66283")
+	)
+	(junction
+		(at 66.04 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19a0d5c0-cefd-4dbc-bbab-a3095023e13d")
+	)
+	(junction
+		(at 68.58 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b24b5a7-6753-4452-8385-c8deed451267")
+	)
+	(junction
+		(at 66.04 17.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bfeeee8-e97d-4a27-9dc0-c2f1802870cf")
+	)
+	(junction
+		(at 68.58 204.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "271c2e12-4481-4a01-9026-b2da0fb0222a")
+	)
+	(junction
+		(at 46.99 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ab771bf-a42a-4176-a9db-71874135a82e")
+	)
+	(junction
+		(at 77.47 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d0e1f7f-a89e-48ad-b665-b9ef33381e65")
+	)
+	(junction
+		(at 63.5 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30e25219-1532-4cc5-a05b-477ad84218aa")
+	)
+	(junction
+		(at 106.68 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "372291eb-76b9-4bd8-b2e4-0f87934402a2")
+	)
+	(junction
+		(at 96.52 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38d15bcc-cb96-423a-93bb-ffb175fad99b")
+	)
+	(junction
+		(at 149.86 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a2d9975-8b79-4835-af93-e33459f06c45")
+	)
+	(junction
+		(at 44.45 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "470a66e7-9376-44ca-b75c-83370a956d98")
+	)
+	(junction
+		(at 82.55 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49aac7a2-c2ee-41ca-8f0f-33cba61dedce")
+	)
+	(junction
+		(at 124.46 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51d9f781-b27b-4798-883b-9f2054f76f80")
+	)
+	(junction
+		(at 208.28 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58be13fa-417f-4cc4-aa92-edd39e6c0b51")
+	)
+	(junction
+		(at 44.45 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "637a0a9b-3bcd-4a7b-a7ef-e35ce6149d97")
+	)
+	(junction
+		(at 208.28 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "712fe708-e441-4508-9db8-39d8ba2b0d31")
+	)
+	(junction
+		(at 140.97 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74d6b397-b3af-45d2-b6da-a93bdcf3d9b4")
+	)
+	(junction
+		(at 124.46 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ec2aa5b-d09c-496c-bcc3-5b57aa434ae9")
+	)
+	(junction
+		(at 208.28 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f515985-ae4f-4fe7-992f-1dd5db419f6e")
+	)
+	(junction
+		(at 146.05 252.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84e6e816-8224-483a-8027-2ed7a6cb62c1")
+	)
+	(junction
+		(at 93.98 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87d11c61-e7c9-4edc-992c-d0d35d446f7e")
+	)
+	(junction
+		(at 218.44 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89a1d8b3-7699-440e-a303-823a347234fb")
+	)
+	(junction
+		(at 177.8 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "982ac6c3-76c1-41b9-8a07-2ff0b93f7789")
+	)
+	(junction
+		(at 82.55 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a983cdc2-2a6f-4a8a-8f2f-db39135e5901")
+	)
+	(junction
+		(at 50.8 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9c9b349-4baf-449a-98ec-feaa5251e524")
+	)
+	(junction
+		(at 53.34 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aab3bcd4-5301-4236-8de2-851e0cf4e2af")
+	)
+	(junction
+		(at 195.58 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aad99f85-1ab1-44c3-baac-6f4d63a63b05")
+	)
+	(junction
+		(at 203.2 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abd0fb05-fda9-4729-a84f-2eea8d9ca174")
+	)
+	(junction
+		(at 77.47 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acd8ed30-c13a-423e-b640-4a8954893d58")
+	)
+	(junction
+		(at 200.66 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adfad64c-4889-4e7a-9a9c-b165d2aea3bd")
+	)
+	(junction
+		(at 96.52 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b13bc2b7-585b-4dfa-9952-c76503dfeab7")
+	)
+	(junction
+		(at 228.6 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf03180a-ff08-423e-9be8-bde6bf636783")
+	)
+	(junction
+		(at 200.66 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4c8b6be-2b97-4871-a889-32f385ca1dee")
+	)
+	(junction
+		(at 168.91 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db60cd0e-640a-48d0-ba8f-2dfb4306f912")
+	)
+	(junction
+		(at 85.09 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2b5b9e8-f506-4237-ad3f-1a5f232e3785")
+	)
+	(junction
+		(at 179.07 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e357554e-4c6f-4987-9fa6-be3bd49092e7")
+	)
+	(junction
+		(at 151.13 204.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e936bad2-0b68-424e-b93b-e6bba7649d43")
+	)
+	(junction
+		(at 73.66 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea42bb9e-8873-4d66-bd21-63b0c17c1bdb")
+	)
+	(junction
+		(at 168.91 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edfa6c07-d71b-4a71-8041-bb9227d3f957")
+	)
+	(junction
+		(at 168.91 17.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe994b0f-be73-4eba-8624-1f81df381e8e")
+	)
+	(junction
+		(at 200.66 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe9f1efe-7ca4-4ada-a93c-85ccc065d51b")
+	)
+	(no_connect
+		(at 72.39 95.25)
+		(uuid "0657727b-7079-4466-a34e-8898ce37d0c3")
+	)
+	(no_connect
+		(at 229.87 134.62)
+		(uuid "0dc89bab-61a1-4f44-91f4-7addf6903b2c")
+	)
+	(no_connect
+		(at 229.87 121.92)
+		(uuid "af26eef8-04bd-4616-98a8-43925325f406")
+	)
+	(no_connect
+		(at 63.5 212.09)
+		(uuid "fd7b909c-3aa2-4c96-a1e9-12887c5f7594")
+	)
+	(wire
+		(pts
+			(xy 140.97 25.4)
+			(xy 140.97 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "008713b6-e79a-4661-8175-c9cc84a1c483")
+	)
+	(wire
+		(pts
+			(xy 85.09 133.35)
+			(xy 85.09 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "016fa8e7-0a73-4f40-9753-accdf75267ce")
+	)
+	(wire
+		(pts
+			(xy 229.87 114.3)
+			(xy 232.41 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03618cb3-57ee-4938-94b4-ba08bdf8f7ec")
+	)
+	(wire
+		(pts
+			(xy 218.44 15.24)
+			(xy 208.28 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04335a07-e705-46f8-9de9-e2b0a8cb4f7d")
+	)
+	(wire
+		(pts
+			(xy 93.98 44.45)
+			(xy 106.68 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04f74e3b-2e7b-4172-9568-d3d1a0813381")
+	)
+	(wire
+		(pts
+			(xy 168.91 25.4)
+			(xy 168.91 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "094ae286-efe6-4a5c-9612-067c9d9f1b74")
+	)
+	(wire
+		(pts
+			(xy 66.04 44.45)
+			(xy 82.55 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b4db33b-d7b6-458a-b0fe-7ece83796972")
+	)
+	(wire
+		(pts
+			(xy 96.52 146.05)
+			(xy 101.6 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d00b768-88c6-4f90-9542-2856c9c5af0a")
+	)
+	(wire
+		(pts
+			(xy 48.26 100.33)
+			(xy 54.61 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2078f4-120a-4268-86b3-1a63605639c0")
+	)
+	(wire
+		(pts
+			(xy 219.71 168.91)
+			(xy 195.58 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1254b14c-cfb2-43aa-bd95-351f47651406")
+	)
+	(wire
+		(pts
+			(xy 203.2 45.72)
+			(xy 208.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12921d40-9e19-48bb-aca3-7a0d2dd64976")
+	)
+	(wire
+		(pts
+			(xy 124.46 44.45)
+			(xy 149.86 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1493d66a-cde2-4859-8b0e-bbacb8b975f8")
+	)
+	(wire
+		(pts
+			(xy 82.55 39.37)
+			(xy 82.55 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15228942-adcd-4266-a04d-737edd2729dc")
+	)
+	(wire
+		(pts
+			(xy 55.88 137.16)
+			(xy 50.8 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18cfd468-89b7-461d-9c8e-6084c38fb18c")
+	)
+	(wire
+		(pts
+			(xy 44.45 208.28)
+			(xy 45.72 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d44fad-c40a-4392-851c-7cadd7944dd0")
+	)
+	(wire
+		(pts
+			(xy 233.68 130.81)
+			(xy 229.87 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1921b2d1-7349-441f-a960-fccbf4987d0b")
+	)
+	(wire
+		(pts
+			(xy 153.67 207.01)
+			(xy 156.21 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc5855f-63be-433a-8a2f-f4e1bcdde08e")
+	)
+	(wire
+		(pts
+			(xy 203.2 114.3)
+			(xy 207.01 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ed1a9b-825f-4bb7-8ce2-fb63b02680d9")
+	)
+	(wire
+		(pts
+			(xy 96.52 129.54)
+			(xy 106.68 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "219b1282-7b7a-4bf0-8c0f-ef6d5981a1bc")
+	)
+	(wire
+		(pts
+			(xy 208.28 27.94)
+			(xy 208.28 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21df1ab6-8bd4-41ee-84a0-3cdf8b749286")
+	)
+	(wire
+		(pts
+			(xy 179.07 127)
+			(xy 207.01 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "231c5851-c3d7-42ce-926b-a05101a444a0")
+	)
+	(wire
+		(pts
+			(xy 219.71 166.37)
+			(xy 219.71 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23557fed-2c12-47ff-b8cc-167b3b787166")
+	)
+	(wire
+		(pts
+			(xy 153.67 196.85)
+			(xy 152.4 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "295ab447-bd21-47f6-b2fd-8f7df44f3d3a")
+	)
+	(wire
+		(pts
+			(xy 73.66 137.16)
+			(xy 78.74 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a081bba-cdf1-426d-bd46-ef6060af6e30")
+	)
+	(wire
+		(pts
+			(xy 46.99 132.08)
+			(xy 46.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a4151ee-d8fa-468f-bb36-aba78ee15f5b")
+	)
+	(wire
+		(pts
+			(xy 93.98 44.45)
+			(xy 93.98 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ad945d8-150f-4da0-a086-63136fae823a")
+	)
+	(wire
+		(pts
+			(xy 153.67 252.73)
+			(xy 146.05 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe9715e-359b-4a3b-bf6d-56b0ed2942b7")
+	)
+	(wire
+		(pts
+			(xy 72.39 91.44)
+			(xy 77.47 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "325f7cc0-d59e-419f-8d32-5bd9e26315e8")
+	)
+	(wire
+		(pts
+			(xy 151.13 204.47)
+			(xy 156.21 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b1c5ae-5347-423a-912c-535a3f86915e")
+	)
+	(wire
+		(pts
+			(xy 232.41 161.29)
+			(xy 228.6 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c7a5ee-1be3-48a9-a982-9637e322ec6e")
+	)
+	(wire
+		(pts
+			(xy 172.72 41.91)
+			(xy 168.91 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "355c47cb-b126-40ed-8b05-78d571269c97")
+	)
+	(wire
+		(pts
+			(xy 203.2 33.02)
+			(xy 203.2 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36a4f857-9880-498c-9cf3-2a1517aecd7b")
+	)
+	(wire
+		(pts
+			(xy 200.66 114.3)
+			(xy 203.2 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36be55cc-b681-4b4f-b032-31057c6737e3")
+	)
+	(wire
+		(pts
+			(xy 208.28 43.18)
+			(xy 208.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37104b5b-9f65-4f9e-ad14-a2e96e4443f0")
+	)
+	(wire
+		(pts
+			(xy 172.72 81.28)
+			(xy 200.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38952dcb-a6b5-4586-8bca-8457f38c4ae3")
+	)
+	(wire
+		(pts
+			(xy 55.88 139.7)
+			(xy 50.8 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "395465f8-9914-4188-8843-00548738b278")
+	)
+	(wire
+		(pts
+			(xy 82.55 44.45)
+			(xy 93.98 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a3abfe1-c73e-44a8-bfff-2f8c939595dd")
+	)
+	(wire
+		(pts
+			(xy 48.26 132.08)
+			(xy 46.99 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b6b84f9-0b71-428f-958a-c4b044ba9369")
+	)
+	(wire
+		(pts
+			(xy 175.26 135.89)
+			(xy 179.07 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3caab36d-1fb9-4921-b27c-a5b3b63b4898")
+	)
+	(wire
+		(pts
+			(xy 187.96 118.11)
+			(xy 163.83 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d1a69d5-1b55-4211-a1b6-9946b0c9f156")
+	)
+	(wire
+		(pts
+			(xy 72.39 100.33)
+			(xy 74.93 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de91dd1-6c81-432c-8aee-686106e03411")
+	)
+	(wire
+		(pts
+			(xy 66.04 15.24)
+			(xy 66.04 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3efc9e8f-23bf-4a4d-844c-6f457ce64d42")
+	)
+	(wire
+		(pts
+			(xy 149.86 44.45)
+			(xy 168.91 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f426806-d90b-432d-9a48-7b9455e781a9")
+	)
+	(wire
+		(pts
+			(xy 208.28 29.21)
+			(xy 208.28 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f53bc27-161c-4ca9-a596-a010324adc41")
+	)
+	(wire
+		(pts
+			(xy 124.46 36.83)
+			(xy 124.46 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40576be4-1d4b-4740-956d-8fcaabb4b03c")
+	)
+	(wire
+		(pts
+			(xy 224.79 15.24)
+			(xy 218.44 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40e85f1f-33ba-4ada-8ef0-212817f4e035")
+	)
+	(wire
+		(pts
+			(xy 208.28 33.02)
+			(xy 208.28 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43bc46c9-d825-4288-94f5-6bbdb8c7b50c")
+	)
+	(wire
+		(pts
+			(xy 78.74 134.62)
+			(xy 85.09 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "452dd379-2f89-42a5-af03-76c5fff33434")
+	)
+	(wire
+		(pts
+			(xy 119.38 25.4)
+			(xy 140.97 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46aec1b3-c74e-479e-8fb4-cc4a69190712")
+	)
+	(wire
+		(pts
+			(xy 163.83 118.11)
+			(xy 163.83 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "479e9f1f-c060-4c94-bff0-167103de0fa2")
+	)
+	(wire
+		(pts
+			(xy 240.03 161.29)
+			(xy 241.3 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47f68262-8fc6-40ab-ad8c-d3c045ed317d")
+	)
+	(wire
+		(pts
+			(xy 86.36 149.86)
+			(xy 96.52 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a93cc6a-3bb3-4bed-9bf9-bc2c59a140a1")
+	)
+	(wire
+		(pts
+			(xy 163.83 135.89)
+			(xy 167.64 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cdca868-0b9c-42a2-a432-575b5524fc40")
+	)
+	(wire
+		(pts
+			(xy 195.58 168.91)
+			(xy 195.58 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4da789ce-1bf3-4e70-9016-9a2f9d0ed84e")
+	)
+	(wire
+		(pts
+			(xy 149.86 30.48)
+			(xy 149.86 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e0421b3-e535-4d99-8731-e2d0cb30b734")
+	)
+	(wire
+		(pts
+			(xy 229.87 118.11)
+			(xy 232.41 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5067eae5-7b05-45f5-92c2-2b78ea1fe5fa")
+	)
+	(wire
+		(pts
+			(xy 66.04 17.78)
+			(xy 66.04 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5153ffcb-2d7e-41f7-80d5-a3577dd85661")
+	)
+	(wire
+		(pts
+			(xy 203.2 137.16)
+			(xy 203.2 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52afaa32-4eb4-4c1f-b5bf-967bdf54bd3c")
+	)
+	(wire
+		(pts
+			(xy 63.5 153.67)
+			(xy 73.66 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52b8ec86-1a85-4b97-95f1-b00489809cce")
+	)
+	(wire
+		(pts
+			(xy 106.68 35.56)
+			(xy 106.68 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f78aa3-8f43-4ecd-89d5-f21fa3b29644")
+	)
+	(wire
+		(pts
+			(xy 203.2 43.18)
+			(xy 203.2 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57155c4d-5f58-4281-9c72-0b56bdb406d2")
+	)
+	(wire
+		(pts
+			(xy 66.04 25.4)
+			(xy 82.55 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a4bdde8-e9d9-4667-84d6-4c90fd05045a")
+	)
+	(wire
+		(pts
+			(xy 82.55 100.33)
+			(xy 85.09 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b183e12-a8c0-41be-88d2-795e61343166")
+	)
+	(wire
+		(pts
+			(xy 71.12 137.16)
+			(xy 73.66 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c093a78-bf5f-4ed7-86b2-ac430fbdf1d7")
+	)
+	(wire
+		(pts
+			(xy 39.37 217.17)
+			(xy 45.72 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c806f28-8c46-4656-b6c0-8a67fbbc7ff5")
+	)
+	(wire
+		(pts
+			(xy 53.34 82.55)
+			(xy 53.34 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd2be78-24fc-4a55-8ab0-f743d3582da3")
+	)
+	(wire
+		(pts
+			(xy 177.8 121.92)
+			(xy 195.58 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f778e60-e4b5-401e-9dbb-8e42675b3e51")
+	)
+	(wire
+		(pts
+			(xy 82.55 25.4)
+			(xy 93.98 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62648160-1edb-4ff6-975a-b11a1166750d")
+	)
+	(wire
+		(pts
+			(xy 63.5 208.28)
+			(xy 68.58 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6388bfc7-8cdc-4d0f-8548-7c734cd64427")
+	)
+	(wire
+		(pts
+			(xy 54.61 226.06)
+			(xy 54.61 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63c52b33-b578-412b-bc9e-ac7382736f3b")
+	)
+	(wire
+		(pts
+			(xy 153.67 196.85)
+			(xy 153.67 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66ec55e3-cdc1-47f2-9aa6-1f80c5c0c746")
+	)
+	(wire
+		(pts
+			(xy 187.96 114.3)
+			(xy 189.23 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "689e93f9-ade6-4448-b62d-84308b64d24e")
+	)
+	(wire
+		(pts
+			(xy 77.47 217.17)
+			(xy 80.01 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6adcffde-0dec-4fc5-9e69-bb98f2d51156")
+	)
+	(wire
+		(pts
+			(xy 124.46 30.48)
+			(xy 124.46 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bac4356-59e0-4d1f-a166-3c323e46e018")
+	)
+	(wire
+		(pts
+			(xy 77.47 85.09)
+			(xy 77.47 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ecf5b77-9c01-486d-9495-30301d2d164d")
+	)
+	(wire
+		(pts
+			(xy 140.97 17.78)
+			(xy 168.91 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ef6757c-9d74-4f0b-a8cc-a0d6409cf0de")
+	)
+	(wire
+		(pts
+			(xy 53.34 91.44)
+			(xy 54.61 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc08cdf-d633-4c0d-8de8-2e8b8f744420")
+	)
+	(wire
+		(pts
+			(xy 168.91 41.91)
+			(xy 168.91 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715515d0-1c52-4ddd-93dc-e9c745cd803a")
+	)
+	(wire
+		(pts
+			(xy 168.91 15.24)
+			(xy 168.91 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71a16511-bfcf-4789-b216-3262fe9068c1")
+	)
+	(wire
+		(pts
+			(xy 44.45 153.67)
+			(xy 44.45 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f4e330-059f-42a1-a1d2-9dc4eb699cc9")
+	)
+	(wire
+		(pts
+			(xy 96.52 135.89)
+			(xy 96.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "770ee99c-0e8b-4dd2-a944-111ee4b78397")
+	)
+	(wire
+		(pts
+			(xy 68.58 204.47)
+			(xy 68.58 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "774b7f51-6d28-42d3-8979-50bc1b4e5982")
+	)
+	(wire
+		(pts
+			(xy 203.2 134.62)
+			(xy 207.01 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "787535f2-da69-47d2-af8f-db246f007cfe")
+	)
+	(wire
+		(pts
+			(xy 119.38 30.48)
+			(xy 124.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e8fc7ac-b7f5-44d9-aec1-cd1c67aa687d")
+	)
+	(wire
+		(pts
+			(xy 200.66 91.44)
+			(xy 200.66 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ecc972e-a4c5-4365-af9e-9c1607225ea0")
+	)
+	(wire
+		(pts
+			(xy 44.45 137.16)
+			(xy 44.45 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81e75b97-6dec-4c38-a75f-22a5ec22783f")
+	)
+	(wire
+		(pts
+			(xy 228.6 161.29)
+			(xy 228.6 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "846eb855-9e61-4d73-979b-93f1e1777737")
+	)
+	(wire
+		(pts
+			(xy 46.99 137.16)
+			(xy 44.45 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "851feec1-cc67-4c74-9705-66fa2c3ee3bc")
+	)
+	(wire
+		(pts
+			(xy 41.91 208.28)
+			(xy 44.45 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85867b57-5c6c-4422-bf4b-44a378de9293")
+	)
+	(wire
+		(pts
+			(xy 68.58 208.28)
+			(xy 69.85 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a0e6bb2-f079-4243-91ae-66892b057b9c")
+	)
+	(wire
+		(pts
+			(xy 153.67 210.82)
+			(xy 153.67 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a2b63f1-0d9a-4863-b47b-cc6131f03605")
+	)
+	(wire
+		(pts
+			(xy 63.5 217.17)
+			(xy 69.85 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9029ebba-9198-41fb-bd12-028386554b46")
+	)
+	(wire
+		(pts
+			(xy 168.91 33.02)
+			(xy 168.91 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "927860d0-b312-4b54-ba5f-ea29e47eb785")
+	)
+	(wire
+		(pts
+			(xy 153.67 199.39)
+			(xy 156.21 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ddcf59-ff98-4b19-a5b0-7ca0e642e585")
+	)
+	(wire
+		(pts
+			(xy 175.26 104.14)
+			(xy 177.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97c737b2-d2d3-44fd-8eba-42968310df71")
+	)
+	(wire
+		(pts
+			(xy 229.87 127)
+			(xy 238.76 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97ccfa6e-fdfb-45d7-a9c5-c36828901f16")
+	)
+	(wire
+		(pts
+			(xy 96.52 146.05)
+			(xy 96.52 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "984eb4d3-0a85-4a4a-b679-d4ed8628cf59")
+	)
+	(wire
+		(pts
+			(xy 78.74 134.62)
+			(xy 78.74 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b631750-251d-4cad-b5ff-50f8eeb09ca6")
+	)
+	(wire
+		(pts
+			(xy 44.45 199.39)
+			(xy 44.45 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d92433d-4804-4623-8fef-68f76da25c8f")
+	)
+	(wire
+		(pts
+			(xy 140.97 17.78)
+			(xy 140.97 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e9732f9-539f-4e95-90bb-28d95debc173")
+	)
+	(wire
+		(pts
+			(xy 153.67 210.82)
+			(xy 154.94 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f11853a-02ab-4755-94ef-ae5204be91f0")
+	)
+	(wire
+		(pts
+			(xy 50.8 139.7)
+			(xy 50.8 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a07c5f4a-a1af-4329-9bee-3d60fc04d191")
+	)
+	(wire
+		(pts
+			(xy 163.83 104.14)
+			(xy 167.64 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a18fcba7-1595-460d-9779-1788a8f2b978")
+	)
+	(wire
+		(pts
+			(xy 236.22 97.79)
+			(xy 232.41 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a20ff8f2-9745-4c67-bf1b-811861be93d6")
+	)
+	(wire
+		(pts
+			(xy 77.47 91.44)
+			(xy 86.36 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2328d1b-b696-4513-9129-3c4ebf319882")
+	)
+	(wire
+		(pts
+			(xy 195.58 121.92)
+			(xy 207.01 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a29a09f6-f5a2-4ad7-9bbb-00267cd014fd")
+	)
+	(wire
+		(pts
+			(xy 246.38 127)
+			(xy 250.19 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2bac45b-ae15-4a73-981c-fa3f5fbb7fc4")
+	)
+	(wire
+		(pts
+			(xy 96.52 129.54)
+			(xy 96.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3dbe34a-b2a3-4726-be55-b0776408e46d")
+	)
+	(wire
+		(pts
+			(xy 175.26 113.03)
+			(xy 177.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5d3ee71-0dcc-4dea-8e6f-2ac77ffb2c72")
+	)
+	(wire
+		(pts
+			(xy 146.05 204.47)
+			(xy 151.13 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6fbeb1f-ab11-48b1-869c-d22e73a14a72")
+	)
+	(wire
+		(pts
+			(xy 68.58 201.93)
+			(xy 68.58 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7aa5418-d91d-4b52-97df-898fa697a315")
+	)
+	(wire
+		(pts
+			(xy 96.52 143.51)
+			(xy 96.52 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab6f563d-b57a-4eee-9663-c0d639b2e6c8")
+	)
+	(wire
+		(pts
+			(xy 187.96 114.3)
+			(xy 187.96 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab743501-169f-4775-9954-01fee1a9fa9f")
+	)
+	(wire
+		(pts
+			(xy 73.66 137.16)
+			(xy 73.66 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad3c1d58-1005-4576-8849-7e15c605a5e9")
+	)
+	(wire
+		(pts
+			(xy 232.41 114.3)
+			(xy 238.76 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad63c840-fee4-454f-b26d-4c03640edc16")
+	)
+	(wire
+		(pts
+			(xy 208.28 29.21)
+			(xy 224.79 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb14371-cedb-4f9d-9898-1488928ac62b")
+	)
+	(wire
+		(pts
+			(xy 207.01 118.11)
+			(xy 203.2 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af9b58a2-8cc6-4266-afff-54afb5c8d48c")
+	)
+	(wire
+		(pts
+			(xy 77.47 87.63)
+			(xy 77.47 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b00f2f3f-83fd-42f8-9d56-062e8c496559")
+	)
+	(wire
+		(pts
+			(xy 73.66 153.67)
+			(xy 73.66 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7301890-2fab-4c88-af85-06be755c2232")
+	)
+	(wire
+		(pts
+			(xy 208.28 20.32)
+			(xy 208.28 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b73ba47e-3168-4fcb-9933-e9ba3d7b4dda")
+	)
+	(wire
+		(pts
+			(xy 232.41 118.11)
+			(xy 232.41 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bae1928e-19e0-4a5e-8703-0c29520e0de7")
+	)
+	(wire
+		(pts
+			(xy 153.67 248.92)
+			(xy 153.67 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd68c20e-326f-4957-a1b1-d5ce603132f6")
+	)
+	(wire
+		(pts
+			(xy 203.2 33.02)
+			(xy 208.28 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf25b468-9390-4f58-a4c7-9cf79466a142")
+	)
+	(wire
+		(pts
+			(xy 50.8 137.16)
+			(xy 46.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0599249-7c0e-48f7-b322-726727675dee")
+	)
+	(wire
+		(pts
+			(xy 86.36 157.48)
+			(xy 86.36 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c176be02-d900-4bf8-95c5-2341d07d5a81")
+	)
+	(wire
+		(pts
+			(xy 66.04 38.1)
+			(xy 66.04 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c209dc78-23bb-48cb-9170-dea4f8c913d0")
+	)
+	(wire
+		(pts
+			(xy 96.52 158.75)
+			(xy 96.52 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48e8e4b-c1d5-4da1-8816-bcc3535a0af5")
+	)
+	(wire
+		(pts
+			(xy 50.8 226.06)
+			(xy 54.61 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d3b337-31fd-4c21-a34e-e27dc3dec135")
+	)
+	(wire
+		(pts
+			(xy 63.5 147.32)
+			(xy 63.5 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6863589-54dd-49a6-ae22-a733903c7b18")
+	)
+	(wire
+		(pts
+			(xy 142.24 252.73)
+			(xy 146.05 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c967f896-2598-4acf-8caf-b1893b7c9e9b")
+	)
+	(wire
+		(pts
+			(xy 196.85 114.3)
+			(xy 200.66 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c99ddb6b-0115-4c8a-a41b-7c173138247f")
+	)
+	(wire
+		(pts
+			(xy 177.8 121.92)
+			(xy 177.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca7c3604-2722-4220-9d7f-a7e6aa17e713")
+	)
+	(wire
+		(pts
+			(xy 251.46 97.79)
+			(xy 246.38 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb4c5be9-13b2-483c-bd7c-cf6ac4c59e26")
+	)
+	(wire
+		(pts
+			(xy 149.86 38.1)
+			(xy 149.86 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc2a3caa-bf4a-430b-b909-833acd387159")
+	)
+	(wire
+		(pts
+			(xy 175.26 127)
+			(xy 179.07 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc642d61-6349-4f1b-be55-65a166e36f9b")
+	)
+	(wire
+		(pts
+			(xy 124.46 35.56)
+			(xy 140.97 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd8ad45e-3f13-4c20-8166-2c467594973c")
+	)
+	(wire
+		(pts
+			(xy 66.04 25.4)
+			(xy 66.04 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdf91f6b-f4d8-4745-a230-f9ba0b757a27")
+	)
+	(wire
+		(pts
+			(xy 191.77 130.81)
+			(xy 207.01 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8e9e3b-6416-4030-8f72-c218980b71e8")
+	)
+	(wire
+		(pts
+			(xy 86.36 162.56)
+			(xy 96.52 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1ab68f5-ceb2-4756-94b8-c559298bc31c")
+	)
+	(wire
+		(pts
+			(xy 82.55 25.4)
+			(xy 82.55 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d21e934e-b1cc-4bec-af99-956477be08db")
+	)
+	(wire
+		(pts
+			(xy 200.66 81.28)
+			(xy 200.66 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7350655-3c45-40e5-9c27-c43eb7bd0fee")
+	)
+	(wire
+		(pts
+			(xy 203.2 118.11)
+			(xy 203.2 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d969c63d-4a9d-4041-8231-d662d7553fdb")
+	)
+	(wire
+		(pts
+			(xy 228.6 161.29)
+			(xy 227.33 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dba82869-ac6e-4b25-8f14-4704ef43a429")
+	)
+	(wire
+		(pts
+			(xy 163.83 113.03)
+			(xy 167.64 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddacb326-4134-43b7-b7a6-8a56abddce72")
+	)
+	(wire
+		(pts
+			(xy 179.07 135.89)
+			(xy 179.07 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df576f7d-42d2-4c15-9642-4c89ff029dc3")
+	)
+	(wire
+		(pts
+			(xy 106.68 44.45)
+			(xy 124.46 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2303095-41b8-4ac7-8f3e-bfb1c7180d42")
+	)
+	(wire
+		(pts
+			(xy 232.41 97.79)
+			(xy 232.41 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e27fab51-0563-4b22-a006-503728baf5b2")
+	)
+	(wire
+		(pts
+			(xy 44.45 153.67)
+			(xy 63.5 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5326115-242f-43b3-a925-928e8dd14087")
+	)
+	(wire
+		(pts
+			(xy 163.83 248.92)
+			(xy 177.8 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9cc7651-a3e4-4cc0-9777-dc1223e30fcc")
+	)
+	(wire
+		(pts
+			(xy 168.91 15.24)
+			(xy 208.28 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea4e3ec5-ef03-44b7-a705-d75f4a97b427")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14)
+			(xy 177.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eead9a64-b91f-46d5-9d5f-5ddce91b03b4")
+	)
+	(wire
+		(pts
+			(xy 228.6 171.45)
+			(xy 228.6 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeb2ea53-6ce1-4b2b-9e81-1fab5e48ea4d")
+	)
+	(wire
+		(pts
+			(xy 151.13 201.93)
+			(xy 156.21 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "effe14ea-b8a6-4813-9e55-971d76b63dea")
+	)
+	(wire
+		(pts
+			(xy 85.09 134.62)
+			(xy 96.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f210ca3e-c98e-45a6-9ad8-4f4d4e4d4509")
+	)
+	(wire
+		(pts
+			(xy 67.31 15.24)
+			(xy 66.04 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b41b77-24e9-4404-8640-dc6b04f3b6e4")
+	)
+	(wire
+		(pts
+			(xy 163.83 127)
+			(xy 167.64 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f42f54aa-68d4-425a-800c-808dd7d44d01")
+	)
+	(wire
+		(pts
+			(xy 96.52 149.86)
+			(xy 96.52 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a64140-0b58-470f-b985-e0c3db258cb2")
+	)
+	(wire
+		(pts
+			(xy 140.97 25.4)
+			(xy 149.86 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa14bfd4-3047-44cd-aa3d-fa93f7c653ee")
+	)
+	(wire
+		(pts
+			(xy 50.8 91.44)
+			(xy 53.34 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff587b4d-7ae4-458a-83cd-ced042040c41")
+	)
+	(wire
+		(pts
+			(xy 191.77 135.89)
+			(xy 191.77 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffb75f31-f8b9-4c78-a962-4f1e637d872e")
+	)
+	(text "5 V LOGIC POWER SUPPLY\n\nU3 converts LOGIC_CONV_FUSED_POS into LOGIC_5V. It is a switching regulator:\nit delivers short pulses of energy through L4 to maintain the output voltage.\n\nL4 stores energy and smooths the output current. D10 provides a path for\ninductor current while U3's internal switch is off.\n\nC12 provides input bulk energy storage. C13 bypasses fast input disturbances.\nC14 smooths the output voltage. C15 provides additional high-frequency output\nbypassing.\n\nU3 pin 2 is the pulsing switching node, LM2596_SW, not the regulated 5 V\noutput. Pin 4 senses LOGIC_5V after L4 to regulate the output. Pin 5 is\ngrounded so the converter remains enabled while its input supply is present.\n\nLOGIC_5V is intended to feed the protected PCB-B and panel branches, plus the\nmonitoring supply. U5/U6 protected branches are drawn; limits remain\nprovisional.\n\nTP8 measures LOGIC_5V. Component values, layout and continuous-current\ncapability require validation."
+		(at 300.99 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3b07fab6-a460-4d15-ab9c-e235ca917f20")
+	)
+	(text "ARM 7.5 V CONVERTER INTERFACE\n\nMOD1 retains the REES52 XL4016E1 supported converter assembly. Its assigned\nfootprint is TWO PCB-A power headers, not the raw module or mounting holes.\nA supported assembly and short coded IN/OUT power harnesses are required.\n\nInput ARM_CONV_FUSED_POS; output ARM_7V5_UNSW_POS feeds K5 on Arm Safety.\nThe converter can stay energized when emergency contacts remove arm power.\nTP7 measures voltage before K5.\n\nVerify output setting, support geometry, cooling, polarity and load before use."
+		(at 300.99 74.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "444805df-a97f-4175-abef-af7067cbd85b")
+	)
+	(text "LOGIC-RAIL VOLTAGE FEEDBACK TO STM\n\nR28/R29 divide LOGIC_5V down to LOGIC_5V_SENSE_DIV. C18 filters the signal;\nTP12 provides measurement access.\n\nR30/R31 divide LOGIC_3V3 down to MON_3V3_SENSE_DIV. C19 filters the signal;\nTP13 provides measurement access.\n\nBoth dividers use 47 kOhm above and 10 kOhm below: sense voltage = rail\nvoltage x 10 / 57.\n\nThese signals allow STM to monitor the PCB-A supply voltages. They do not\nmeasure load current or control the regulators.\n\nThe 3.3 V measurement is of PCB-A's monitoring rail, not the STM's local 3.3 V\nsupply.\n\nTP11 provides the common PACK_NEG reference. ADC compatibility and\nunpowered-STM backfeed behavior remain part of the final interface review."
+		(at 300.99 196.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ceed3ee9-f0a0-49e9-8b95-13bfe34685a0")
+	)
+	(text "3.3 V SUPPLY FOR PCB-A MONITORING\n\nU4 reduces LOGIC_5V to LOGIC_3V3 for the INA226 monitors and associated PCB-A\ninterface circuitry.\n\nUnlike U3, U4 is a linear regulator: it dissipates the voltage difference as\nheat rather than switching energy through an inductor.\n\nC16 bypasses its input. C17 supports output stability and transient response.\nIts enable pin is tied to the input, so it operates whenever sufficient\nLOGIC_5V is available.\n\nTP9 measures this 3.3 V rail.\n\nThis is NOT the Nucleo's own 3.3 V supply. Do not connect the two regulator\noutputs together."
+		(at 18.796 247.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f9ecdd73-feb9-444b-b976-226833e60a90")
+	)
+	(text "INTEGRATED ORIN CONVERTER - SHEET 08\n\nMOD2 is the TDK i1C packaged module, fitted directly on PCB-A.\nF6 -> local module/caps -> ORIN_CONV_OUT_POS -> RSH3 -> Orin.\nLocal fitted enable link; TRIM open for nominal 12 V. No converter headers."
+		(at 300.99 116.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2cd5c9d5-e48f-4d1c-a74d-3eefb1a3bd9a")
+	)
+	(text "INTEGRATED USB CONVERTER - SHEET 09\n\nMOD3 is TPSM63610RDFR with its exact local support parts on PCB-A.\nF8 -> converter -> USB_5V -> U9 -> RSH4 -> J6/hub is retained.\nEN stays local to VIN. STM service cycling remains through U9/Q6."
+		(at 300.99 135.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e81d8c83-194f-4e8d-9d29-b9a5b96304e9")
+	)
+	(text "INTEGRATION SCOPE AND HOLDS\n\nOnly Orin/USB converter circuits are integrated; MOD1 is unchanged.\nAll sheets describe one physical PCB-A. No alternate feed or protection bypass.\nStandalone converter projects remain test/reference designs.\nUSB OV/RevB/startup candidates are NOT included; R45 stays 33.2 kOhm.\n8 A converter reserve does not guarantee the nominal 6 A protected hub path.\nCarrier/hub limits, capacitance/inrush, thermal/current, layout/process and\nstartup/backfeed qualification remain HOLD. No fabrication or energizing."
+		(at 300.99 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c520a363-4063-4da3-9ac4-93483dd07109")
+	)
+	(label "PACK_NEG"
+		(at 203.2 144.78 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "03d00155-d13b-4c53-99a1-e13c41f224ab")
+	)
+	(label "ORIN_CONV_OUT_POS"
+		(at 163.83 248.92 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e0c225b-91f7-4e82-871b-674b549363ff")
+	)
+	(label "PACK_NEG"
+		(at 191.77 143.51 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ecf600d-7df4-4bf4-8584-2f7495320fb8")
+	)
+	(label "USB_5V"
+		(at 200.66 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18736f02-57d8-4e7e-8b00-298eebde5b27")
+	)
+	(label "USB_HUB_EN_UVLO"
+		(at 195.58 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1bc00fb5-f9ce-41d0-bd78-182b72f80712")
+	)
+	(label "LOGIC_5V"
+		(at 224.79 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "200ff747-121e-4301-975b-7a1dbcd38e4c")
+	)
+	(label "PACK_NEG"
+		(at 68.58 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2172427f-6d10-44dd-9fc5-1e994a573540")
+	)
+	(label "PACK_NEG"
+		(at 44.45 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "251a0c53-0586-4517-8e41-d9509d37c310")
+	)
+	(label "HUB_SWITCH_OUT_POS"
+		(at 232.41 111.76 90)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c75b615-f3f9-4a71-b952-023b311c34aa")
+	)
+	(label "LOGIC_5V"
+		(at 41.91 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ffa4c0e-1318-4b43-bb39-14675652be81")
+	)
+	(label "PACK_NEG"
+		(at 85.09 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46bb0aeb-e390-4f30-8691-dd21b4c12ad3")
+	)
+	(label "PACK_NEG"
+		(at 151.13 201.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "47e8c7b6-1d3d-4d88-a5f3-50667dced9b2")
+	)
+	(label "PACK_NEG"
+		(at 77.47 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4be567ad-ab69-465f-a8de-66ee616fe3ce")
+	)
+	(label "PACK_NEG"
+		(at 219.71 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "526cc120-6d0a-4bf2-bba0-b62c1dc03db5")
+	)
+	(label "PACK_NEG"
+		(at 154.94 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a502c52-2f03-4695-9740-e23a63f9f9ec")
+	)
+	(label "LOGIC_5V"
+		(at 48.26 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5a98495b-40fa-46da-a8f3-561719f0fc23")
+	)
+	(label "PACK_NEG"
+		(at 228.6 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6dbaeb08-9205-442c-b317-d445076c6faf")
+	)
+	(label "PACK_NEG"
+		(at 53.34 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6de2b338-1f19-45a2-8c1d-49a52426b901")
+	)
+	(label "PACK_NEG"
+		(at 50.8 226.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76953630-ce97-459c-bc82-e741f273b38a")
+	)
+	(label "PACK_NEG"
+		(at 208.28 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ba73472-81d9-4f24-98d4-2c490ffbc00b")
+	)
+	(label "PACK_NEG"
+		(at 63.5 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8904a7ee-14ad-4c43-84d8-c2aba1a98e83")
+	)
+	(label "LOGIC_5V"
+		(at 48.26 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f1e4531-e45e-48df-9bfb-f5d9702c872d")
+	)
+	(label "PACK_NEG"
+		(at 233.68 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a12c5bc9-2e8b-43b4-ba4b-d377194cf353")
+	)
+	(label "PACK_NEG"
+		(at 52.07 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a999a740-ce99-4dfe-a98a-df28b1f4fca0")
+	)
+	(label "LM2596_SW"
+		(at 128.27 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af6f6846-fbd4-4172-9af6-42a312fa7162")
+	)
+	(label "LOGIC_5V"
+		(at 39.37 217.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b030ca83-86e5-474f-94e9-3cfbf27b577d")
+	)
+	(label "PACK_NEG"
+		(at 163.83 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b047182d-72ad-45b8-ad04-d8109ea4a8e7")
+	)
+	(label "USB_5V"
+		(at 163.83 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b0d57442-c534-4d07-9a85-810f4f1ebccb")
+	)
+	(label "USB_5V"
+		(at 163.83 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c1598555-0256-43c6-a89b-fa21a402d2a7")
+	)
+	(label "PACK_NEG"
+		(at 80.01 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca5894c1-ea0a-4f8f-be3e-4feb93eec91e")
+	)
+	(label "PACK_NEG"
+		(at 246.38 114.3 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1dabdd9-02e5-4fa4-8b84-71a3dd368cb9")
+	)
+	(label "PACK_NEG"
+		(at 163.83 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d23ead48-fe8a-4afd-b611-f77ee96effec")
+	)
+	(label "PACK_NEG"
+		(at 96.52 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecab16d1-228e-4a31-8d69-ed7f2fa7966e")
+	)
+	(label "LOGIC_5V"
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fca98e9c-5d88-4264-8db3-8dadc0cf6c83")
+	)
+	(hierarchical_label "LOGIC_5V_SENSE_DIV"
+		(shape output)
+		(at 224.79 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1c3fcd72-38bb-427f-9efe-8c621281d2b9")
+	)
+	(hierarchical_label "ORIN_SHUNT_KELVIN_N"
+		(shape output)
+		(at 156.21 251.46 270)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right)
+		)
+		(uuid "22b07d6c-969a-4e5a-ae0d-9946e59a196e")
+	)
+	(hierarchical_label "USB_HUB_SHUNT_KELVIN_P"
+		(shape output)
+		(at 238.76 95.25 90)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left)
+		)
+		(uuid "26af46fa-be6b-47da-b28a-d24ada36f540")
+	)
+	(hierarchical_label "LOGIC_CONV_FUSED_POS"
+		(shape input)
+		(at 67.31 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "451d3f5e-c3f0-4555-98a0-a9f0cfa8c7cd")
+	)
+	(hierarchical_label "USB_HUB_FAULT_N"
+		(shape output)
+		(at 250.19 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53663232-aff0-4484-aff8-e20c782f7fbc")
+	)
+	(hierarchical_label "ORIN_PWR_POS"
+		(shape output)
+		(at 142.24 252.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5557c637-a231-4179-9ab4-87ed9bf0c64a")
+	)
+	(hierarchical_label "LOGIC_3V3"
+		(shape output)
+		(at 106.68 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58b586e0-e801-4722-8fa2-471e35026db5")
+	)
+	(hierarchical_label "ARM_CONV_FUSED_POS"
+		(shape input)
+		(at 152.4 196.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b2e7242-f948-4917-a3ba-fb6ddd360f6d")
+	)
+	(hierarchical_label "PANEL_5V_PROT"
+		(shape output)
+		(at 69.85 208.28 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left)
+		)
+		(uuid "7be946db-d4e7-4c56-bfa5-3005a48cc407")
+	)
+	(hierarchical_label "MON_3V3_SENSE_DIV"
+		(shape output)
+		(at 101.6 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82d9672c-8af7-4143-8bc2-01749634faf4")
+	)
+	(hierarchical_label "PCB_B_5V_PROT"
+		(shape output)
+		(at 86.36 91.44 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left)
+		)
+		(uuid "99e69b1b-14c7-48f6-88a9-f9154d66396d")
+	)
+	(hierarchical_label "ORIN_SHUNT_KELVIN_P"
+		(shape output)
+		(at 161.29 251.46 270)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right)
+		)
+		(uuid "9ac0e928-3b04-441d-84bd-bea0bbbb606b")
+	)
+	(hierarchical_label "ARM_7V5_UNSW_POS"
+		(shape output)
+		(at 146.05 204.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c009d9fa-0c57-4fd3-90f4-9beeb8025869")
+	)
+	(hierarchical_label "PACK_NEG"
+		(shape input)
+		(at 172.72 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd9fc4fb-8ea9-4888-b567-26b027ed88af")
+	)
+	(hierarchical_label "HUB_5V_PROT"
+		(shape output)
+		(at 251.46 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcb12786-66d8-475a-8308-f8378cb6e283")
+	)
+	(hierarchical_label "USB_HUB_SHUNT_KELVIN_N"
+		(shape output)
+		(at 243.84 95.25 90)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left)
+		)
+		(uuid "eaf1d26d-dc35-450a-a7d2-4b7a4ed826aa")
+	)
+	(hierarchical_label "USB_HUB_OFF_REQ"
+		(shape input)
+		(at 241.3 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f29fbe52-e5b3-45c5-afa7-e34c28db013e")
+	)
+	(hierarchical_label "ORIN_CONV_OUT_POS"
+		(shape input)
+		(at 177.8 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6124dae-84a1-40c7-a9ee-7624b33bdf93")
+	)
+	(hierarchical_label "USB_5V"
+		(shape input)
+		(at 172.72 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be649357-c36c-4a77-a2eb-372f34964a5e")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 191.77 139.7 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "084ac365-b673-43af-9755-d4a87fd53a1a")
+		(property "Reference" "C32"
+			(at 185.674 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 nF, 50 V, C0G or X7R"
+			(at 188.214 139.7 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 190.8048 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C103K5RACTU"
+			(at 191.77 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 191.77 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 190.8048 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "76e80a37-ed0f-4e02-a020-3591fea5bb7f")
+		)
+		(pin "2"
+			(uuid "788ce04b-a8c0-4f29-99b7-b68ecd881388")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C103K5RACTU"
+			(at 191.77 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 191.77 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C103K5RACTU"
+			(at 191.77 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 191.77 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 149.86 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "08d06ac0-089c-4363-8fd6-33e29bfe0a88")
+		(property "Reference" "C15"
+			(at 140.97 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V LM2596 OUTPUT HF - PROVISIONAL"
+			(at 140.97 55.88 0)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 150.8252 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU"
+			(at 149.86 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 149.86 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 150.8252 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7fa952e6-9403-48bb-9422-77af03a0a4a4")
+		)
+		(pin "2"
+			(uuid "84fff4be-1e25-4771-b7f4-d07b7bad342a")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C104K5RACTU"
+			(at 149.86 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 149.86 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C104K5RACTU"
+			(at 149.86 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 149.86 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 78.74 100.33 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "11f03d73-fefc-495f-8bd8-448a27b0e6cf")
+		(property "Reference" "R32"
+			(at 78.74 96.266 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "26.1k1%"
+			(at 78.994 98.044 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 78.74 102.108 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 78.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 78.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 78.74 102.108 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ee311aba-a299-435d-a297-6070bc7ca428")
+		)
+		(pin "1"
+			(uuid "caa35757-f4d4-4016-a2d1-e3639132f0fc")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW080526K1FKEA"
+			(at 78.74 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 78.74 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW080526K1FKEA"
+			(at 78.74 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 78.74 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 203.2 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14ddbdf0-5070-4df3-aff7-8b3be3711208")
+		(property "Reference" "C18"
+			(at 203.2 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 50V LOGIC_5V_SENSE_FILTER - PROVISIONAL"
+			(at 203.2 50.8 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 204.1652 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU"
+			(at 203.2 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 203.2 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 204.1652 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "99fb44a1-8237-4da3-badd-c7796480fe14")
+		)
+		(pin "1"
+			(uuid "5076d812-f71e-4b5e-ad87-514de3b23788")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C104K5RACTU"
+			(at 203.2 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 203.2 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C104K5RACTU"
+			(at 203.2 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 203.2 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 242.57 114.3 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "169b5ff2-e87b-4b2c-a1c6-b3bf9f9a3109")
+		(property "Reference" "C31"
+			(at 242.57 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 µF, 25 V, X7R"
+			(at 242.57 110.49 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 246.38 113.3348 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C106K3RACTU"
+			(at 242.57 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 242.57 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 246.38 113.3348 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "13da8370-23a7-4546-b3a1-e10837f73e19")
+		)
+		(pin "2"
+			(uuid "aae84474-8166-43e3-9da4-2342ffe8e367")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C1206C106K3RACTU"
+			(at 242.57 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 242.57 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C1206C106K3RACTU"
+			(at 242.57 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 242.57 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 113.03 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "1e25d532-4eb5-4421-8493-64a6f535f453")
+		(property "Reference" "R44"
+			(at 171.45 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k, 0.1%"
+			(at 171.45 110.49 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 171.45 114.808 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 171.45 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 171.45 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1%; >=0.125W; 0805; matched divider tolerance"
+			(at 171.45 114.808 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ea442422-1d76-4ce7-be38-014ab99c0776")
+		)
+		(pin "2"
+			(uuid "103b1d4d-fb47-46ef-9c09-804d3876c993")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU080510K0BZEA00"
+			(at 171.45 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 171.45 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU080510K0BZEA00"
+			(at 171.45 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 171.45 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 222.25 161.29 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "201ed384-df02-47b1-ba52-3744e7060424")
+		(property "Reference" "Q6"
+			(at 215.9 160.0199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002P - provisional"
+			(at 219.71 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 217.17 159.385 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 217.17 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 222.25 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "339e9baa-efbd-4163-b209-18673511dbbc")
+		)
+		(pin "1"
+			(uuid "df3f776f-ee52-4ec1-9337-aa2fc45241e8")
+		)
+		(pin "2"
+			(uuid "1465ff9c-8bc0-49e4-af4c-dda47b6fd3fc")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "2N7002P,215"
+			(at 222.25 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 222.25 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "2N7002P,215"
+			(at 222.25 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 222.25 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 82.55 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "207edfa4-02cd-48ea-88ec-180b97ce5183")
+		(property "Reference" "C12"
+			(at 77.978 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "680uF 35V LOW-ESR"
+			(at 68.834 41.656 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
+			(at 83.5152 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upw.pdf"
+			(at 82.55 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 82.55 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "UPW1V681MHD"
+			(at 83.5152 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; physical/thermal qualification before release"
+			(at 83.5152 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nichicon"
+			(at 83.5152 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4c16b78c-7283-4728-98e9-dc9d6e6bb757")
+		)
+		(pin "2"
+			(uuid "fdb871d0-d7cd-489c-933f-bf0ba236a96b")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "UPW1V681MHD"
+			(at 82.55 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 203.2 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "235eb7a0-ca40-42fe-bcda-4174a3cc94be")
+		(property "Reference" "R42"
+			(at 207.01 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "806 Ω, 1%"
+			(at 205.232 140.97 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 201.422 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 203.2 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 203.2 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 201.422 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd15c3a4-cb1d-4f06-893f-55e06fc1f971")
+		)
+		(pin "2"
+			(uuid "26d80e33-3f97-4fe6-bd03-b0187d18579a")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW0805806RFKEA"
+			(at 203.2 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 203.2 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW0805806RFKEA"
+			(at 203.2 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 203.2 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 168.91 33.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "237bbf26-a479-498a-98a3-aa0228db0e35")
+		(property "Reference" "TP11"
+			(at 173.99 31.7499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_GND"
+			(at 173.99 34.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 168.91 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 168.91 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 168.91 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "23bca88e-10ef-4e40-8062-fa1b46cb80e8")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 68.58 204.47 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "2980366e-8fd9-4a78-8ccf-30c2a3eeb456")
+		(property "Reference" "TP20"
+			(at 73.66 203.8349 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PANEL_5V_PROT"
+			(at 73.66 205.74 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 68.58 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 68.58 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 68.58 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 68.58 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "77e5b2f6-6986-4a36-96e8-4abd4b341648")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Shunt")
+		(at 158.75 248.92 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "2de7b228-6dea-4eb9-96a9-72f89c2df368")
+		(property "Reference" "RSH3"
+			(at 158.75 232.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10m 1% 1W KELVIN"
+			(at 158.75 234.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm"
+			(at 158.75 247.142 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/30108/wsk2512.pdf"
+			(at 158.75 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Shunt resistor with Kelvin connections"
+			(at 158.75 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "WSK2512R0100FEA"
+			(at 158.75 247.142 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; physical/thermal qualification before release"
+			(at 158.75 247.142 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 158.75 247.142 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "a545a684-bb02-4776-9171-540b0aafb5c9")
+		)
+		(pin "1"
+			(uuid "4878932f-7a29-4aa3-8908-be342ab2e731")
+		)
+		(pin "3"
+			(uuid "c0c3bac6-3faf-494f-b1c2-fa1240e4a2aa")
+		)
+		(pin "2"
+			(uuid "3b169d35-a2b8-46ae-bb97-daed5249d8e8")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "RSH3")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "WSK2512R0100FEA"
+			(at 158.75 248.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 217.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2de7f47e-2ac6-45a6-9716-43653aa3bca1")
+		(property "Reference" "R34"
+			(at 73.66 213.106 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "37.4k 1%"
+			(at 73.914 214.884 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 73.66 218.948 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 73.66 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 73.66 218.948 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4e384709-576c-4d85-aaa2-5a5c3b16334b")
+		)
+		(pin "1"
+			(uuid "c107676b-4c47-4caf-9bbc-3d229eaafa69")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW080537K4FKEA"
+			(at 73.66 217.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 73.66 217.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW080537K4FKEA"
+			(at 73.66 217.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 73.66 217.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 135.89 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "350cedc5-8477-44bd-85de-a7ecd2a3cad6")
+		(property "Reference" "R46"
+			(at 171.45 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k, 0.1%"
+			(at 171.45 133.35 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 171.45 137.668 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 171.45 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 171.45 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1%; >=0.125W; 0805; matched divider tolerance"
+			(at 171.45 137.668 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "03b2ab64-eb1e-483b-a922-0ec4c3b17b68")
+		)
+		(pin "2"
+			(uuid "481bff60-61ee-4e37-ba46-215f297b8a46")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU080510K0BZEA00"
+			(at 171.45 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 171.45 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU080510K0BZEA00"
+			(at 171.45 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 171.45 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 168.91 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3862d6ae-809f-4801-99e4-7bcf457245ed")
+		(property "Reference" "C14"
+			(at 175.768 21.336 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "220uF 16V LOW-ESR LM2596 OUTPUT - PROVISIONAL"
+			(at 174.625 26.67 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 169.8752 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upw.pdf"
+			(at 168.91 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 168.91 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "220uF16V +/-20%,8x11.5mm,pitch3.5mm,impedance max0.117ohm20C100kHz,ripple555mA105C100kHz; LM2596 ESR/load stability still to qualify"
+			(at 169.8752 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "UPW1C221MPD"
+			(at 169.8752 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; physical/thermal qualification before release"
+			(at 169.8752 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nichicon"
+			(at 169.8752 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "049f2134-2386-470a-8f05-188d323185b8")
+		)
+		(pin "2"
+			(uuid "7f8e3703-38f1-4007-bd94-841c303f167a")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "UPW1C221MPD"
+			(at 168.91 21.59 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 161.29 201.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e82af43-b025-4263-b7ad-b0d2662ca556")
+		(property "Reference" "MOD1"
+			(at 165.1 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XL4016E1 PCB CARRIER - PROVISIONAL"
+			(at 165.1 201.93 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Interface Header Manufacturer Part Number" "1720796"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Interface Header Quantity" "2 per PCB-A adapter boundary"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Interface Cable Mate Manufacturer Part Number" "1777833"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Interface Cable Mate Quantity" "2 per PCB-A adapter boundary; external assembly separately counted"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly Note" "Footprint represents two PCB-A power headers, NOT raw module or installed assembly geometry. Supported separate converter assembly and short coded input/output harnesses required; identical uncoded plugs must not interchange battery/output. Internal trim/enable/local caps remain daughtercard work."
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DRAFT supported external-assembly boundary; raw converter daughtercard layout, coding, thermal and fit HOLD"
+			(at 161.29 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3699194d-d748-4eb1-8cf1-0e29c078da4c")
+		)
+		(pin "2"
+			(uuid "7b156304-df6b-4ce4-86c2-b2f797a97c81")
+		)
+		(pin "4"
+			(uuid "6cf48562-e841-4e15-a7ce-e92f278535b6")
+		)
+		(pin "3"
+			(uuid "18fad395-179d-43c5-8d5e-ca6edcb55aeb")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "MOD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 77.47 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "4d6b3331-76b7-4db3-81a1-0d558e8dcde5")
+		(property "Reference" "C21"
+			(at 81.28 80.0099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 10V X7R"
+			(at 81.28 82.5499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 78.4352 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C106K3RACTU"
+			(at 77.47 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 77.47 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 78.4352 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8be10cec-ac56-4b0d-aed1-a095745499dc")
+		)
+		(pin "1"
+			(uuid "5e278d4c-a165-448a-b05c-d527d7ee8d87")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C1206C106K3RACTU"
+			(at 77.47 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 77.47 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C1206C106K3RACTU"
+			(at 77.47 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 77.47 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "AMR_Power:TPS2553DBVR-1")
+		(at 54.61 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "51e163f6-590a-4bc8-ad15-ed42c1dd9d29")
+		(property "Reference" "U6"
+			(at 54.61 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS2553DBVR-1"
+			(at 54.61 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 54.61 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2553.pdf"
+			(at 54.61 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a0d23388-b861-426c-9f3d-74dc3950cfc1")
+		)
+		(pin "1"
+			(uuid "844110c9-2435-4a82-94f1-aa9d84f28a24")
+		)
+		(pin "4"
+			(uuid "a3b1ece7-9fc8-43f0-9069-755fc6a7e14d")
+		)
+		(pin "3"
+			(uuid "0db4472c-9027-40fc-9817-c8ba2ea8a36d")
+		)
+		(pin "5"
+			(uuid "8d9edaf2-7b87-4e5f-91c3-040780da2dac")
+		)
+		(pin "6"
+			(uuid "20d305e1-0f60-4acc-967b-6ac41292b831")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TPS2553DBVR-1"
+			(at 54.61 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 54.61 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS2553DBVR-1"
+			(at 54.61 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 54.61 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Regulator_Linear:AP2112K-3.3")
+		(at 63.5 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "57920ada-1556-4679-98a1-11d562a54df3")
+		(property "Reference" "U4"
+			(at 63.5 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP2112K-3.3 MONITOR RAIL - PROVISIONAL"
+			(at 63.5 133.35 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 63.5 131.445 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+			(at 63.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+			(at 63.5 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "f9a31e3e-8b23-48aa-a0f2-837647eb793d")
+		)
+		(pin "4"
+			(uuid "4c3ebd28-763f-4cf8-90b0-153330d424dd")
+		)
+		(pin "1"
+			(uuid "597113a7-8593-4f28-afb5-00518fd8aed9")
+		)
+		(pin "2"
+			(uuid "f8765a7a-2ad8-4c94-bb5c-318fe1a78b0b")
+		)
+		(pin "5"
+			(uuid "c231ac7c-38be-476a-a578-5752ceb04eb4")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "AP2112K-3.3TRG1"
+			(at 63.5 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 63.5 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "AP2112K-3.3TRG1"
+			(at 63.5 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 63.5 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 44.45 137.16 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "592a15c6-4d0f-4b91-b13c-bdab8aa0de54")
+		(property "Reference" "TP8"
+			(at 41.148 132.08 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_LOGIC_5V"
+			(at 41.148 134.62 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 44.45 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 44.45 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 44.45 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0180790d-8dc3-4238-bcb5-9bfc34f19a9a")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Switching:LM2596S-5")
+		(at 106.68 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "5e9c92f3-2e61-4f7b-81e8-b1cc212e7d53")
+		(property "Reference" "U3"
+			(at 106.68 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM2596S-5 LOGIC BUCK - PROVISIONAL"
+			(at 106.68 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+			(at 107.95 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2596.pdf"
+			(at 106.68 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "5V 3A Step-Down Voltage Regulator, TO-263"
+			(at 106.68 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6bf25b7c-fc5d-4e3e-b56e-c9d16a02d4de")
+		)
+		(pin "5"
+			(uuid "a2ba3056-fc25-4169-ae1c-b5bb81499b0a")
+		)
+		(pin "4"
+			(uuid "0114d150-33d0-4b56-961b-5385258a4c55")
+		)
+		(pin "2"
+			(uuid "07cc5cab-ebdc-432a-acdc-6d1692984f32")
+		)
+		(pin "3"
+			(uuid "6cd4672a-d668-4b3e-9648-2173ba0a2865")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "LM2596SX-5.0/NOPB"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "LM2596SX-5.0/NOPB"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 66.04 17.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5fd4454f-c221-4f7e-afeb-e28e4fd04d1c")
+		(property "Reference" "#FLG02"
+			(at 64.135 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "LOGIC_CONV_FUSED_POS"
+			(at 62.23 27.178 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 66.04 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d3018669-6555-48c2-b431-0b374c11fd06")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 73.66 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "68c7ae80-3643-4532-93d6-fbbccc7e9754")
+		(property "Reference" "C17"
+			(at 75.438 142.748 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF 25V X7R"
+			(at 74.422 144.018 0)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 74.6252 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C475K3RACTU"
+			(at 73.66 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 73.66 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "4.7uF25V X7R +/-10% 1206; effectivecapacitance>=1uF at input5V/output3.3V overtemp/tolerance; sample/model qualification required"
+			(at 74.6252 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7994e19c-f216-484a-80b6-30056898cc6e")
+		)
+		(pin "2"
+			(uuid "d74efe38-ded3-4bd1-911b-a6633119a980")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C1206C475K3RACTU"
+			(at 73.66 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 73.66 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C1206C475K3RACTU"
+			(at 73.66 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 73.66 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 208.28 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "69fe4ec6-931d-48bc-bf7a-436aa76377c4")
+		(property "Reference" "R28"
+			(at 210.82 23.4949 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k 1% LOGIC_5V_SENSE_TOP - PROVISIONAL"
+			(at 210.82 25.4 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 206.502 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 208.28 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 208.28 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 206.502 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f0aa6e54-b6d2-41d6-ba9b-1115be07d744")
+		)
+		(pin "1"
+			(uuid "1317e6e2-e86d-417b-80de-c3bdd9d60fde")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW080547K0FKEA"
+			(at 208.28 24.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 208.28 24.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW080547K0FKEA"
+			(at 208.28 24.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 208.28 24.13 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 218.44 15.24 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6a501bcb-22c8-42de-ba07-74bf32f3e088")
+		(property "Reference" "#FLG03"
+			(at 218.44 17.145 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "LOGIC_5V"
+			(at 218.44 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 218.44 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 218.44 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7c04380f-5bee-45b5-bd47-3773371da812")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 200.66 91.44 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "81e4a222-bdb0-478d-8a86-bb43c4c9ed19")
+		(property "Reference" "TP14"
+			(at 205.74 90.1699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_USB_5V"
+			(at 205.74 92.7099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 200.66 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 200.66 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 200.66 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "379cf08f-c50e-4514-9e69-187875a19b3d")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 66.04 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "83cd524b-552c-4a3e-be27-6ecc04ac2f27")
+		(property "Reference" "C13"
+			(at 57.658 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 50V LM2596 INPUT HF - PROVISIONAL"
+			(at 38.1 37.338 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 67.0052 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU"
+			(at 66.04 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 66.04 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 67.0052 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "614c408c-04e1-4de8-9165-de8aebb33fb3")
+		)
+		(pin "2"
+			(uuid "0634a386-fb09-48e9-a24a-153cad003c6a")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C104K5RACTU"
+			(at 66.04 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 66.04 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C104K5RACTU"
+			(at 66.04 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 66.04 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 127 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "883d6bc0-aba3-41c2-b2d8-bd7af95e4556")
+		(property "Reference" "R45"
+			(at 171.45 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33.2k 0.1% OVLO"
+			(at 171.45 124.46 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 171.45 128.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 171.45 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 171.45 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1%; >=0.125W; 0805; matched divider tolerance"
+			(at 171.45 128.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "632a6593-4d37-4aea-815b-555ea54c8c13")
+		)
+		(pin "2"
+			(uuid "7eb860bd-fbb3-4f7c-8deb-905c6da3719d")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU080533K2BZEA00"
+			(at 171.45 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 171.45 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU080533K2BZEA00"
+			(at 171.45 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 171.45 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8a9160ac-f0da-402f-80c2-25dd0ccb9b91")
+		(property "Reference" "C16"
+			(at 38.1 146.304 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF 25V X7R"
+			(at 26.416 148.336 0)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 45.4152 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C475K3RACTU"
+			(at 44.45 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 44.45 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "4.7uF25V X7R +/-10% 1206; effectivecapacitance>=1uF at input5V/output3.3V overtemp/tolerance; sample/model qualification required"
+			(at 45.4152 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8771cb67-24af-4621-b6de-bf6245c87293")
+		)
+		(pin "2"
+			(uuid "ed145ac1-c082-4c24-beb0-16d31f4d1995")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C1206C475K3RACTU"
+			(at 44.45 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 44.45 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C1206C475K3RACTU"
+			(at 44.45 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 44.45 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 96.52 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "908539e1-4475-44b0-b6f0-69cfdefbc077")
+		(property "Reference" "R30"
+			(at 99.06 139.0649 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k 1% 3V3_SENSE_TOP - PROVISIONAL"
+			(at 99.06 140.97 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 94.742 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 96.52 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 96.52 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 94.742 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b0af8e8d-6a90-426d-8608-28e164750543")
+		)
+		(pin "1"
+			(uuid "1f964ba6-b3cc-441a-b90b-ddfd16249f57")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW080547K0FKEA"
+			(at 96.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 96.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW080547K0FKEA"
+			(at 96.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 96.52 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 96.52 149.86 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "950d147f-c9f2-48bf-94bb-f63d9bd0e613")
+		(property "Reference" "TP13"
+			(at 101.6 148.5899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_MON_3V3_SENSE"
+			(at 101.6 151.1299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 96.52 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 96.52 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 96.52 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 96.52 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "888a4a2c-e254-41b1-8654-84e695ed07b9")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 193.04 114.3 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "9d8eb8d8-d6c4-42af-af41-5ea1bdcf983d")
+		(property "Reference" "C30"
+			(at 193.04 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 µF, 50 V, X7R"
+			(at 193.04 110.49 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 196.85 113.3348 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R1H105K160AB"
+			(at 193.04 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 193.04 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 196.85 113.3348 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c014b39b-a1e0-4f62-a0ad-ef82dfa0dbc3")
+		)
+		(pin "2"
+			(uuid "75b80032-8fd4-4294-93f9-de3910c63e2e")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C3216X7R1H105K160AB"
+			(at 193.04 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 193.04 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C3216X7R1H105K160AB"
+			(at 193.04 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 193.04 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 53.34 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "9f097d9e-588b-4c3d-b0b5-b83ff1b5579b")
+		(property "Reference" "C20"
+			(at 57.15 77.4699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 10V X7R"
+			(at 57.15 80.0099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 54.3052 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C105K3RACTU"
+			(at 53.34 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 53.34 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 54.3052 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4d3992e6-5ec4-47d7-bfb5-877a4ae56764")
+		)
+		(pin "1"
+			(uuid "0d2125c6-e951-465b-b42f-7fc318e58d21")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C105K3RACTU"
+			(at 53.34 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 53.34 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C105K3RACTU"
+			(at 53.34 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 53.34 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 124.46 40.64 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b4c87b54-b247-4d2b-8e6e-161c038a26a3")
+		(property "Reference" "D10"
+			(at 116.84 42.418 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SB560 5A 60V CATCH DIODE"
+			(at 106.172 46.99 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-201AD_P15.24mm_Horizontal"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88721/sb520.pdf"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "SB560-E3/54"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; replaces provisional30V1N5824; thermal/switching qualification still required"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "60V5A Schottky DO201AD; maxVf0.65V at5A pulse; leads1.22-1.32mm/body4.8-5.3mm dia,length7.2-9.5mm; P15.24 drill1.6 nominal; cathodepad1 toLM2596_SW/anodepad2 PACK_NEG"
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly Note" "Banded cathodepad1; keep hot-loop short. Manufacturer5A/thermal data use9.5mm lead length; horizontalPCB mount requires separate loss/temperature qualification. Diode60V rating does not qualify LM2596/capacitors/TVS bus."
+			(at 124.46 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c37434b8-8542-40ba-b865-ed1c8b66ed76")
+		)
+		(pin "2"
+			(uuid "81119ff7-12e0-404e-bdd6-351a454bb693")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "SB560-E3/54"
+			(at 124.46 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 236.22 161.29 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "c0e85461-74b4-48c2-820c-c5b35f9bd2ef")
+		(property "Reference" "R47"
+			(at 236.22 156.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k, 0.1%"
+			(at 236.22 158.75 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 236.22 163.068 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 236.22 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 236.22 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1% thin-film; >=0.125W; 0805; voltage rating >=50V; exact source candidate TNPU08051K00BZEA00; assembled qualification HOLD"
+			(at 236.22 163.068 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "687f5afa-3a82-4a02-8319-625924c26d24")
+		)
+		(pin "2"
+			(uuid "b9d6d49e-a730-40b2-8d25-7aa1d88376d0")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU08051K00BZEA00"
+			(at 236.22 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 236.22 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU08051K00BZEA00"
+			(at 236.22 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 236.22 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 208.28 33.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "c46729f5-d287-4b57-b34b-8d64e4fe7ea8")
+		(property "Reference" "TP12"
+			(at 213.36 31.7499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_LOGIC_5V_SENSE"
+			(at 213.36 34.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 208.28 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 208.28 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 208.28 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 208.28 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6309ed3b-0fd4-4a91-b8f6-e35f421d6496")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 140.97 31.75 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4ec9ce2-6035-4a94-9ba6-686a8c9a19d7")
+		(property "Reference" "L4"
+			(at 140.97 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33uH SRP1265A-330M"
+			(at 140.97 50.8 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AMR_Power:L_Bourns_SRP1265A"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SRP1265A.pdf"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "SRP1265A-330M"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; physical/thermal qualification before release"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1fc27995-f336-403d-a9c7-75e2c2fb9d44")
+		)
+		(pin "2"
+			(uuid "a8cf4a00-52f2-419c-8cb5-3f4861138b86")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "SRP1265A-330M"
+			(at 140.97 31.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 68.58 198.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "cc01907f-e47c-4cf7-bbb1-c2e56aa8993d")
+		(property "Reference" "C23"
+			(at 72.39 196.8499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 10V X7R"
+			(at 72.39 199.3899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 69.5452 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C106K3RACTU"
+			(at 68.58 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 68.58 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 69.5452 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8b3d2515-2584-499a-835e-5bf7096ee04f")
+		)
+		(pin "1"
+			(uuid "6281df53-d36c-43ed-ad4a-16cc29e93f3d")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C1206C106K3RACTU"
+			(at 68.58 198.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 68.58 198.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C1206C106K3RACTU"
+			(at 68.58 198.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 68.58 198.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:C")
+		(at 86.36 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cf28b660-7192-4894-9995-f6adf25f4437")
+		(property "Reference" "C19"
+			(at 81.026 157.988 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 50V MON_3V3_SENSE_FILTER - PROVISIONAL"
+			(at 66.04 160.02 0)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 87.3252 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU"
+			(at 86.36 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 86.36 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 87.3252 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b27987e2-8817-4a4e-9a30-6b03bbff5166")
+		)
+		(pin "1"
+			(uuid "96e95f33-5ed9-416b-b1c2-6b1056beea61")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C104K5RACTU"
+			(at 86.36 153.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 86.36 153.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C104K5RACTU"
+			(at 86.36 153.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 86.36 153.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R_Shunt")
+		(at 241.3 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "d021d546-43f2-46cb-b8ed-b8391d6bc129")
+		(property "Reference" "RSH4"
+			(at 241.3 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5m 1% 1W KELVIN"
+			(at 241.3 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm"
+			(at 241.3 99.568 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/30108/wsk2512.pdf"
+			(at 241.3 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Shunt resistor with Kelvin connections"
+			(at 241.3 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "WSK25125L000FEA"
+			(at 241.3 99.568 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; physical/thermal qualification before release"
+			(at 241.3 99.568 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 241.3 99.568 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "8f874eba-cf7a-4a6e-b1dc-983fd87c3eff")
+		)
+		(pin "1"
+			(uuid "886324fe-43e4-402e-a534-419252f65d58")
+		)
+		(pin "3"
+			(uuid "203c3d2d-098d-47d3-bdad-28dd2d4f4fe4")
+		)
+		(pin "2"
+			(uuid "737c45d6-61c2-45c7-8363-b55e54ca2862")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "RSH4")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "WSK25125L000FEA"
+			(at 241.3 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 85.09 133.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d64b29f6-da66-46fd-9a4f-142c947c8b6c")
+		(property "Reference" "TP9"
+			(at 81.026 125.476 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_MON_3V3"
+			(at 81.026 128.016 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 90.17 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 90.17 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 85.09 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 90.17 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c3068ff2-c81f-4ae2-a750-850947749c48")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 228.6 167.64 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "e6a8738f-db95-4eca-9af2-b6baf7907b91")
+		(property "Reference" "R48"
+			(at 231.14 167.0049 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k, 0.1%"
+			(at 231.14 168.91 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 230.378 167.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 228.6 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 228.6 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1% thin-film; >=0.125W; 0805; voltage rating >=50V; exact source candidate TNPU0805100KBZEA00; assembled qualification HOLD"
+			(at 230.378 167.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b3cac17e-d32e-4bc4-8588-b3ef7f9ab4b4")
+		)
+		(pin "2"
+			(uuid "1ae00388-f232-4862-a41f-a24b1b0e16a0")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU0805100KBZEA00"
+			(at 228.6 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 228.6 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU0805100KBZEA00"
+			(at 228.6 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 228.6 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "e789bcac-aee8-4df1-acad-aa0370cba514")
+		(property "Reference" "R43"
+			(at 171.45 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "27.4k, 0.1%"
+			(at 171.45 101.6 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 171.45 105.918 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 171.45 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 171.45 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1%; >=0.125W; 0805; matched divider tolerance"
+			(at 171.45 105.918 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a1e8ce7b-54a4-478c-b433-5436baa42b71")
+		)
+		(pin "2"
+			(uuid "1cfd4a80-d68f-4077-a31f-a980f6d6e647")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU080527K4BZEA00"
+			(at 171.45 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 171.45 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU080527K4BZEA00"
+			(at 171.45 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 171.45 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 242.57 127 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "e9390898-664f-46d0-b275-1bcd6b1fe79a")
+		(property "Reference" "R49"
+			(at 242.57 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k, 0.1%"
+			(at 242.57 124.46 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 242.57 128.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28779/tnpue3.pdf"
+			(at 242.57 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 242.57 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 0.1% thin-film; >=0.125W; 0805; voltage rating >=50V; exact source candidate TNPU08051K00BZEA00; assembled qualification HOLD"
+			(at 242.57 128.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9003f60d-aca2-4e37-98df-72589918735c")
+		)
+		(pin "2"
+			(uuid "4e4ce116-9caf-4643-adf4-f6bc08f25221")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TNPU08051K00BZEA00"
+			(at 242.57 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 242.57 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TNPU08051K00BZEA00"
+			(at 242.57 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 242.57 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 146.05 252.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eabbe3e7-f954-4aa3-a0b0-871047731fd7")
+		(property "Reference" "TP10"
+			(at 139.7 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_ORIN_PWR"
+			(at 139.7 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 151.13 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 151.13 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 146.05 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 151.13 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fc2a1283-a2aa-4220-9e49-b9ae856abaef")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 208.28 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "eb3dae1e-1650-4f76-b733-735762568fa5")
+		(property "Reference" "R29"
+			(at 210.82 38.7349 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1% LOGIC_5V_SENSE_BOTTOM - PROVISIONAL"
+			(at 210.82 40.64 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 206.502 39.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 208.28 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 208.28 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 206.502 39.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "474765ea-6b68-477f-8cc0-8f1a06d63a26")
+		)
+		(pin "1"
+			(uuid "401821ab-75cb-4137-b540-c39d51073a16")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW080510K0FKEA"
+			(at 208.28 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 208.28 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW080510K0FKEA"
+			(at 208.28 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 208.28 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 151.13 204.47 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ecac37af-40fb-45c0-bece-0496923b0bf2")
+		(property "Reference" "TP7"
+			(at 145.542 208.788 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_ARM_7V5"
+			(at 139.192 211.074 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 146.05 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 146.05 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 151.13 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 146.05 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "24f6b3cc-895f-4c49-bdb8-bd78ffcb10b5")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "f25d519d-d545-47ae-8077-85fd4dfc0fcd")
+		(property "Reference" "C22"
+			(at 48.26 194.3099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 10V X7R"
+			(at 48.26 196.8499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 45.4152 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C105K3RACTU"
+			(at 44.45 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 44.45 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Capacitance as shown; X7R; +/-10%; >=50V for battery/bus inputs, >=16V for logic; verify effective capacitance at operating bias, not nominal size alone"
+			(at 45.4152 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "08479e18-f4ff-4f04-9bbb-904b4807e403")
+		)
+		(pin "1"
+			(uuid "5c598d04-3b34-496c-aa66-ab541eb1eebd")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "C0805C105K3RACTU"
+			(at 44.45 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 44.45 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "C0805C105K3RACTU"
+			(at 44.45 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 44.45 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "AMR_Power:TPS2553DBVR-1")
+		(at 63.5 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "f5ada556-76b8-43fb-94bb-14e7308282f7")
+		(property "Reference" "U5"
+			(at 63.5 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS2553DBVR-1"
+			(at 63.5 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 63.5 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2553.pdf"
+			(at 63.5 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c4ceb674-a239-41bd-99ae-16eb232c2134")
+		)
+		(pin "1"
+			(uuid "20da16eb-f22f-41b5-962c-783e7f82272d")
+		)
+		(pin "4"
+			(uuid "c718c38d-1af5-4178-95cb-9ff156957fb6")
+		)
+		(pin "3"
+			(uuid "64941bb4-7870-41e4-a8d8-a01d990f929e")
+		)
+		(pin "5"
+			(uuid "99438ead-67c6-4ac1-bd73-a63e9b6a51eb")
+		)
+		(pin "6"
+			(uuid "ff902a1c-cded-4fac-9e15-f0a646500e50")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TPS2553DBVR-1"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS2553DBVR-1"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 96.52 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "f6bb8759-624a-4561-b990-24be4708a076")
+		(property "Reference" "R31"
+			(at 99.06 154.3049 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1% 3V3_SENSE_BOTTOM - PROVISIONAL"
+			(at 99.06 156.21 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 94.742 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 96.52 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 96.52 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "Value as shown; 1% thick-film; >=0.125W; 0805; voltage rating >=50V"
+			(at 94.742 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e7956116-bde5-4470-bb35-c57ba8575427")
+		)
+		(pin "1"
+			(uuid "f2e4763b-3ef7-499b-9afd-3feef4686001")
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "CRCW080510K0FKEA"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW080510K0FKEA"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Selection Status" "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "AMR_Power:TPS259480LYWPR")
+		(at 218.44 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa0d7051-ff3a-43a2-bd3a-e5b1ec23d462")
+		(property "Reference" "U9"
+			(at 218.44 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS259480LYWPR"
+			(at 218.44 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AMR_Power:TI_YWP0012A"
+			(at 218.44 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25948.pdf"
+			(at 218.44 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS259480LYWPR"
+			(at 218.44 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Selection Status" "DESIGN SELECTED; physical/thermal qualification before release"
+			(at 218.44 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 218.44 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "23965bd4-ea19-4bf5-8e3a-87b72f9225b8")
+		)
+		(pin "5"
+			(uuid "65626e5a-cfd4-47e7-814f-ba008b9864cc")
+		)
+		(pin "12"
+			(uuid "ec3ac666-6bf0-46e9-ad23-da1c8333ce37")
+		)
+		(pin "6"
+			(uuid "39f6d77f-25f2-4109-bf24-a8afa7f9f773")
+		)
+		(pin "3"
+			(uuid "b704304e-9cba-4313-9448-febb57816086")
+		)
+		(pin "2"
+			(uuid "d647c930-1a63-4a15-ae00-87ebdcfbc70f")
+		)
+		(pin "7"
+			(uuid "564c1785-973c-497c-ac52-6057dd7d706d")
+		)
+		(pin "9"
+			(uuid "83ece7df-9113-4c31-8213-fbb74512e0a6")
+		)
+		(pin "11"
+			(uuid "2a7de480-059a-4da4-8a29-ffa2aa514b07")
+		)
+		(pin "10"
+			(uuid "d179fc55-0e3d-4192-bbc8-59a6acd54d4d")
+		)
+		(pin "8"
+			(uuid "20b7026a-0e8c-45fb-b91b-3bd2772ba41b")
+		)
+		(pin "4"
+			(uuid "094d1546-cbb2-497e-a74a-22c534678743")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "MPN" "TPS259480LYWPR"
+			(at 218.44 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 77.47 87.63 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced)
+		(uuid "fa0fb169-af2f-45a7-ac88-b07303741b5b")
+		(property "Reference" "TP19"
+			(at 82.55 86.3599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCB_B_5V_PROT"
+			(at 82.55 88.8999 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 77.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 77.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 77.47 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Procurement Specification" "PCB copper test pad; no fitted component"
+			(at 77.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "32a2ec7a-1835-46ac-ba56-3dbae4e5ddc8")
+		)
+		(instances
+			(project ""
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

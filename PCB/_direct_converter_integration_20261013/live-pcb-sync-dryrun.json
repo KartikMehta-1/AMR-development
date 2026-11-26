@@ -1,0 +1,1782 @@
+{
+  "changes": [],
+  "coverage": {
+    "atomicity": "single_kicad_undo_commit",
+    "board_only_preserved": {
+      "applied": 0,
+      "planned": 190
+    },
+    "conflicts": {
+      "applied": 0,
+      "planned": 190
+    },
+    "footprints_added": {
+      "applied": 0,
+      "planned": 0
+    },
+    "footprints_updated": {
+      "applied": 0,
+      "planned": 0
+    },
+    "hierarchy_files": 10,
+    "pads_reassigned": {
+      "applied": 0,
+      "planned": 0
+    },
+    "skipped_by_flag": {
+      "applied": 0,
+      "planned": 0
+    },
+    "source": "saved_schematic_hierarchy",
+    "transport": "live_kicad_ipc",
+    "unassigned_footprint": {
+      "applied": 0,
+      "planned": 4
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C1 belongs to a different schematic identity on the board",
+      "reference": "C1",
+      "references": [
+        "C1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C2 belongs to a different schematic identity on the board",
+      "reference": "C2",
+      "references": [
+        "C2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C3 belongs to a different schematic identity on the board",
+      "reference": "C3",
+      "references": [
+        "C3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D1 belongs to a different schematic identity on the board",
+      "reference": "D1",
+      "references": [
+        "D1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D2 belongs to a different schematic identity on the board",
+      "reference": "D2",
+      "references": [
+        "D2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D3 belongs to a different schematic identity on the board",
+      "reference": "D3",
+      "references": [
+        "D3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F1 belongs to a different schematic identity on the board",
+      "reference": "F1",
+      "references": [
+        "F1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F2 belongs to a different schematic identity on the board",
+      "reference": "F2",
+      "references": [
+        "F2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J1 belongs to a different schematic identity on the board",
+      "reference": "J1",
+      "references": [
+        "J1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference K1 belongs to a different schematic identity on the board",
+      "reference": "K1",
+      "references": [
+        "K1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q1 belongs to a different schematic identity on the board",
+      "reference": "Q1",
+      "references": [
+        "Q1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R1 belongs to a different schematic identity on the board",
+      "reference": "R1",
+      "references": [
+        "R1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R2 belongs to a different schematic identity on the board",
+      "reference": "R2",
+      "references": [
+        "R2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R3 belongs to a different schematic identity on the board",
+      "reference": "R3",
+      "references": [
+        "R3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R4 belongs to a different schematic identity on the board",
+      "reference": "R4",
+      "references": [
+        "R4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference RSH1 belongs to a different schematic identity on the board",
+      "reference": "RSH1",
+      "references": [
+        "RSH1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F3 belongs to a different schematic identity on the board",
+      "reference": "F3",
+      "references": [
+        "F3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F4 belongs to a different schematic identity on the board",
+      "reference": "F4",
+      "references": [
+        "F4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F6 belongs to a different schematic identity on the board",
+      "reference": "F6",
+      "references": [
+        "F6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F7 belongs to a different schematic identity on the board",
+      "reference": "F7",
+      "references": [
+        "F7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F8 belongs to a different schematic identity on the board",
+      "reference": "F8",
+      "references": [
+        "F8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F9 belongs to a different schematic identity on the board",
+      "reference": "F9",
+      "references": [
+        "F9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C4 belongs to a different schematic identity on the board",
+      "reference": "C4",
+      "references": [
+        "C4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D4 belongs to a different schematic identity on the board",
+      "reference": "D4",
+      "references": [
+        "D4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D5 belongs to a different schematic identity on the board",
+      "reference": "D5",
+      "references": [
+        "D5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D6 belongs to a different schematic identity on the board",
+      "reference": "D6",
+      "references": [
+        "D6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference K3 belongs to a different schematic identity on the board",
+      "reference": "K3",
+      "references": [
+        "K3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q2 belongs to a different schematic identity on the board",
+      "reference": "Q2",
+      "references": [
+        "Q2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q3 belongs to a different schematic identity on the board",
+      "reference": "Q3",
+      "references": [
+        "Q3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R5 belongs to a different schematic identity on the board",
+      "reference": "R5",
+      "references": [
+        "R5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R6 belongs to a different schematic identity on the board",
+      "reference": "R6",
+      "references": [
+        "R6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R7 belongs to a different schematic identity on the board",
+      "reference": "R7",
+      "references": [
+        "R7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R8 belongs to a different schematic identity on the board",
+      "reference": "R8",
+      "references": [
+        "R8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R9 belongs to a different schematic identity on the board",
+      "reference": "R9",
+      "references": [
+        "R9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R10 belongs to a different schematic identity on the board",
+      "reference": "R10",
+      "references": [
+        "R10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R11 belongs to a different schematic identity on the board",
+      "reference": "R11",
+      "references": [
+        "R11"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D7 belongs to a different schematic identity on the board",
+      "reference": "D7",
+      "references": [
+        "D7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D8 belongs to a different schematic identity on the board",
+      "reference": "D8",
+      "references": [
+        "D8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D9 belongs to a different schematic identity on the board",
+      "reference": "D9",
+      "references": [
+        "D9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference F5 belongs to a different schematic identity on the board",
+      "reference": "F5",
+      "references": [
+        "F5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference K5 belongs to a different schematic identity on the board",
+      "reference": "K5",
+      "references": [
+        "K5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q4 belongs to a different schematic identity on the board",
+      "reference": "Q4",
+      "references": [
+        "Q4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q5 belongs to a different schematic identity on the board",
+      "reference": "Q5",
+      "references": [
+        "Q5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R12 belongs to a different schematic identity on the board",
+      "reference": "R12",
+      "references": [
+        "R12"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R13 belongs to a different schematic identity on the board",
+      "reference": "R13",
+      "references": [
+        "R13"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R14 belongs to a different schematic identity on the board",
+      "reference": "R14",
+      "references": [
+        "R14"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R15 belongs to a different schematic identity on the board",
+      "reference": "R15",
+      "references": [
+        "R15"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R16 belongs to a different schematic identity on the board",
+      "reference": "R16",
+      "references": [
+        "R16"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R17 belongs to a different schematic identity on the board",
+      "reference": "R17",
+      "references": [
+        "R17"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference RSH2 belongs to a different schematic identity on the board",
+      "reference": "RSH2",
+      "references": [
+        "RSH2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C5 belongs to a different schematic identity on the board",
+      "reference": "C5",
+      "references": [
+        "C5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C6 belongs to a different schematic identity on the board",
+      "reference": "C6",
+      "references": [
+        "C6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C7 belongs to a different schematic identity on the board",
+      "reference": "C7",
+      "references": [
+        "C7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C8 belongs to a different schematic identity on the board",
+      "reference": "C8",
+      "references": [
+        "C8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C9 belongs to a different schematic identity on the board",
+      "reference": "C9",
+      "references": [
+        "C9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C10 belongs to a different schematic identity on the board",
+      "reference": "C10",
+      "references": [
+        "C10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C11 belongs to a different schematic identity on the board",
+      "reference": "C11",
+      "references": [
+        "C11"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C24 belongs to a different schematic identity on the board",
+      "reference": "C24",
+      "references": [
+        "C24"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C25 belongs to a different schematic identity on the board",
+      "reference": "C25",
+      "references": [
+        "C25"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C26 belongs to a different schematic identity on the board",
+      "reference": "C26",
+      "references": [
+        "C26"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C27 belongs to a different schematic identity on the board",
+      "reference": "C27",
+      "references": [
+        "C27"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C28 belongs to a different schematic identity on the board",
+      "reference": "C28",
+      "references": [
+        "C28"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C29 belongs to a different schematic identity on the board",
+      "reference": "C29",
+      "references": [
+        "C29"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R18 belongs to a different schematic identity on the board",
+      "reference": "R18",
+      "references": [
+        "R18"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R19 belongs to a different schematic identity on the board",
+      "reference": "R19",
+      "references": [
+        "R19"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R20 belongs to a different schematic identity on the board",
+      "reference": "R20",
+      "references": [
+        "R20"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R21 belongs to a different schematic identity on the board",
+      "reference": "R21",
+      "references": [
+        "R21"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R22 belongs to a different schematic identity on the board",
+      "reference": "R22",
+      "references": [
+        "R22"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R23 belongs to a different schematic identity on the board",
+      "reference": "R23",
+      "references": [
+        "R23"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R24 belongs to a different schematic identity on the board",
+      "reference": "R24",
+      "references": [
+        "R24"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R25 belongs to a different schematic identity on the board",
+      "reference": "R25",
+      "references": [
+        "R25"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R26 belongs to a different schematic identity on the board",
+      "reference": "R26",
+      "references": [
+        "R26"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R27 belongs to a different schematic identity on the board",
+      "reference": "R27",
+      "references": [
+        "R27"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R36 belongs to a different schematic identity on the board",
+      "reference": "R36",
+      "references": [
+        "R36"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R37 belongs to a different schematic identity on the board",
+      "reference": "R37",
+      "references": [
+        "R37"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R38 belongs to a different schematic identity on the board",
+      "reference": "R38",
+      "references": [
+        "R38"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R39 belongs to a different schematic identity on the board",
+      "reference": "R39",
+      "references": [
+        "R39"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R40 belongs to a different schematic identity on the board",
+      "reference": "R40",
+      "references": [
+        "R40"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R41 belongs to a different schematic identity on the board",
+      "reference": "R41",
+      "references": [
+        "R41"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP1 belongs to a different schematic identity on the board",
+      "reference": "TP1",
+      "references": [
+        "TP1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP2 belongs to a different schematic identity on the board",
+      "reference": "TP2",
+      "references": [
+        "TP2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP3 belongs to a different schematic identity on the board",
+      "reference": "TP3",
+      "references": [
+        "TP3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP4 belongs to a different schematic identity on the board",
+      "reference": "TP4",
+      "references": [
+        "TP4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP5 belongs to a different schematic identity on the board",
+      "reference": "TP5",
+      "references": [
+        "TP5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP6 belongs to a different schematic identity on the board",
+      "reference": "TP6",
+      "references": [
+        "TP6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP15 belongs to a different schematic identity on the board",
+      "reference": "TP15",
+      "references": [
+        "TP15"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP16 belongs to a different schematic identity on the board",
+      "reference": "TP16",
+      "references": [
+        "TP16"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP17 belongs to a different schematic identity on the board",
+      "reference": "TP17",
+      "references": [
+        "TP17"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP18 belongs to a different schematic identity on the board",
+      "reference": "TP18",
+      "references": [
+        "TP18"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U1 belongs to a different schematic identity on the board",
+      "reference": "U1",
+      "references": [
+        "U1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U2 belongs to a different schematic identity on the board",
+      "reference": "U2",
+      "references": [
+        "U2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U7 belongs to a different schematic identity on the board",
+      "reference": "U7",
+      "references": [
+        "U7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U8 belongs to a different schematic identity on the board",
+      "reference": "U8",
+      "references": [
+        "U8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C12 belongs to a different schematic identity on the board",
+      "reference": "C12",
+      "references": [
+        "C12"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C13 belongs to a different schematic identity on the board",
+      "reference": "C13",
+      "references": [
+        "C13"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C14 belongs to a different schematic identity on the board",
+      "reference": "C14",
+      "references": [
+        "C14"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C15 belongs to a different schematic identity on the board",
+      "reference": "C15",
+      "references": [
+        "C15"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C16 belongs to a different schematic identity on the board",
+      "reference": "C16",
+      "references": [
+        "C16"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C17 belongs to a different schematic identity on the board",
+      "reference": "C17",
+      "references": [
+        "C17"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C18 belongs to a different schematic identity on the board",
+      "reference": "C18",
+      "references": [
+        "C18"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C19 belongs to a different schematic identity on the board",
+      "reference": "C19",
+      "references": [
+        "C19"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C20 belongs to a different schematic identity on the board",
+      "reference": "C20",
+      "references": [
+        "C20"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C21 belongs to a different schematic identity on the board",
+      "reference": "C21",
+      "references": [
+        "C21"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C22 belongs to a different schematic identity on the board",
+      "reference": "C22",
+      "references": [
+        "C22"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C23 belongs to a different schematic identity on the board",
+      "reference": "C23",
+      "references": [
+        "C23"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C30 belongs to a different schematic identity on the board",
+      "reference": "C30",
+      "references": [
+        "C30"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C31 belongs to a different schematic identity on the board",
+      "reference": "C31",
+      "references": [
+        "C31"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C32 belongs to a different schematic identity on the board",
+      "reference": "C32",
+      "references": [
+        "C32"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference D10 belongs to a different schematic identity on the board",
+      "reference": "D10",
+      "references": [
+        "D10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference L4 belongs to a different schematic identity on the board",
+      "reference": "L4",
+      "references": [
+        "L4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference MOD1 belongs to a different schematic identity on the board",
+      "reference": "MOD1",
+      "references": [
+        "MOD1"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q6 belongs to a different schematic identity on the board",
+      "reference": "Q6",
+      "references": [
+        "Q6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R28 belongs to a different schematic identity on the board",
+      "reference": "R28",
+      "references": [
+        "R28"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R29 belongs to a different schematic identity on the board",
+      "reference": "R29",
+      "references": [
+        "R29"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R30 belongs to a different schematic identity on the board",
+      "reference": "R30",
+      "references": [
+        "R30"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R31 belongs to a different schematic identity on the board",
+      "reference": "R31",
+      "references": [
+        "R31"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R32 belongs to a different schematic identity on the board",
+      "reference": "R32",
+      "references": [
+        "R32"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R34 belongs to a different schematic identity on the board",
+      "reference": "R34",
+      "references": [
+        "R34"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R42 belongs to a different schematic identity on the board",
+      "reference": "R42",
+      "references": [
+        "R42"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R43 belongs to a different schematic identity on the board",
+      "reference": "R43",
+      "references": [
+        "R43"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R44 belongs to a different schematic identity on the board",
+      "reference": "R44",
+      "references": [
+        "R44"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R45 belongs to a different schematic identity on the board",
+      "reference": "R45",
+      "references": [
+        "R45"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R46 belongs to a different schematic identity on the board",
+      "reference": "R46",
+      "references": [
+        "R46"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R47 belongs to a different schematic identity on the board",
+      "reference": "R47",
+      "references": [
+        "R47"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R48 belongs to a different schematic identity on the board",
+      "reference": "R48",
+      "references": [
+        "R48"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R49 belongs to a different schematic identity on the board",
+      "reference": "R49",
+      "references": [
+        "R49"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference RSH3 belongs to a different schematic identity on the board",
+      "reference": "RSH3",
+      "references": [
+        "RSH3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference RSH4 belongs to a different schematic identity on the board",
+      "reference": "RSH4",
+      "references": [
+        "RSH4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP7 belongs to a different schematic identity on the board",
+      "reference": "TP7",
+      "references": [
+        "TP7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP8 belongs to a different schematic identity on the board",
+      "reference": "TP8",
+      "references": [
+        "TP8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP9 belongs to a different schematic identity on the board",
+      "reference": "TP9",
+      "references": [
+        "TP9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP10 belongs to a different schematic identity on the board",
+      "reference": "TP10",
+      "references": [
+        "TP10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP11 belongs to a different schematic identity on the board",
+      "reference": "TP11",
+      "references": [
+        "TP11"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP12 belongs to a different schematic identity on the board",
+      "reference": "TP12",
+      "references": [
+        "TP12"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP13 belongs to a different schematic identity on the board",
+      "reference": "TP13",
+      "references": [
+        "TP13"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP14 belongs to a different schematic identity on the board",
+      "reference": "TP14",
+      "references": [
+        "TP14"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP19 belongs to a different schematic identity on the board",
+      "reference": "TP19",
+      "references": [
+        "TP19"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference TP20 belongs to a different schematic identity on the board",
+      "reference": "TP20",
+      "references": [
+        "TP20"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U3 belongs to a different schematic identity on the board",
+      "reference": "U3",
+      "references": [
+        "U3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U4 belongs to a different schematic identity on the board",
+      "reference": "U4",
+      "references": [
+        "U4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U5 belongs to a different schematic identity on the board",
+      "reference": "U5",
+      "references": [
+        "U5"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U6 belongs to a different schematic identity on the board",
+      "reference": "U6",
+      "references": [
+        "U6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U9 belongs to a different schematic identity on the board",
+      "reference": "U9",
+      "references": [
+        "U9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C33 belongs to a different schematic identity on the board",
+      "reference": "C33",
+      "references": [
+        "C33"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C34 belongs to a different schematic identity on the board",
+      "reference": "C34",
+      "references": [
+        "C34"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C35 belongs to a different schematic identity on the board",
+      "reference": "C35",
+      "references": [
+        "C35"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference C36 belongs to a different schematic identity on the board",
+      "reference": "C36",
+      "references": [
+        "C36"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J2 belongs to a different schematic identity on the board",
+      "reference": "J2",
+      "references": [
+        "J2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J3 belongs to a different schematic identity on the board",
+      "reference": "J3",
+      "references": [
+        "J3"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J4 belongs to a different schematic identity on the board",
+      "reference": "J4",
+      "references": [
+        "J4"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J6 belongs to a different schematic identity on the board",
+      "reference": "J6",
+      "references": [
+        "J6"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J8 belongs to a different schematic identity on the board",
+      "reference": "J8",
+      "references": [
+        "J8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J9 belongs to a different schematic identity on the board",
+      "reference": "J9",
+      "references": [
+        "J9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference J10 belongs to a different schematic identity on the board",
+      "reference": "J10",
+      "references": [
+        "J10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q7 belongs to a different schematic identity on the board",
+      "reference": "Q7",
+      "references": [
+        "Q7"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q8 belongs to a different schematic identity on the board",
+      "reference": "Q8",
+      "references": [
+        "Q8"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q9 belongs to a different schematic identity on the board",
+      "reference": "Q9",
+      "references": [
+        "Q9"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q10 belongs to a different schematic identity on the board",
+      "reference": "Q10",
+      "references": [
+        "Q10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q11 belongs to a different schematic identity on the board",
+      "reference": "Q11",
+      "references": [
+        "Q11"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q12 belongs to a different schematic identity on the board",
+      "reference": "Q12",
+      "references": [
+        "Q12"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference Q13 belongs to a different schematic identity on the board",
+      "reference": "Q13",
+      "references": [
+        "Q13"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R50 belongs to a different schematic identity on the board",
+      "reference": "R50",
+      "references": [
+        "R50"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R51 belongs to a different schematic identity on the board",
+      "reference": "R51",
+      "references": [
+        "R51"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R52 belongs to a different schematic identity on the board",
+      "reference": "R52",
+      "references": [
+        "R52"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R53 belongs to a different schematic identity on the board",
+      "reference": "R53",
+      "references": [
+        "R53"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R54 belongs to a different schematic identity on the board",
+      "reference": "R54",
+      "references": [
+        "R54"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R55 belongs to a different schematic identity on the board",
+      "reference": "R55",
+      "references": [
+        "R55"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R56 belongs to a different schematic identity on the board",
+      "reference": "R56",
+      "references": [
+        "R56"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R57 belongs to a different schematic identity on the board",
+      "reference": "R57",
+      "references": [
+        "R57"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R58 belongs to a different schematic identity on the board",
+      "reference": "R58",
+      "references": [
+        "R58"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R59 belongs to a different schematic identity on the board",
+      "reference": "R59",
+      "references": [
+        "R59"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R60 belongs to a different schematic identity on the board",
+      "reference": "R60",
+      "references": [
+        "R60"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R63 belongs to a different schematic identity on the board",
+      "reference": "R63",
+      "references": [
+        "R63"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R64 belongs to a different schematic identity on the board",
+      "reference": "R64",
+      "references": [
+        "R64"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R65 belongs to a different schematic identity on the board",
+      "reference": "R65",
+      "references": [
+        "R65"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R66 belongs to a different schematic identity on the board",
+      "reference": "R66",
+      "references": [
+        "R66"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R67 belongs to a different schematic identity on the board",
+      "reference": "R67",
+      "references": [
+        "R67"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R68 belongs to a different schematic identity on the board",
+      "reference": "R68",
+      "references": [
+        "R68"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R69 belongs to a different schematic identity on the board",
+      "reference": "R69",
+      "references": [
+        "R69"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R70 belongs to a different schematic identity on the board",
+      "reference": "R70",
+      "references": [
+        "R70"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R71 belongs to a different schematic identity on the board",
+      "reference": "R71",
+      "references": [
+        "R71"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R72 belongs to a different schematic identity on the board",
+      "reference": "R72",
+      "references": [
+        "R72"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R73 belongs to a different schematic identity on the board",
+      "reference": "R73",
+      "references": [
+        "R73"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference R74 belongs to a different schematic identity on the board",
+      "reference": "R74",
+      "references": [
+        "R74"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U10 belongs to a different schematic identity on the board",
+      "reference": "U10",
+      "references": [
+        "U10"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U11 belongs to a different schematic identity on the board",
+      "reference": "U11",
+      "references": [
+        "U11"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U12 belongs to a different schematic identity on the board",
+      "reference": "U12",
+      "references": [
+        "U12"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference U13 belongs to a different schematic identity on the board",
+      "reference": "U13",
+      "references": [
+        "U13"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference MOD2 belongs to a different schematic identity on the board",
+      "reference": "MOD2",
+      "references": [
+        "MOD2"
+      ]
+    },
+    {
+      "code": "reference_identity_conflict",
+      "footprint_id": null,
+      "message": "reference MOD3 belongs to a different schematic identity on the board",
+      "reference": "MOD3",
+      "references": [
+        "MOD3"
+      ]
+    }
+  ],
+  "plan_revision": "bca6dee5d303aa60214a33bc57455a386f26236f745460602976b2a72392bead",
+  "status": "conflict",
+  "unassigned_footprints": [
+    {
+      "board_state": "absent",
+      "lib_id": "Switch:SW_SPST",
+      "reference": "K2",
+      "symbol_path": "/a7b0dbf4-b4de-4305-a58d-5de0afa32578/ff639a77-4fda-4e0c-b72c-8a66b1b8c328",
+      "value": "PRECHARGE_CONTACT_NO - DNP/TBD"
+    },
+    {
+      "board_state": "absent",
+      "lib_id": "Device:R",
+      "reference": "RPRE1",
+      "symbol_path": "/a7b0dbf4-b4de-4305-a58d-5de0afa32578/770c7553-e53d-4183-a062-7e6e9cd9b42c",
+      "value": "PRECHARGE_RESISTOR - DNP/TBD"
+    },
+    {
+      "board_state": "absent",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "reference": "J7",
+      "symbol_path": "/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/d1ced774-a948-401f-9bc6-4e5cfa7fad32",
+      "value": "AUX_5V_PWR"
+    },
+    {
+      "board_state": "absent",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "reference": "J11",
+      "symbol_path": "/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/498af0e0-3329-402c-be50-2de55ebf5f66",
+      "value": "ORIN_POWER_BUTTON_TBD"
+    }
+  ],
+  "undo": null
+}

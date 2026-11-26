@@ -1,0 +1,4622 @@
+{
+  "source_netlist": "final.xml",
+  "date": "2026-10-09",
+  "components": [
+    {
+      "reference": "C1",
+      "sheet": "/Pack Entry/",
+      "value": "100 nF bus-sense filter",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/SYS_BUS_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C2",
+      "sheet": "/Pack Entry/",
+      "value": "100 nF, 50 V control decoupling",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C3",
+      "sheet": "/Pack Entry/",
+      "value": "10 uF, 35 V control bulk",
+      "footprint": "",
+      "lib_id": "Device:C_Polarized",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Polarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "CP_*"
+      }
+    },
+    {
+      "reference": "D1",
+      "sheet": "/Pack Entry/",
+      "value": "K1 COIL FLYBACK - TBD",
+      "footprint": "",
+      "lib_id": "Device:D",
+      "datasheet": "~",
+      "fields": {
+        "Sim.Device": "D",
+        "Sim.Pins": "1=K 2=A",
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Diode"
+      },
+      "pins": {
+        "2": "/Pack Entry/K1_COIL_LOW",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS"
+      },
+      "properties": {
+        "Sim.Device": "D",
+        "Sim.Pins": "1=K 2=A",
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "diode",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "D2",
+      "sheet": "/Pack Entry/",
+      "value": "18 V BUS TVS - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:D_TVS",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Bidirectional transient-voltage-suppression diode"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/PACK_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "D3",
+      "sheet": "/Pack Entry/",
+      "value": "12 V MASTER_GATE_CLAMP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:D_Zener",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Zener diode"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/K1_GATE"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "diode",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "F1",
+      "sheet": "/Pack Entry/",
+      "value": "30 A MIDI - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Pack Entry/PACK_FUSED_POS",
+        "1": "/Pack Entry/PACK_RAW_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "F2",
+      "sheet": "/Pack Entry/",
+      "value": "1 A MAIN CONTROL - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Pack Entry/MAIN_CTRL_FUSED_POS",
+        "1": "/Pack Entry/PACK_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "J1",
+      "sheet": "/Pack Entry/",
+      "value": "BATTERY_IN_XT60",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/PACK_RAW_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "K1",
+      "sheet": "/Pack Entry/",
+      "value": "MASTER_POWER_CONTACT_NO - TBD",
+      "footprint": "",
+      "lib_id": "Switch:SW_SPST",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Single Pole Single Throw (SPST) switch"
+      },
+      "pins": {
+        "2": "/Pack Entry/MASTER_CONTACT_OUT_POS",
+        "1": "/Pack Entry/PACK_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "switch lever"
+      }
+    },
+    {
+      "reference": "K2",
+      "sheet": "/Pack Entry/",
+      "value": "PRECHARGE_CONTACT_NO - DNP/TBD",
+      "footprint": "",
+      "lib_id": "Switch:SW_SPST",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Single Pole Single Throw (SPST) switch"
+      },
+      "pins": {
+        "1": "/Pack Entry/PACK_FUSED_POS",
+        "2": "/Pack Entry/PRECHARGE_R_IN"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "dnp": "",
+        "ki_keywords": "switch lever"
+      }
+    },
+    {
+      "reference": "L1",
+      "sheet": "/Pack Entry/",
+      "value": "K1 MASTER RELAY COIL REPRESENTATION - TBD",
+      "footprint": "",
+      "lib_id": "Device:L",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Inductor"
+      },
+      "pins": {
+        "2": "/Pack Entry/K1_COIL_LOW",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "exclude_from_bom": "",
+        "exclude_from_board": "",
+        "ki_keywords": "inductor choke coil reactor magnetic",
+        "ki_fp_filters": "Choke_* *Coil* Inductor_* L_*"
+      }
+    },
+    {
+      "reference": "Q1",
+      "sheet": "/Pack Entry/",
+      "value": "NVRGS055N06CLT1G - PROVISIONAL CANDIDATE",
+      "footprint": "",
+      "lib_id": "Transistor_FET:Q_NMOS_GSD",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "N-MOSFET transistor, gate/source/drain"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Pack Entry/K1_COIL_LOW",
+        "1": "/Pack Entry/K1_GATE"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "transistor NMOS N-MOS N-MOSFET"
+      }
+    },
+    {
+      "reference": "R1",
+      "sheet": "/Pack Entry/",
+      "value": "100 Ohm gate resistor",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/MAIN_SW_CMD_POS",
+        "2": "/Pack Entry/K1_GATE"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R2",
+      "sheet": "/Pack Entry/",
+      "value": "100 kOhm gate pull-down",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/K1_GATE"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R3",
+      "sheet": "/Pack Entry/",
+      "value": "47 kOhm bus-sense upper resistor",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/SYS_BUS_SENSE_DIV",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R4",
+      "sheet": "/Pack Entry/",
+      "value": "10 kOhm bus-sense lower resistor",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/SYS_BUS_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "RPRE1",
+      "sheet": "/Pack Entry/",
+      "value": "PRECHARGE_RESISTOR - DNP/TBD",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Pack Entry/MASTER_CONTACT_OUT_POS",
+        "1": "/Pack Entry/PRECHARGE_R_IN"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "dnp": "",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "RSH1",
+      "sheet": "/Pack Entry/",
+      "value": "0.75 mOhm, 100 A/75 mV - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R_Shunt",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Shunt resistor with Kelvin connections"
+      },
+      "pins": {
+        "3": "/Current Monitoring/PACK_SHUNT_KELVIN_N",
+        "2": "/Current Monitoring/PACK_SHUNT_KELVIN_P",
+        "1": "/Pack Entry/MASTER_CONTACT_OUT_POS",
+        "4": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Pack Entry",
+        "Sheetfile": "01_pack_entry.kicad_sch",
+        "ki_keywords": "R res shunt resistor",
+        "ki_fp_filters": "R_*Shunt*"
+      }
+    },
+    {
+      "reference": "F3",
+      "sheet": "/Branch Fuses/",
+      "value": "15 A DRIVE BRANCH - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Branch Fuses/DRIVE_FUSED_POS",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Branch Fuses",
+        "Sheetfile": "02_branch_fuses.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "F4",
+      "sheet": "/Branch Fuses/",
+      "value": "7.5 A ARM CONVERTER INPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Branch Fuses/ARM_CONV_FUSED_POS",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Branch Fuses",
+        "Sheetfile": "02_branch_fuses.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "F6",
+      "sheet": "/Branch Fuses/",
+      "value": "15 A ORIN CONVERTER INPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Branch Fuses/ORIN_CONV_FUSED_POS",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Branch Fuses",
+        "Sheetfile": "02_branch_fuses.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "F7",
+      "sheet": "/Branch Fuses/",
+      "value": "3 A LOGIC CONVERTER INPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Branch Fuses/LOGIC_CONV_FUSED_POS",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Branch Fuses",
+        "Sheetfile": "02_branch_fuses.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "F8",
+      "sheet": "/Branch Fuses/",
+      "value": "5 A USB/AUX CONVERTER INPUT - DNP/PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Branch Fuses/USB_AUX_FUSED_POS",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Branch Fuses",
+        "Sheetfile": "02_branch_fuses.kicad_sch",
+        "dnp": "",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "F9",
+      "sheet": "/Branch Fuses/",
+      "value": "2 A SAFETY/MONITORING - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Connectors/SAFETY_MON_FUSED_POS",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Branch Fuses",
+        "Sheetfile": "02_branch_fuses.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "C4",
+      "sheet": "/Drive Safety/",
+      "value": "100n DRIVE_BUS_SENSE_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Drive Safety/DRIVE_BUS_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "D4",
+      "sheet": "/Drive Safety/",
+      "value": "K3 COIL TVS SUPPRESSION - TBD",
+      "footprint": "",
+      "lib_id": "Device:D_TVS",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Transient voltage suppressor diode"
+      },
+      "pins": {
+        "2": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "1": "/Drive Safety/K3_COIL_LOW"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "D5",
+      "sheet": "/Drive Safety/",
+      "value": "12 V DRIVE_GATE_CLAMP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:D_Zener",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Zener diode"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Drive Safety/K3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "diode",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "D6",
+      "sheet": "/Drive Safety/",
+      "value": "GREEN DRIVE_ENABLED_LED - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:LED",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Light emitting diode"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Drive Safety/DRIVE_LED_A"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "LED diode",
+        "ki_fp_filters": "LED* LED_SMD:* LED_THT:*"
+      }
+    },
+    {
+      "reference": "K3",
+      "sheet": "/Drive Safety/",
+      "value": "DRIVE_POWER_CONTACT_NO - TBD",
+      "footprint": "",
+      "lib_id": "Switch:SW_SPST",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Single Pole Single Throw (SPST) switch"
+      },
+      "pins": {
+        "1": "/Branch Fuses/DRIVE_FUSED_POS",
+        "2": "/Connectors/DRIVE_SW_POS"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "switch lever"
+      }
+    },
+    {
+      "reference": "L2",
+      "sheet": "/Drive Safety/",
+      "value": "K3 DRIVE RELAY COIL REPRESENTATION - TBD",
+      "footprint": "",
+      "lib_id": "Device:L",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Inductor"
+      },
+      "pins": {
+        "1": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "2": "/Drive Safety/K3_COIL_LOW"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "exclude_from_bom": "",
+        "exclude_from_board": "",
+        "ki_keywords": "inductor choke coil reactor magnetic",
+        "ki_fp_filters": "Choke_* *Coil* Inductor_* L_*"
+      }
+    },
+    {
+      "reference": "Q2",
+      "sheet": "/Drive Safety/",
+      "value": "NVRGS055N06CLT1G - PROVISIONAL CANDIDATE",
+      "footprint": "",
+      "lib_id": "Transistor_FET:Q_NMOS_GSD",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "N-MOSFET transistor gate source drain"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Drive Safety/K3_COIL_LOW",
+        "1": "/Drive Safety/K3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "transistor NMOS N-MOS N-MOSFET"
+      }
+    },
+    {
+      "reference": "Q3",
+      "sheet": "/Drive Safety/",
+      "value": "2N7002 DRIVE_INHIBIT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Transistor_FET:Q_NMOS_GSD",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "N-MOSFET transistor gate source drain"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Drive Safety/K3_GATE",
+        "1": "/Drive Safety/Q3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "transistor NMOS N-MOS N-MOSFET"
+      }
+    },
+    {
+      "reference": "R5",
+      "sheet": "/Drive Safety/",
+      "value": "4.7k DRIVE_GATE_FEED - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "2": "/Drive Safety/K3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R6",
+      "sheet": "/Drive Safety/",
+      "value": "100k DRIVE_GATE_PULLDOWN - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Drive Safety/K3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R7",
+      "sheet": "/Drive Safety/",
+      "value": "100k INHIBIT_GATE_PULLDOWN - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Drive Safety/Q3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R8",
+      "sheet": "/Drive Safety/",
+      "value": "47k 1% DRIVE_BUS_SENSE_TOP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/DRIVE_SW_POS",
+        "2": "/Drive Safety/DRIVE_BUS_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R9",
+      "sheet": "/Drive Safety/",
+      "value": "10k 1% DRIVE_BUS_SENSE_BOTTOM - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Drive Safety/DRIVE_BUS_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R10",
+      "sheet": "/Drive Safety/",
+      "value": "3.3k DRIVE_LED - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/DRIVE_SW_POS",
+        "2": "/Drive Safety/DRIVE_LED_A"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R11",
+      "sheet": "/Drive Safety/",
+      "value": "1k DRIVE_INHIBIT_GATE - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/DRIVE_INHIBIT_HI",
+        "2": "/Drive Safety/Q3_GATE"
+      },
+      "properties": {
+        "Sheetname": "Drive Safety",
+        "Sheetfile": "03_drive_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "D7",
+      "sheet": "/Arm Safety/",
+      "value": "K5 COIL TVS SUPPRESSION - TBD",
+      "footprint": "",
+      "lib_id": "Device:D_TVS",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Bidirectional transient-voltage-suppression diode"
+      },
+      "pins": {
+        "2": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "1": "/Arm Safety/K5_COIL_LOW"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "diode TVS thyrector",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "D8",
+      "sheet": "/Arm Safety/",
+      "value": "12 V ARM_GATE_CLAMP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:D_Zener",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Zener diode"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_GATE",
+        "2": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "diode",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "D9",
+      "sheet": "/Arm Safety/",
+      "value": "GREEN ARM_ENABLED_LED - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:LED",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Light emitting diode"
+      },
+      "pins": {
+        "2": "/Arm Safety/ARM_LED_A",
+        "1": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "LED diode",
+        "ki_fp_filters": "LED* LED_SMD:* LED_THT:*"
+      }
+    },
+    {
+      "reference": "F5",
+      "sheet": "/Arm Safety/",
+      "value": "7.5 A ARM OUTPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:Fuse",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Fuse"
+      },
+      "pins": {
+        "2": "/Arm Safety/ARM_PWR_OUT_POS",
+        "1": "/Arm Safety/ARM_SHUNT_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "fuse",
+        "ki_fp_filters": "*Fuse*"
+      }
+    },
+    {
+      "reference": "K5",
+      "sheet": "/Arm Safety/",
+      "value": "ARM_POWER_CONTACT_NO - TBD",
+      "footprint": "",
+      "lib_id": "Switch:SW_SPST",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Single Pole Single Throw (SPST) switch"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_7V5_UNSW_POS",
+        "2": "/Arm Safety/ARM_RELAY_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "switch lever"
+      }
+    },
+    {
+      "reference": "L3",
+      "sheet": "/Arm Safety/",
+      "value": "K5 ARM RELAY COIL REPRESENTATION - TBD",
+      "footprint": "",
+      "lib_id": "Device:L",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Inductor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "2": "/Arm Safety/K5_COIL_LOW"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "exclude_from_bom": "",
+        "exclude_from_board": "",
+        "ki_keywords": "inductor choke coil reactor magnetic",
+        "ki_fp_filters": "Choke_* *Coil* Inductor_* L_*"
+      }
+    },
+    {
+      "reference": "Q4",
+      "sheet": "/Arm Safety/",
+      "value": "NVRGS055N06CLT1G - PROVISIONAL CANDIDATE",
+      "footprint": "",
+      "lib_id": "Transistor_FET:Q_NMOS_GSD",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "N-MOSFET transistor, gate/source/drain"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_GATE",
+        "3": "/Arm Safety/K5_COIL_LOW",
+        "2": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "transistor NMOS N-MOS N-MOSFET"
+      }
+    },
+    {
+      "reference": "Q5",
+      "sheet": "/Arm Safety/",
+      "value": "2N7002 ARM_INHIBIT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Transistor_FET:Q_NMOS_GSD",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "N-MOSFET transistor, gate/source/drain"
+      },
+      "pins": {
+        "3": "/Arm Safety/ARM_GATE",
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Arm Safety/Q5_GATE"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "transistor NMOS N-MOS N-MOSFET"
+      }
+    },
+    {
+      "reference": "R12",
+      "sheet": "/Arm Safety/",
+      "value": "4.7 kOhm ARM_GATE_FEED - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "2": "/Arm Safety/ARM_GATE"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R13",
+      "sheet": "/Arm Safety/",
+      "value": "100 kOhm ARM_GATE_PULLDOWN - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_GATE",
+        "2": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R14",
+      "sheet": "/Arm Safety/",
+      "value": "100 kOhm ARM_INHIBIT_GATE_PULLDOWN - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Arm Safety/Q5_GATE"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R15",
+      "sheet": "/Arm Safety/",
+      "value": "1 kOhm ARM_INHIBIT_GATE - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_INHIBIT_HI",
+        "2": "/Arm Safety/Q5_GATE"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R16",
+      "sheet": "/Arm Safety/",
+      "value": "1.5 kOhm ARM_ENABLED_LED - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_LED_A",
+        "2": "/Arm Safety/ARM_PWR_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R17",
+      "sheet": "/Arm Safety/",
+      "value": "1 kOhm ARM_BUS_DISCHARGE - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_PWR_OUT_POS",
+        "2": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "RSH2",
+      "sheet": "/Arm Safety/",
+      "value": "3.75 mOhm, 20 A/75 mV - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R_Shunt",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Shunt resistor with Kelvin connections"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_RELAY_OUT_POS",
+        "3": "/Arm Safety/ARM_SHUNT_KELVIN_N",
+        "2": "/Arm Safety/ARM_SHUNT_KELVIN_P",
+        "4": "/Arm Safety/ARM_SHUNT_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Arm Safety",
+        "Sheetfile": "04_arm_safety.kicad_sch",
+        "ki_keywords": "R res shunt resistor",
+        "ki_fp_filters": "R_*Shunt*"
+      }
+    },
+    {
+      "reference": "C5",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF PACK_KELVIN_DIFF_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "Net-(U1-Vin+)",
+        "2": "Net-(U1-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C6",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF ARM_KELVIN_DIFF_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "Net-(U2-Vin+)",
+        "2": "Net-(U2-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C7",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF PACK_VBUS_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(U1-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C8",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF ARM_VBUS_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(U2-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C9",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C10",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C11",
+      "sheet": "/Current Monitoring/",
+      "value": "4.7 uF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C24",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF 10 V X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C25",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF 10 V X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C26",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF, 50 V, X7R - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "Net-(U7-Vin+)",
+        "2": "Net-(U7-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C27",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF, 50 V, X7R - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "Net-(U8-Vin+)",
+        "2": "Net-(U8-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C28",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF, 50 V, X7R ORIN_VBUS_FILTER",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(U7-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C29",
+      "sheet": "/Current Monitoring/",
+      "value": "100 nF, 50 V, X7R HUB_VBUS_FILTER",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(U8-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "R18",
+      "sheet": "/Current Monitoring/",
+      "value": "10 ohm PACK_KELVIN_P_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Current Monitoring/PACK_SHUNT_KELVIN_P",
+        "2": "Net-(U1-Vin+)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R19",
+      "sheet": "/Current Monitoring/",
+      "value": "10 ohm PACK_KELVIN_N_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Current Monitoring/PACK_SHUNT_KELVIN_N",
+        "2": "Net-(U1-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R20",
+      "sheet": "/Current Monitoring/",
+      "value": "10 ohm ARM_KELVIN_P_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_SHUNT_KELVIN_P",
+        "2": "Net-(U2-Vin+)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R21",
+      "sheet": "/Current Monitoring/",
+      "value": "10 ohm ARM_KELVIN_N_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_SHUNT_KELVIN_N",
+        "2": "Net-(U2-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R22",
+      "sheet": "/Current Monitoring/",
+      "value": "1 kOhm 0.5 W PACK_VBUS_SENSE_LIMIT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/SYS_BUS_POS",
+        "2": "Net-(U1-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R23",
+      "sheet": "/Current Monitoring/",
+      "value": "1 kOhm 0.5 W ARM_VBUS_SENSE_LIMIT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_PWR_OUT_POS",
+        "2": "Net-(U2-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R24",
+      "sheet": "/Current Monitoring/",
+      "value": "4.7 kOhm I2C_SDA_PULLUP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/I2C_SDA",
+        "2": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R25",
+      "sheet": "/Current Monitoring/",
+      "value": "4.7 kOhm I2C_SCL_PULLUP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/I2C_SCL",
+        "2": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R26",
+      "sheet": "/Current Monitoring/",
+      "value": "10 kOhm PACK_MON_ALERT_PULLUP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/PACK_MON_ALERT_N",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R27",
+      "sheet": "/Current Monitoring/",
+      "value": "10 kOhm ARM_MON_ALERT_PULLUP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/ARM_MON_ALERT_N",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R36",
+      "sheet": "/Current Monitoring/",
+      "value": "10 \u03a9, 1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Current Monitoring/ORIN_SHUNT_KELVIN_P",
+        "2": "Net-(U7-Vin+)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R37",
+      "sheet": "/Current Monitoring/",
+      "value": "10 \u03a9, 1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Current Monitoring/ORIN_SHUNT_KELVIN_N",
+        "2": "Net-(U7-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R38",
+      "sheet": "/Current Monitoring/",
+      "value": "10 \u03a9, 1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_P",
+        "2": "Net-(U8-Vin+)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R39",
+      "sheet": "/Current Monitoring/",
+      "value": "10 \u03a9, 1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_N",
+        "2": "Net-(U8-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R40",
+      "sheet": "/Current Monitoring/",
+      "value": "1 k\u03a9, 1%, 0.5 W ORIN_VBUS_SENSE - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/ORIN_PWR_POS",
+        "2": "Net-(U7-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R41",
+      "sheet": "/Current Monitoring/",
+      "value": "1 k\u03a9, 1%, 0.5 W HUB_VBUS_SENSE - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Connectors/HUB_5V_PROT",
+        "2": "Net-(U8-Vbus)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "TP1",
+      "sheet": "/Current Monitoring/",
+      "value": "PACK_MON_ALERT_N_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/PACK_MON_ALERT_N"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP2",
+      "sheet": "/Current Monitoring/",
+      "value": "ARM_MON_ALERT_N_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/ARM_MON_ALERT_N"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP3",
+      "sheet": "/Current Monitoring/",
+      "value": "PACK_SHUNT_KELVIN_P_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Current Monitoring/PACK_SHUNT_KELVIN_P"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP4",
+      "sheet": "/Current Monitoring/",
+      "value": "PACK_SHUNT_KELVIN_N_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Current Monitoring/PACK_SHUNT_KELVIN_N"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP5",
+      "sheet": "/Current Monitoring/",
+      "value": "ARM_SHUNT_KELVIN_P_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_SHUNT_KELVIN_P"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP6",
+      "sheet": "/Current Monitoring/",
+      "value": "ARM_SHUNT_KELVIN_N_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_SHUNT_KELVIN_N"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP15",
+      "sheet": "/Current Monitoring/",
+      "value": "USB_HUB_SHUNT_KELVIN_P_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_P"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP16",
+      "sheet": "/Current Monitoring/",
+      "value": "USB_HUB_SHUNT_KELVIN_N_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_N"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP17",
+      "sheet": "/Current Monitoring/",
+      "value": "ORIN_SHUNT_KELVIN_P_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Current Monitoring/ORIN_SHUNT_KELVIN_P"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP18",
+      "sheet": "/Current Monitoring/",
+      "value": "ORIN_SHUNT_KELVIN_N_TEST",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Current Monitoring/ORIN_SHUNT_KELVIN_N"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "U1",
+      "sheet": "/Current Monitoring/",
+      "value": "INA226 PACK MONITOR - 0x40 PROVISIONAL",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "lib_id": "Sensor_Energy:INA226",
+      "datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+      "fields": {
+        "Footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+        "Datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+        "Description": "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, VSSOP-10"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Arm Safety/PACK_NEG",
+        "7": "/Arm Safety/PACK_NEG",
+        "5": "/Connectors/I2C_SCL",
+        "4": "/Connectors/I2C_SDA",
+        "3": "/Connectors/PACK_MON_ALERT_N",
+        "6": "/LOGIC_3V3",
+        "8": "Net-(U1-Vbus)",
+        "10": "Net-(U1-Vin+)",
+        "9": "Net-(U1-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "ADC I2C 16-Bit Oversampling Current Shunt",
+        "ki_fp_filters": "VSSOP*3x3mm*P0.5mm*"
+      }
+    },
+    {
+      "reference": "U2",
+      "sheet": "/Current Monitoring/",
+      "value": "INA226 ARM MONITOR - 0x41 PROVISIONAL",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "lib_id": "Sensor_Energy:INA226",
+      "datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+      "fields": {
+        "Footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+        "Datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+        "Description": "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, VSSOP-10"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "7": "/Arm Safety/PACK_NEG",
+        "3": "/Connectors/ARM_MON_ALERT_N",
+        "5": "/Connectors/I2C_SCL",
+        "4": "/Connectors/I2C_SDA",
+        "2": "/LOGIC_3V3",
+        "6": "/LOGIC_3V3",
+        "8": "Net-(U2-Vbus)",
+        "10": "Net-(U2-Vin+)",
+        "9": "Net-(U2-Vin-)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "ADC I2C 16-Bit Oversampling Current Shunt",
+        "ki_fp_filters": "VSSOP*3x3mm*P0.5mm*"
+      }
+    },
+    {
+      "reference": "U7",
+      "sheet": "/Current Monitoring/",
+      "value": "INA226 ORIN MONITOR - 0x44 PROVISIONAL",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "lib_id": "Sensor_Energy:INA226",
+      "datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+      "fields": {
+        "Footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+        "Datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+        "Description": "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, VSSOP-10"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "7": "/Arm Safety/PACK_NEG",
+        "5": "/Connectors/I2C_SCL",
+        "4": "/Connectors/I2C_SDA",
+        "1": "/LOGIC_3V3",
+        "6": "/LOGIC_3V3",
+        "8": "Net-(U7-Vbus)",
+        "10": "Net-(U7-Vin+)",
+        "9": "Net-(U7-Vin-)",
+        "3": "unconnected-(U7-~{Alert}-Pad3)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "ADC I2C 16-Bit Oversampling Current Shunt",
+        "ki_fp_filters": "VSSOP*3x3mm*P0.5mm*"
+      }
+    },
+    {
+      "reference": "U8",
+      "sheet": "/Current Monitoring/",
+      "value": "INA226 USB HUB MONITOR - 0x45 PROVISIONAL",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "lib_id": "Sensor_Energy:INA226",
+      "datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+      "fields": {
+        "Footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+        "Datasheet": "http://www.ti.com/lit/ds/symlink/ina226.pdf",
+        "Description": "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, VSSOP-10"
+      },
+      "pins": {
+        "7": "/Arm Safety/PACK_NEG",
+        "5": "/Connectors/I2C_SCL",
+        "4": "/Connectors/I2C_SDA",
+        "1": "/LOGIC_3V3",
+        "2": "/LOGIC_3V3",
+        "6": "/LOGIC_3V3",
+        "8": "Net-(U8-Vbus)",
+        "10": "Net-(U8-Vin+)",
+        "9": "Net-(U8-Vin-)",
+        "3": "unconnected-(U8-~{Alert}-Pad3)"
+      },
+      "properties": {
+        "Sheetname": "Current Monitoring",
+        "Sheetfile": "05_current_monitoring.kicad_sch",
+        "ki_keywords": "ADC I2C 16-Bit Oversampling Current Shunt",
+        "ki_fp_filters": "VSSOP*3x3mm*P0.5mm*"
+      }
+    },
+    {
+      "reference": "C12",
+      "sheet": "/Regulators Logic/",
+      "value": "680uF 25V LM2596 INPUT BULK - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C_Polarized",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Polarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Branch Fuses/LOGIC_CONV_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "CP_*"
+      }
+    },
+    {
+      "reference": "C13",
+      "sheet": "/Regulators Logic/",
+      "value": "100nF 50V LM2596 INPUT HF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Branch Fuses/LOGIC_CONV_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C14",
+      "sheet": "/Regulators Logic/",
+      "value": "220uF 16V LOW-ESR LM2596 OUTPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C_Polarized",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Polarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "CP_*"
+      }
+    },
+    {
+      "reference": "C15",
+      "sheet": "/Regulators Logic/",
+      "value": "100nF 16V LM2596 OUTPUT HF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C16",
+      "sheet": "/Regulators Logic/",
+      "value": "1uF 10V X7R AP2112 INPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C17",
+      "sheet": "/Regulators Logic/",
+      "value": "1uF 10V X7R AP2112 OUTPUT - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C18",
+      "sheet": "/Regulators Logic/",
+      "value": "100nF 50V LOGIC_5V_SENSE_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/LOGIC_5V_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C19",
+      "sheet": "/Regulators Logic/",
+      "value": "100nF 50V MON_3V3_SENSE_FILTER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/MON_3V3_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C20",
+      "sheet": "/Regulators Logic/",
+      "value": "1uF 10V X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C21",
+      "sheet": "/Regulators Logic/",
+      "value": "10uF 10V X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Connectors/PCB_B_5V_PROT"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C22",
+      "sheet": "/Regulators Logic/",
+      "value": "1uF 10V X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C23",
+      "sheet": "/Regulators Logic/",
+      "value": "10uF 10V X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Connectors/PANEL_5V_PROT"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C30",
+      "sheet": "/Regulators Logic/",
+      "value": "1 \u00b5F, 50 V, X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Regulators Logic/USB_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C31",
+      "sheet": "/Regulators Logic/",
+      "value": "10 \u00b5F, 25 V, X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Regulators Logic/HUB_SWITCH_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C32",
+      "sheet": "/Regulators Logic/",
+      "value": "10 nF, 50 V, C0G or X7R",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Unpolarized capacitor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(U9-DVDT)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "D10",
+      "sheet": "/Regulators Logic/",
+      "value": "1N5824 5A 30V CATCH DIODE - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:D_Schottky",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Schottky diode"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Regulators Logic/LM2596_SW"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "diode Schottky",
+        "ki_fp_filters": "TO-???* *_Diode_* *SingleDiode* D_*"
+      }
+    },
+    {
+      "reference": "L4",
+      "sheet": "/Regulators Logic/",
+      "value": "33uH ISAT>=4.5A LM2596 INDUCTOR - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:L",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Inductor"
+      },
+      "pins": {
+        "1": "/Regulators Logic/LM2596_SW",
+        "2": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "inductor choke coil reactor magnetic",
+        "ki_fp_filters": "Choke_* *Coil* Inductor_* L_*"
+      }
+    },
+    {
+      "reference": "MOD1",
+      "sheet": "/Regulators Logic/",
+      "value": "XL4016E1 PCB CARRIER - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x04",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "3": "/Arm Safety/ARM_7V5_UNSW_POS",
+        "2": "/Arm Safety/PACK_NEG",
+        "4": "/Arm Safety/PACK_NEG",
+        "1": "/Branch Fuses/ARM_CONV_FUSED_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "MOD2",
+      "sheet": "/Regulators Logic/",
+      "value": "ORIN CONVERTER DAUGHTERCARD - TBD-SELECT",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x06",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "4": "/Arm Safety/PACK_NEG",
+        "1": "/Branch Fuses/ORIN_CONV_FUSED_POS",
+        "3": "/Regulators Logic/ORIN_CONV_OUT_POS",
+        "5": "unconnected-(MOD2-Pin_5-Pad5)",
+        "6": "unconnected-(MOD2-Pin_6-Pad6)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "MOD3",
+      "sheet": "/Regulators Logic/",
+      "value": "USB 5V 8A CONVERTER - TBD-SELECT",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x04",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "4": "/Arm Safety/PACK_NEG",
+        "1": "/Branch Fuses/USB_AUX_FUSED_POS",
+        "3": "/Regulators Logic/USB_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "Q6",
+      "sheet": "/Regulators Logic/",
+      "value": "2N7002P - provisional",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "Transistor_FET:2N7002",
+      "datasheet": "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF",
+        "Description": "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Regulators Logic/USB_HUB_EN_UVLO",
+        "1": "Net-(Q6-G)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "N-Channel Switching MOSFET",
+        "ki_fp_filters": "SOT?23*"
+      }
+    },
+    {
+      "reference": "R28",
+      "sheet": "/Regulators Logic/",
+      "value": "47k 1% LOGIC_5V_SENSE_TOP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/LOGIC_5V_SENSE_DIV",
+        "1": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R29",
+      "sheet": "/Regulators Logic/",
+      "value": "10k 1% LOGIC_5V_SENSE_BOTTOM - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/LOGIC_5V_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R30",
+      "sheet": "/Regulators Logic/",
+      "value": "47k 1% 3V3_SENSE_TOP - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/MON_3V3_SENSE_DIV",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R31",
+      "sheet": "/Regulators Logic/",
+      "value": "10k 1% 3V3_SENSE_BOTTOM - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/MON_3V3_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R32",
+      "sheet": "/Regulators Logic/",
+      "value": "26.1k1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "Net-(U5-ILIM)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R34",
+      "sheet": "/Regulators Logic/",
+      "value": "37.4k 1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "Net-(U6-ILIM)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R42",
+      "sheet": "/Regulators Logic/",
+      "value": "806 \u03a9, 1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "Net-(U9-ILM)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R43",
+      "sheet": "/Regulators Logic/",
+      "value": "27.4k, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Regulators Logic/USB_5V",
+        "2": "/Regulators Logic/USB_HUB_EN_UVLO"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R44",
+      "sheet": "/Regulators Logic/",
+      "value": "10k, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Regulators Logic/USB_HUB_EN_UVLO"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R45",
+      "sheet": "/Regulators Logic/",
+      "value": "TBD_OVLO_TOP, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Regulators Logic/USB_5V",
+        "2": "Net-(U9-OVLO)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R46",
+      "sheet": "/Regulators Logic/",
+      "value": "10k, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(U9-OVLO)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R47",
+      "sheet": "/Regulators Logic/",
+      "value": "1k, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/USB_HUB_OFF_REQ",
+        "1": "Net-(Q6-G)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R48",
+      "sheet": "/Regulators Logic/",
+      "value": "100k, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "Net-(Q6-G)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R49",
+      "sheet": "/Regulators Logic/",
+      "value": "1k, 0.1%",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Resistor"
+      },
+      "pins": {
+        "2": "/Connectors/USB_HUB_FAULT_N",
+        "1": "Net-(U9-FLT)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "RSH3",
+      "sheet": "/Regulators Logic/",
+      "value": "R_Shunt",
+      "footprint": "",
+      "lib_id": "Device:R_Shunt",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Shunt resistor with Kelvin connections"
+      },
+      "pins": {
+        "4": "/Connectors/ORIN_PWR_POS",
+        "3": "/Current Monitoring/ORIN_SHUNT_KELVIN_N",
+        "2": "/Current Monitoring/ORIN_SHUNT_KELVIN_P",
+        "1": "/Regulators Logic/ORIN_CONV_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res shunt resistor",
+        "ki_fp_filters": "R_*Shunt*"
+      }
+    },
+    {
+      "reference": "RSH4",
+      "sheet": "/Regulators Logic/",
+      "value": "R_Shunt",
+      "footprint": "",
+      "lib_id": "Device:R_Shunt",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Shunt resistor with Kelvin connections"
+      },
+      "pins": {
+        "4": "/Connectors/HUB_5V_PROT",
+        "3": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_N",
+        "2": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_P",
+        "1": "/Regulators Logic/HUB_SWITCH_OUT_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "R res shunt resistor",
+        "ki_fp_filters": "R_*Shunt*"
+      }
+    },
+    {
+      "reference": "TP7",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_ARM_7V5",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_7V5_UNSW_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP8",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_LOGIC_5V",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP9",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_MON_3V3",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP10",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_ORIN_PWR",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/ORIN_PWR_POS"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP11",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_GND",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP12",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_LOGIC_5V_SENSE",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/LOGIC_5V_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP13",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_MON_3V3_SENSE",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/MON_3V3_SENSE_DIV"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP14",
+      "sheet": "/Regulators Logic/",
+      "value": "TP_USB_5V",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Regulators Logic/USB_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP19",
+      "sheet": "/Regulators Logic/",
+      "value": "PCB_B_5V_PROT",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/PCB_B_5V_PROT"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "TP20",
+      "sheet": "/Regulators Logic/",
+      "value": "PANEL_5V_PROT",
+      "footprint": "",
+      "lib_id": "Connector:TestPoint",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "test point"
+      },
+      "pins": {
+        "1": "/Connectors/PANEL_5V_PROT"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "test point tp",
+        "ki_fp_filters": "Pin* Test*"
+      }
+    },
+    {
+      "reference": "U3",
+      "sheet": "/Regulators Logic/",
+      "value": "LM2596S-5 LOGIC BUCK - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+      "lib_id": "Regulator_Switching:LM2596S-5",
+      "datasheet": "http://www.ti.com/lit/ds/symlink/lm2596.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+        "Datasheet": "http://www.ti.com/lit/ds/symlink/lm2596.pdf",
+        "Description": "5V 3A Step-Down Voltage Regulator, TO-263"
+      },
+      "pins": {
+        "3": "/Arm Safety/PACK_NEG",
+        "5": "/Arm Safety/PACK_NEG",
+        "1": "/Branch Fuses/LOGIC_CONV_FUSED_POS",
+        "2": "/Regulators Logic/LM2596_SW",
+        "4": "/Regulators Logic/LOGIC_5V"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "Step-Down Voltage Regulator 5V 3A",
+        "ki_fp_filters": "TO?263*"
+      }
+    },
+    {
+      "reference": "U4",
+      "sheet": "/Regulators Logic/",
+      "value": "AP2112K-3.3 MONITOR RAIL - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "lib_id": "Regulator_Linear:AP2112K-3.3",
+      "datasheet": "https://www.diodes.com/assets/Datasheets/AP2112.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23-5",
+        "Datasheet": "https://www.diodes.com/assets/Datasheets/AP2112.pdf",
+        "Description": "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "5": "/LOGIC_3V3",
+        "1": "/Regulators Logic/LOGIC_5V",
+        "3": "/Regulators Logic/LOGIC_5V",
+        "4": "unconnected-(U4-NC-Pad4)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch",
+        "ki_keywords": "linear regulator ldo fixed positive",
+        "ki_fp_filters": "SOT?23?5*"
+      }
+    },
+    {
+      "reference": "U5",
+      "sheet": "/Regulators Logic/",
+      "value": "TPS2553DBVR-1",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "lib_id": "AMR_Power:TPS2553DBVR-1",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23-6",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "6": "/Connectors/PCB_B_5V_PROT",
+        "1": "/Regulators Logic/LOGIC_5V",
+        "3": "/Regulators Logic/LOGIC_5V",
+        "5": "Net-(U5-ILIM)",
+        "4": "unconnected-(U5-FAULT-Pad4)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch"
+      }
+    },
+    {
+      "reference": "U6",
+      "sheet": "/Regulators Logic/",
+      "value": "TPS2553DBVR-1",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "lib_id": "AMR_Power:TPS2553DBVR-1",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23-6",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "6": "/Connectors/PANEL_5V_PROT",
+        "1": "/Regulators Logic/LOGIC_5V",
+        "3": "/Regulators Logic/LOGIC_5V",
+        "5": "Net-(U6-ILIM)",
+        "4": "unconnected-(U6-FAULT-Pad4)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch"
+      }
+    },
+    {
+      "reference": "U9",
+      "sheet": "/Regulators Logic/",
+      "value": "TPS259480LYWPR",
+      "footprint": "",
+      "lib_id": "AMR_Power:TPS259480LYWPR",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "8": "/Arm Safety/PACK_NEG",
+        "11": "/Regulators Logic/HUB_SWITCH_OUT_POS",
+        "6": "/Regulators Logic/HUB_SWITCH_OUT_POS",
+        "12": "/Regulators Logic/USB_5V",
+        "5": "/Regulators Logic/USB_5V",
+        "1": "/Regulators Logic/USB_HUB_EN_UVLO",
+        "7": "Net-(U9-DVDT)",
+        "4": "Net-(U9-FLT)",
+        "9": "Net-(U9-ILM)",
+        "2": "Net-(U9-OVLO)",
+        "10": "unconnected-(U9-ITIMER-Pad10)",
+        "3": "unconnected-(U9-SPLYGD-Pad3)"
+      },
+      "properties": {
+        "Sheetname": "Regulators Logic",
+        "Sheetfile": "06_regulators_logic.kicad_sch"
+      }
+    },
+    {
+      "reference": "C33",
+      "sheet": "/Connectors/",
+      "value": "10nF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/ESTOP_AUX_FILTER"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C34",
+      "sheet": "/Connectors/",
+      "value": "100nF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "C35",
+      "sheet": "/Connectors/",
+      "value": "100nF - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:C",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "cap capacitor",
+        "ki_fp_filters": "C_*"
+      }
+    },
+    {
+      "reference": "J2",
+      "sheet": "/Connectors/",
+      "value": "DRIVE_PWR_OUT",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/DRIVE_SW_POS"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "J3",
+      "sheet": "/Connectors/",
+      "value": "ARM_PWR_OUT",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_PWR_OUT_POS",
+        "2": "/Arm Safety/PACK_NEG"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "J4",
+      "sheet": "/Connectors/",
+      "value": "ORIN_PWR_OUT",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/ORIN_PWR_POS"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "J6",
+      "sheet": "/Connectors/",
+      "value": "USB_HUB_PWR",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/HUB_5V_PROT"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "J7",
+      "sheet": "/Connectors/",
+      "value": "AUX_5V_PWR",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "unconnected-(J7-Pin_1-Pad1)"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "dnp": "",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "J8",
+      "sheet": "/Connectors/",
+      "value": "PANEL_UI",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_02x10_Odd_Even",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "18": "/Arm Safety/PACK_NEG",
+        "2": "/Arm Safety/PACK_NEG",
+        "5": "/Arm Safety/PACK_NEG",
+        "8": "/Connectors/ARM_LED_DRV",
+        "7": "/Connectors/DRIVE_LED_DRV",
+        "17": "/Connectors/ESTOP_AUX_LOOP",
+        "9": "/Connectors/ESTOP_LED_DRV",
+        "10": "/Connectors/FAULT_LED_DRV",
+        "6": "/Connectors/MAIN_LED_DRV",
+        "15": "/Connectors/ORIN_BTN_PANEL_A",
+        "16": "/Connectors/ORIN_BTN_PANEL_B",
+        "1": "/Connectors/PANEL_5V_PROT",
+        "11": "/Connectors/PANEL_5V_PROT",
+        "3": "/Connectors/PANEL_DATA_A",
+        "4": "/Connectors/PANEL_DATA_B",
+        "12": "/Connectors/STM_RESET_CONTACT_A",
+        "13": "/Connectors/STM_RESET_CONTACT_B",
+        "14": "unconnected-(J8-Pin_14-Pad14)",
+        "19": "unconnected-(J8-Pin_19-Pad19)",
+        "20": "unconnected-(J8-Pin_20-Pad20)"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_2x??_*"
+      }
+    },
+    {
+      "reference": "J9",
+      "sheet": "/Connectors/",
+      "value": "PANEL_SAFETY_SWITCHES",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_02x04_Odd_Even",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "7": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "2": "/Connectors/MAIN_SW_CMD_POS",
+        "3": "/Connectors/SAFETY_MON_FUSED_POS",
+        "6": "/Connectors/SAFETY_MON_FUSED_POS",
+        "4": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS",
+        "5": "unconnected-(J9-Pin_5-Pad5)",
+        "8": "unconnected-(J9-Pin_8-Pad8)"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_2x??_*"
+      }
+    },
+    {
+      "reference": "J10",
+      "sheet": "/Connectors/",
+      "value": "PCB_B_POWER_CONTROL",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_02x20_Odd_Even",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "18": "/Arm Safety/ARM_INHIBIT_HI",
+        "10": "/Arm Safety/PACK_NEG",
+        "12": "/Arm Safety/PACK_NEG",
+        "14": "/Arm Safety/PACK_NEG",
+        "16": "/Arm Safety/PACK_NEG",
+        "2": "/Arm Safety/PACK_NEG",
+        "25": "/Arm Safety/PACK_NEG",
+        "30": "/Arm Safety/PACK_NEG",
+        "38": "/Arm Safety/PACK_NEG",
+        "5": "/Arm Safety/PACK_NEG",
+        "8": "/Arm Safety/PACK_NEG",
+        "7": "/Connectors/ARM_MON_ALERT_N",
+        "39": "/Connectors/B_LOCAL3V3_RX_BIAS",
+        "17": "/Connectors/DRIVE_INHIBIT_HI",
+        "19": "/Connectors/ESTOP_STATUS_N",
+        "26": "/Connectors/FAULT_LED_REQ",
+        "4": "/Connectors/I2C_SCL",
+        "3": "/Connectors/I2C_SDA",
+        "13": "/Connectors/LOGIC_5V_SENSE_DIV",
+        "15": "/Connectors/MON_3V3_SENSE_DIV",
+        "6": "/Connectors/PACK_MON_ALERT_N",
+        "23": "/Connectors/PANEL_DATA_A",
+        "24": "/Connectors/PANEL_DATA_B",
+        "1": "/Connectors/PCB_B_5V_PROT",
+        "31": "/Connectors/STM_RESET_CONTACT_A",
+        "32": "/Connectors/STM_RESET_CONTACT_B",
+        "9": "/Connectors/SYS_BUS_SENSE_DIV",
+        "28": "/Connectors/USB_HUB_FAULT_N",
+        "27": "/Connectors/USB_HUB_OFF_REQ",
+        "11": "/Drive Safety/DRIVE_BUS_SENSE_DIV",
+        "20": "unconnected-(J10-Pin_20-Pad20)",
+        "21": "unconnected-(J10-Pin_21-Pad21)",
+        "22": "unconnected-(J10-Pin_22-Pad22)",
+        "29": "unconnected-(J10-Pin_29-Pad29)",
+        "33": "unconnected-(J10-Pin_33-Pad33)",
+        "34": "unconnected-(J10-Pin_34-Pad34)",
+        "35": "unconnected-(J10-Pin_35-Pad35)",
+        "36": "unconnected-(J10-Pin_36-Pad36)",
+        "37": "unconnected-(J10-Pin_37-Pad37)",
+        "40": "unconnected-(J10-Pin_40-Pad40)"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_2x??_*"
+      }
+    },
+    {
+      "reference": "J11",
+      "sheet": "/Connectors/",
+      "value": "ORIN_POWER_BUTTON_TBD",
+      "footprint": "",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "datasheet": "~",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "~",
+        "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      },
+      "pins": {
+        "1": "/Connectors/ORIN_BTN_PANEL_A",
+        "2": "/Connectors/ORIN_BTN_PANEL_B"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "dnp": "",
+        "ki_keywords": "connector",
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      }
+    },
+    {
+      "reference": "Q7",
+      "sheet": "/Connectors/",
+      "value": "BC847B - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:BC847B_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Connectors/MAIN_LED_DRV",
+        "1": "/Connectors/Q7_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "Q8",
+      "sheet": "/Connectors/",
+      "value": "BC847B - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:BC847B_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Connectors/DRIVE_LED_DRV",
+        "1": "/Connectors/Q8_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "Q9",
+      "sheet": "/Connectors/",
+      "value": "BC847B - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:BC847B_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Connectors/ARM_LED_DRV",
+        "1": "/Connectors/Q9_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "Q10",
+      "sheet": "/Connectors/",
+      "value": "BC847B - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:BC847B_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Connectors/FAULT_LED_DRV",
+        "1": "/Connectors/Q10_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "Q11",
+      "sheet": "/Connectors/",
+      "value": "BC847B - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:BC847B_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/ESTOP_LED_BASE",
+        "3": "/Connectors/ESTOP_LED_DRV"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "Q12",
+      "sheet": "/Connectors/",
+      "value": "PMV20XNE - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:PMV20XNE_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/PMV20XNE.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/PMV20XNE.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Connectors/OPTO_CATHODE",
+        "1": "/Connectors/OPTO_DRIVER_GATE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "Q13",
+      "sheet": "/Connectors/",
+      "value": "BC847B - PROVISIONAL",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "AMR_Power:BC847B_PINNED",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+      "fields": {
+        "Footprint": "Package_TO_SOT_SMD:SOT-23",
+        "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/CLEAR_INVALID_BASE",
+        "3": "/Connectors/INVALID_LED_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "R50",
+      "sheet": "/Connectors/",
+      "value": "22k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/Q7_BASE",
+        "1": "/SYS_BUS_POS"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R51",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/Q7_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R52",
+      "sheet": "/Connectors/",
+      "value": "22k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Connectors/DRIVE_SW_POS",
+        "2": "/Connectors/Q8_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R53",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/Q8_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R54",
+      "sheet": "/Connectors/",
+      "value": "22k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Arm Safety/ARM_PWR_OUT_POS",
+        "2": "/Connectors/Q9_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R55",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/Q9_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R56",
+      "sheet": "/Connectors/",
+      "value": "4.7k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Connectors/FAULT_LED_REQ",
+        "2": "/Connectors/Q10_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R57",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/Q10_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R58",
+      "sheet": "/Connectors/",
+      "value": "1k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/ESTOP_LED_BASE",
+        "1": "/Connectors/INVALID_LED_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R59",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/ESTOP_LED_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R60",
+      "sheet": "/Connectors/",
+      "value": "220 ohm - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Connectors/AUX_HEALTHY_NODE",
+        "2": "/Connectors/OPTO_DRIVER_GATE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R63",
+      "sheet": "/Connectors/",
+      "value": "10k,1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/ESTOP_AUX_LOOP",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R64",
+      "sheet": "/Connectors/",
+      "value": "1k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/ESTOP_AUX_FILTER",
+        "1": "/Connectors/ESTOP_AUX_LOOP"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R65",
+      "sheet": "/Connectors/",
+      "value": "10k,1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/AUX_REF_HI",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R66",
+      "sheet": "/Connectors/",
+      "value": "20k,1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Connectors/AUX_REF_HI",
+        "2": "/Connectors/AUX_REF_LO"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R67",
+      "sheet": "/Connectors/",
+      "value": "10k,1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/AUX_REF_LO"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R68",
+      "sheet": "/Connectors/",
+      "value": "3.6k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/AUX_HEALTHY_NODE",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R69",
+      "sheet": "/Connectors/",
+      "value": "220 ohm,1% - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/OPTO_ANODE",
+        "1": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R70",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/ESTOP_STATUS_N"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R71",
+      "sheet": "/Connectors/",
+      "value": "10k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Connectors/AUX_HEALTHY_NODE",
+        "2": "/Connectors/CLEAR_INVALID_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R72",
+      "sheet": "/Connectors/",
+      "value": "8.2k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Connectors/INVALID_LED_BASE",
+        "1": "/Connectors/PANEL_5V_PROT"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R73",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/OPTO_DRIVER_GATE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "R74",
+      "sheet": "/Connectors/",
+      "value": "100k - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "Device:R",
+      "datasheet": "",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "",
+        "Description": ""
+      },
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/CLEAR_INVALID_BASE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch",
+        "ki_keywords": "R res resistor",
+        "ki_fp_filters": "R_*"
+      }
+    },
+    {
+      "reference": "U10",
+      "sheet": "/Connectors/",
+      "value": "TLV1702AIDGKR - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "AMR_Power:TLV1702AIDGKR",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tlv1702.pdf",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/tlv1702.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "4": "/Arm Safety/PACK_NEG",
+        "1": "/Connectors/AUX_HEALTHY_NODE",
+        "7": "/Connectors/AUX_HEALTHY_NODE",
+        "5": "/Connectors/AUX_REF_HI",
+        "2": "/Connectors/AUX_REF_LO",
+        "3": "/Connectors/ESTOP_AUX_FILTER",
+        "6": "/Connectors/ESTOP_AUX_FILTER",
+        "8": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "U11",
+      "sheet": "/Connectors/",
+      "value": "TLV803EA29DBZR - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "AMR_Power:TLV803EA29DBZR",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tlv803e.pdf",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/tlv803e.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "1": "/Arm Safety/PACK_NEG",
+        "2": "/Connectors/AUX_HEALTHY_NODE",
+        "3": "/LOGIC_3V3"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    },
+    {
+      "reference": "U12",
+      "sheet": "/Connectors/",
+      "value": "VOS617A-4T - PROVISIONAL",
+      "footprint": "",
+      "lib_id": "AMR_Power:VOS617A-4T",
+      "datasheet": "https://www.vishay.com/docs/83497/vos617a.pdf",
+      "fields": {
+        "Footprint": "",
+        "Datasheet": "https://www.vishay.com/docs/83497/vos617a.pdf",
+        "Description": ""
+      },
+      "pins": {
+        "4": "/Connectors/B_LOCAL3V3_RX_BIAS",
+        "3": "/Connectors/ESTOP_STATUS_N",
+        "1": "/Connectors/OPTO_ANODE",
+        "2": "/Connectors/OPTO_CATHODE"
+      },
+      "properties": {
+        "Sheetname": "Connectors",
+        "Sheetfile": "07_connectors.kicad_sch"
+      }
+    }
+  ],
+  "summary": {
+    "count": 195,
+    "missing_footprints": 179,
+    "by_sheet": {
+      "/Pack Entry/": 19,
+      "/Branch Fuses/": 6,
+      "/Drive Safety/": 15,
+      "/Arm Safety/": 15,
+      "/Current Monitoring/": 43,
+      "/Regulators Logic/": 52,
+      "/Connectors/": 45
+    },
+    "board_included_count": 192,
+    "board_included_missing_footprints": 176
+  }
+}

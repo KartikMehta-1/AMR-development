@@ -1,0 +1,20 @@
+# Preserve exact CAD/native-library bytes across Windows and Linux checkouts.
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
+*.kicad_sym -text
+*.kicad_mod -text
+*.kicad_dru -text
+fp-lib-table -text
+sym-lib-table -text
+*.step -text
+*.stp -text
+*.wrl -text
+*.iam -text
+*.ipt -text
+*.idw -text
+
+# These CAD assets exceed GitHub's normal 100 MiB blob limit.
+"CAD/1 Assembly/AMR_assembly.stp" filter=lfs diff=lfs merge=lfs -text
+"CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6.zip" filter=lfs diff=lfs merge=lfs -text
+"CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM STL.STL" filter=lfs diff=lfs merge=lfs -text

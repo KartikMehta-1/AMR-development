@@ -1,0 +1,6 @@
+{"id":"pulldowns-gate-label","operations":[
+{"name":"move_schematic_net_label","sheet":"07_connectors.kicad_sch","args":{"netName":"OPTO_DRIVER_GATE","currentPosition":{"x":269.24,"y":229.87},"newPosition":{"x":264.16,"y":229.87},"labelType":"label"}},
+{"name":"get_schematic_view_region","sheet":"07_connectors.kicad_sch","args":{"x1":230,"y1":212,"x2":355,"y2":263,"width":2100,"height":850},"image":"pulldowns-opto-final.png"},
+{"name":"get_schematic_view","sheet":"07_connectors.kicad_sch","args":{"width":5000,"height":3500},"image":"pulldowns-sheet07-final.png"},
+{"name":"export_schematic_pdf","sheet":"AMR_Power_Safety_A.kicad_sch","args":{"outputPath":"D:/Kartik/Projects/AMR/PCB/_mcp_repairs_20261008/pulldowns-final.pdf"}}
+]}

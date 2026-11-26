@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "components": 223,
+  "nets": 149,
+  "intended_changed_pins": [
+    "F5.1",
+    "F5.2",
+    "K5.3",
+    "RSH2.4"
+  ],
+  "all_other_pin_net_assignments_preserved": 613,
+  "issues": [],
+  "limits": "Source checks only; thermal, fuse coordination and physical safety qualification remain pending."
+}

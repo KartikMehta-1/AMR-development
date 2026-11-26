@@ -1,0 +1,7 @@
+{
+  "status": "FINDINGS",
+  "issues": [
+    "J3: non-model object changed"
+  ],
+  "board_sha256": "80b094936b96246d33c887edbdcdf527c47fbef61b149d7b81a19baca8519061"
+}

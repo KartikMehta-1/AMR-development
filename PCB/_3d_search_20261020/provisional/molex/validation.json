@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "file": "Molex_90130-1120_J8_PROVISIONAL.wrl",
+      "flat_vrml_subset_parse": "PASS",
+      "mesh_count": 26,
+      "terminal_count": 20,
+      "max_terminal_xy_error_mm": 0.0,
+      "bounds_match_mm": "PASS",
+      "native_KiCad_import": "NOT_RUN"
+    },
+    {
+      "file": "Molex_90130-1140_J10_PROVISIONAL.wrl",
+      "flat_vrml_subset_parse": "PASS",
+      "mesh_count": 46,
+      "terminal_count": 40,
+      "max_terminal_xy_error_mm": 7.105427357601002e-15,
+      "bounds_match_mm": "PASS",
+      "native_KiCad_import": "NOT_RUN"
+    },
+    {
+      "file": "Molex_43650-0215_J3_PROVISIONAL.wrl",
+      "flat_vrml_subset_parse": "PASS",
+      "mesh_count": 3,
+      "terminal_count": 2,
+      "max_terminal_xy_error_mm": 5.702105454474804e-13,
+      "bounds_match_mm": "PASS",
+      "native_KiCad_import": "NOT_RUN"
+    }
+  ],
+  "scope": "independent emitted-node parse, numeric dimensions, saved terminal XY registration and software preview; not native import"
+}

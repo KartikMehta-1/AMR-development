@@ -1,0 +1,52 @@
+{
+  "changed_native_files": [
+    "03_drive_safety.kicad_sch",
+    "04_arm_safety.kicad_sch",
+    "07_connectors.kicad_sch",
+    "AMR_Power_Safety_A.kicad_sch"
+  ],
+  "components": 192,
+  "named_nets": 135,
+  "erc_before": 0,
+  "erc_after": 0,
+  "exact_component_and_connectivity_preservation": true,
+  "non_text_objects_and_text_geometry_preserved": true,
+  "before_hashes": {
+    "01_pack_entry.kicad_sch": "b049cc61861398bc7fd74f9d0d489edfcd809d7e2d98c0970ea5b2c8e337f8fa",
+    "02_branch_fuses.kicad_sch": "7c3c4a0200e5a739b18d0c8f0793a6f095339090011c77dc87d6a8b528f18b97",
+    "03_drive_safety.kicad_sch": "a067e2d18b85205c6e5c80ca3d1588ce3531184f015b26f4ae8eb358a523e585",
+    "04_arm_safety.kicad_sch": "afb0e9ff09174ae88256713b49172292ead5d8d2f883bfec77376f49b2487c9c",
+    "05_current_monitoring.kicad_sch": "c3d6ea68da5999018ea1d5668a60b1775fc007d20b3d37067b671f713e80d2f0",
+    "06_regulators_logic.kicad_sch": "10afc548c87d6713543eb8fb49f537f0422f19e51a7e8276e1068757922fd20f",
+    "07_connectors.kicad_sch": "3ee5836c7da28d2ded23263d1a64dc741be0a55c7dee75bc74eeec692170e5fc",
+    "AMR_Power.kicad_sym": "c83181ca7d1b25203667fdf2c1d5bbdf579b0ea5a23c9fed3175973776f25e26",
+    "AMR_Power_Safety_A.kicad_pcb": "3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b",
+    "AMR_Power_Safety_A.kicad_prl": "8be2b3b077296f451e2c99376b562feb57edd45dad178973826113514e5060a0",
+    "AMR_Power_Safety_A.kicad_pro": "c21b949025ee96d690ae91b4220e6cc2efed4812bb47f6a5475d9d21a4c43e68",
+    "AMR_Power_Safety_A.kicad_sch": "bf3f6b56ccc4419c51cad3a88954d1945a3306f8f3657ec869fb84620aab577e",
+    "sym-lib-table": "696c774244cb85b055f0785e58bf8147fc7bbdeca1cf90cc4f725d392fe83f78"
+  },
+  "after_hashes": {
+    "01_pack_entry.kicad_sch": "b049cc61861398bc7fd74f9d0d489edfcd809d7e2d98c0970ea5b2c8e337f8fa",
+    "02_branch_fuses.kicad_sch": "7c3c4a0200e5a739b18d0c8f0793a6f095339090011c77dc87d6a8b528f18b97",
+    "03_drive_safety.kicad_sch": "620928c793c095eb802a4b02ab94dae1086c3a32979cd6161fb9c7fd5dc913bb",
+    "04_arm_safety.kicad_sch": "a92470055f9e81e9656b875e9a6a570ada4fc089e2638589eda557b202b7ebfd",
+    "05_current_monitoring.kicad_sch": "c3d6ea68da5999018ea1d5668a60b1775fc007d20b3d37067b671f713e80d2f0",
+    "06_regulators_logic.kicad_sch": "10afc548c87d6713543eb8fb49f537f0422f19e51a7e8276e1068757922fd20f",
+    "07_connectors.kicad_sch": "4dcca61e9206c019c9689dc70dc5476af14ef8d2aac7ace60b2fd5ff676ddf4e",
+    "AMR_Power.kicad_sym": "c83181ca7d1b25203667fdf2c1d5bbdf579b0ea5a23c9fed3175973776f25e26",
+    "AMR_Power_Safety_A.kicad_pcb": "3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b",
+    "AMR_Power_Safety_A.kicad_prl": "8be2b3b077296f451e2c99376b562feb57edd45dad178973826113514e5060a0",
+    "AMR_Power_Safety_A.kicad_pro": "c21b949025ee96d690ae91b4220e6cc2efed4812bb47f6a5475d9d21a4c43e68",
+    "AMR_Power_Safety_A.kicad_sch": "74f82ec16c0bc8be57616e96b7b946dfeee767ffb41b24e241bc346994c2e4e5",
+    "sym-lib-table": "696c774244cb85b055f0785e58bf8147fc7bbdeca1cf90cc4f725d392fe83f78"
+  },
+  "rendered_pdf_sha256": "875dfb10fc2f6aeeabc004cd523b47d209816d7ac8b5ab8de43f0049506ea7a2",
+  "rendered_pages": [
+    1,
+    4,
+    5,
+    8
+  ],
+  "physical_qualification": "HOLD"
+}

@@ -1,0 +1,2104 @@
+{
+  "board": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+  "board_sha256": "b9d4c84d7bca9c82f317213b235c57a4ad275e7837dba1b4bd76f509dd47ed56",
+  "units": "source geometry mm; absolute mesh vertices mm divided by 2.54",
+  "mesh_encoding": "flat IndexedFaceSet, no Transform nodes",
+  "mm_per_vrml_unit": 2.54,
+  "association": {
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "coordinate_contract": "model X = footprint-local X; model Y = -footprint-local Y; Z positive above PCB",
+  "models": [
+    {
+      "ref": "J8",
+      "mpn": "90130-1120",
+      "kind": "simplified_open_shroud",
+      "source": "Molex SDA-90130 PSD001 CA4 sheets1/2; nominal mm",
+      "items": [
+        {
+          "label": "BASE_FLOOR",
+          "size": [
+            27.74,
+            8.2,
+            3.3000000000000007
+          ],
+          "center": [
+            11.43,
+            -1.27,
+            1.6500000000000004
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "END_LEFT",
+          "size": [
+            0.9199999999999999,
+            8.2,
+            7.6
+          ],
+          "center": [
+            -1.98,
+            -1.27,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "END_RIGHT",
+          "size": [
+            0.9199999999999999,
+            8.2,
+            7.6
+          ],
+          "center": [
+            24.84,
+            -1.27,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "SIDE_POS_Y",
+          "size": [
+            25.9,
+            0.9249999999999998,
+            7.6
+          ],
+          "center": [
+            11.43,
+            2.3674999999999997,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "SIDE_NEG_Y",
+          "size": [
+            25.9,
+            0.9249999999999998,
+            7.6
+          ],
+          "center": [
+            11.43,
+            -4.907499999999999,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "LOCK_ENVELOPE_NOT_SOLID",
+          "size": [
+            27.74,
+            9.75,
+            10.9
+          ],
+          "center": [
+            11.43,
+            -1.27,
+            5.45
+          ],
+          "color": [
+            0.8,
+            0.42,
+            0.05
+          ],
+          "transparency": 0.88,
+          "role": "conservative_bounding_envelope"
+        },
+        {
+          "label": "PIN_1",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            0,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_2",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            0,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_3",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            2.54,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_4",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            2.54,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_5",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            5.08,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_6",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            5.08,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_7",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            7.62,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_8",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            7.62,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_9",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            10.16,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_10",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            10.16,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_11",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            12.7,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_12",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            12.7,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_13",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            15.24,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_14",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            15.24,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_15",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            17.78,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_16",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            17.78,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_17",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            20.32,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_18",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            20.32,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_19",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            22.86,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_20",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            22.86,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        }
+      ],
+      "pins": [
+        {
+          "number": "1",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": "2",
+          "xy": [
+            0,
+            -2.54
+          ]
+        },
+        {
+          "number": "3",
+          "xy": [
+            2.54,
+            0
+          ]
+        },
+        {
+          "number": "4",
+          "xy": [
+            2.54,
+            -2.54
+          ]
+        },
+        {
+          "number": "5",
+          "xy": [
+            5.08,
+            0
+          ]
+        },
+        {
+          "number": "6",
+          "xy": [
+            5.08,
+            -2.54
+          ]
+        },
+        {
+          "number": "7",
+          "xy": [
+            7.62,
+            0
+          ]
+        },
+        {
+          "number": "8",
+          "xy": [
+            7.62,
+            -2.54
+          ]
+        },
+        {
+          "number": "9",
+          "xy": [
+            10.16,
+            0
+          ]
+        },
+        {
+          "number": "10",
+          "xy": [
+            10.16,
+            -2.54
+          ]
+        },
+        {
+          "number": "11",
+          "xy": [
+            12.7,
+            0
+          ]
+        },
+        {
+          "number": "12",
+          "xy": [
+            12.7,
+            -2.54
+          ]
+        },
+        {
+          "number": "13",
+          "xy": [
+            15.24,
+            0
+          ]
+        },
+        {
+          "number": "14",
+          "xy": [
+            15.24,
+            -2.54
+          ]
+        },
+        {
+          "number": "15",
+          "xy": [
+            17.78,
+            0
+          ]
+        },
+        {
+          "number": "16",
+          "xy": [
+            17.78,
+            -2.54
+          ]
+        },
+        {
+          "number": "17",
+          "xy": [
+            20.32,
+            0
+          ]
+        },
+        {
+          "number": "18",
+          "xy": [
+            20.32,
+            -2.54
+          ]
+        },
+        {
+          "number": "19",
+          "xy": [
+            22.86,
+            0
+          ]
+        },
+        {
+          "number": "20",
+          "xy": [
+            22.86,
+            -2.54
+          ]
+        }
+      ],
+      "dimensions": {
+        "A": 22.86,
+        "B": 27.74,
+        "C": 25.9,
+        "core_depth": 8.2,
+        "outer_lock_envelope": 9.75,
+        "height": 10.9,
+        "cavity_depth": 6.35,
+        "cavity_height": 7.6,
+        "floor": 3.3000000000000007,
+        "pin_square": 0.65,
+        "pin_tip_z": 10.05,
+        "tail": 2.9
+      },
+      "omitted": [
+        "latch contour",
+        "pin tips/chamfers",
+        "molded feet and recesses",
+        "mating cable housing and service volume"
+      ],
+      "acceptance": "PROVISIONAL_VISUALIZATION_ONLY",
+      "filename": "Molex_90130-1120_J8_PROVISIONAL.wrl",
+      "bytes": 20323,
+      "sha256": "a5adc61ad5291f9a03c5c64225c3b2790ad8c58b72a059d80d6e8a748cf3b01b",
+      "bounds_mm": {
+        "min": [
+          -2.44,
+          -6.145,
+          -2.9000000000000004
+        ],
+        "max": [
+          25.3,
+          3.605,
+          10.9
+        ]
+      }
+    },
+    {
+      "ref": "J10",
+      "mpn": "90130-1140",
+      "kind": "simplified_open_shroud",
+      "source": "Molex SDA-90130 PSD001 CA4 sheets1/2; nominal mm",
+      "items": [
+        {
+          "label": "BASE_FLOOR",
+          "size": [
+            53.14,
+            8.2,
+            3.3000000000000007
+          ],
+          "center": [
+            24.13,
+            -1.27,
+            1.6500000000000004
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "END_LEFT",
+          "size": [
+            0.9200000000000017,
+            8.2,
+            7.6
+          ],
+          "center": [
+            -1.979999999999999,
+            -1.27,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "END_RIGHT",
+          "size": [
+            0.9200000000000017,
+            8.2,
+            7.6
+          ],
+          "center": [
+            50.239999999999995,
+            -1.27,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "SIDE_POS_Y",
+          "size": [
+            51.3,
+            0.9249999999999998,
+            7.6
+          ],
+          "center": [
+            24.13,
+            2.3674999999999997,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "SIDE_NEG_Y",
+          "size": [
+            51.3,
+            0.9249999999999998,
+            7.6
+          ],
+          "center": [
+            24.13,
+            -4.907499999999999,
+            7.1000000000000005
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "LOCK_ENVELOPE_NOT_SOLID",
+          "size": [
+            53.14,
+            9.75,
+            10.9
+          ],
+          "center": [
+            24.13,
+            -1.27,
+            5.45
+          ],
+          "color": [
+            0.8,
+            0.42,
+            0.05
+          ],
+          "transparency": 0.88,
+          "role": "conservative_bounding_envelope"
+        },
+        {
+          "label": "PIN_1",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            0,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_2",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            0,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_3",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            2.54,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_4",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            2.54,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_5",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            5.08,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_6",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            5.08,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_7",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            7.62,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_8",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            7.62,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_9",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            10.16,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_10",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            10.16,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_11",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            12.7,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_12",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            12.7,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_13",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            15.24,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_14",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            15.24,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_15",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            17.78,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_16",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            17.78,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_17",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            20.32,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_18",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            20.32,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_19",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            22.86,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_20",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            22.86,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_21",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            25.4,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_22",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            25.4,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_23",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            27.94,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_24",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            27.94,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_25",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            30.48,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_26",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            30.48,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_27",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            33.02,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_28",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            33.02,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_29",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            35.56,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_30",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            35.56,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_31",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            38.1,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_32",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            38.1,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_33",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            40.64,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_34",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            40.64,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_35",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            43.18,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_36",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            43.18,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_37",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            45.72,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_38",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            45.72,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_39",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            48.26,
+            0,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "PIN_40",
+          "size": [
+            0.65,
+            0.65,
+            12.950000000000001
+          ],
+          "center": [
+            48.26,
+            -2.54,
+            3.575
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        }
+      ],
+      "pins": [
+        {
+          "number": "1",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": "2",
+          "xy": [
+            0,
+            -2.54
+          ]
+        },
+        {
+          "number": "3",
+          "xy": [
+            2.54,
+            0
+          ]
+        },
+        {
+          "number": "4",
+          "xy": [
+            2.54,
+            -2.54
+          ]
+        },
+        {
+          "number": "5",
+          "xy": [
+            5.08,
+            0
+          ]
+        },
+        {
+          "number": "6",
+          "xy": [
+            5.08,
+            -2.54
+          ]
+        },
+        {
+          "number": "7",
+          "xy": [
+            7.62,
+            0
+          ]
+        },
+        {
+          "number": "8",
+          "xy": [
+            7.62,
+            -2.54
+          ]
+        },
+        {
+          "number": "9",
+          "xy": [
+            10.16,
+            0
+          ]
+        },
+        {
+          "number": "10",
+          "xy": [
+            10.16,
+            -2.54
+          ]
+        },
+        {
+          "number": "11",
+          "xy": [
+            12.7,
+            0
+          ]
+        },
+        {
+          "number": "12",
+          "xy": [
+            12.7,
+            -2.54
+          ]
+        },
+        {
+          "number": "13",
+          "xy": [
+            15.24,
+            0
+          ]
+        },
+        {
+          "number": "14",
+          "xy": [
+            15.24,
+            -2.54
+          ]
+        },
+        {
+          "number": "15",
+          "xy": [
+            17.78,
+            0
+          ]
+        },
+        {
+          "number": "16",
+          "xy": [
+            17.78,
+            -2.54
+          ]
+        },
+        {
+          "number": "17",
+          "xy": [
+            20.32,
+            0
+          ]
+        },
+        {
+          "number": "18",
+          "xy": [
+            20.32,
+            -2.54
+          ]
+        },
+        {
+          "number": "19",
+          "xy": [
+            22.86,
+            0
+          ]
+        },
+        {
+          "number": "20",
+          "xy": [
+            22.86,
+            -2.54
+          ]
+        },
+        {
+          "number": "21",
+          "xy": [
+            25.4,
+            0
+          ]
+        },
+        {
+          "number": "22",
+          "xy": [
+            25.4,
+            -2.54
+          ]
+        },
+        {
+          "number": "23",
+          "xy": [
+            27.94,
+            0
+          ]
+        },
+        {
+          "number": "24",
+          "xy": [
+            27.94,
+            -2.54
+          ]
+        },
+        {
+          "number": "25",
+          "xy": [
+            30.48,
+            0
+          ]
+        },
+        {
+          "number": "26",
+          "xy": [
+            30.48,
+            -2.54
+          ]
+        },
+        {
+          "number": "27",
+          "xy": [
+            33.02,
+            0
+          ]
+        },
+        {
+          "number": "28",
+          "xy": [
+            33.02,
+            -2.54
+          ]
+        },
+        {
+          "number": "29",
+          "xy": [
+            35.56,
+            0
+          ]
+        },
+        {
+          "number": "30",
+          "xy": [
+            35.56,
+            -2.54
+          ]
+        },
+        {
+          "number": "31",
+          "xy": [
+            38.1,
+            0
+          ]
+        },
+        {
+          "number": "32",
+          "xy": [
+            38.1,
+            -2.54
+          ]
+        },
+        {
+          "number": "33",
+          "xy": [
+            40.64,
+            0
+          ]
+        },
+        {
+          "number": "34",
+          "xy": [
+            40.64,
+            -2.54
+          ]
+        },
+        {
+          "number": "35",
+          "xy": [
+            43.18,
+            0
+          ]
+        },
+        {
+          "number": "36",
+          "xy": [
+            43.18,
+            -2.54
+          ]
+        },
+        {
+          "number": "37",
+          "xy": [
+            45.72,
+            0
+          ]
+        },
+        {
+          "number": "38",
+          "xy": [
+            45.72,
+            -2.54
+          ]
+        },
+        {
+          "number": "39",
+          "xy": [
+            48.26,
+            0
+          ]
+        },
+        {
+          "number": "40",
+          "xy": [
+            48.26,
+            -2.54
+          ]
+        }
+      ],
+      "dimensions": {
+        "A": 48.26,
+        "B": 53.14,
+        "C": 51.3,
+        "core_depth": 8.2,
+        "outer_lock_envelope": 9.75,
+        "height": 10.9,
+        "cavity_depth": 6.35,
+        "cavity_height": 7.6,
+        "floor": 3.3000000000000007,
+        "pin_square": 0.65,
+        "pin_tip_z": 10.05,
+        "tail": 2.9
+      },
+      "omitted": [
+        "latch contour",
+        "pin tips/chamfers",
+        "molded feet and recesses",
+        "mating cable housing and service volume"
+      ],
+      "acceptance": "PROVISIONAL_VISUALIZATION_ONLY",
+      "filename": "Molex_90130-1140_J10_PROVISIONAL.wrl",
+      "bytes": 36039,
+      "sha256": "d670d4b58c1085331c2f283a9387b1dc39c828a126c3257bee5f8b16e94e4b3c",
+      "bounds_mm": {
+        "min": [
+          -2.4400000000000013,
+          -6.145,
+          -2.9000000000000004
+        ],
+        "max": [
+          50.7,
+          3.605,
+          10.9
+        ]
+      }
+    },
+    {
+      "ref": "J3",
+      "mpn": "43650-0215",
+      "kind": "envelope_and_solder_tails_only",
+      "source": "Molex SD-43650-006 F1 sheet1, exact finish-A selection",
+      "items": [
+        {
+          "label": "OUTER_BODY_ENVELOPE_NOT_SOLID",
+          "size": [
+            9.65,
+            4.37,
+            9.9
+          ],
+          "center": [
+            1.5,
+            0.285,
+            4.95
+          ],
+          "color": [
+            0.1,
+            0.12,
+            0.15
+          ],
+          "transparency": 0.4,
+          "role": "nominal_bounding_envelope"
+        },
+        {
+          "label": "TAIL_1",
+          "size": [
+            0.64,
+            0.64,
+            3.18
+          ],
+          "center": [
+            0,
+            0,
+            -1.59
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        },
+        {
+          "label": "TAIL_2",
+          "size": [
+            0.64,
+            0.64,
+            3.18
+          ],
+          "center": [
+            3,
+            0,
+            -1.59
+          ],
+          "color": [
+            0.7,
+            0.72,
+            0.74
+          ],
+          "transparency": 0,
+          "role": "nominal_geometry"
+        }
+      ],
+      "pins": [
+        {
+          "number": "1",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "number": "2",
+          "xy": [
+            3,
+            0
+          ]
+        }
+      ],
+      "peg_centers_only": [
+        [
+          -3,
+          1.96
+        ],
+        [
+          6,
+          1.96
+        ]
+      ],
+      "dimensions": {
+        "body_length": 9.65,
+        "body_depth": 4.37,
+        "height": 9.9,
+        "pin_square": 0.64,
+        "tail": 3.18,
+        "pitch": 3
+      },
+      "omitted": [
+        "all cavity walls/opening and above-body contacts",
+        "plastic pegs: actual diameter/length not established",
+        "latch projection/undercut",
+        "molded standoffs, tapered edges, retention kinks",
+        "mating housing and cable/service envelope"
+      ],
+      "acceptance": "PROVISIONAL_ENVELOPE_ONLY_NO_PEG_OR_CAVITY_FIT_CLAIM",
+      "filename": "Molex_43650-0215_J3_PROVISIONAL.wrl",
+      "bytes": 2540,
+      "sha256": "00ac0034ddfe0b3ac6cd3c5798f4abc315a7c33f54440e40e26ee2aa7835dda8",
+      "bounds_mm": {
+        "min": [
+          -3.325,
+          -1.9000000000000001,
+          -3.18
+        ],
+        "max": [
+          6.325,
+          2.47,
+          9.9
+        ]
+      }
+    }
+  ]
+}

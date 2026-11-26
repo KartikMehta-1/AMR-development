@@ -1,0 +1,6 @@
+{"id":"local-wires-power-caption","operations":[
+ {"sheet":"06_regulators_logic.kicad_sch","name":"delete_schematic_net_label","args":{"netName":"PACK_NEG","position":{"x":198.12,"y":76.2}}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"add_schematic_net_label","args":{"netName":"PACK_NEG","position":[198.12,76.2],"orientation":180}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"rotate_schematic_component","args":{"reference":"#FLG04","angle":0}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"edit_schematic_component","args":{"reference":"#FLG04","fieldPositions":{"Value":{"x":213.36,"y":54.61,"angle":0}}}}
+]}

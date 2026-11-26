@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "footprints": 211,
+  "retained": 188,
+  "additions": 23,
+  "pads_checked": 618,
+  "net_reassignments": [
+    [
+      "RSH3",
+      "1",
+      "/Regulators Logic/ORIN_CONV_OUT_POS",
+      "/Regulators Logic{slash}ORIN_CONV_OUT_POS"
+    ],
+    [
+      "TP14",
+      "1",
+      "/Regulators Logic/USB_5V",
+      "/Regulators Logic{slash}USB_5V"
+    ],
+    [
+      "C30",
+      "2",
+      "/Regulators Logic/USB_5V",
+      "/Regulators Logic{slash}USB_5V"
+    ],
+    [
+      "U9",
+      "5",
+      "/Regulators Logic/USB_5V",
+      "/Regulators Logic{slash}USB_5V"
+    ],
+    [
+      "U9",
+      "12",
+      "/Regulators Logic/USB_5V",
+      "/Regulators Logic{slash}USB_5V"
+    ],
+    [
+      "R43",
+      "1",
+      "/Regulators Logic/USB_5V",
+      "/Regulators Logic{slash}USB_5V"
+    ],
+    [
+      "R45",
+      "1",
+      "/Regulators Logic/USB_5V",
+      "/Regulators Logic{slash}USB_5V"
+    ]
+  ],
+  "custom_power_pads": 4,
+  "paste_windows": 12,
+  "schematic_nets": 146,
+  "save_reopen_verified": false,
+  "geometry_tolerance_mm": 2e-06,
+  "paste_query_limit": "fill/stroke absent from graphic query; native export required",
+  "scope": "integration evidence, not layout/fabrication readiness"
+}

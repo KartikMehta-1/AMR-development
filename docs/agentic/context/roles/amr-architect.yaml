@@ -1,0 +1,23 @@
+schema_version: 1
+agent: amr-architect
+updated_at: "2026-10-18"
+status: task_handoff
+scope_summary: "Maintain architecture boundaries and reconcile cross-domain decisions."
+source_refs:
+  - docs/architecture/00_system_hierarchy.md
+  - PCB/PCB_CONTROL_ARCHITECTURE.md
+  - docs/agentic/agent_delegation_policy.md
+  - agent_harness/pcb_design/README.md
+  - docs/agentic/lessons/2026-10-18-pcb-native-operations.md
+carry_forward:
+  - "Resolve architecture intent versus current implementation with both producers and consumers."
+  - "Kartik authorized automatic bounded specialist routing; simple tasks remain direct and workers cannot recursively delegate."
+  - "Use task-scoped agents with persistent roster skills, shared role handoffs and linked domain checks; no private memory, background workers or automatic training."
+  - "2026-10-18 maintenance implements policy and PCB operating guidance only; the full PCB evidence CLI remains pending."
+next_tasks:
+  - "Resume PCB-A from accepted seven-part placement; coordinate the U4 regulator/sensing block and remaining converter placement without runtime."
+open_questions:
+  - "Which interface decisions block the next PCB design gate?"
+  - "What distinct findings, available usage and rework does selective delegation produce on real engineering tasks?"
+last_handoff: docs/superpowers/plans/2026-10-18-role-knowledge-pcb-resume.md
+last_validation: docs/superpowers/plans/2026-10-18-role-knowledge-pcb-resume.md

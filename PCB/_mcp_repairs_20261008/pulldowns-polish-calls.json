@@ -1,0 +1,348 @@
+[
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R51",
+      "position": {
+        "x": 297.18,
+        "y": 40.64
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R51 from (297.18, 40.64) to (297.18, 40.64)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 309.88,
+        "y": 48.26
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        297.18,
+        48.26
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [297.18, 48.26]\",\n  \"actual_position\": [\n    297.18,\n    48.26\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 309.88,
+        "y": 77.47
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        297.18,
+        77.47
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [297.18, 77.47]\",\n  \"actual_position\": [\n    297.18,\n    77.47\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 309.88,
+        "y": 107.95
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        297.18,
+        107.95
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [297.18, 107.95]\",\n  \"actual_position\": [\n    297.18,\n    107.95\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 309.88,
+        "y": 137.16
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        297.18,
+        137.16
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [297.18, 137.16]\",\n  \"actual_position\": [\n    297.18,\n    137.16\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 309.88,
+        "y": 172.72
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        297.18,
+        172.72
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [297.18, 172.72]\",\n  \"actual_position\": [\n    297.18,\n    172.72\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 289.56,
+        "y": 250.19
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        276.86,
+        250.19
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [276.86, 250.19]\",\n  \"actual_position\": [\n    276.86,\n    250.19\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 242,
+      "y1": 15,
+      "x2": 351,
+      "y2": 82,
+      "width": 1800,
+      "height": 1100,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-upper-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 242,
+      "y1": 76,
+      "x2": 403,
+      "y2": 142,
+      "width": 2200,
+      "height": 1000,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-middle-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 242,
+      "y1": 137,
+      "x2": 403,
+      "y2": 181,
+      "width": 2200,
+      "height": 750,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-lower-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 230,
+      "y1": 212,
+      "x2": 355,
+      "y2": 263,
+      "width": 2100,
+      "height": 850,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-opto-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view",
+    "args": {
+      "width": 5000,
+      "height": 3500,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-sheet07-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "export_schematic_pdf",
+    "args": {
+      "outputPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-final.pdf",
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Exported schematic PDF to D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-final.pdf"
+      }
+    ],
+    "isError": false
+  }
+]

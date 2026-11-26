@@ -1,0 +1,25 @@
+{
+  "components": 194,
+  "named_nets": 135,
+  "physical_footprints": 190,
+  "physical_pads": 600,
+  "existing_real_net_memberships": "PASS unchanged",
+  "all_other_source_objects_files": "PASS unchanged",
+  "all_board_objects_except_two_unused_declarations": "PASS unchanged",
+  "every_physical_pad_net": "PASS",
+  "erc": 0,
+  "drc_violations": 0,
+  "unconnected": 439,
+  "schematic_parity": 4,
+  "remaining_parity": [
+    "J7 DNP",
+    "J11 DNP",
+    "K2 DNP",
+    "RPRE1 DNP"
+  ],
+  "routing": "NOT STARTED",
+  "hardware_simulation": "NOT RUN",
+  "visual": "PENDING separate actual image inspection",
+  "board_sha256": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4",
+  "sheet06_sha256": "87f87d92154f9e61239a35cbc72a7d8cc2c73b80f0309b2d4a34a69c4012a3ab"
+}

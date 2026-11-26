@@ -1,0 +1,32 @@
+{
+  "status": "BOUNDED_PLACEMENT_ACCEPTED_CLOSEOUT_PENDING",
+  "independent_review": {
+    "verdict": "GO_FOR_SEVEN_POSES_ONLY",
+    "reviewer": "/root/metadata_release_review",
+    "provenance": "Final main gate messages in this same conversation, reconciled 2026-10-18; no new native check claimed",
+    "bound_snapshot_sha256": "28a7415e4ea4d705e96f51c9594339bc854c72f7005a62dbfb900f20570f93ba"
+  },
+  "closeout": "Physical Escape stopped computer use before normal editor closure and final post-close display-preference accounting; no further UI action performed in this maintenance task",
+  "scope": "Seven existing footprint poses only; no circuit, copper, rule, outline or library change",
+  "board_sha256": "7e632e0e1033b88c4aeed3ee967e691d7f6b04edd95f1c6fb5c7c8bca8107d64",
+  "previous_board_sha256": "a66a48c92734ac0137cbce4112dca64888c50b07bf94f0e7b67bc0a0c4e3ca77",
+  "qualified_copy_byte_identity": true,
+  "main_snapshot": "native-main-reopened.json",
+  "main_snapshot_sha256": "28a7415e4ea4d705e96f51c9594339bc854c72f7005a62dbfb900f20570f93ba",
+  "reopened_exact_canonical_ipc_identity": true,
+  "footprints": 211,
+  "physical_pads": 638,
+  "named_board_nets": 144,
+  "held_footprints": 204,
+  "changed_pose_references": ["U3", "D10", "L4", "C12", "C13", "C14", "C15"],
+  "all_inventory_pads_local_graphics_equal_qualified_reopened_copy": true,
+  "position_rows": 191,
+  "testpoints_in_position_output": 0,
+  "main_copy_position_csv_equal": true,
+  "main_copy_rendered_png_byte_equal": true,
+  "drc": {"total": 624, "unrouted": 474, "library_warnings": 146, "intentional_unassigned_reservations": 4, "new_findings": 0},
+  "placement_score": {"score": 30, "verdict": "hard_fail", "held_outside_outline": 23},
+  "routing_added": false,
+  "fabrication_ready": false,
+  "hardware_tests_performed": false
+}

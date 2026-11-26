@@ -1,0 +1,327 @@
+[
+  {
+    "path": "01_pack_entry.kicad_sch",
+    "sha256": "0076F81811F3C232CCABE27F3CE3C59D22E174F0C4EA0FFDDA8110E9C1870AD2",
+    "bytes": 118560
+  },
+  {
+    "path": "02_branch_fuses.kicad_sch",
+    "sha256": "AF8E84D09D501810932B108746DF4B62F3FE33D2E164D4B6F37E3173684CCA28",
+    "bytes": 29864
+  },
+  {
+    "path": "03_drive_safety.kicad_sch",
+    "sha256": "8B16749BF97F8CCDA25129680556DB84EB72B11D47FF8885BC5CEC99056ABC4C",
+    "bytes": 86890
+  },
+  {
+    "path": "04_arm_safety.kicad_sch",
+    "sha256": "F7AE56EEF0335F31249B1B0039FF8AD8ACEF24CB88388382BB3B19A3A14C5D6A",
+    "bytes": 91131
+  },
+  {
+    "path": "05_current_monitoring.kicad_sch",
+    "sha256": "441363059A7DE0F1927BDC327B5AFC4E3F0DA31B6C21C0D0D4CB29CBEE05D1CA",
+    "bytes": 162166
+  },
+  {
+    "path": "06_regulators_logic.kicad_sch",
+    "sha256": "6FA210DA2A2BB56B96A2DAA6E6FCA4A3651F5EC6B16C4F8052E196749D19DCC5",
+    "bytes": 226335
+  },
+  {
+    "path": "07_connectors.kicad_sch",
+    "sha256": "CCB3F59E8BD0846F19E3A5618EAEAFB91A37FA3C03AD0E7DF9C9053690E3DC7B",
+    "bytes": 257008
+  },
+  {
+    "path": "08_orin_converter.kicad_sch",
+    "sha256": "8F4FD6F38F22FBAB1F1C1392FC373594AD7C75BAAE65FCA94DED9539608A20A3",
+    "bytes": 73040
+  },
+  {
+    "path": "09_usb_converter.kicad_sch",
+    "sha256": "F13E2BCB92ACF57287DF3CCD31497BFD43ABCE8FC1FB88D70BAEADE56AB3A499",
+    "bytes": 88928
+  },
+  {
+    "path": "AMR_CostMigration.kicad_sym",
+    "sha256": "B0939D488FF2F13B4E70A5149CC910745224FA8F664FAF7980DE16C1883A4B84",
+    "bytes": 7840
+  },
+  {
+    "path": "AMR_Orin_Input.kicad_sym",
+    "sha256": "EAA5EBDCE977C0B8020241372CDF4C7D0A42AAE4DF5218BAA5EFE6A50BDEECDF",
+    "bytes": 5743
+  },
+  {
+    "path": "AMR_Power_Safety_A.kicad_dru",
+    "sha256": "832FA074D221A3226F12A5B8025A92D30CE9FE1B9104DEFE6507EA13C6D7A0B0",
+    "bytes": 542
+  },
+  {
+    "path": "AMR_Power_Safety_A.kicad_pcb",
+    "sha256": "D74B0819D1F254A433CF89F2BD56F99043C4C00A31833DFEF43664104520AF9D",
+    "bytes": 1581373
+  },
+  {
+    "path": "AMR_Power_Safety_A.kicad_prl",
+    "sha256": "144D1760829E2C6563B1685760A23ACAA45FAB80ED92C9FE5E04B6F6BA6D0EEB",
+    "bytes": 2658
+  },
+  {
+    "path": "AMR_Power_Safety_A.kicad_pro",
+    "sha256": "AC9C835963F238A167373A02AAB8603FA761ED455144A7EB9DBB4383155F9F8E",
+    "bytes": 35989
+  },
+  {
+    "path": "AMR_Power_Safety_A.kicad_sch",
+    "sha256": "D2FC2BEB35B6ABB47260B690981F4BE5FB9F2BCB1FF41FD2F5921FEF1EDAB543",
+    "bytes": 62241
+  },
+  {
+    "path": "AMR_Power.bak",
+    "sha256": "47BE67F68803A51BDC3B42702708113882639847026405CEE53C1B29601BCB0F",
+    "bytes": 6722
+  },
+  {
+    "path": "AMR_Power.kicad_sym",
+    "sha256": "675673E26866FA0ACBE30D97D0BA6E82F44C7C2113137422416A74A38D36E9F9",
+    "bytes": 22168
+  },
+  {
+    "path": "fp-info-cache",
+    "sha256": "922FC31D1238E326CFC33A3F2581FA0E18D35AFA21CE1DAC24A0CDF9C8C7446A",
+    "bytes": 4056706
+  },
+  {
+    "path": "fp-lib-table",
+    "sha256": "AF7E7F2CBFAE6261F13EB1EE8C2508529AA5E896B0B37429EFE282D6372B7B25",
+    "bytes": 865
+  },
+  {
+    "path": "sym-lib-table",
+    "sha256": "8DBA00B36670D46AA812AA8B98A7094449D90BD83BF2D6B17C12708626FAE602",
+    "bytes": 809
+  },
+  {
+    "path": "3dmodels\\C_0805_2012Metric.step",
+    "sha256": "9A669C1A2F1EA25B88B401ACEF6EFEAA80A067BD7DA9DB6993DE719A7FBE155C",
+    "bytes": 43618
+  },
+  {
+    "path": "3dmodels\\C_1210_3225Metric.step",
+    "sha256": "F8510481C5044113CF49B0FA6DD54DDAB9224508BD6808E1AFAB8EF0CEFDEFC9",
+    "bytes": 43502
+  },
+  {
+    "path": "3dmodels\\CP_Radial_D10.0mm_P5.00mm.step",
+    "sha256": "7367F35DD5439E325BA3912DE65E9200831FDC6698080FFD056CD268649BA41D",
+    "bytes": 141407
+  },
+  {
+    "path": "3dmodels\\CP_Radial_D8.0mm_P3.50mm.step",
+    "sha256": "ABEDFE603CD28231E16FB158D7B3F8875BE74514F602E356364F48F073D0EF8E",
+    "bytes": 171217
+  },
+  {
+    "path": "3dmodels\\IC_TPSM63610RDFR_B3QFN22.STEP",
+    "sha256": "A722DE37CFEF44317C53B47831D1F244C4AFF5D689A4CD4E35BFAEBBE221D40D",
+    "bytes": 1461644
+  },
+  {
+    "path": "3dmodels\\LICENSE.mjbots-moteus.txt",
+    "sha256": "C71D239DF91726FC519C6EB72D318EC65820627232B2F796219E87DCF35D0AB4",
+    "bytes": 11357
+  },
+  {
+    "path": "3dmodels\\LICENSES.formicidae-tracker.txt",
+    "sha256": "D2E38E8DDFBE9DECA178D0C5683D9A1BBBA1E11A059A5AD7E5F89FE13F18AC95",
+    "bytes": 178
+  },
+  {
+    "path": "3dmodels\\MiniFit-JR-5569-08A2_2.step",
+    "sha256": "20BC7601E466C5023D77CBC547A219D491C6096B1C17075B7C47FD99F3928B7B",
+    "bytes": 469702
+  },
+  {
+    "path": "3dmodels\\Molex_43650-0215_J3_PROVISIONAL.wrl",
+    "sha256": "00AC0034DDFE0B3AC6CD3C5798F4ABC315A7C33F54440E40E26EE2AA7835DDA8",
+    "bytes": 2540
+  },
+  {
+    "path": "3dmodels\\Molex_90130-1120_J8_PROVISIONAL.wrl",
+    "sha256": "A5ADC61AD5291F9A03C5C64225C3B2790AD8C58B72A059D80D6E8A748CF3B01B",
+    "bytes": 20323
+  },
+  {
+    "path": "3dmodels\\Molex_90130-1140_J10_PROVISIONAL.wrl",
+    "sha256": "D670D4B58C1085331C2F283A9387B1DC39C828A126C3257BEE5F8B16E94E4B3C",
+    "bytes": 36039
+  },
+  {
+    "path": "3dmodels\\Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical.step",
+    "sha256": "D554BB3728273FABDA8E977794E79BE847D95DE3337F8503211910BBF143B883",
+    "bytes": 126944
+  },
+  {
+    "path": "3dmodels\\Panasonic_ACB36101_CB1a_T_P_12V_PROVISIONAL.wrl",
+    "sha256": "C80CE3309106904F1A6EDB1D5688EEB0BC1782693DCD9896BC2DA75B0977E58B",
+    "bytes": 4149
+  },
+  {
+    "path": "3dmodels\\Panasonic_ACP331_CP1a_12V_PROVISIONAL.wrl",
+    "sha256": "AA03BCFDFFB1CB45F749A74BF5AD7BE675812D6B5361C29E0E6005CB4C9FE6F1",
+    "bytes": 4108
+  },
+  {
+    "path": "3dmodels\\Phoenix_1720796.stp",
+    "sha256": "E7267B1D01332F12EA12CA6EA2971533DA046811FC5AA1073D4F2DFCC85564C3",
+    "bytes": 4760313
+  },
+  {
+    "path": "3dmodels\\PROVISIONAL_L4_Bourns_SRP1265A-330M_LEADFRAME.wrl",
+    "sha256": "6F18A0FA20C3DDE1D4B4BE0FD9C067C222B4017CB409644246BF4E96B219056E",
+    "bytes": 3412
+  },
+  {
+    "path": "3dmodels\\PROVISIONAL_MOD2_TDK_i1C2W010A120V-001-R_STANDARD3p68.wrl",
+    "sha256": "27F44C71AB5373CA472EC0C7159B2B5FD78D87BE19F5CA0D18FCBBDFBE6A5912",
+    "bytes": 27908
+  },
+  {
+    "path": "3dmodels\\PROVISIONAL_RSH1_Bourns_CSS4J-4026R-1L00F_HMAX2p70.wrl",
+    "sha256": "74DDAAF64C9B6155D2F41CEEC1581F97A772A1B9A94E01E93C04A06AD4647916",
+    "bytes": 4677
+  },
+  {
+    "path": "3dmodels\\R_0603_1608Metric.step",
+    "sha256": "1875571C326D0D9E96F36B4EFEB8094068EF7619F0A449C781CAF0B49C2E5861",
+    "bytes": 40618
+  },
+  {
+    "path": "3dmodels\\R_0805_2012Metric.step",
+    "sha256": "DED342CDB394FB45395227BEAAA75CC390613CF2581B29CD6D22C12ABD6103B2",
+    "bytes": 40592
+  },
+  {
+    "path": "3dmodels\\ssyz019j.pdf",
+    "sha256": "90E8EE02956214D92BA6BDF7EDF2E1C921AB1440D71F7135A03429A05E5F2225",
+    "bytes": 17705
+  },
+  {
+    "path": "3dmodels\\TI_YWP0012A_PROVISIONAL.wrl",
+    "sha256": "A0089E0A2873BE05D67385FB8B93610EAA3D161D3E807E836748F05332DBD772",
+    "bytes": 8939
+  },
+  {
+    "path": "3dmodels\\Vishay_SSOP-4.STEP",
+    "sha256": "72E9BCB76BAE46B9803643A797D86A99B86E1D289708AF7797507DD4137479FD",
+    "bytes": 188941
+  },
+  {
+    "path": "3dmodels\\Vishay_WSK2512_5m_to_200m.stp",
+    "sha256": "5DB533DD5423847B51D33E38AAE9731AD1C178A526C6B0A4E40B933719442BF3",
+    "bytes": 30288
+  },
+  {
+    "path": "3dmodels\\XT30PW-M.step",
+    "sha256": "07FEEEF65874564B2BEA27CF7E6E8FF5AAAD157E80C07D0404778B874427112E",
+    "bytes": 734191
+  },
+  {
+    "path": "3dmodels\\XT60PW-M.step",
+    "sha256": "400DF5CEF1D84542395E0E8BB85782D2437467BCCC672224FE08AD39185DF964",
+    "bytes": 532348
+  },
+  {
+    "path": "AMR_CostMigration.pretty\\Connfly_DS1013_20SSIB1_B_0_ProjectGrid.kicad_mod",
+    "sha256": "825B58937567734CE38FC3F7EA05F80D7585029B541738FCE53BA98BAC766B11",
+    "bytes": 3187
+  },
+  {
+    "path": "AMR_CostMigration.pretty\\Connfly_DS1013_40SSIB1_B_0_ProjectGrid.kicad_mod",
+    "sha256": "45DCD4C5AA257E976834469C973AFC03884C8426C365FA354DEB70A0A6D61A92",
+    "bytes": 5155
+  },
+  {
+    "path": "AMR_CostMigration.pretty\\Keystone_3557-2_ATO_19.81x6.73mm.kicad_mod",
+    "sha256": "C42F2BB653F95528AB800A1AE74EE5B37440F0C8D8830E58D5C476191AF39E6F",
+    "bytes": 1497
+  },
+  {
+    "path": "AMR_CostMigration.pretty\\TI_CSD18540Q5B_MakerLand.kicad_mod",
+    "sha256": "7779C6C368A6723D95F68133388820AA95299923B773B83D584E9E959C940B94",
+    "bytes": 2395
+  },
+  {
+    "path": "AMR_CostMigration.pretty\\TI_RPA0010A_VQFN-HR_3x3mm.kicad_mod",
+    "sha256": "536312B9B8C6FE7FF0F7B1287A7FB429950A1A0A598BC5F5E1156BA028221081",
+    "bytes": 4499
+  },
+  {
+    "path": "AMR_CostMigration.pretty\\Wurth_744325330_WE-HCI1050.kicad_mod",
+    "sha256": "FC16D12054A60B51EFDA7F693EDA72A67F4A37067D4432581C52349A91DBD676",
+    "bytes": 1226
+  },
+  {
+    "path": "AMR_Orin_Input.pretty\\TI_RGE0024M_QFN24_4x4mm_2EP.kicad_mod",
+    "sha256": "272943ED45B133684F7FF942920CDBC81D12A036E1CC6DEF4212E3A9C82A4876",
+    "bytes": 8108
+  },
+  {
+    "path": "AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod",
+    "sha256": "4F68E2F3305C59E631EA13C3A00CB6BC8A15F1B78B8BF34310590CB57FB5EF2C",
+    "bytes": 7381
+  },
+  {
+    "path": "AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod",
+    "sha256": "344431826F087EBA13EFC0E5699362B0487FC79728548CB9CA879FB834EFF376",
+    "bytes": 3120
+  },
+  {
+    "path": "AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+    "sha256": "F09AFDACC6FF580FF359C957F3A41E5D08EBD53BDC853C98F1C94D9532415434",
+    "bytes": 2130
+  },
+  {
+    "path": "AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod",
+    "sha256": "D21A34646979A635764F4B8F703186A1EEF84C52F83E46EBD5F9A5A74FF4CFD7",
+    "bytes": 1091
+  },
+  {
+    "path": "AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod",
+    "sha256": "0A1BB46168DA2D2F837E36F362E0DD7AB216FB93D1264852EC04079B337CD3C8",
+    "bytes": 2796
+  },
+  {
+    "path": "AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod",
+    "sha256": "A0609A30E0B291BB1FB8288F1317120C51A4D5364A4063A7C3643C9B2DCCB621",
+    "bytes": 4710
+  },
+  {
+    "path": "AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod",
+    "sha256": "3C91A34C849D27A6C8843ABB0101FC0381005FB43709B444F9323CC15A34E3A2",
+    "bytes": 1308
+  },
+  {
+    "path": "AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod",
+    "sha256": "186F49B1561D4578900EA30A1D9EA61C8CA90587AE24F6BD170BEDDF9A29BCF1",
+    "bytes": 1167
+  },
+  {
+    "path": "AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "sha256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050",
+    "bytes": 1713
+  },
+  {
+    "path": "AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod",
+    "sha256": "60A8C9F56EC27DB289305E9ED977B7740180DFD5C8D2F419EB6F7DEFFEBBF45E",
+    "bytes": 1368
+  },
+  {
+    "path": "AMR_Power.pretty\\TI_YWP0012A.kicad_mod",
+    "sha256": "B784BF65CBAB4525C014357A1CF13967A5158C618A03EF0BBC0C02B08881294D",
+    "bytes": 3188
+  }
+]

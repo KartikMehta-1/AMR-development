@@ -1,0 +1,1116 @@
+{
+  "id": "pulldowns-plan",
+  "operations": [
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q7_BASE",
+        "position": {
+          "x": 275.59,
+          "y": 43.18
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 280.67,
+          "y": 43.18
+        },
+        "end": {
+          "x": 275.59,
+          "y": 43.18
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 293.37,
+          "y": 43.18
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 288.29,
+          "y": 43.18
+        },
+        "end": {
+          "x": 293.37,
+          "y": 43.18
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 304.8,
+          "y": 38.1
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 309.88,
+          "y": 38.1
+        },
+        "end": {
+          "x": 304.8,
+          "y": 38.1
+        }
+      }
+    },
+    {
+      "name": "rotate_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R51",
+        "angle": 0
+      }
+    },
+    {
+      "name": "move_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R51",
+        "position": {
+          "x": 297.18,
+          "y": 40.64
+        },
+        "preserveWires": false
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R51",
+        "fieldPositions": {
+          "Reference": {
+            "x": 293.37,
+            "y": 38.735,
+            "angle": 0,
+            "justify": "right"
+          },
+          "Value": {
+            "x": 293.37,
+            "y": 42.545,
+            "angle": 0,
+            "justify": "right"
+          }
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            30.48
+          ],
+          [
+            297.18,
+            36.83
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            44.45
+          ],
+          [
+            297.18,
+            48.26
+          ],
+          [
+            309.88,
+            48.26
+          ],
+          [
+            309.88,
+            38.1
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          309.88,
+          48.26
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q8_BASE",
+        "position": {
+          "x": 275.59,
+          "y": 72.39
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 280.67,
+          "y": 72.39
+        },
+        "end": {
+          "x": 275.59,
+          "y": 72.39
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 293.37,
+          "y": 72.39
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 288.29,
+          "y": 72.39
+        },
+        "end": {
+          "x": 293.37,
+          "y": 72.39
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 304.8,
+          "y": 67.31
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 309.88,
+          "y": 67.31
+        },
+        "end": {
+          "x": 304.8,
+          "y": 67.31
+        }
+      }
+    },
+    {
+      "name": "rotate_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R53",
+        "angle": 0
+      }
+    },
+    {
+      "name": "move_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R53",
+        "position": {
+          "x": 297.18,
+          "y": 69.85
+        },
+        "preserveWires": false
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R53",
+        "fieldPositions": {
+          "Reference": {
+            "x": 293.37,
+            "y": 67.945,
+            "angle": 0,
+            "justify": "right"
+          },
+          "Value": {
+            "x": 293.37,
+            "y": 71.755,
+            "angle": 0,
+            "justify": "right"
+          }
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            59.69
+          ],
+          [
+            297.18,
+            66.04
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            73.66
+          ],
+          [
+            297.18,
+            77.47
+          ],
+          [
+            309.88,
+            77.47
+          ],
+          [
+            309.88,
+            67.31
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          309.88,
+          77.47
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q9_BASE",
+        "position": {
+          "x": 275.59,
+          "y": 102.87
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 280.67,
+          "y": 102.87
+        },
+        "end": {
+          "x": 275.59,
+          "y": 102.87
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 293.37,
+          "y": 102.87
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 288.29,
+          "y": 102.87
+        },
+        "end": {
+          "x": 293.37,
+          "y": 102.87
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 304.8,
+          "y": 97.79
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 309.88,
+          "y": 97.79
+        },
+        "end": {
+          "x": 304.8,
+          "y": 97.79
+        }
+      }
+    },
+    {
+      "name": "rotate_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R55",
+        "angle": 0
+      }
+    },
+    {
+      "name": "move_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R55",
+        "position": {
+          "x": 297.18,
+          "y": 100.33
+        },
+        "preserveWires": false
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R55",
+        "fieldPositions": {
+          "Reference": {
+            "x": 293.37,
+            "y": 98.425,
+            "angle": 0,
+            "justify": "right"
+          },
+          "Value": {
+            "x": 293.37,
+            "y": 102.235,
+            "angle": 0,
+            "justify": "right"
+          }
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            90.17
+          ],
+          [
+            297.18,
+            96.52
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            104.14
+          ],
+          [
+            297.18,
+            107.95
+          ],
+          [
+            309.88,
+            107.95
+          ],
+          [
+            309.88,
+            97.79
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          309.88,
+          107.95
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q10_BASE",
+        "position": {
+          "x": 275.59,
+          "y": 132.08
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 280.67,
+          "y": 132.08
+        },
+        "end": {
+          "x": 275.59,
+          "y": 132.08
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 293.37,
+          "y": 132.08
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 288.29,
+          "y": 132.08
+        },
+        "end": {
+          "x": 293.37,
+          "y": 132.08
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 304.8,
+          "y": 127.0
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 309.88,
+          "y": 127.0
+        },
+        "end": {
+          "x": 304.8,
+          "y": 127.0
+        }
+      }
+    },
+    {
+      "name": "rotate_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R57",
+        "angle": 0
+      }
+    },
+    {
+      "name": "move_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R57",
+        "position": {
+          "x": 297.18,
+          "y": 129.54
+        },
+        "preserveWires": false
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R57",
+        "fieldPositions": {
+          "Reference": {
+            "x": 293.37,
+            "y": 127.635,
+            "angle": 0,
+            "justify": "right"
+          },
+          "Value": {
+            "x": 293.37,
+            "y": 131.445,
+            "angle": 0,
+            "justify": "right"
+          }
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            119.38
+          ],
+          [
+            297.18,
+            125.73
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            133.35
+          ],
+          [
+            297.18,
+            137.16
+          ],
+          [
+            309.88,
+            137.16
+          ],
+          [
+            309.88,
+            127.0
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          309.88,
+          137.16
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "ESTOP_LED_BASE",
+        "position": {
+          "x": 275.59,
+          "y": 167.64
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 280.67,
+          "y": 167.64
+        },
+        "end": {
+          "x": 275.59,
+          "y": 167.64
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 293.37,
+          "y": 167.64
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 288.29,
+          "y": 167.64
+        },
+        "end": {
+          "x": 293.37,
+          "y": 167.64
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 304.8,
+          "y": 162.56
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 309.88,
+          "y": 162.56
+        },
+        "end": {
+          "x": 304.8,
+          "y": 162.56
+        }
+      }
+    },
+    {
+      "name": "rotate_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R59",
+        "angle": 0
+      }
+    },
+    {
+      "name": "move_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R59",
+        "position": {
+          "x": 297.18,
+          "y": 165.1
+        },
+        "preserveWires": false
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R59",
+        "fieldPositions": {
+          "Reference": {
+            "x": 293.37,
+            "y": 163.195,
+            "angle": 0,
+            "justify": "right"
+          },
+          "Value": {
+            "x": 293.37,
+            "y": 167.005,
+            "angle": 0,
+            "justify": "right"
+          }
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            154.94
+          ],
+          [
+            297.18,
+            161.29
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            297.18,
+            168.91
+          ],
+          [
+            297.18,
+            172.72
+          ],
+          [
+            309.88,
+            172.72
+          ],
+          [
+            309.88,
+            162.56
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          309.88,
+          172.72
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "OPTO_DRIVER_GATE",
+        "position": {
+          "x": 266.7,
+          "y": 250.19
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 271.78,
+          "y": 250.19
+        },
+        "end": {
+          "x": 266.7,
+          "y": 250.19
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 284.48,
+          "y": 250.19
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 279.4,
+          "y": 250.19
+        },
+        "end": {
+          "x": 284.48,
+          "y": 250.19
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 284.48,
+          "y": 237.49
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "start": {
+          "x": 289.56,
+          "y": 237.49
+        },
+        "end": {
+          "x": 284.48,
+          "y": 237.49
+        }
+      }
+    },
+    {
+      "name": "rotate_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R73",
+        "angle": 0
+      }
+    },
+    {
+      "name": "move_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R73",
+        "position": {
+          "x": 276.86,
+          "y": 242.57
+        },
+        "preserveWires": false
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R73",
+        "fieldPositions": {
+          "Reference": {
+            "x": 273.05,
+            "y": 240.665,
+            "angle": 0,
+            "justify": "right"
+          },
+          "Value": {
+            "x": 273.05,
+            "y": 244.475,
+            "angle": 0,
+            "justify": "right"
+          }
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            276.86,
+            229.87
+          ],
+          [
+            276.86,
+            238.76
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            276.86,
+            246.38
+          ],
+          [
+            276.86,
+            250.19
+          ],
+          [
+            289.56,
+            250.19
+          ],
+          [
+            289.56,
+            237.49
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          289.56,
+          250.19
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "ESTOP_LED_BASE",
+        "position": {
+          "x": 279.4,
+          "y": 154.94
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "ESTOP_LED_BASE",
+        "position": [
+          279.4,
+          154.94
+        ],
+        "orientation": 0
+      }
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "x1": 242,
+        "y1": 15,
+        "x2": 351,
+        "y2": 82,
+        "width": 1800,
+        "height": 1100
+      },
+      "image": "pulldowns-upper.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "x1": 242,
+        "y1": 76,
+        "x2": 403,
+        "y2": 142,
+        "width": 2200,
+        "height": 1000
+      },
+      "image": "pulldowns-middle.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "x1": 242,
+        "y1": 137,
+        "x2": 403,
+        "y2": 181,
+        "width": 2200,
+        "height": 750
+      },
+      "image": "pulldowns-lower.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "x1": 230,
+        "y1": 212,
+        "x2": 355,
+        "y2": 263,
+        "width": 2100,
+        "height": 850
+      },
+      "image": "pulldowns-opto.png"
+    },
+    {
+      "name": "get_schematic_view",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "width": 5000,
+        "height": 3500
+      },
+      "image": "pulldowns-sheet07.png"
+    },
+    {
+      "name": "export_schematic_pdf",
+      "sheet": "AMR_Power_Safety_A.kicad_sch",
+      "args": {
+        "outputPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-after.pdf"
+      }
+    }
+  ]
+}

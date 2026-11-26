@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "canonical_board_sha256": "c9702349341d475799caa207212b854ab4ea2c2e419ab731540603cb8366445b",
+  "unchanged_project_sha256": "ba4367ea0f32b4cb433aa9d2a2a5eaf0c74b2a16696a00ab132422c6f0352c2d",
+  "promoted_asset_count": 13,
+  "canonical_erc_errors": 0,
+  "canonical_erc_warnings": 0,
+  "saved_drc_evidence": "final-drc.json",
+  "evidence_bound_to_reviewed_hash": true
+}

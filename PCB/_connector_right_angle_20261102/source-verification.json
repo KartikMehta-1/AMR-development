@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "source_components": 221,
+  "source_nets": 149,
+  "connector_contacts": 60,
+  "source_connectivity_preserved": true,
+  "issues": [],
+  "limits": "Project-defined contact numbers; key/model geometry and harness fit remain prototype verification, not factory numbering or fabrication approval."
+}

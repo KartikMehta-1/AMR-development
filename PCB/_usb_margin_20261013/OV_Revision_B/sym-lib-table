@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "USB_Protection") (type "KiCad") (uri "${KIPRJMOD}/USB_Protection.kicad_sym") (options "") (descr "RevB isolated source candidate, not integrated")))

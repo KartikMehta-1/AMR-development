@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "changed_hidden_MPNs": {
+    "C8": "GRM21BR71H104KA01L",
+    "C9": "C0805C220J5GACTU",
+    "R4": "CRCW080515K8FKEA",
+    "R5": "CRCW0805100RFKEA"
+  },
+  "components": 17,
+  "nets": 12,
+  "all_17_MPNs_selected": true,
+  "graph_values_footprints_UUIDs_preserved": true,
+  "board_and_main_preserved": true,
+  "ERC": 0,
+  "DRC_geometry": 0,
+  "parity": 0,
+  "unconnected": 50,
+  "schematic_sha256": "fe82127a576651422ba617b88571c74552594e8d042235eef44fa5a0531c3862",
+  "qualification": "NOT physical/fabrication approval"
+}

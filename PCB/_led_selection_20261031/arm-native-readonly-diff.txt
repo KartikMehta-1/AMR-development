@@ -1,0 +1,45 @@
+--- before
++++ after
+@@ -4688,7 +4688,7 @@
+ 				)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C170KGKT.PDF"
+ 			(at 158.64 80.4 0)
+ 			(hide yes)
+ 			(show_name no)
+@@ -4735,5 +4735,32 @@
+ 				)
+ 			)
+ 		)
+-	)
++	
++		(property "MPN" "LTST-C170KGKT"
++			(at 227.33 134.62 0)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Manufacturer" "Lite-On"
++			(at 227.33 134.62 0)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Manufacturer Part Number" "LTST-C170KGKT"
++			(at 227.33 134.62 0)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		))
+ )

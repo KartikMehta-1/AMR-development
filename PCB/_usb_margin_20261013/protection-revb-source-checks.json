@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "exact native graph/identity only",
+  "components": 25,
+  "physical": 23,
+  "excluded_context": [
+    "X1",
+    "U9"
+  ],
+  "nets": 21,
+  "ERC": 0,
+  "sch_sha256": "f471189b4c27d7dc859cab7d7a87b54608ce9442cd3213a9e8f4f87256c3c711",
+  "main_unchanged": true,
+  "full_error_POR_dynamic_physical": "HOLD"
+}

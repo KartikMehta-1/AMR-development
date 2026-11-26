@@ -1,0 +1,9 @@
+{
+  "parser": "PASS",
+  "version": "9.0.6",
+  "physical_legs": 4,
+  "pad_position_and_drill_match": "PASS",
+  "selection": "same candidate for K3 and K5",
+  "live_assignment": "NOT DONE",
+  "fabrication": "HOLD"
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-19",
+  "status": "OFFLINE_ACTUAL_ORIN8_GEOMETRY_PASS",
+  "verdict": "Keep the observed8nativeposes; no numericalcorrection recommended by this screen.",
+  "source": {
+    "saved_copy": "PCB\\_layout_converters_20261018\\copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "saved_copy_sha256": "b395e12d0db4fd8280edc26a9886d10adc4a06af24e7df5b84fd2202a82dd9ff",
+    "base_geometry": "PCB/_layout_phase1_20261017/native-main-reopened.json",
+    "base_reference_strokes": "PCB/_layout_phase1_20261017/native-main-front.svg",
+    "accepted_held_pose_overlay": "PCB/_layout_phase2_20261018/analysis/proposal.json",
+    "expected_proposal": "PCB/_layout_converters_20261018/analysis/proposal-orin.json"
+  },
+  "saved_native_pose_readback": {
+    "actual_count": 211,
+    "actual8": {
+      "MOD2": [
+        180.5,
+        165.799999,
+        0
+      ],
+      "C50": [
+        163,
+        173.5,
+        0
+      ],
+      "C51": [
+        174.5,
+        175.024999,
+        90
+      ],
+      "C52": [
+        174.5,
+        181.524999,
+        90
+      ],
+      "C53": [
+        217,
+        190,
+        0
+      ],
+      "C54": [
+        208.5,
+        180.024999,
+        90
+      ],
+      "C55": [
+        208.5,
+        187.024999,
+        90
+      ],
+      "R90": [
+        173.825,
+        164,
+        0
+      ]
+    },
+    "reference_property_local_at": {
+      "MOD2": "10.21 -5.2 0",
+      "C50": "2.5 -6.25 0",
+      "C51": "0 -2.3 90",
+      "C52": "0 -2.3 90",
+      "C53": "2.5 -6.25 0",
+      "C54": "0 -2.3 90",
+      "C55": "0 -2.299999 90",
+      "R90": "0 -1.43 0"
+    },
+    "held_pose_mismatches": [],
+    "tolerance_mm": 0.00001
+  },
+  "geometry": {
+    "method": "Current savednativecopyposes read independently, then applied to pinnedfullsnapshot localcourtyard/body/pads andbaselineF.SilkSglyphs; all211references included. Conservativeunionofallcourtyardloops,0.03mm envelopeexpansion; referenceglyph0.2mm/pad0.1mm expansions. Sameboundedofflineprocedureasqualifiedproposal.",
+    "ordered_comparisons": 1680,
+    "courtyard_overlaps": [],
+    "minimum_expanded_courtyard_gap_mm": 0.8400000000000034,
+    "minimum_pair": [
+      "MOD2",
+      "C52"
+    ],
+    "minimum_raw_courtyard_gap_mm": 0.9,
+    "reference_body_pad_silk_envelope_hits": [],
+    "outside": [],
+    "pad_center_distances_mm": {
+      "C50.1_MOD2.1": 18.200275,
+      "C51.1_MOD2.1": 6.324555,
+      "C52.1_MOD2.1": 7.5,
+      "C54.1_MOD2.6": 8.962521,
+      "C55.1_MOD2.6": 8.040324,
+      "R90.1_MOD2.3": 7.712976
+    },
+    "bounds": {
+      "MOD2": {
+        "courtyard": [
+          176.97,
+          162.269999,
+          204.45000000000002,
+          189.75000000000003
+        ],
+        "ref": [
+          188.67670000000004,
+          159.85609900000003,
+          192.791,
+          161.256099
+        ],
+        "body": [
+          177.47,
+          162.769999,
+          203.95000000000002,
+          189.25000000000003
+        ]
+      },
+      "C50": {
+        "courtyard": [
+          160.22,
+          168.22,
+          170.78,
+          178.78
+        ],
+        "ref": [
+          164.0381,
+          166.5061,
+          166.9619,
+          167.90609999999998
+        ],
+        "body": [
+          160.47,
+          168.47,
+          170.53,
+          178.53
+        ]
+      },
+      "C51": {
+        "courtyard": [
+          172.87,
+          172.694999,
+          176.13,
+          177.35499900000002
+        ],
+        "ref": [
+          171.45610000000002,
+          173.563099,
+          172.8561,
+          176.48689900000002
+        ],
+        "body": [
+          173.22,
+          173.394999,
+          175.78,
+          176.655
+        ]
+      },
+      "C52": {
+        "courtyard": [
+          172.87,
+          179.194999,
+          176.13,
+          183.85499900000002
+        ],
+        "ref": [
+          171.45610000000002,
+          180.063099,
+          172.8561,
+          182.98689900000002
+        ],
+        "body": [
+          173.22,
+          179.894999,
+          175.78,
+          183.155
+        ]
+      },
+      "C53": {
+        "courtyard": [
+          214.22,
+          184.72,
+          224.78,
+          195.28
+        ],
+        "ref": [
+          218.0381,
+          183.0061,
+          220.9619,
+          184.40609999999998
+        ],
+        "body": [
+          214.47,
+          184.97,
+          224.53,
+          195.03
+        ]
+      },
+      "C54": {
+        "courtyard": [
+          206.87,
+          177.694999,
+          210.13,
+          182.35499900000002
+        ],
+        "ref": [
+          205.4085,
+          178.515499,
+          206.85609999999997,
+          181.48689900000002
+        ],
+        "body": [
+          207.22,
+          178.394999,
+          209.78,
+          181.655
+        ]
+      },
+      "C55": {
+        "courtyard": [
+          206.87,
+          184.694999,
+          210.130001,
+          189.35499900000002
+        ],
+        "ref": [
+          205.4561,
+          185.563099,
+          206.85609999999997,
+          188.48689900000002
+        ],
+        "body": [
+          207.22,
+          185.394999,
+          209.78,
+          188.655
+        ]
+      },
+      "R90": {
+        "courtyard": [
+          172.315,
+          163.24,
+          175.33499999999998,
+          164.76
+        ],
+        "ref": [
+          172.41070000000002,
+          161.8261,
+          175.2869,
+          163.22609999999997
+        ],
+        "body": [
+          172.99499999999998,
+          163.5575,
+          174.655,
+          164.4425
+        ]
+      }
+    }
+  },
+  "boundaries": {
+    "circuit": "No circuit/net/pin/rail behavior change proposed; all input/output/commonreturn/enableNCcontracts retained.",
+    "scope": "Only8actualOrinposes; other203heldposeidentityconfirmed. USB15remainoutsideatthischeckpoint.",
+    "electrical": "Initialfunctionalplacementonly. Pad-centerdistances are not routedlooplengths; longF6/RSH3branchcorridors,actualreturn/copper,thermal/stability/carrier/input/outputqualification remainopen.",
+    "evidence": "This is geometryreplay, not independentfullnativeUUID/unit/model/pad/artworkpreservationproof, nativeDRC, finalrenderedvisualgate or fabricationacceptance. Nativepropertyreferenceatvaluesareconsistentwiththepredictedrotations; actualrenderstillrequired."
+  },
+  "next_handoff": "Primary runs/records savednativeDRC, renderedOrincloseviews andtargetedreadback; independentreviewerreconcilesnativepreservation. ProceedUSBonlyagainstacceptedactualOrinpositions."
+}

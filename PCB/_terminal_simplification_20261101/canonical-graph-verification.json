@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "component_count": 223,
+  "net_count": 149,
+  "all_pin_net_memberships_identical": true,
+  "changed_refs": [
+    "J2",
+    "J6",
+    "MOD1"
+  ],
+  "physical_terminal_count": 4,
+  "issues": [],
+  "limits": "Exported graph/fields only; native geometry, hidden field visibility, PCB and thermal qualification are separate."
+}

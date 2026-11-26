@@ -1,0 +1,81 @@
+[
+  {
+    "name": "get_schematic_component",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "reference": "Q6"
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "Component Q6 at (234.95, 139.7, angle=180°)\nFields:\n  Reference: \"Q6\" @ (228.6, 138.4299, angle=0°)\n  Value: \"2N7002P - provisional\" @ (228.6, 140.9699, angle=0°)\n  Footprint: \"Package_TO_SOT_SMD:SOT-23\" @ (229.87, 137.795, angle=0°)\n  Datasheet: \"https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF\" @ (229.87, 135.89, angle=0°)\n  Description: \"0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23\" @ (234.95, 139.7, angle=0°)"
+      }
+    ]
+  },
+  {
+    "name": "get_schematic_component",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "reference": "R42"
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "Component R42 at (215.9, 119.38, angle=0°)\nFields:\n  Reference: \"R42\" @ (219.71, 119.38, angle=90°)\n  Value: \"806 Ω, 1%\" @ (217.932, 119.38, angle=90°)\n  Footprint: \"\" @ (214.122, 119.38, angle=90°)\n  Datasheet: \"~\" @ (215.9, 119.38, angle=0°)\n  Description: \"Resistor\" @ (215.9, 119.38, angle=0°)"
+      }
+    ]
+  },
+  {
+    "name": "lint_schematic_cosmetic",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "passes": [
+        "orient_labels"
+      ],
+      "dryRun": true
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "[dry run] orient_labels: 17 label(s) reoriented (43 not on a pin, untouched)"
+      }
+    ]
+  },
+  {
+    "name": "suggest_schematic_declutter",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "apply": false
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"proposals\":[{\"type\":\"net\",\"name\":\"ORIN_CONV_OUT_POS\",\"at\":[101.6,170.18],\"from_angle\":0,\"to_angle\":180,\"from_justify\":\"left\",\"to_justify\":\"right\"},{\"type\":\"net\",\"name\":\"PACK_NEG\",\"at\":[200.66,92.71],\"from_angle\":180,\"to_angle\":0,\"from_justify\":\"right\",\"to_justify\":\"left\"},{\"type\":\"net\",\"name\":\"LM2596_SW\",\"at\":[128.27,35.56],\"from_angle\":0,\"to_angle\":90,\"from_justify\":\"left\",\"to_justify\":\"left\"},{\"type\":\"net\",\"name\":\"PACK_NEG\",\"at\":[113.03,173.99],\"from_angle\":180,\"to_angle\":270,\"from_justify\":\"right\",\"to_justify\":\"right\"}],\"score\":{\"overlaps_before\":18,\"overlaps_after\":14},\"applied\":false,\"summary\":{\"labels\":41,\"obstacles\":55,\"reoriented\":4,\"margin_mm\":0.3,\"note\":\"Dry run — schematic unchanged. Re-run with apply=true to write the new label orientations.\"},\"_backend\":\"swig\",\"_realtime\":false}"
+      }
+    ]
+  },
+  {
+    "name": "get_schematic_view_region",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "x1": 192,
+      "y1": 110,
+      "x2": 267,
+      "y2": 159,
+      "width": 1500,
+      "height": 980
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\before-usb-control.png",
+        "mimeType": "image/png"
+      }
+    ]
+  }
+]

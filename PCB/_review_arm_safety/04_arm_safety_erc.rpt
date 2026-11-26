@@ -1,0 +1,41 @@
+ERC report (2026-08-26T21:49:30+0530, Encoding UTF8)
+
+***** Sheet /
+[label_dangling]: Label not connected to anything
+    ; error
+    @(31.75 mm, 36.83 mm): Hierarchical Label 'ARM_7V5_UNSW_POS'
+[pin_not_connected]: Hierarchical label "ARM_7V5_UNSW_POS" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(31.75 mm, 36.83 mm): Hierarchical Label 'ARM_7V5_UNSW_POS'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(85.09 mm, 22.86 mm): Hierarchical Label 'ARM_SHUNT_KELVIN_P'
+[pin_not_connected]: Hierarchical label "ARM_SHUNT_KELVIN_P" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(85.09 mm, 22.86 mm): Hierarchical Label 'ARM_SHUNT_KELVIN_P'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(90.17 mm, 22.86 mm): Hierarchical Label 'ARM_SHUNT_KELVIN_N'
+[pin_not_connected]: Hierarchical label "ARM_SHUNT_KELVIN_N" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(90.17 mm, 22.86 mm): Hierarchical Label 'ARM_SHUNT_KELVIN_N'
+[pin_not_connected]: Hierarchical label "ARM_ENABLE_REQ_POS" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(31.75 mm, 91.44 mm): Hierarchical Label 'ARM_ENABLE_REQ_POS'
+[pin_not_connected]: Hierarchical label "ARM_ESTOP_OK_POS" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.48 mm, 102.87 mm): Hierarchical Label 'ARM_ESTOP_OK_POS'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(25.40 mm, 172.72 mm): Hierarchical Label 'ARM_INHIBIT_HI'
+[pin_not_connected]: Hierarchical label "ARM_INHIBIT_HI" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(25.40 mm, 172.72 mm): Hierarchical Label 'ARM_INHIBIT_HI'
+[pin_not_connected]: Hierarchical label "ARM_PWR_OUT_POS" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(195.58 mm, 36.83 mm): Hierarchical Label 'ARM_PWR_OUT_POS'
+[pin_not_connected]: Hierarchical label "PACK_NEG" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(176.53 mm, 151.13 mm): Hierarchical Label 'PACK_NEG'
+
+ ** ERC messages: 12  Errors 12  Warnings 0

@@ -1,0 +1,22 @@
+{
+  "updated_references": [
+    "U14",
+    "D15",
+    "D16",
+    "C85",
+    "R112",
+    "R113",
+    "R114",
+    "R115"
+  ],
+  "verified_mpn_pairs": 8,
+  "bom_rows": 223,
+  "netlist_components": 223,
+  "net_count": 149,
+  "connectivity_unchanged": true,
+  "values_footprints_symbol_ids_tstamps_sheetpaths_unchanged": true,
+  "changed_project_files": [
+    "08_orin_converter.kicad_sch"
+  ],
+  "project_files_checked": 65
+}

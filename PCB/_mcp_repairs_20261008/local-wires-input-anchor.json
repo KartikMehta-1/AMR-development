@@ -1,0 +1,10 @@
+{
+  "id": "local-wires-input-anchor",
+  "operations": [
+    {"sheet":"07_connectors.kicad_sch","name":"delete_schematic_wire","args":{"start":{"x":40.64,"y":214.63},"end":{"x":35.56,"y":214.63}}},
+    {"sheet":"07_connectors.kicad_sch","name":"delete_schematic_wire","args":{"start":{"x":48.26,"y":214.63},"end":{"x":71.12,"y":214.63}}},
+    {"sheet":"07_connectors.kicad_sch","name":"add_schematic_wire","args":{"waypoints":[[35.56,214.63],[30.48,214.63]],"snapToPins":false}},
+    {"sheet":"07_connectors.kicad_sch","name":"move_schematic_net_label","args":{"netName":"LOGIC_3V3","currentPosition":{"x":35.56,"y":214.63},"newPosition":{"x":30.48,"y":214.63}}},
+    {"sheet":"07_connectors.kicad_sch","name":"add_schematic_wire","args":{"waypoints":[[43.18,214.63],[71.12,214.63]],"snapToPins":false}}
+  ]
+}

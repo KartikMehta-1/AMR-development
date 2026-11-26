@@ -1,0 +1,55 @@
+[
+  {
+    "name": "lint_schematic_cosmetic",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "passes": [
+        "orient_labels"
+      ],
+      "dryRun": false
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "orient_labels: 17 label(s) reoriented (43 not on a pin, untouched)"
+      }
+    ]
+  },
+  {
+    "name": "get_schematic_view_region",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "x1": 192,
+      "y1": 110,
+      "x2": 267,
+      "y2": 159,
+      "width": 1500,
+      "height": 980
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\after-usb-control.png",
+        "mimeType": "image/png"
+      }
+    ]
+  },
+  {
+    "name": "get_schematic_view",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\06_regulators_logic.kicad_sch",
+      "width": 3200,
+      "height": 2263
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\after-sheet06.png",
+        "mimeType": "image/png"
+      }
+    ]
+  }
+]

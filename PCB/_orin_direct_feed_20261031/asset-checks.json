@@ -1,0 +1,12 @@
+{
+  "26_pin_functions": "PASS",
+  "26_numbered_land_dimensions_and_positions": "PASS",
+  "4_paste_only_windows": "PASS",
+  "no_drills_or_unqualified_vias": "PASS",
+  "symbol_scratch_pin_readback": "PASS",
+  "native_board_PDF_export": "PASS",
+  "placed_reference_U1_query": "MCP query unavailable for legacy fp_text reference; lastresortread confirms U1 andU2 present",
+  "final_library_silkscreen_changed_after_scratch_placement": "PASS secondinstancefreshlyplacedat60,50 allfinalgraphicsmatch",
+  "fabrication_readiness": "NOT_ASSESSED",
+  "physical_instance_readback": "PASS exact UUID and U2 legacyref bound finalinstance pad/graphic comparison"
+}

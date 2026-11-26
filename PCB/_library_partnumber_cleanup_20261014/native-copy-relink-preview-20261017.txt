@@ -1,0 +1,1461 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'Q6:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'D5:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'C58:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C32:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q9:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J2:AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012'.
+Info: Processing symbol 'J10:AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4'.
+Info: Processing symbol 'F4:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'MOD1:AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C3:Capacitor_THT:CP_Radial_D5.0mm_P2.00mm'.
+Info: Processing symbol 'C59:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C33:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'D6:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'R1:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'Q3:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C20:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q12:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C60:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C34:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J3:Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical'.
+Info: Processing symbol 'F5:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'C21:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'D7:Diode_SMD:D_SMA'.
+Info: Processing symbol 'J11:'.
+Info: Processing symbol 'C61:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C35:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'K1:AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT'.
+Info: Processing symbol 'C22:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'MOD2:Orin_Candidates:TDK_i1C_6Pin_TOP_rev6_DRAFT'.
+Info: Processing symbol 'F6:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C62:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C36:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D8:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'C23:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'J4:AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD'.
+Info: Processing symbol 'Q7:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q10:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q4:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C63:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C50:Capacitor_THT:CP_Radial_D10.0mm_P5.00mm'.
+Info: Processing symbol 'C24:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'K2:'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'R12:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'D9:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'F7:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'K3:AMR_Power:Panasonic_CP1a_ACP331_DRAFT'.
+Info: Processing symbol 'C51:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C25:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C64:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J6:Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'MOD3:USB_Candidates:TI_RDF0022A_MakerLand_DRAFT'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'C52:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C26:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D10:Diode_THT:D_DO-201AD_P15.24mm_Horizontal'.
+Info: Processing symbol 'D1:Diode_SMD:D_SMA'.
+Info: Processing symbol 'R9:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'F8:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'Q13:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C12:Capacitor_THT:CP_Radial_D12.5mm_P5.00mm'.
+Info: Processing symbol 'C53:Capacitor_THT:CP_Radial_D10.0mm_P5.00mm'.
+Info: Processing symbol 'C27:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'K5:AMR_Power:Panasonic_CP1a_ACP331_DRAFT'.
+Info: Processing symbol 'J7:'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'D2:Diode_SMD:D_SMC'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F1:AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT'.
+Info: Processing symbol 'C54:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C28:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J8:AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4'.
+Info: Processing symbol 'Q8:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'F9:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C14:Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'.
+Info: Processing symbol 'Q1:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q5:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C55:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C29:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D3:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F2:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'Q11:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'L4:AMR_Power:L_Bourns_SRP1265A'.
+Info: Processing symbol 'C56:Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'.
+Info: Processing symbol 'C30:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'J9:Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal'.
+Info: Processing symbol 'C16:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'J1:Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal'.
+Info: Processing symbol 'D4:Diode_SMD:D_SMA'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R10:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'C57:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C31:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C17:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'F3:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'Q2:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R17:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R18:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R19:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R20:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R21:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R22:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R23:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R24:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R25:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R26:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R27:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R28:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R29:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R30:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R31:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R32:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R34:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R36:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R37:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R38:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R39:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R40:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R41:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R42:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R43:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R44:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R45:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R46:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R47:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R48:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R49:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R50:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R51:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R52:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R53:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R54:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R55:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R56:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R57:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R58:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R59:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R60:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R63:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R64:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R65:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R66:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R67:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R68:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R69:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R70:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R71:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R72:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R73:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R74:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R90:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R91:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R92:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R93:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R94:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R95:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'RPRE1:'.
+Info: Processing symbol 'RSH1:AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT'.
+Info: Processing symbol 'RSH2:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'RSH3:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'RSH4:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'TP1:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP2:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP3:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP4:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP5:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP6:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP7:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP8:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP9:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP10:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP11:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP12:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP13:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP14:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP15:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP16:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP17:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP18:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP19:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP20:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'U1:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U2:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U3:Package_TO_SOT_SMD:TO-263-5_TabPin3'.
+Info: Processing symbol 'U4:Package_TO_SOT_SMD:SOT-23-5'.
+Info: Processing symbol 'U5:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U6:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U7:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U8:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U9:AMR_Power:TI_YWP0012A'.
+Info: Processing symbol 'U10:Package_SO:VSSOP-8_3x3mm_P0.65mm'.
+Info: Processing symbol 'U11:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'U12:Package_SO:SSOP-4_4.4x2.6mm_P1.27mm'.
+Info: Processing symbol 'U13:Package_TO_SOT_SMD:SOT-23-5'.
+Update C17 footprint filters to 'C_*'.
+Update C17 unit metadata.
+Update C18 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/14ddbdf0-5070-4df3-aff7-8b3be3711208 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/14ddbdf0-5070-4df3-aff7-8b3be3711208.
+Update C18 fields.
+Update C18 sheetname to '/Regulators Logic/'.
+Update C18 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C18 footprint filters to 'C_*'.
+Update C18 unit metadata.
+Update C19 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/cf28b660-7192-4894-9995-f6adf25f4437 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/cf28b660-7192-4894-9995-f6adf25f4437.
+Update C19 fields.
+Update C19 sheetname to '/Regulators Logic/'.
+Update C19 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C19 footprint filters to 'C_*'.
+Update C19 unit metadata.
+Update C20 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/9f097d9e-588b-4c3d-b0b5-b83ff1b5579b to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/9f097d9e-588b-4c3d-b0b5-b83ff1b5579b.
+Update C20 fields.
+Update C20 sheetname to '/Regulators Logic/'.
+Update C20 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C20 footprint filters to 'C_*'.
+Update C20 unit metadata.
+Update C21 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/4d6b3331-76b7-4db3-81a1-0d558e8dcde5 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/4d6b3331-76b7-4db3-81a1-0d558e8dcde5.
+Update C21 fields.
+Update C21 sheetname to '/Regulators Logic/'.
+Update C21 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C21 footprint filters to 'C_*'.
+Update C21 unit metadata.
+Update C22 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/f25d519d-d545-47ae-8077-85fd4dfc0fcd to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/f25d519d-d545-47ae-8077-85fd4dfc0fcd.
+Update C22 fields.
+Update C22 sheetname to '/Regulators Logic/'.
+Update C22 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C22 footprint filters to 'C_*'.
+Update C22 unit metadata.
+Update C23 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/cc01907f-e47c-4cf7-bbb1-c2e56aa8993d to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/cc01907f-e47c-4cf7-bbb1-c2e56aa8993d.
+Update C23 fields.
+Update C23 sheetname to '/Regulators Logic/'.
+Update C23 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C23 footprint filters to 'C_*'.
+Update C23 unit metadata.
+Update C24 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/811e63cd-22f1-40b3-a836-1d1e3abf2d65 to /246bdcef-e331-40d8-bb51-7bce83312ff7/811e63cd-22f1-40b3-a836-1d1e3abf2d65.
+Update C24 fields.
+Update C24 sheetname to '/Current Monitoring/'.
+Update C24 sheetfile to '05_current_monitoring.kicad_sch'.
+Update C24 footprint filters to 'C_*'.
+Update C24 unit metadata.
+Update C25 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/039f2b48-f164-45b1-97c8-7c01efef8a65 to /246bdcef-e331-40d8-bb51-7bce83312ff7/039f2b48-f164-45b1-97c8-7c01efef8a65.
+Update C25 fields.
+Update C25 sheetname to '/Current Monitoring/'.
+Update C25 sheetfile to '05_current_monitoring.kicad_sch'.
+Update C25 footprint filters to 'C_*'.
+Update C25 unit metadata.
+Update C26 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/0a52504b-37ed-43ce-a2d1-8ed5633f120b to /246bdcef-e331-40d8-bb51-7bce83312ff7/0a52504b-37ed-43ce-a2d1-8ed5633f120b.
+Update C26 fields.
+Update C26 sheetname to '/Current Monitoring/'.
+Update C26 sheetfile to '05_current_monitoring.kicad_sch'.
+Update C26 footprint filters to 'C_*'.
+Update C26 unit metadata.
+Update C27 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/60bdf8cb-506a-4a66-9a14-b1d1233d6f8c to /246bdcef-e331-40d8-bb51-7bce83312ff7/60bdf8cb-506a-4a66-9a14-b1d1233d6f8c.
+Update C27 fields.
+Update C27 sheetname to '/Current Monitoring/'.
+Update C27 sheetfile to '05_current_monitoring.kicad_sch'.
+Update C27 footprint filters to 'C_*'.
+Update C27 unit metadata.
+Update C28 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/1959d9ca-c780-466c-8282-93802d946fa9 to /246bdcef-e331-40d8-bb51-7bce83312ff7/1959d9ca-c780-466c-8282-93802d946fa9.
+Update C28 fields.
+Update C28 sheetname to '/Current Monitoring/'.
+Update C28 sheetfile to '05_current_monitoring.kicad_sch'.
+Update C28 footprint filters to 'C_*'.
+Update C28 unit metadata.
+Update C29 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/42572928-67cc-4e42-a3ff-3c124a848b5c to /246bdcef-e331-40d8-bb51-7bce83312ff7/42572928-67cc-4e42-a3ff-3c124a848b5c.
+Update C29 fields.
+Update C29 sheetname to '/Current Monitoring/'.
+Update C29 sheetfile to '05_current_monitoring.kicad_sch'.
+Update C29 footprint filters to 'C_*'.
+Update C29 unit metadata.
+Update C30 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/9d8eb8d8-d6c4-42af-af41-5ea1bdcf983d to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/9d8eb8d8-d6c4-42af-af41-5ea1bdcf983d.
+Update C30 fields.
+Update C30 sheetname to '/Regulators Logic/'.
+Update C30 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C30 footprint filters to 'C_*'.
+Update C30 unit metadata.
+Update C31 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/169b5ff2-e87b-4b2c-a1c6-b3bf9f9a3109 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/169b5ff2-e87b-4b2c-a1c6-b3bf9f9a3109.
+Update C31 fields.
+Update C31 sheetname to '/Regulators Logic/'.
+Update C31 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C31 footprint filters to 'C_*'.
+Update C31 unit metadata.
+Update C32 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/084ac365-b673-43af-9755-d4a87fd53a1a to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/084ac365-b673-43af-9755-d4a87fd53a1a.
+Update C32 fields.
+Update C32 sheetname to '/Regulators Logic/'.
+Update C32 sheetfile to '06_regulators_logic.kicad_sch'.
+Update C32 footprint filters to 'C_*'.
+Update C32 unit metadata.
+Update C33 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000166 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000166.
+Update C33 fields.
+Update C33 sheetname to '/Connectors/'.
+Update C33 sheetfile to '07_connectors.kicad_sch'.
+Update C33 footprint filters to 'C_*'.
+Update C33 unit metadata.
+Update C34 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000287 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000287.
+Update C34 fields.
+Update C34 sheetname to '/Connectors/'.
+Update C34 sheetfile to '07_connectors.kicad_sch'.
+Update C34 footprint filters to 'C_*'.
+Update C34 unit metadata.
+Update C35 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000294 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000294.
+Update C35 fields.
+Update C35 sheetname to '/Connectors/'.
+Update C35 sheetfile to '07_connectors.kicad_sch'.
+Update C35 footprint filters to 'C_*'.
+Update C35 unit metadata.
+Update C36 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/ef08990c-6b0b-4ebd-b86b-9f7ec788413c to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/ef08990c-6b0b-4ebd-b86b-9f7ec788413c.
+Update C36 fields.
+Update C36 sheetname to '/Connectors/'.
+Update C36 sheetfile to '07_connectors.kicad_sch'.
+Update C36 footprint filters to 'C_*'.
+Update C36 unit metadata.
+Update C50 fields.
+Update C50 sheetname to '/Orin Converter/'.
+Update C50 sheetfile to '08_orin_converter.kicad_sch'.
+Update C50 footprint filters to 'CP_*'.
+Update C50 unit metadata.
+Update C51 fields.
+Update C51 sheetname to '/Orin Converter/'.
+Update C51 sheetfile to '08_orin_converter.kicad_sch'.
+Update C51 footprint filters to 'C_*'.
+Update C51 unit metadata.
+Update C52 fields.
+Update C52 sheetname to '/Orin Converter/'.
+Update C52 sheetfile to '08_orin_converter.kicad_sch'.
+Update C52 footprint filters to 'C_*'.
+Update C52 unit metadata.
+Update C53 fields.
+Update C53 sheetname to '/Orin Converter/'.
+Update C53 sheetfile to '08_orin_converter.kicad_sch'.
+Update C53 footprint filters to 'CP_*'.
+Update C53 unit metadata.
+Update C54 fields.
+Update C54 sheetname to '/Orin Converter/'.
+Update C54 sheetfile to '08_orin_converter.kicad_sch'.
+Update C54 footprint filters to 'C_*'.
+Update C54 unit metadata.
+Update C55 fields.
+Update C55 sheetname to '/Orin Converter/'.
+Update C55 sheetfile to '08_orin_converter.kicad_sch'.
+Update C55 footprint filters to 'C_*'.
+Update C55 unit metadata.
+Update C56 fields.
+Update C56 sheetname to '/USB Converter/'.
+Update C56 sheetfile to '09_usb_converter.kicad_sch'.
+Update C56 footprint filters to 'CP_*'.
+Update C56 unit metadata.
+Update C57 fields.
+Update C57 sheetname to '/USB Converter/'.
+Update C57 sheetfile to '09_usb_converter.kicad_sch'.
+Update C57 footprint filters to 'C_*'.
+Update C57 unit metadata.
+Update C58 fields.
+Update C58 sheetname to '/USB Converter/'.
+Update C58 sheetfile to '09_usb_converter.kicad_sch'.
+Update C58 footprint filters to 'C_*'.
+Update C58 unit metadata.
+Update C59 fields.
+Update C59 sheetname to '/USB Converter/'.
+Update C59 sheetfile to '09_usb_converter.kicad_sch'.
+Update C59 footprint filters to 'C_*'.
+Update C59 unit metadata.
+Update C60 fields.
+Update C60 sheetname to '/USB Converter/'.
+Update C60 sheetfile to '09_usb_converter.kicad_sch'.
+Update C60 footprint filters to 'C_*'.
+Update C60 unit metadata.
+Update C61 fields.
+Update C61 sheetname to '/USB Converter/'.
+Update C61 sheetfile to '09_usb_converter.kicad_sch'.
+Update C61 footprint filters to 'C_*'.
+Update C61 unit metadata.
+Update C62 fields.
+Update C62 sheetname to '/USB Converter/'.
+Update C62 sheetfile to '09_usb_converter.kicad_sch'.
+Update C62 footprint filters to 'C_*'.
+Update C62 unit metadata.
+Update C63 fields.
+Update C63 sheetname to '/USB Converter/'.
+Update C63 sheetfile to '09_usb_converter.kicad_sch'.
+Update C63 footprint filters to 'C_*'.
+Update C63 unit metadata.
+Update C64 fields.
+Update C64 sheetname to '/USB Converter/'.
+Update C64 sheetfile to '09_usb_converter.kicad_sch'.
+Update C64 footprint filters to 'C_*'.
+Update C64 unit metadata.
+Update D1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/fbb7eb31-1b98-4fa8-97f2-b17e2f341b6f to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/fbb7eb31-1b98-4fa8-97f2-b17e2f341b6f.
+Update D1 fields.
+Update D1 sheetname to '/Pack Entry/'.
+Update D1 sheetfile to '01_pack_entry.kicad_sch'.
+Update D1 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D1 unit metadata.
+Update D2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/794b5fd0-7064-4838-abc5-c1cdc5d4a313 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/794b5fd0-7064-4838-abc5-c1cdc5d4a313.
+Update D2 fields.
+Update D2 sheetname to '/Pack Entry/'.
+Update D2 sheetfile to '01_pack_entry.kicad_sch'.
+Update D2 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D2 unit metadata.
+Update D3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/a56f6964-1e1d-464d-b073-8f5e5fca04a2 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/a56f6964-1e1d-464d-b073-8f5e5fca04a2.
+Update D3 fields.
+Update D3 sheetname to '/Pack Entry/'.
+Update D3 sheetfile to '01_pack_entry.kicad_sch'.
+Update D3 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D3 unit metadata.
+Update D4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/1a8bceac-b9b5-4372-9dd2-ac605a7be8d5 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/1a8bceac-b9b5-4372-9dd2-ac605a7be8d5.
+Update D4 fields.
+Update D4 sheetname to '/Drive Safety/'.
+Update D4 sheetfile to '03_drive_safety.kicad_sch'.
+Update D4 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D4 unit metadata.
+Update D5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/b63b4777-f5cf-4a98-9f45-d2945abdefbe to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/b63b4777-f5cf-4a98-9f45-d2945abdefbe.
+Update D5 fields.
+Update D5 sheetname to '/Drive Safety/'.
+Update D5 sheetfile to '03_drive_safety.kicad_sch'.
+Update D5 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D5 unit metadata.
+Update D6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/04e314e0-4e2b-441c-8090-1f2a36720d26 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/04e314e0-4e2b-441c-8090-1f2a36720d26.
+Update D6 fields.
+Update D6 sheetname to '/Drive Safety/'.
+Update D6 sheetfile to '03_drive_safety.kicad_sch'.
+Update D6 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Update D6 unit metadata.
+Update D7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/144e29b6-3d72-4f5b-a1b4-16e8eb68d2ad to /74d21aaf-6860-4a67-9b42-381c6335c06b/144e29b6-3d72-4f5b-a1b4-16e8eb68d2ad.
+Update D7 fields.
+Update D7 sheetname to '/Arm Safety/'.
+Update D7 sheetfile to '04_arm_safety.kicad_sch'.
+Update D7 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D7 unit metadata.
+Update D8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/8f0709fa-1048-48b1-8340-a259c96f2495 to /74d21aaf-6860-4a67-9b42-381c6335c06b/8f0709fa-1048-48b1-8340-a259c96f2495.
+Update D8 fields.
+Update D8 sheetname to '/Arm Safety/'.
+Update D8 sheetfile to '04_arm_safety.kicad_sch'.
+Update D8 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D8 unit metadata.
+Update D9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/ffd045cd-584f-4d2a-bfdd-82d0c8b2fc56 to /74d21aaf-6860-4a67-9b42-381c6335c06b/ffd045cd-584f-4d2a-bfdd-82d0c8b2fc56.
+Update D9 fields.
+Update D9 sheetname to '/Arm Safety/'.
+Update D9 sheetfile to '04_arm_safety.kicad_sch'.
+Update D9 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Update D9 unit metadata.
+Update D10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/b4c87b54-b247-4d2b-8e6e-161c038a26a3 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/b4c87b54-b247-4d2b-8e6e-161c038a26a3.
+Update D10 fields.
+Update D10 sheetname to '/Regulators Logic/'.
+Update D10 sheetfile to '06_regulators_logic.kicad_sch'.
+Update D10 footprint filters to 'TO-???* *_Diode_* *SingleDiode* D_*'.
+Update D10 unit metadata.
+Update F1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/16c7d086-47dc-4942-b04e-678db8077437 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/16c7d086-47dc-4942-b04e-678db8077437.
+Update F1 fields.
+Update F1 sheetname to '/Pack Entry/'.
+Update F1 sheetfile to '01_pack_entry.kicad_sch'.
+Update F1 footprint filters to '*Fuse*'.
+Update F1 unit metadata.
+Update F2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/f7d05bdf-8e27-4eed-9464-79b34976fb94 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/f7d05bdf-8e27-4eed-9464-79b34976fb94.
+Update F2 fields.
+Update F2 sheetname to '/Pack Entry/'.
+Update F2 sheetfile to '01_pack_entry.kicad_sch'.
+Update F2 footprint filters to '*Fuse*'.
+Update F2 unit metadata.
+Update F3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a/cc64b806-5e4b-4bf8-9978-d30a5003f731 to /5ff7424b-817e-4b1c-a765-80421459327a/cc64b806-5e4b-4bf8-9978-d30a5003f731.
+Update F3 fields.
+Update F3 sheetname to '/Branch Fuses/'.
+Update F3 sheetfile to '02_branch_fuses.kicad_sch'.
+Update F3 footprint filters to '*Fuse*'.
+Update F3 unit metadata.
+Update F4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a/ffa51a77-ffac-428d-871b-6b9fb844e5cc to /5ff7424b-817e-4b1c-a765-80421459327a/ffa51a77-ffac-428d-871b-6b9fb844e5cc.
+Update F4 fields.
+Update F4 sheetname to '/Branch Fuses/'.
+Update F4 sheetfile to '02_branch_fuses.kicad_sch'.
+Update F4 footprint filters to '*Fuse*'.
+Update F4 unit metadata.
+Update F5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/be6dcf45-dba4-4c10-8898-ac22f3232779 to /74d21aaf-6860-4a67-9b42-381c6335c06b/be6dcf45-dba4-4c10-8898-ac22f3232779.
+Update F5 fields.
+Update F5 sheetname to '/Arm Safety/'.
+Update F5 sheetfile to '04_arm_safety.kicad_sch'.
+Update F5 footprint filters to '*Fuse*'.
+Update F5 unit metadata.
+Update F6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a/8bfaa05d-28f0-434a-a8cc-1ee12c36f886 to /5ff7424b-817e-4b1c-a765-80421459327a/8bfaa05d-28f0-434a-a8cc-1ee12c36f886.
+Update F6 fields.
+Update F6 sheetname to '/Branch Fuses/'.
+Update F6 sheetfile to '02_branch_fuses.kicad_sch'.
+Update F6 footprint filters to '*Fuse*'.
+Update F6 unit metadata.
+Update F7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a/31b0cd35-53f6-4608-9a31-3ff3e8cbf2c7 to /5ff7424b-817e-4b1c-a765-80421459327a/31b0cd35-53f6-4608-9a31-3ff3e8cbf2c7.
+Update F7 fields.
+Update F7 sheetname to '/Branch Fuses/'.
+Update F7 sheetfile to '02_branch_fuses.kicad_sch'.
+Update F7 footprint filters to '*Fuse*'.
+Update F7 unit metadata.
+Update F8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a/dafb06c2-4a00-4988-832a-abe661d1c59e to /5ff7424b-817e-4b1c-a765-80421459327a/dafb06c2-4a00-4988-832a-abe661d1c59e.
+Update F8 fields.
+Update F8 sheetname to '/Branch Fuses/'.
+Update F8 sheetfile to '02_branch_fuses.kicad_sch'.
+Update F8 footprint filters to '*Fuse*'.
+Update F8 unit metadata.
+Update F9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a/09004e98-7d78-43b3-86b9-efbc02914565 to /5ff7424b-817e-4b1c-a765-80421459327a/09004e98-7d78-43b3-86b9-efbc02914565.
+Update F9 fields.
+Update F9 sheetname to '/Branch Fuses/'.
+Update F9 sheetfile to '02_branch_fuses.kicad_sch'.
+Update F9 footprint filters to '*Fuse*'.
+Update F9 unit metadata.
+Update J1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/62ef5f56-2c7b-43e3-80e3-ec98db1a83e3 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/62ef5f56-2c7b-43e3-80e3-ec98db1a83e3.
+Update J1 fields.
+Update J1 sheetname to '/Pack Entry/'.
+Update J1 sheetfile to '01_pack_entry.kicad_sch'.
+Update J1 footprint filters to 'Connector*:*_1x??_*'.
+Update J1 unit metadata.
+Update J2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/6540916e-ff07-4d61-9f2f-2ef818150ebb to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/6540916e-ff07-4d61-9f2f-2ef818150ebb.
+Update J2 fields.
+Update J2 sheetname to '/Connectors/'.
+Update J2 sheetfile to '07_connectors.kicad_sch'.
+Update J2 footprint filters to 'Connector*:*_1x??_*'.
+Update J2 unit metadata.
+Update J3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/ab399840-cfac-4258-8898-ab1016c51b01 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/ab399840-cfac-4258-8898-ab1016c51b01.
+Update J3 fields.
+Update J3 sheetname to '/Connectors/'.
+Update J3 sheetfile to '07_connectors.kicad_sch'.
+Update J3 footprint filters to 'Connector*:*_1x??_*'.
+Update J3 unit metadata.
+Update J4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/6c6a6e38-28fe-45ac-a81a-0d7ad6da103a to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/6c6a6e38-28fe-45ac-a81a-0d7ad6da103a.
+Update J4 fields.
+Update J4 sheetname to '/Connectors/'.
+Update J4 sheetfile to '07_connectors.kicad_sch'.
+Update J4 footprint filters to 'Connector*:*_1x??_*'.
+Update J4 unit metadata.
+Update J6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/d3998873-c9f7-4609-9345-a45dc42ec2ad to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/d3998873-c9f7-4609-9345-a45dc42ec2ad.
+Update J6 fields.
+Update J6 sheetname to '/Connectors/'.
+Update J6 sheetfile to '07_connectors.kicad_sch'.
+Update J6 footprint filters to 'Connector*:*_1x??_*'.
+Update J6 unit metadata.
+Update J8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/4e580772-2514-4e9f-99e7-9582663a2c0b to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/4e580772-2514-4e9f-99e7-9582663a2c0b.
+Update J8 fields.
+Update J8 sheetname to '/Connectors/'.
+Update J8 sheetfile to '07_connectors.kicad_sch'.
+Update J8 footprint filters to 'Connector*:*_2x??_*'.
+Update J8 unit metadata.
+Update J9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/23064cbd-bfb2-4f30-b8e7-28438b8ae620 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/23064cbd-bfb2-4f30-b8e7-28438b8ae620.
+Update J9 fields.
+Update J9 sheetname to '/Connectors/'.
+Update J9 sheetfile to '07_connectors.kicad_sch'.
+Update J9 footprint filters to 'Connector*:*_2x??_*'.
+Update J9 unit metadata.
+Update J10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/decf6c35-ec39-443b-8fa6-b409ec55aaa0 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/decf6c35-ec39-443b-8fa6-b409ec55aaa0.
+Update J10 fields.
+Update J10 sheetname to '/Connectors/'.
+Update J10 sheetfile to '07_connectors.kicad_sch'.
+Update J10 footprint filters to 'Connector*:*_2x??_*'.
+Update J10 unit metadata.
+Update K1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/d1000fe9-55d1-4402-b011-c39a976dd0c5 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/d1000fe9-55d1-4402-b011-c39a976dd0c5.
+Update K1 fields.
+Update K1 sheetname to '/Pack Entry/'.
+Update K1 sheetfile to '01_pack_entry.kicad_sch'.
+Update K1 unit metadata.
+Update K3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/f341e437-825e-40d7-9c37-f2871352c913 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/f341e437-825e-40d7-9c37-f2871352c913.
+Update K3 fields.
+Update K3 sheetname to '/Drive Safety/'.
+Update K3 sheetfile to '03_drive_safety.kicad_sch'.
+Update K3 unit metadata.
+Update K5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/b11886ab-e3de-4b02-b40f-36025ab727a2 to /74d21aaf-6860-4a67-9b42-381c6335c06b/b11886ab-e3de-4b02-b40f-36025ab727a2.
+Update K5 fields.
+Update K5 sheetname to '/Arm Safety/'.
+Update K5 sheetfile to '04_arm_safety.kicad_sch'.
+Update K5 unit metadata.
+Update L4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/c4ec9ce2-6035-4a94-9ba6-686a8c9a19d7 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/c4ec9ce2-6035-4a94-9ba6-686a8c9a19d7.
+Update L4 fields.
+Update L4 sheetname to '/Regulators Logic/'.
+Update L4 sheetfile to '06_regulators_logic.kicad_sch'.
+Update L4 footprint filters to 'Choke_* *Coil* Inductor_* L_*'.
+Update L4 unit metadata.
+Update MOD1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/3e82af43-b025-4263-b7ad-b0d2662ca556 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/3e82af43-b025-4263-b7ad-b0d2662ca556.
+Update MOD1 fields.
+Update MOD1 sheetname to '/Regulators Logic/'.
+Update MOD1 sheetfile to '06_regulators_logic.kicad_sch'.
+Update MOD1 footprint filters to 'Connector*:*_1x??_*'.
+Update MOD1 unit metadata.
+Update MOD2 fields.
+Update MOD2 sheetname to '/Orin Converter/'.
+Update MOD2 sheetfile to '08_orin_converter.kicad_sch'.
+Update MOD2 unit metadata.
+Update MOD3 fields.
+Update MOD3 sheetname to '/USB Converter/'.
+Update MOD3 sheetfile to '09_usb_converter.kicad_sch'.
+Update MOD3 unit metadata.
+Update Q1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/7923dec1-0d0a-4563-b2db-061c7084c5b8 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/7923dec1-0d0a-4563-b2db-061c7084c5b8.
+Update Q1 fields.
+Update Q1 sheetname to '/Pack Entry/'.
+Update Q1 sheetfile to '01_pack_entry.kicad_sch'.
+Update Q1 unit metadata.
+Update Q2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/f98c5fd2-0d86-4e0f-9146-46e180cd91c7 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/f98c5fd2-0d86-4e0f-9146-46e180cd91c7.
+Update Q2 fields.
+Update Q2 sheetname to '/Drive Safety/'.
+Update Q2 sheetfile to '03_drive_safety.kicad_sch'.
+Update Q2 unit metadata.
+Update Q3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/40b3083e-5f76-48d1-bab0-34b5ed8dfc3b to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/40b3083e-5f76-48d1-bab0-34b5ed8dfc3b.
+Update Q3 fields.
+Update Q3 sheetname to '/Drive Safety/'.
+Update Q3 sheetfile to '03_drive_safety.kicad_sch'.
+Update Q3 unit metadata.
+Update Q4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/226b8429-de07-40f7-9b53-f5ca589ec213 to /74d21aaf-6860-4a67-9b42-381c6335c06b/226b8429-de07-40f7-9b53-f5ca589ec213.
+Update Q4 fields.
+Update Q4 sheetname to '/Arm Safety/'.
+Update Q4 sheetfile to '04_arm_safety.kicad_sch'.
+Update Q4 unit metadata.
+Update Q5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/3670182a-5d04-40e8-9d4b-227b60a5be59 to /74d21aaf-6860-4a67-9b42-381c6335c06b/3670182a-5d04-40e8-9d4b-227b60a5be59.
+Update Q5 fields.
+Update Q5 sheetname to '/Arm Safety/'.
+Update Q5 sheetfile to '04_arm_safety.kicad_sch'.
+Update Q5 unit metadata.
+Update Q6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/201ed384-df02-47b1-ba52-3744e7060424 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/201ed384-df02-47b1-ba52-3744e7060424.
+Update Q6 fields.
+Update Q6 sheetname to '/Regulators Logic/'.
+Update Q6 sheetfile to '06_regulators_logic.kicad_sch'.
+Update Q6 footprint filters to 'SOT?23*'.
+Update Q6 unit metadata.
+Update Q7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000001 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000001.
+Update Q7 fields.
+Update Q7 sheetname to '/Connectors/'.
+Update Q7 sheetfile to '07_connectors.kicad_sch'.
+Update Q7 unit metadata.
+Update Q8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000025 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000025.
+Update Q8 fields.
+Update Q8 sheetname to '/Connectors/'.
+Update Q8 sheetfile to '07_connectors.kicad_sch'.
+Update Q8 unit metadata.
+Update Q9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000049 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000049.
+Update Q9 fields.
+Update Q9 sheetname to '/Connectors/'.
+Update Q9 sheetfile to '07_connectors.kicad_sch'.
+Update Q9 unit metadata.
+Update Q10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000073 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000073.
+Update Q10 fields.
+Update Q10 sheetname to '/Connectors/'.
+Update Q10 sheetfile to '07_connectors.kicad_sch'.
+Update Q10 unit metadata.
+Update Q11 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000097 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000097.
+Update Q11 fields.
+Update Q11 sheetname to '/Connectors/'.
+Update Q11 sheetfile to '07_connectors.kicad_sch'.
+Update Q11 unit metadata.
+Update Q12 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000243 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000243.
+Update Q12 fields.
+Update Q12 sheetname to '/Connectors/'.
+Update Q12 sheetfile to '07_connectors.kicad_sch'.
+Update Q12 unit metadata.
+Update Q13 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000121 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000121.
+Update Q13 fields.
+Update Q13 sheetname to '/Connectors/'.
+Update Q13 sheetfile to '07_connectors.kicad_sch'.
+Update Q13 unit metadata.
+Update R1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/a6abb41e-10e5-4af6-9291-d6623d08a5ac to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/a6abb41e-10e5-4af6-9291-d6623d08a5ac.
+Update R1 fields.
+Update R1 sheetname to '/Pack Entry/'.
+Update R1 sheetfile to '01_pack_entry.kicad_sch'.
+Update R1 footprint filters to 'R_*'.
+Update R1 unit metadata.
+Update R2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/6ab40516-2932-49b7-a45e-6520919b1f82 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/6ab40516-2932-49b7-a45e-6520919b1f82.
+Update R2 fields.
+Update R2 sheetname to '/Pack Entry/'.
+Update R2 sheetfile to '01_pack_entry.kicad_sch'.
+Update R2 footprint filters to 'R_*'.
+Update R2 unit metadata.
+Update R3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/71fc4c9a-2fc0-4d61-ac2c-ea98076011b4 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/71fc4c9a-2fc0-4d61-ac2c-ea98076011b4.
+Update R3 fields.
+Update R3 sheetname to '/Pack Entry/'.
+Update R3 sheetfile to '01_pack_entry.kicad_sch'.
+Update R3 footprint filters to 'R_*'.
+Update R3 unit metadata.
+Update R4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/0906ea9a-6d73-406f-9b13-215c5cc33691 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/0906ea9a-6d73-406f-9b13-215c5cc33691.
+Update R4 fields.
+Update R4 sheetname to '/Pack Entry/'.
+Update R4 sheetfile to '01_pack_entry.kicad_sch'.
+Update R4 footprint filters to 'R_*'.
+Update R4 unit metadata.
+Update R5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/f09c4579-20a5-4ab9-bab3-aec76d900304 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/f09c4579-20a5-4ab9-bab3-aec76d900304.
+Update R5 fields.
+Update R5 sheetname to '/Drive Safety/'.
+Update R5 sheetfile to '03_drive_safety.kicad_sch'.
+Update R5 footprint filters to 'R_*'.
+Update R5 unit metadata.
+Update R6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/47bf8aa1-0922-4871-b419-7ad1d138bd12 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/47bf8aa1-0922-4871-b419-7ad1d138bd12.
+Update R6 fields.
+Update R6 sheetname to '/Drive Safety/'.
+Update R6 sheetfile to '03_drive_safety.kicad_sch'.
+Update R6 footprint filters to 'R_*'.
+Update R6 unit metadata.
+Update R7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/7f4e18ab-0e86-4da6-afa0-d73b1afc62c8 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/7f4e18ab-0e86-4da6-afa0-d73b1afc62c8.
+Update R7 fields.
+Update R7 sheetname to '/Drive Safety/'.
+Update R7 sheetfile to '03_drive_safety.kicad_sch'.
+Update R7 footprint filters to 'R_*'.
+Update R7 unit metadata.
+Update R8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/f7313783-807e-4374-ae86-61c43eca2993 to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/f7313783-807e-4374-ae86-61c43eca2993.
+Update R8 fields.
+Update R8 sheetname to '/Drive Safety/'.
+Update R8 sheetfile to '03_drive_safety.kicad_sch'.
+Update R8 footprint filters to 'R_*'.
+Update R8 unit metadata.
+Update R9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/7aadc6a4-6dba-412a-9f5c-c7f66e9e422d to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/7aadc6a4-6dba-412a-9f5c-c7f66e9e422d.
+Update R9 fields.
+Update R9 sheetname to '/Drive Safety/'.
+Update R9 sheetfile to '03_drive_safety.kicad_sch'.
+Update R9 footprint filters to 'R_*'.
+Update R9 unit metadata.
+Update R10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/1ab720f3-2822-4ce5-932e-f4c5cc5010df to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/1ab720f3-2822-4ce5-932e-f4c5cc5010df.
+Update R10 fields.
+Update R10 sheetname to '/Drive Safety/'.
+Update R10 sheetfile to '03_drive_safety.kicad_sch'.
+Update R10 footprint filters to 'R_*'.
+Update R10 unit metadata.
+Update R11 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/db29b490-4c85-484a-a375-bb828bc6fdfd to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/db29b490-4c85-484a-a375-bb828bc6fdfd.
+Update R11 fields.
+Update R11 sheetname to '/Drive Safety/'.
+Update R11 sheetfile to '03_drive_safety.kicad_sch'.
+Update R11 footprint filters to 'R_*'.
+Update R11 unit metadata.
+Update R12 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/85d64f4e-f874-4715-a57c-dd9239bcd179 to /74d21aaf-6860-4a67-9b42-381c6335c06b/85d64f4e-f874-4715-a57c-dd9239bcd179.
+Update R12 fields.
+Update R12 sheetname to '/Arm Safety/'.
+Update R12 sheetfile to '04_arm_safety.kicad_sch'.
+Update R12 footprint filters to 'R_*'.
+Update R12 unit metadata.
+Update R13 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/8a067eff-25aa-46e5-b103-b26fe8f8ad03 to /74d21aaf-6860-4a67-9b42-381c6335c06b/8a067eff-25aa-46e5-b103-b26fe8f8ad03.
+Update R13 fields.
+Update R13 sheetname to '/Arm Safety/'.
+Update R13 sheetfile to '04_arm_safety.kicad_sch'.
+Update R13 footprint filters to 'R_*'.
+Update R13 unit metadata.
+Update R14 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/8bc34e79-005f-4df4-85a1-7fd00b990d72 to /74d21aaf-6860-4a67-9b42-381c6335c06b/8bc34e79-005f-4df4-85a1-7fd00b990d72.
+Update R14 fields.
+Update R14 sheetname to '/Arm Safety/'.
+Update R14 sheetfile to '04_arm_safety.kicad_sch'.
+Update R14 footprint filters to 'R_*'.
+Update R14 unit metadata.
+Update C1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/eea4166f-c333-4469-8a7f-4ef550bcf9ad to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/eea4166f-c333-4469-8a7f-4ef550bcf9ad.
+Update R15 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/e4ece68d-71cb-4d47-b349-aefb1c485876 to /74d21aaf-6860-4a67-9b42-381c6335c06b/e4ece68d-71cb-4d47-b349-aefb1c485876.
+Update R15 fields.
+Update R15 sheetname to '/Arm Safety/'.
+Update R15 sheetfile to '04_arm_safety.kicad_sch'.
+Update R15 footprint filters to 'R_*'.
+Update R15 unit metadata.
+Update C1 fields.
+Update R16 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/b14fab6a-8385-48ec-9061-cf6a4bf0032c to /74d21aaf-6860-4a67-9b42-381c6335c06b/b14fab6a-8385-48ec-9061-cf6a4bf0032c.
+Update R16 fields.
+Update R16 sheetname to '/Arm Safety/'.
+Update R16 sheetfile to '04_arm_safety.kicad_sch'.
+Update R16 footprint filters to 'R_*'.
+Update R16 unit metadata.
+Update C1 sheetname to '/Pack Entry/'.
+Update R17 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/4d661aa3-c932-4efa-91a4-71aff73a1978 to /74d21aaf-6860-4a67-9b42-381c6335c06b/4d661aa3-c932-4efa-91a4-71aff73a1978.
+Update R17 fields.
+Update R17 sheetname to '/Arm Safety/'.
+Update R17 sheetfile to '04_arm_safety.kicad_sch'.
+Update R17 footprint filters to 'R_*'.
+Update R17 unit metadata.
+Update C1 sheetfile to '01_pack_entry.kicad_sch'.
+Update R18 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/9dcb1c97-8857-47ae-9579-9c90b66af676 to /246bdcef-e331-40d8-bb51-7bce83312ff7/9dcb1c97-8857-47ae-9579-9c90b66af676.
+Update R18 fields.
+Update R18 sheetname to '/Current Monitoring/'.
+Update R18 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R18 footprint filters to 'R_*'.
+Update R18 unit metadata.
+Update C1 footprint filters to 'C_*'.
+Update R19 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/ce63c9f6-4a35-466b-b121-2e73fb1682cb to /246bdcef-e331-40d8-bb51-7bce83312ff7/ce63c9f6-4a35-466b-b121-2e73fb1682cb.
+Update R19 fields.
+Update R19 sheetname to '/Current Monitoring/'.
+Update R19 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R19 footprint filters to 'R_*'.
+Update R19 unit metadata.
+Update C1 unit metadata.
+Update R20 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/1b47d4d3-507c-4688-99cd-412e23921aee to /246bdcef-e331-40d8-bb51-7bce83312ff7/1b47d4d3-507c-4688-99cd-412e23921aee.
+Update R20 fields.
+Update R20 sheetname to '/Current Monitoring/'.
+Update R20 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R20 footprint filters to 'R_*'.
+Update R20 unit metadata.
+Update C2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/f58e4490-6086-4e91-a45a-17074e208abd to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/f58e4490-6086-4e91-a45a-17074e208abd.
+Update R21 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/39277569-a311-45a0-8a95-102ad03e9294 to /246bdcef-e331-40d8-bb51-7bce83312ff7/39277569-a311-45a0-8a95-102ad03e9294.
+Update R21 fields.
+Update R21 sheetname to '/Current Monitoring/'.
+Update R21 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R21 footprint filters to 'R_*'.
+Update R21 unit metadata.
+Update C2 fields.
+Update R22 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/f19e6db8-ec42-4195-9f20-5099bcc819dd to /246bdcef-e331-40d8-bb51-7bce83312ff7/f19e6db8-ec42-4195-9f20-5099bcc819dd.
+Update R22 fields.
+Update R22 sheetname to '/Current Monitoring/'.
+Update R22 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R22 footprint filters to 'R_*'.
+Update R22 unit metadata.
+Update C2 sheetname to '/Pack Entry/'.
+Update R23 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/8d18e8f3-8a74-47fb-a3a8-eabe99b5f237 to /246bdcef-e331-40d8-bb51-7bce83312ff7/8d18e8f3-8a74-47fb-a3a8-eabe99b5f237.
+Update R23 fields.
+Update R23 sheetname to '/Current Monitoring/'.
+Update R23 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R23 footprint filters to 'R_*'.
+Update R23 unit metadata.
+Update C2 sheetfile to '01_pack_entry.kicad_sch'.
+Update R24 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/9b6cb50d-8fc4-4b26-aa27-176e660595dc to /246bdcef-e331-40d8-bb51-7bce83312ff7/9b6cb50d-8fc4-4b26-aa27-176e660595dc.
+Update R24 fields.
+Update R24 sheetname to '/Current Monitoring/'.
+Update R24 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R24 footprint filters to 'R_*'.
+Update R24 unit metadata.
+Update C2 footprint filters to 'C_*'.
+Update R25 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/653b2bed-2d05-4551-8603-902b0a232014 to /246bdcef-e331-40d8-bb51-7bce83312ff7/653b2bed-2d05-4551-8603-902b0a232014.
+Update R25 fields.
+Update R25 sheetname to '/Current Monitoring/'.
+Update R25 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R25 footprint filters to 'R_*'.
+Update R25 unit metadata.
+Update C2 unit metadata.
+Update R26 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/30e5c9d6-73e4-48b6-b147-415791535205 to /246bdcef-e331-40d8-bb51-7bce83312ff7/30e5c9d6-73e4-48b6-b147-415791535205.
+Update R26 fields.
+Update R26 sheetname to '/Current Monitoring/'.
+Update R26 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R26 footprint filters to 'R_*'.
+Update R26 unit metadata.
+Update C3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/90bd6aea-fb20-41c1-800c-d864e2f5d54a to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/90bd6aea-fb20-41c1-800c-d864e2f5d54a.
+Update R27 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/1c624fc1-1ef6-47a5-9cd9-a234229a506d to /246bdcef-e331-40d8-bb51-7bce83312ff7/1c624fc1-1ef6-47a5-9cd9-a234229a506d.
+Update R27 fields.
+Update R27 sheetname to '/Current Monitoring/'.
+Update R27 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R27 footprint filters to 'R_*'.
+Update R27 unit metadata.
+Update C3 fields.
+Update R28 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/69fe4ec6-931d-48bc-bf7a-436aa76377c4 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/69fe4ec6-931d-48bc-bf7a-436aa76377c4.
+Update R28 fields.
+Update R28 sheetname to '/Regulators Logic/'.
+Update R28 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R28 footprint filters to 'R_*'.
+Update R28 unit metadata.
+Update C3 sheetname to '/Pack Entry/'.
+Update R29 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/eb3dae1e-1650-4f76-b733-735762568fa5 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/eb3dae1e-1650-4f76-b733-735762568fa5.
+Update R29 fields.
+Update R29 sheetname to '/Regulators Logic/'.
+Update R29 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R29 footprint filters to 'R_*'.
+Update R29 unit metadata.
+Update C3 sheetfile to '01_pack_entry.kicad_sch'.
+Update R30 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/908539e1-4475-44b0-b6f0-69cfdefbc077 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/908539e1-4475-44b0-b6f0-69cfdefbc077.
+Update R30 fields.
+Update R30 sheetname to '/Regulators Logic/'.
+Update R30 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R30 footprint filters to 'R_*'.
+Update R30 unit metadata.
+Update C3 footprint filters to 'CP_*'.
+Update R31 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/f6bb8759-624a-4561-b990-24be4708a076 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/f6bb8759-624a-4561-b990-24be4708a076.
+Update R31 fields.
+Update R31 sheetname to '/Regulators Logic/'.
+Update R31 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R31 footprint filters to 'R_*'.
+Update R31 unit metadata.
+Update C3 unit metadata.
+Update R32 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/11f03d73-fefc-495f-8bd8-448a27b0e6cf to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/11f03d73-fefc-495f-8bd8-448a27b0e6cf.
+Update R32 fields.
+Update R32 sheetname to '/Regulators Logic/'.
+Update R32 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R32 footprint filters to 'R_*'.
+Update R32 unit metadata.
+Update C4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe/be136e76-3d03-4357-b6ef-4d5f84c9a5bd to /b3f0395d-dca5-4110-be60-aee1fcf1fffe/be136e76-3d03-4357-b6ef-4d5f84c9a5bd.
+Update R34 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/2de7f47e-2ac6-45a6-9716-43653aa3bca1 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/2de7f47e-2ac6-45a6-9716-43653aa3bca1.
+Update R34 fields.
+Update R34 sheetname to '/Regulators Logic/'.
+Update R34 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R34 footprint filters to 'R_*'.
+Update R34 unit metadata.
+Update C4 fields.
+Update R36 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/103eddef-80b4-424d-9c3c-a05d4da5d274 to /246bdcef-e331-40d8-bb51-7bce83312ff7/103eddef-80b4-424d-9c3c-a05d4da5d274.
+Update R36 fields.
+Update R36 sheetname to '/Current Monitoring/'.
+Update R36 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R36 footprint filters to 'R_*'.
+Update R36 unit metadata.
+Update C4 sheetname to '/Drive Safety/'.
+Update R37 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/54163241-5f9b-4440-8af6-35afc543ebbc to /246bdcef-e331-40d8-bb51-7bce83312ff7/54163241-5f9b-4440-8af6-35afc543ebbc.
+Update R37 fields.
+Update R37 sheetname to '/Current Monitoring/'.
+Update R37 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R37 footprint filters to 'R_*'.
+Update R37 unit metadata.
+Update C4 sheetfile to '03_drive_safety.kicad_sch'.
+Update R38 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/e3e66882-31ce-41c7-87f7-d276fd8804d0 to /246bdcef-e331-40d8-bb51-7bce83312ff7/e3e66882-31ce-41c7-87f7-d276fd8804d0.
+Update R38 fields.
+Update R38 sheetname to '/Current Monitoring/'.
+Update R38 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R38 footprint filters to 'R_*'.
+Update R38 unit metadata.
+Update C4 footprint filters to 'C_*'.
+Update R39 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/8bdc6a71-0bd2-4584-87b8-9b2eb40bde1f to /246bdcef-e331-40d8-bb51-7bce83312ff7/8bdc6a71-0bd2-4584-87b8-9b2eb40bde1f.
+Update R39 fields.
+Update R39 sheetname to '/Current Monitoring/'.
+Update R39 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R39 footprint filters to 'R_*'.
+Update R39 unit metadata.
+Update C4 unit metadata.
+Update R40 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/f83d8dd3-f7d6-4641-a708-85085164d585 to /246bdcef-e331-40d8-bb51-7bce83312ff7/f83d8dd3-f7d6-4641-a708-85085164d585.
+Update R40 fields.
+Update R40 sheetname to '/Current Monitoring/'.
+Update R40 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R40 footprint filters to 'R_*'.
+Update R40 unit metadata.
+Update C5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/486a933a-09da-41fa-8ba0-bfc2aac6e477 to /246bdcef-e331-40d8-bb51-7bce83312ff7/486a933a-09da-41fa-8ba0-bfc2aac6e477.
+Update R41 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/e62de1b6-0434-487b-84de-27eebbfc5a6a to /246bdcef-e331-40d8-bb51-7bce83312ff7/e62de1b6-0434-487b-84de-27eebbfc5a6a.
+Update R41 fields.
+Update R41 sheetname to '/Current Monitoring/'.
+Update R41 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R41 footprint filters to 'R_*'.
+Update R41 unit metadata.
+Update C5 fields.
+Update R42 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/235eb7a0-ca40-42fe-bcda-4174a3cc94be to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/235eb7a0-ca40-42fe-bcda-4174a3cc94be.
+Update R42 fields.
+Update R42 sheetname to '/Regulators Logic/'.
+Update R42 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R42 footprint filters to 'R_*'.
+Update R42 unit metadata.
+Update C5 sheetname to '/Current Monitoring/'.
+Update R43 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/e789bcac-aee8-4df1-acad-aa0370cba514 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/e789bcac-aee8-4df1-acad-aa0370cba514.
+Update R43 fields.
+Update R43 sheetname to '/Regulators Logic/'.
+Update R43 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R43 footprint filters to 'R_*'.
+Update R43 unit metadata.
+Update C5 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R44 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/1e25d532-4eb5-4421-8493-64a6f535f453 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/1e25d532-4eb5-4421-8493-64a6f535f453.
+Update R44 fields.
+Update R44 sheetname to '/Regulators Logic/'.
+Update R44 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R44 footprint filters to 'R_*'.
+Update R44 unit metadata.
+Update C5 footprint filters to 'C_*'.
+Update R45 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/883d6bc0-aba3-41c2-b2d8-bd7af95e4556 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/883d6bc0-aba3-41c2-b2d8-bd7af95e4556.
+Update R45 fields.
+Update R45 sheetname to '/Regulators Logic/'.
+Update R45 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R45 footprint filters to 'R_*'.
+Update R45 unit metadata.
+Update C5 unit metadata.
+Update R46 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/350cedc5-8477-44bd-85de-a7ecd2a3cad6 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/350cedc5-8477-44bd-85de-a7ecd2a3cad6.
+Update R46 fields.
+Update R46 sheetname to '/Regulators Logic/'.
+Update R46 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R46 footprint filters to 'R_*'.
+Update R46 unit metadata.
+Update C6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/11fee1ea-295d-4ad8-a339-801da46d8d63 to /246bdcef-e331-40d8-bb51-7bce83312ff7/11fee1ea-295d-4ad8-a339-801da46d8d63.
+Update R47 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/c0e85461-74b4-48c2-820c-c5b35f9bd2ef to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/c0e85461-74b4-48c2-820c-c5b35f9bd2ef.
+Update R47 fields.
+Update R47 sheetname to '/Regulators Logic/'.
+Update R47 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R47 footprint filters to 'R_*'.
+Update R47 unit metadata.
+Update C6 fields.
+Update R48 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/e6a8738f-db95-4eca-9af2-b6baf7907b91 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/e6a8738f-db95-4eca-9af2-b6baf7907b91.
+Update R48 fields.
+Update R48 sheetname to '/Regulators Logic/'.
+Update R48 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R48 footprint filters to 'R_*'.
+Update R48 unit metadata.
+Update C6 sheetname to '/Current Monitoring/'.
+Update R49 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/e9390898-664f-46d0-b275-1bcd6b1fe79a to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/e9390898-664f-46d0-b275-1bcd6b1fe79a.
+Update R49 fields.
+Update R49 sheetname to '/Regulators Logic/'.
+Update R49 sheetfile to '06_regulators_logic.kicad_sch'.
+Update R49 footprint filters to 'R_*'.
+Update R49 unit metadata.
+Update C6 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R50 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000011 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000011.
+Update R50 fields.
+Update R50 sheetname to '/Connectors/'.
+Update R50 sheetfile to '07_connectors.kicad_sch'.
+Update R50 footprint filters to 'R_*'.
+Update R50 unit metadata.
+Update C6 footprint filters to 'C_*'.
+Update R51 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000018 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000018.
+Update R51 fields.
+Update R51 sheetname to '/Connectors/'.
+Update R51 sheetfile to '07_connectors.kicad_sch'.
+Update R51 footprint filters to 'R_*'.
+Update R51 unit metadata.
+Update C6 unit metadata.
+Update R52 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000035 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000035.
+Update R52 fields.
+Update R52 sheetname to '/Connectors/'.
+Update R52 sheetfile to '07_connectors.kicad_sch'.
+Update R52 footprint filters to 'R_*'.
+Update R52 unit metadata.
+Update C7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/e4b4506a-f7e0-492b-8f71-69ca0b4502d3 to /246bdcef-e331-40d8-bb51-7bce83312ff7/e4b4506a-f7e0-492b-8f71-69ca0b4502d3.
+Update R53 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000042 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000042.
+Update R53 fields.
+Update R53 sheetname to '/Connectors/'.
+Update R53 sheetfile to '07_connectors.kicad_sch'.
+Update R53 footprint filters to 'R_*'.
+Update R53 unit metadata.
+Update C7 fields.
+Update R54 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000059 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000059.
+Update R54 fields.
+Update R54 sheetname to '/Connectors/'.
+Update R54 sheetfile to '07_connectors.kicad_sch'.
+Update R54 footprint filters to 'R_*'.
+Update R54 unit metadata.
+Update C7 sheetname to '/Current Monitoring/'.
+Update R55 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000066 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000066.
+Update R55 fields.
+Update R55 sheetname to '/Connectors/'.
+Update R55 sheetfile to '07_connectors.kicad_sch'.
+Update R55 footprint filters to 'R_*'.
+Update R55 unit metadata.
+Update C7 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R56 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000083 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000083.
+Update R56 fields.
+Update R56 sheetname to '/Connectors/'.
+Update R56 sheetfile to '07_connectors.kicad_sch'.
+Update R56 footprint filters to 'R_*'.
+Update R56 unit metadata.
+Update C7 footprint filters to 'C_*'.
+Update R57 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000090 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000090.
+Update R57 fields.
+Update R57 sheetname to '/Connectors/'.
+Update R57 sheetfile to '07_connectors.kicad_sch'.
+Update R57 footprint filters to 'R_*'.
+Update R57 unit metadata.
+Update C7 unit metadata.
+Update R58 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000107 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000107.
+Update R58 fields.
+Update R58 sheetname to '/Connectors/'.
+Update R58 sheetfile to '07_connectors.kicad_sch'.
+Update R58 footprint filters to 'R_*'.
+Update R58 unit metadata.
+Update C8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/37943642-60a2-48fc-952d-4749c526060b to /246bdcef-e331-40d8-bb51-7bce83312ff7/37943642-60a2-48fc-952d-4749c526060b.
+Update R59 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000114 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000114.
+Update R59 fields.
+Update R59 sheetname to '/Connectors/'.
+Update R59 sheetfile to '07_connectors.kicad_sch'.
+Update R59 footprint filters to 'R_*'.
+Update R59 unit metadata.
+Update C8 fields.
+Update R60 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000236 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000236.
+Update R60 fields.
+Update R60 sheetname to '/Connectors/'.
+Update R60 sheetfile to '07_connectors.kicad_sch'.
+Update R60 footprint filters to 'R_*'.
+Update R60 unit metadata.
+Update C8 sheetname to '/Current Monitoring/'.
+Update R63 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000152 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000152.
+Update R63 fields.
+Update R63 sheetname to '/Connectors/'.
+Update R63 sheetfile to '07_connectors.kicad_sch'.
+Update R63 footprint filters to 'R_*'.
+Update R63 unit metadata.
+Update C8 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R64 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000159 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000159.
+Update R64 fields.
+Update R64 sheetname to '/Connectors/'.
+Update R64 sheetfile to '07_connectors.kicad_sch'.
+Update R64 footprint filters to 'R_*'.
+Update R64 unit metadata.
+Update C8 footprint filters to 'C_*'.
+Update R65 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000173 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000173.
+Update R65 fields.
+Update R65 sheetname to '/Connectors/'.
+Update R65 sheetfile to '07_connectors.kicad_sch'.
+Update R65 footprint filters to 'R_*'.
+Update R65 unit metadata.
+Update C8 unit metadata.
+Update R66 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000180 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000180.
+Update R66 fields.
+Update R66 sheetname to '/Connectors/'.
+Update R66 sheetfile to '07_connectors.kicad_sch'.
+Update R66 footprint filters to 'R_*'.
+Update R66 unit metadata.
+Update C9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/ce9d764b-b30d-411f-9aa8-77ce658c253c to /246bdcef-e331-40d8-bb51-7bce83312ff7/ce9d764b-b30d-411f-9aa8-77ce658c253c.
+Update R67 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000187 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000187.
+Update R67 fields.
+Update R67 sheetname to '/Connectors/'.
+Update R67 sheetfile to '07_connectors.kicad_sch'.
+Update R67 footprint filters to 'R_*'.
+Update R67 unit metadata.
+Update C9 fields.
+Update R68 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000229 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000229.
+Update R68 fields.
+Update R68 sheetname to '/Connectors/'.
+Update R68 sheetfile to '07_connectors.kicad_sch'.
+Update R68 footprint filters to 'R_*'.
+Update R68 unit metadata.
+Update C9 sheetname to '/Current Monitoring/'.
+Update R69 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000260 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000260.
+Update R69 fields.
+Update R69 sheetname to '/Connectors/'.
+Update R69 sheetfile to '07_connectors.kicad_sch'.
+Update R69 footprint filters to 'R_*'.
+Update R69 unit metadata.
+Update C9 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R70 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000280 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000280.
+Update R70 fields.
+Update R70 sheetname to '/Connectors/'.
+Update R70 sheetfile to '07_connectors.kicad_sch'.
+Update R70 footprint filters to 'R_*'.
+Update R70 unit metadata.
+Update C9 footprint filters to 'C_*'.
+Update R71 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000131 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000131.
+Update R71 fields.
+Update R71 sheetname to '/Connectors/'.
+Update R71 sheetfile to '07_connectors.kicad_sch'.
+Update R71 footprint filters to 'R_*'.
+Update R71 unit metadata.
+Update C9 unit metadata.
+Update R72 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000138 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000138.
+Update R72 fields.
+Update R72 sheetname to '/Connectors/'.
+Update R72 sheetfile to '07_connectors.kicad_sch'.
+Update R72 footprint filters to 'R_*'.
+Update R72 unit metadata.
+Update C10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/edc3ce35-fda1-45ee-a8a7-5991fe7db28c to /246bdcef-e331-40d8-bb51-7bce83312ff7/edc3ce35-fda1-45ee-a8a7-5991fe7db28c.
+Update R73 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000253 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000253.
+Update R73 fields.
+Update R73 sheetname to '/Connectors/'.
+Update R73 sheetfile to '07_connectors.kicad_sch'.
+Update R73 footprint filters to 'R_*'.
+Update R73 unit metadata.
+Update C10 fields.
+Update R74 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000145 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000145.
+Update R74 fields.
+Update R74 sheetname to '/Connectors/'.
+Update R74 sheetfile to '07_connectors.kicad_sch'.
+Update R74 footprint filters to 'R_*'.
+Update R74 unit metadata.
+Update C10 sheetname to '/Current Monitoring/'.
+Update R90 fields.
+Update R90 sheetname to '/Orin Converter/'.
+Update R90 sheetfile to '08_orin_converter.kicad_sch'.
+Update R90 footprint filters to 'R_*'.
+Update R90 unit metadata.
+Update C10 sheetfile to '05_current_monitoring.kicad_sch'.
+Update R91 fields.
+Update R91 sheetname to '/USB Converter/'.
+Update R91 sheetfile to '09_usb_converter.kicad_sch'.
+Update R91 footprint filters to 'R_*'.
+Update R91 unit metadata.
+Update C10 footprint filters to 'C_*'.
+Update R92 fields.
+Update R92 sheetname to '/USB Converter/'.
+Update R92 sheetfile to '09_usb_converter.kicad_sch'.
+Update R92 footprint filters to 'R_*'.
+Update R92 unit metadata.
+Update C10 unit metadata.
+Update R93 fields.
+Update R93 sheetname to '/USB Converter/'.
+Update R93 sheetfile to '09_usb_converter.kicad_sch'.
+Update R93 footprint filters to 'R_*'.
+Update R93 unit metadata.
+Update C11 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/d49fd6e5-5493-446c-9825-6de1d79383c1 to /246bdcef-e331-40d8-bb51-7bce83312ff7/d49fd6e5-5493-446c-9825-6de1d79383c1.
+Update R94 fields.
+Update R94 sheetname to '/USB Converter/'.
+Update R94 sheetfile to '09_usb_converter.kicad_sch'.
+Update R94 footprint filters to 'R_*'.
+Update R94 unit metadata.
+Update C11 fields.
+Update R95 fields.
+Update R95 sheetname to '/USB Converter/'.
+Update R95 sheetfile to '09_usb_converter.kicad_sch'.
+Update R95 footprint filters to 'R_*'.
+Update R95 unit metadata.
+Update C11 sheetname to '/Current Monitoring/'.
+Update C11 sheetfile to '05_current_monitoring.kicad_sch'.
+Update RSH1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/eff965c4-ab0b-49f8-aae4-4e0326b63163 to /a7b0dbf4-b4de-4305-a58d-5de0afa32578/eff965c4-ab0b-49f8-aae4-4e0326b63163.
+Update RSH1 fields.
+Update RSH1 sheetname to '/Pack Entry/'.
+Update RSH1 sheetfile to '01_pack_entry.kicad_sch'.
+Update RSH1 footprint filters to 'R_*Shunt*'.
+Update RSH1 unit metadata.
+Update C11 footprint filters to 'C_*'.
+Update RSH2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b/06958ba1-7f36-4d1a-bb6c-e080055e0612 to /74d21aaf-6860-4a67-9b42-381c6335c06b/06958ba1-7f36-4d1a-bb6c-e080055e0612.
+Update RSH2 fields.
+Update RSH2 sheetname to '/Arm Safety/'.
+Update RSH2 sheetfile to '04_arm_safety.kicad_sch'.
+Update RSH2 footprint filters to 'R_*Shunt*'.
+Update RSH2 unit metadata.
+Update C11 unit metadata.
+Update RSH3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/2de7b228-6dea-4eb9-96a9-72f89c2df368 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/2de7b228-6dea-4eb9-96a9-72f89c2df368.
+Update RSH3 fields.
+Update RSH3 sheetname to '/Regulators Logic/'.
+Update RSH3 sheetfile to '06_regulators_logic.kicad_sch'.
+Update RSH3 footprint filters to 'R_*Shunt*'.
+Update RSH3 unit metadata.
+Update C12 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/207edfa4-02cd-48ea-88ec-180b97ce5183 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/207edfa4-02cd-48ea-88ec-180b97ce5183.
+Update RSH4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/d021d546-43f2-46cb-b8ed-b8391d6bc129 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/d021d546-43f2-46cb-b8ed-b8391d6bc129.
+Update RSH4 fields.
+Update RSH4 sheetname to '/Regulators Logic/'.
+Update RSH4 sheetfile to '06_regulators_logic.kicad_sch'.
+Update RSH4 footprint filters to 'R_*Shunt*'.
+Update RSH4 unit metadata.
+Update C12 fields.
+Update TP1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/3e78dcd5-f2dc-4703-b5a7-cb558bde5efc to /246bdcef-e331-40d8-bb51-7bce83312ff7/3e78dcd5-f2dc-4703-b5a7-cb558bde5efc.
+Update TP1 fields.
+Update TP1 sheetname to '/Current Monitoring/'.
+Update TP1 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP1 footprint filters to 'Pin* Test*'.
+Remove TP1 'exclude from position files' fabrication attribute.
+Update TP1 unit metadata.
+Update C12 sheetname to '/Regulators Logic/'.
+Update TP2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/92dcc77e-f358-48c1-8a5d-f173a411f313 to /246bdcef-e331-40d8-bb51-7bce83312ff7/92dcc77e-f358-48c1-8a5d-f173a411f313.
+Update TP2 fields.
+Update TP2 sheetname to '/Current Monitoring/'.
+Update TP2 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP2 footprint filters to 'Pin* Test*'.
+Remove TP2 'exclude from position files' fabrication attribute.
+Update TP2 unit metadata.
+Update C12 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/128df8b4-cd80-4dde-924f-eb72c4190d53 to /246bdcef-e331-40d8-bb51-7bce83312ff7/128df8b4-cd80-4dde-924f-eb72c4190d53.
+Update TP3 fields.
+Update TP3 sheetname to '/Current Monitoring/'.
+Update TP3 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP3 footprint filters to 'Pin* Test*'.
+Remove TP3 'exclude from position files' fabrication attribute.
+Update TP3 unit metadata.
+Update C12 footprint filters to 'CP_*'.
+Update TP4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/09c07d3b-d41b-45a3-8aac-e8e885c7bea3 to /246bdcef-e331-40d8-bb51-7bce83312ff7/09c07d3b-d41b-45a3-8aac-e8e885c7bea3.
+Update TP4 fields.
+Update TP4 sheetname to '/Current Monitoring/'.
+Update TP4 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP4 footprint filters to 'Pin* Test*'.
+Remove TP4 'exclude from position files' fabrication attribute.
+Update TP4 unit metadata.
+Update C12 unit metadata.
+Update TP5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/ee1eaf15-e800-4b49-a30e-a838486aeb69 to /246bdcef-e331-40d8-bb51-7bce83312ff7/ee1eaf15-e800-4b49-a30e-a838486aeb69.
+Update TP5 fields.
+Update TP5 sheetname to '/Current Monitoring/'.
+Update TP5 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP5 footprint filters to 'Pin* Test*'.
+Remove TP5 'exclude from position files' fabrication attribute.
+Update TP5 unit metadata.
+Update C13 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/83cd524b-552c-4a3e-be27-6ecc04ac2f27 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/83cd524b-552c-4a3e-be27-6ecc04ac2f27.
+Update TP6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/ee1fe3f3-5523-46de-b5d4-e063ca11844f to /246bdcef-e331-40d8-bb51-7bce83312ff7/ee1fe3f3-5523-46de-b5d4-e063ca11844f.
+Update TP6 fields.
+Update TP6 sheetname to '/Current Monitoring/'.
+Update TP6 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP6 footprint filters to 'Pin* Test*'.
+Remove TP6 'exclude from position files' fabrication attribute.
+Update TP6 unit metadata.
+Update C13 fields.
+Update TP7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/ecac37af-40fb-45c0-bece-0496923b0bf2 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/ecac37af-40fb-45c0-bece-0496923b0bf2.
+Update TP7 fields.
+Update TP7 sheetname to '/Regulators Logic/'.
+Update TP7 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP7 footprint filters to 'Pin* Test*'.
+Remove TP7 'exclude from position files' fabrication attribute.
+Update TP7 unit metadata.
+Update C13 sheetname to '/Regulators Logic/'.
+Update TP8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/592a15c6-4d0f-4b91-b13c-bdab8aa0de54 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/592a15c6-4d0f-4b91-b13c-bdab8aa0de54.
+Update TP8 fields.
+Update TP8 sheetname to '/Regulators Logic/'.
+Update TP8 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP8 footprint filters to 'Pin* Test*'.
+Remove TP8 'exclude from position files' fabrication attribute.
+Update TP8 unit metadata.
+Update C13 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/d64b29f6-da66-46fd-9a4f-142c947c8b6c to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/d64b29f6-da66-46fd-9a4f-142c947c8b6c.
+Update TP9 fields.
+Update TP9 sheetname to '/Regulators Logic/'.
+Update TP9 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP9 footprint filters to 'Pin* Test*'.
+Remove TP9 'exclude from position files' fabrication attribute.
+Update TP9 unit metadata.
+Update C13 footprint filters to 'C_*'.
+Update TP10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/eabbe3e7-f954-4aa3-a0b0-871047731fd7 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/eabbe3e7-f954-4aa3-a0b0-871047731fd7.
+Update TP10 fields.
+Update TP10 sheetname to '/Regulators Logic/'.
+Update TP10 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP10 footprint filters to 'Pin* Test*'.
+Remove TP10 'exclude from position files' fabrication attribute.
+Update TP10 unit metadata.
+Update C13 unit metadata.
+Update TP11 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/237bbf26-a479-498a-98a3-aa0228db0e35 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/237bbf26-a479-498a-98a3-aa0228db0e35.
+Update TP11 fields.
+Update TP11 sheetname to '/Regulators Logic/'.
+Update TP11 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP11 footprint filters to 'Pin* Test*'.
+Remove TP11 'exclude from position files' fabrication attribute.
+Update TP11 unit metadata.
+Update C14 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/3862d6ae-809f-4801-99e4-7bcf457245ed to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/3862d6ae-809f-4801-99e4-7bcf457245ed.
+Update TP12 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/c46729f5-d287-4b57-b34b-8d64e4fe7ea8 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/c46729f5-d287-4b57-b34b-8d64e4fe7ea8.
+Update TP12 fields.
+Update TP12 sheetname to '/Regulators Logic/'.
+Update TP12 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP12 footprint filters to 'Pin* Test*'.
+Remove TP12 'exclude from position files' fabrication attribute.
+Update TP12 unit metadata.
+Update C14 fields.
+Update TP13 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/950d147f-c9f2-48bf-94bb-f63d9bd0e613 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/950d147f-c9f2-48bf-94bb-f63d9bd0e613.
+Update TP13 fields.
+Update TP13 sheetname to '/Regulators Logic/'.
+Update TP13 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP13 footprint filters to 'Pin* Test*'.
+Remove TP13 'exclude from position files' fabrication attribute.
+Update TP13 unit metadata.
+Update C14 sheetname to '/Regulators Logic/'.
+Update TP14 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/81e4a222-bdb0-478d-8a86-bb43c4c9ed19 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/81e4a222-bdb0-478d-8a86-bb43c4c9ed19.
+Update TP14 fields.
+Update TP14 sheetname to '/Regulators Logic/'.
+Update TP14 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP14 footprint filters to 'Pin* Test*'.
+Remove TP14 'exclude from position files' fabrication attribute.
+Update TP14 unit metadata.
+Update C14 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP15 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/86a4fd45-b33b-4136-9094-cca12a542d8a to /246bdcef-e331-40d8-bb51-7bce83312ff7/86a4fd45-b33b-4136-9094-cca12a542d8a.
+Update TP15 fields.
+Update TP15 sheetname to '/Current Monitoring/'.
+Update TP15 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP15 footprint filters to 'Pin* Test*'.
+Remove TP15 'exclude from position files' fabrication attribute.
+Update TP15 unit metadata.
+Update C14 footprint filters to 'CP_*'.
+Update TP16 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/3048659b-4faa-42e5-af46-4b317f063977 to /246bdcef-e331-40d8-bb51-7bce83312ff7/3048659b-4faa-42e5-af46-4b317f063977.
+Update TP16 fields.
+Update TP16 sheetname to '/Current Monitoring/'.
+Update TP16 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP16 footprint filters to 'Pin* Test*'.
+Remove TP16 'exclude from position files' fabrication attribute.
+Update TP16 unit metadata.
+Update C14 unit metadata.
+Update TP17 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/aa4c8679-690c-4bdb-ac57-85e2fd75bbc7 to /246bdcef-e331-40d8-bb51-7bce83312ff7/aa4c8679-690c-4bdb-ac57-85e2fd75bbc7.
+Update TP17 fields.
+Update TP17 sheetname to '/Current Monitoring/'.
+Update TP17 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP17 footprint filters to 'Pin* Test*'.
+Remove TP17 'exclude from position files' fabrication attribute.
+Update TP17 unit metadata.
+Update C15 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/08d06ac0-089c-4363-8fd6-33e29bfe0a88 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/08d06ac0-089c-4363-8fd6-33e29bfe0a88.
+Update TP18 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/3a3dca09-28ea-47a6-8b71-8472426720e7 to /246bdcef-e331-40d8-bb51-7bce83312ff7/3a3dca09-28ea-47a6-8b71-8472426720e7.
+Update TP18 fields.
+Update TP18 sheetname to '/Current Monitoring/'.
+Update TP18 sheetfile to '05_current_monitoring.kicad_sch'.
+Update TP18 footprint filters to 'Pin* Test*'.
+Remove TP18 'exclude from position files' fabrication attribute.
+Update TP18 unit metadata.
+Update C15 fields.
+Update TP19 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/fa0fb169-af2f-45a7-ac88-b07303741b5b to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/fa0fb169-af2f-45a7-ac88-b07303741b5b.
+Update TP19 fields.
+Update TP19 sheetname to '/Regulators Logic/'.
+Update TP19 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP19 footprint filters to 'Pin* Test*'.
+Remove TP19 'exclude from position files' fabrication attribute.
+Update TP19 unit metadata.
+Update C15 sheetname to '/Regulators Logic/'.
+Update TP20 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/2980366e-8fd9-4a78-8ccf-30c2a3eeb456 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/2980366e-8fd9-4a78-8ccf-30c2a3eeb456.
+Update TP20 fields.
+Update TP20 sheetname to '/Regulators Logic/'.
+Update TP20 sheetfile to '06_regulators_logic.kicad_sch'.
+Update TP20 footprint filters to 'Pin* Test*'.
+Remove TP20 'exclude from position files' fabrication attribute.
+Update TP20 unit metadata.
+Update C15 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U1 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/7db11a9f-afe8-481a-acb4-33e3c8c90ead to /246bdcef-e331-40d8-bb51-7bce83312ff7/7db11a9f-afe8-481a-acb4-33e3c8c90ead.
+Update U1 fields.
+Update U1 sheetname to '/Current Monitoring/'.
+Update U1 sheetfile to '05_current_monitoring.kicad_sch'.
+Update U1 footprint filters to 'VSSOP*3x3mm*P0.5mm*'.
+Update U1 unit metadata.
+Update C15 footprint filters to 'C_*'.
+Update U2 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/64914c8c-ea94-4df8-88a2-f7223548235d to /246bdcef-e331-40d8-bb51-7bce83312ff7/64914c8c-ea94-4df8-88a2-f7223548235d.
+Update U2 fields.
+Update U2 sheetname to '/Current Monitoring/'.
+Update U2 sheetfile to '05_current_monitoring.kicad_sch'.
+Update U2 footprint filters to 'VSSOP*3x3mm*P0.5mm*'.
+Update U2 unit metadata.
+Update C15 unit metadata.
+Update U3 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/5e9c92f3-2e61-4f7b-81e8-b1cc212e7d53 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/5e9c92f3-2e61-4f7b-81e8-b1cc212e7d53.
+Update U3 fields.
+Update U3 sheetname to '/Regulators Logic/'.
+Update U3 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U3 footprint filters to 'TO?263*'.
+Update U3 unit metadata.
+Update C16 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/8a9160ac-f0da-402f-80c2-25dd0ccb9b91 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/8a9160ac-f0da-402f-80c2-25dd0ccb9b91.
+Update U4 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/57920ada-1556-4679-98a1-11d562a54df3 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/57920ada-1556-4679-98a1-11d562a54df3.
+Update U4 fields.
+Update U4 sheetname to '/Regulators Logic/'.
+Update U4 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U4 footprint filters to 'SOT?23?5*'.
+Update U4 unit metadata.
+Update C16 fields.
+Update U5 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/f5ada556-76b8-43fb-94bb-14e7308282f7 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/f5ada556-76b8-43fb-94bb-14e7308282f7.
+Update U5 fields.
+Update U5 sheetname to '/Regulators Logic/'.
+Update U5 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U5 unit metadata.
+Update C16 sheetname to '/Regulators Logic/'.
+Update U6 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/51e163f6-590a-4bc8-ad15-ed42c1dd9d29 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/51e163f6-590a-4bc8-ad15-ed42c1dd9d29.
+Update U6 fields.
+Update U6 sheetname to '/Regulators Logic/'.
+Update U6 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U6 unit metadata.
+Update C16 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U7 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/5162cd3f-ac54-4368-af31-cb1a28d10bda to /246bdcef-e331-40d8-bb51-7bce83312ff7/5162cd3f-ac54-4368-af31-cb1a28d10bda.
+Update U7 fields.
+Update U7 sheetname to '/Current Monitoring/'.
+Update U7 sheetfile to '05_current_monitoring.kicad_sch'.
+Update U7 footprint filters to 'VSSOP*3x3mm*P0.5mm*'.
+Update U7 unit metadata.
+Update C16 footprint filters to 'C_*'.
+Update U8 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7/03ddf42c-33f8-4df4-b745-defe0fafcf22 to /246bdcef-e331-40d8-bb51-7bce83312ff7/03ddf42c-33f8-4df4-b745-defe0fafcf22.
+Update U8 fields.
+Update U8 sheetname to '/Current Monitoring/'.
+Update U8 sheetfile to '05_current_monitoring.kicad_sch'.
+Update U8 footprint filters to 'VSSOP*3x3mm*P0.5mm*'.
+Update U8 unit metadata.
+Update C16 unit metadata.
+Update U9 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/fa0d7051-ff3a-43a2-bd3a-e5b1ec23d462 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/fa0d7051-ff3a-43a2-bd3a-e5b1ec23d462.
+Update U9 fields.
+Update U9 sheetname to '/Regulators Logic/'.
+Update U9 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U9 unit metadata.
+Update C17 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d/68c7ae80-3643-4532-93d6-fbbccc7e9754 to /ec8c3de3-5daa-4857-8577-9c1af2728d5d/68c7ae80-3643-4532-93d6-fbbccc7e9754.
+Update U10 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000194 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000194.
+Update U10 fields.
+Update U10 sheetname to '/Connectors/'.
+Update U10 sheetfile to '07_connectors.kicad_sch'.
+Update U10 unit metadata.
+Update C17 fields.
+Update U11 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000219 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000219.
+Update U11 fields.
+Update U11 sheetname to '/Connectors/'.
+Update U11 sheetfile to '07_connectors.kicad_sch'.
+Update U11 unit metadata.
+Update C17 sheetname to '/Regulators Logic/'.
+Update U12 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000267 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/e1ec7a10-2026-4008-a001-000000000267.
+Update U12 fields.
+Update U12 sheetname to '/Connectors/'.
+Update U12 sheetfile to '07_connectors.kicad_sch'.
+Update U12 unit metadata.
+Update C17 sheetfile to '06_regulators_logic.kicad_sch'.
+Update U13 symbol association from /ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/f5839b1a-b96e-4dc6-81f0-6562d7ab1e99 to /850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/f5839b1a-b96e-4dc6-81f0-6562d7ab1e99.
+Update U13 fields.
+Update U13 sheetname to '/Connectors/'.
+Update U13 sheetfile to '07_connectors.kicad_sch'.
+Update U13 unit metadata.
+Error: Cannot add K2 (no footprint assigned).
+Error: Cannot add J11 (no footprint assigned).
+Error: Cannot add J7 (no footprint assigned).
+Error: Cannot add RPRE1 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 4.

@@ -1,0 +1,147 @@
+schema_version: 1
+purpose: Canonical source routing; ownership does not grant filesystem or tool permissions.
+assets:
+  - id: selective_delegation_policy
+    path: docs/agentic/agent_delegation_policy.md
+    owner: amr-architect
+    status: human_authorized_routing_policy_behavior_requires_task_evidence
+    access: local_read_policy_change_requires_human_authority
+    use: Bounded automatic delegation, direct handling of simple work and unchanged action permissions.
+  - id: shared_project_context
+    path: docs/agentic/context/project_brief.md
+    owner: amr-architect
+    status: dated_source_orientation_not_live_readiness
+    access: local_read_scoped_edit_one_writer
+    use: Common project direction and cross-domain constraints; current sources take precedence.
+  - id: role_handoffs
+    path: docs/agentic/context/roles
+    owner: amr-architect
+    status: initial_orientation_task_evidence_pending
+    access: local_read_scoped_edit_reviewers_propose_only
+    use: Roster-mapped role references, constraints and task handoffs; no private memory silos.
+  - id: context_source_snapshot
+    path: docs/agentic/context/source_snapshot.yaml
+    owner: amr-test-engineer
+    status: listed_file_identity_not_engineering_qualification
+    access: local_read_reviewed_refresh_only
+    use: Detect listed source changes before relying on memory; never blindly rebaseline.
+  - id: project_tracker
+    path: docs/project/AMR_project.md
+    owner: amr-product-manager
+    status: living_plan
+    access: local_read_scoped_edit
+    use: Milestones and scope; coordinate edits, never infer hardware readiness.
+  - id: system_hierarchy
+    path: docs/architecture/00_system_hierarchy.md
+    owner: amr-architect
+    status: architecture_intent
+    access: local_read_scoped_edit
+    use: Cross-domain control boundaries; compare to current code.
+  - id: ownership
+    path: docs/agentic/codebase_ownership.md
+    owner: amr-architect
+    status: routing_contract
+    access: local_read_scoped_edit
+    use: Assign primary writer and affected consumers.
+  - id: permissions
+    path: docs/agentic/agent_tool_permissions.md
+    owner: amr-code-reviewer
+    status: governing_policy
+    access: local_read_policy_change_requires_human_authority
+    use: Task roles and packets cannot override permission classes.
+  - id: mechanical_native
+    path: CAD
+    owner: amr-mechanical-engineer
+    status: native_source_inspect_current_identity
+    access: local_read_native_tool_for_edit
+    use: Resolve exact current assembly and dependency closure; OldVersions are historical.
+  - id: pcb_native
+    path: PCB/AMR_Power_Safety_A/AMR_Power_Safety_A
+    owner: amr-electrical-engineer
+    status: schematic_in_development_not_fabrication_release
+    access: local_read_closed_editor_backup_for_edit
+    use: Current root and child schematics, libraries and layout; preserve existing user changes.
+  - id: pcb_checkpoint
+    path: PCB/PCB_A_KICAD_BUILD_LOG.md
+    owner: amr-electrical-engineer
+    status: dated_checkpoint_reverify_live_files
+    access: local_read_scoped_edit
+    use: Resume sequence and existing findings, not a substitute for source.
+  - id: pcb_control_contract
+    path: PCB/PCB_CONTROL_ARCHITECTURE.md
+    owner: amr-systems-engineer
+    status: approved_intent_implementation_and_qualification_separate
+    access: local_read_cross_domain_edit
+    use: Main, emergency and motion-permission behavior.
+  - id: pcb_connectors
+    path: PCB/PCB_A_CONNECTOR_PLAN.md
+    owner: amr-embedded-hardware-engineer
+    status: interface_plan_compare_schematic
+    access: local_read_cross_domain_edit
+    use: Pin, power, signal and panel handoffs; one writer.
+  - id: panel_plan
+    path: PCB/PCB_C_OPERATOR_PANEL_PLAN.md
+    owner: amr-embedded-hardware-engineer
+    status: planned_board
+    access: local_read_cross_domain_edit
+    use: PCB-C electrical/mechanical/UI boundaries.
+  - id: power_budget
+    path: PCB/PCB_A_DEVICE_POWER_BUDGET.md
+    owner: amr-electrical-engineer
+    status: provisional_until_measured_and_sourced
+    access: local_read_scoped_edit
+    use: Device rails, peak demand and converter margin; not frozen ratings.
+  - id: pin_map
+    path: docs/hardware/pin_map.yaml
+    owner: amr-firmware-engineer
+    status: active_and_planned_fields_distinct
+    access: local_read_cross_domain_edit
+    use: Embedded hardware and firmware must agree before pin/default changes.
+  - id: component_specs
+    path: docs/hardware/Component_specifications.md
+    owner: amr-electrical-engineer
+    status: recorded_models_reverify_ratings
+    access: local_read_scoped_edit
+    use: Find exact model, then manufacturer evidence; record source date/revision.
+  - id: firmware_native
+    path: STM/STM_Firmware_AMR_v2
+    owner: amr-firmware-engineer
+    status: active_source_not_proof_of_deployed_identity
+    access: local_read_scoped_edit_no_flash
+    use: Current control/fault behavior; older firmware directories are not authoritative.
+  - id: ros_sources
+    path: ros_ws/src
+    owner: amr-ros-engineer
+    status: active_sources_domain_ownership_applies
+    access: local_read_scoped_edit
+    use: Follow package owners; verify actual topics, frames, units and launch profile.
+  - id: safety_baseline
+    path: docs/safety/safety_baseline.md
+    owner: amr-navigation-engineer
+    status: safety_contract_and_validation_guidance
+    access: local_read_scoped_edit
+    use: Reviewer assesses gaps; runtime recovery still needs supervised confirmation.
+  - id: perception_materials
+    path: docs/perception
+    owner: amr-perception-engineer
+    status: domain_evidence_inspect_dates
+    access: local_read_scoped_edit
+    use: Calibration and proposals; no direct execution authority.
+  - id: runtime_profiles
+    path: docker
+    owner: amr-runtime-engineer
+    status: build_and_runtime_profiles_distinct
+    access: local_read_scoped_edit_no_implicit_start
+    use: Match current environment; no hardware container start implied.
+  - id: mcp_sources
+    path: mcp_servers
+    owner: amr-runtime-engineer
+    status: source_definitions_not_connected_tools
+    access: local_read_readme_and_permission_check_before_use
+    use: Follow per-server ownership; read relevant README and bringup runbook first.
+  - id: harness
+    path: agent_harness
+    owner: amr-test-engineer
+    status: source_validation_and_supervised_acceptance_separate
+    access: local_read_scoped_edit_source_only_checks
+    use: Structural tests are not executed behavior scenarios or physical acceptance.

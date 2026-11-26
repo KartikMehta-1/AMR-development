@@ -1,0 +1,218 @@
+{
+  "AMR_Terminals:Wuerth_691137710002_1x02_P5.00mm_Horizontal": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Wurth_691137710002_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_Terminals:MOD1_2xWuerth691137710002_4Node": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Wurth_691137710002_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "path": "${KIPRJMOD}/3dmodels/Wurth_691137710002_PROVISIONAL.wrl",
+      "offset": {
+        "x": 20,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_Terminals:Wuerth_691218410002_1x02_P7.62mm_Horizontal": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Wurth_691218410002_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_CostMigration:Wurth_744325330_WE-HCI1050": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Wurth_744325330_WE_HCI1050_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Keystone_3557_2_HOLDER_ONLY_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "path": "${KIPRJMOD}/3dmodels/Littelfuse_0287_ATOF_INSERTED_ASSUMED_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_CostMigration:Connfly_DS1013_20SSIB1_B_0_ProjectGrid": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Connfly_DS1013_20_ProjectGrid_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_CostMigration:Connfly_DS1013_40SSIB1_B_0_ProjectGrid": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/Connfly_DS1013_40_ProjectGrid_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_CostMigration:TI_RPA0010A_VQFN-HR_3x3mm": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/TI_RPA0010A_3x3_BODY_ONLY_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "AMR_Orin_Input:TI_RGE0024M_QFN24_4x4mm_2EP": [
+    {
+      "path": "${KIPRJMOD}/3dmodels/TI_RGE0024M_4x4_2EP_PROVISIONAL.wrl",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-13",
+  "scope": "RPC end-to-end timings; three alternating component queries and single other calls; NOT broad performance or token benchmark",
+  "timings": [
+    {
+      "operation": "component_lookup",
+      "server": "legacy",
+      "repeat": 1,
+      "elapsed_ms": 2266,
+      "transport_isError": false
+    },
+    {
+      "operation": "component_lookup",
+      "server": "konnect",
+      "repeat": 1,
+      "elapsed_ms": 3059,
+      "transport_isError": false
+    },
+    {
+      "operation": "component_lookup",
+      "server": "konnect",
+      "repeat": 2,
+      "elapsed_ms": 2190,
+      "transport_isError": false
+    },
+    {
+      "operation": "component_lookup",
+      "server": "legacy",
+      "repeat": 2,
+      "elapsed_ms": 3935,
+      "transport_isError": false
+    },
+    {
+      "operation": "component_lookup",
+      "server": "legacy",
+      "repeat": 3,
+      "elapsed_ms": 5163,
+      "transport_isError": false
+    },
+    {
+      "operation": "component_lookup",
+      "server": "konnect",
+      "repeat": 3,
+      "elapsed_ms": 2235,
+      "transport_isError": false
+    },
+    {
+      "operation": "netlist",
+      "server": "legacy",
+      "repeat": 1,
+      "elapsed_ms": 5578,
+      "transport_isError": false
+    },
+    {
+      "operation": "netlist_summary",
+      "server": "konnect",
+      "repeat": 1,
+      "elapsed_ms": 2062,
+      "transport_isError": false
+    },
+    {
+      "operation": "ERC",
+      "server": "legacy",
+      "repeat": 1,
+      "elapsed_ms": 7971,
+      "transport_isError": false
+    },
+    {
+      "operation": "ERC",
+      "server": "konnect",
+      "repeat": 1,
+      "elapsed_ms": 7702,
+      "transport_isError": false
+    },
+    {
+      "operation": "pin_locations",
+      "server": "legacy",
+      "repeat": 1,
+      "elapsed_ms": 3367,
+      "transport_isError": false
+    },
+    {
+      "operation": "pin_locations",
+      "server": "konnect",
+      "repeat": 1,
+      "elapsed_ms": 2561,
+      "transport_isError": false
+    }
+  ],
+  "legacy_component_median_ms": 3935,
+  "konnect_component_median_ms": 2235,
+  "write_comparison": "Konnect-only disposable test; legacy mutation comparison not performed",
+  "board_scope": "Only disposable MCP_Trial; canonical AMR native designs preserved"
+}

@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"count\":7,\"labels\":[{\"net\":\"FB_LOCAL\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":220.98,\"y\":81.28},{\"net\":\"FB_LOCAL\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":284.48,\"y\":165.1},{\"net\":\"USB_5V_LOCAL\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":243.84,\"y\":130.81},{\"net\":\"COMMON_RETURN\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":243.84,\"y\":194.31},{\"net\":\"VIN_FUSED\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":48.26,\"y\":66.04},{\"net\":\"USB_5V_LOCAL\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":353.06,\"y\":66.04},{\"net\":\"COMMON_RETURN\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":48.26,\"y\":121.92}]}"
+    }
+  ],
+  "isError": false
+}

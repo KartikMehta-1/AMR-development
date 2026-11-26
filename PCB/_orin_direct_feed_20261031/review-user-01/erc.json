@@ -1,0 +1,61 @@
+{
+  "coordinates": {
+    "kicad_version": "10.0.6",
+    "reason": "KiCad 10.0.6 writes every ERC JSON coordinate at 1/100 of its true value (kicad#25582, fixed in 10.0.7); Konnect multiplied it back. A length quoted inside KiCad's own violation text is scaled the same way and is left as KiCad wrote it.",
+    "scale_applied": 100.0,
+    "status": "corrected"
+  },
+  "errors": 0,
+  "total": 3,
+  "violations": [
+    {
+      "description": "Symbol pin or wire end off connection grid: Horizontal Wire, length 0.0445 mm",
+      "items": [
+        {
+          "description": "Horizontal Wire, length 0.0445 mm",
+          "uuid": "5998c2a1-6b0a-4d8a-bf3e-527dae124723",
+          "x": 116.205,
+          "y": 78.74
+        }
+      ],
+      "rule": "endpoint_off_grid",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 116.205,
+      "y": 78.74
+    },
+    {
+      "description": "Unconnected wire endpoint: Horizontal Wire, length 0.0445 mm",
+      "items": [
+        {
+          "description": "Horizontal Wire, length 0.0445 mm",
+          "uuid": "5998c2a1-6b0a-4d8a-bf3e-527dae124723",
+          "x": 116.205,
+          "y": 78.74
+        }
+      ],
+      "rule": "unconnected_wire_endpoint",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 116.205,
+      "y": 78.74
+    },
+    {
+      "description": "Label connected to only one pin: Label 'ORIN_RAW_19V'",
+      "items": [
+        {
+          "description": "Label 'ORIN_RAW_19V'",
+          "uuid": "5fe6cf45-9708-4e80-8d0a-bbbf1bb17f1d",
+          "x": 370.84,
+          "y": 193.04
+        }
+      ],
+      "rule": "isolated_pin_label",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 370.84,
+      "y": 193.04
+    }
+  ],
+  "warnings": 3
+}

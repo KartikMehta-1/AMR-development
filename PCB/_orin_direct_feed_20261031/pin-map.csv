@@ -1,0 +1,27 @@
+manufacturer,MPN,package,datasheet_lead,function,symbol_pin,symbol_name,symbol_type,footprint_pad,x_mm,y_mm,width_mm,height_mm,drill,view,evidence
+Texas Instruments,TPS259824LNRGER,RGE0024M,1,IN,1,IN,power_in,1,-1.9125,-1.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,2,IN,2,IN,passive,2,-1.9125,-0.75,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,3,IN,3,IN,passive,3,-1.9125,-0.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,4,GND,4,GND,power_in,4,-1.9125,0.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,5,GND,5,GND,passive,5,-1.9125,0.75,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,6,EN/UVLO,6,EN/UVLO,input,6,-1.9125,1.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,7,ITIMER,7,ITIMER,passive,7,-1.25,1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,8,ILIM,8,ILIM,passive,8,-0.75,1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,9,IMON,9,IMON,output,9,-0.25,1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,10,RETRY_DLY,10,RETRY_DLY,passive,10,0.25,1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,11,NRETRY,11,NRETRY,passive,11,0.75,1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,12,LDSTRT,12,LDSTRT,input,12,1.25,1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,13,PG,13,PG,open_collector,13,1.9125,1.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,14,GND,14,GND,passive,14,1.9125,0.75,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,15,dVdt,15,dVdt,passive,15,1.9125,0.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,16,IN,16,IN,passive,16,1.9125,-0.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,17,OUT,17,OUT,power_out,17,1.9125,-0.75,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,18,OUT,18,OUT,passive,18,1.9125,-1.25,0.575,0.24,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,19,OUT,19,OUT,passive,19,1.25,-1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,20,OUT,20,OUT,passive,20,0.75,-1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,21,OUT,21,OUT,passive,21,0.25,-1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,22,OUT,22,OUT,passive,22,-0.25,-1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,23,OUT,23,OUT,passive,23,-0.75,-1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,24,OUT,24,OUT,passive,24,-1.25,-1.9125,0.24,0.575,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,25,IN_EP,25,IN_EP,passive,25,0,-0.625,2.7,1.45,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57
+Texas Instruments,TPS259824LNRGER,RGE0024M,26,GND_EP,26,GND_EP,passive,26,0,0.925,2.7,0.85,none,"PCB top/component view; pin1 upperleft, counterclockwise",SLVSEI3D p5-6; RGE0024M4223975/B p55-57

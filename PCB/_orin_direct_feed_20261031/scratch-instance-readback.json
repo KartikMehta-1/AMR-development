@@ -1,0 +1,13 @@
+{
+  "method": "Read-only generic S-expression tree comparison, exact new disposableboard instance at60,50; no mutation",
+  "board": "PCB\\_orin_direct_feed_20261031\\scratch\\Orin_Input_Asset_Test.kicad_pcb",
+  "board_sha256": "2b6ecc58f7cdc09bc0aa56564785d869b582ea3275b7bc4d2089add951653001",
+  "footprint_UUID": "fdae7ee2-5ce7-4cc2-b757-a783dd6cfe26",
+  "library_sha256": "272943ed45b133684f7ff942920cdbc81d12a036e1cc6def4212e3a9c82a4876",
+  "source": "saved_file",
+  "all_30_pad_trees": "PASS exact including26electricaland4pasteonly",
+  "all_graphics_attributes_description_tags": "PASS exact",
+  "placement_topview": "PASS F.Cu rotation0 at60,50",
+  "native_reference_field": "PASS legacy fp_text reference U2 independently observed; MCP get_component_pads fails to recognize this saved legacy field",
+  "canonical_untouched": "Onlynewfolderwritten"
+}

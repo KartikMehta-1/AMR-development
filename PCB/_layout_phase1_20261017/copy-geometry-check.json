@@ -1,0 +1,13 @@
+{
+  "status": "PASS_EXPORTED_GEOMETRY_ONLY",
+  "baseline": "PCB/_library_partnumber_cleanup_20261014/native-main-reopened-20261017.json",
+  "actual": "PCB/_layout_phase1_20261017/copy-reopened.json",
+  "footprints": 211,
+  "allowed_rigid_moves": ["C12", "C13", "C14", "C15", "D10", "L4", "U3"],
+  "held_unchanged": 204,
+  "physical_pads": 638,
+  "pad_check": "UUIDs, nets, drill/layers, local copper geometry and expected world rigid transform, 0.000002mm tolerance; angles modulo360",
+  "graphics_check": "ALL local graphics and UUIDs preserved; keyed by UUID because native enumeration order changed",
+  "initial_check_correction": "An initial positional list comparison flagged L4 graphics ordering only. Keyed comparison confirms identical items, not a native graphic change.",
+  "promotion": "NO_GO: independent native inspection finds seven removed units/unit/pins blocks outside pose-only scope. Geometry PASS does not waive this metadata finding."
+}

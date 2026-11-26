@@ -1,0 +1,90 @@
+{
+  "status": "PASS_ASSET_GEOMETRY_ONLY",
+  "key_orientation_status": "HOLD",
+  "checks": [
+    {
+      "file": "Connfly_DS1013_20RSIB_B_0_RA_KEYTOP_PROVISIONAL.wrl",
+      "status": "PASS",
+      "tail_count": 20,
+      "bounds_mm": [
+        [
+          -5.07000002,
+          27.930000019999998
+        ],
+        [
+          -2.860000122,
+          10.939999964
+        ],
+        [
+          -2.900000042,
+          9.100000088
+        ]
+      ],
+      "sha256": "1ce2fdfbdf49eb6030b7ad35ac4c18427d201795b6c458d047ea25f56ce47a55",
+      "key_open": "TOP"
+    },
+    {
+      "file": "Connfly_DS1013_20RSIB_B_0_RA_KEYBOTTOM_PROVISIONAL.wrl",
+      "status": "PASS",
+      "tail_count": 20,
+      "bounds_mm": [
+        [
+          -5.07000002,
+          27.930000019999998
+        ],
+        [
+          -2.860000122,
+          10.939999964
+        ],
+        [
+          -2.900000042,
+          9.100000088
+        ]
+      ],
+      "sha256": "c961645e80f94b35fd4468b4477f618877b8c23abbd19cede89d27fe7a28f861",
+      "key_open": "BOTTOM"
+    },
+    {
+      "file": "Connfly_DS1013_40RSIB_B_0_RA_KEYTOP_PROVISIONAL.wrl",
+      "status": "PASS",
+      "tail_count": 40,
+      "bounds_mm": [
+        [
+          -5.07000002,
+          53.33000002
+        ],
+        [
+          -2.860000122,
+          10.939999964
+        ],
+        [
+          -2.900000042,
+          9.100000088
+        ]
+      ],
+      "sha256": "017fb44ab457b1767be2ac405e5aed2fd0063147bc9e1a63102f97cfa213eccb",
+      "key_open": "TOP"
+    },
+    {
+      "file": "Connfly_DS1013_40RSIB_B_0_RA_KEYBOTTOM_PROVISIONAL.wrl",
+      "status": "PASS",
+      "tail_count": 40,
+      "bounds_mm": [
+        [
+          -5.07000002,
+          53.33000002
+        ],
+        [
+          -2.860000122,
+          10.939999964
+        ],
+        [
+          -2.900000042,
+          9.100000088
+        ]
+      ],
+      "sha256": "d756149db40a455a127490a0726bedf39aa8395ef683cf95f9f1ae8a08e1065c",
+      "key_open": "BOTTOM"
+    }
+  ]
+}

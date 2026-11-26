@@ -1,0 +1,9 @@
+(version 1)
+
+# Provisional fine-pitch package rule, not a fabrication-process approval.
+# U10's nominal manufacturer/library pad gap is 0.15 mm. Other copper retains
+# the project's/default clearance. Confirm this gap with the chosen fabricator.
+# This rule does NOT relax clearance from U10 to traces, vias or other parts.
+(rule "U10 VSSOP8 internal pad gap - DFM qualification pending"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U10') && B.memberOfFootprint('U10')")
+    (constraint clearance (min 0.15mm)))

@@ -1,0 +1,42 @@
+{
+  "original_files": 53,
+  "byte_identical": 47,
+  "changed": [
+    {
+      "relative": "06_regulators_logic.kicad_sch",
+      "missing": false,
+      "before": "87F87D92154F9E61239A35CBC72A7D8CC2C73B80F0309B2D4A34A69C4012A3AB",
+      "after": "B350EDB78C570B57149CD3A61B559052917B0358573C3F9F151E03293E278ED2"
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_prl",
+      "missing": false,
+      "before": "3C34F1B4FA9E81C2FEE1FBC3B71C0AC3C89A5E884577C36F87A63CB9F61E435F",
+      "after": "9B1ED46EB0270704761D6FA2BE2B2633F426F85DADB1DEB9EDE4229E42402C58"
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_pro",
+      "missing": false,
+      "before": "344FB7C470AF7D4F5A4ACB9FFF53D0E401183EC19B34438289A35D613C8F7F68",
+      "after": "C738C9BC640CC6D85E2E9AA3FC19824D9CD155D71422A6E45927867E8C6B7642"
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_sch",
+      "missing": false,
+      "before": "99CDEDD41A4A0BB4D141EC72BFD0C8C97BF0DF2E4474196C8F748A2A898DD7A6",
+      "after": "D47777F1A1B1FAD09E6CC51ADAA00F051F6FBE02CF03BF6A994973EA06686AC3"
+    },
+    {
+      "relative": "fp-lib-table",
+      "missing": false,
+      "before": "3B8F3FF8486DCDCC4220ED2243B17B3291E5B93929E0362A9B79515719CCF0F7",
+      "after": "C4D1865A38A77AD07A571D838EA1018991C0A7912A3FD8D2C714EB4624946F02"
+    },
+    {
+      "relative": "sym-lib-table",
+      "missing": false,
+      "before": "0CB8353038AF417BE6CDC390A372D3C5F1B9ABBB505AAFD4E664864348A23987",
+      "after": "3F2AAD2C7D7A9AD8F23325CC10A35702A347C7A1E125D344142015B6123B7016"
+    }
+  ]
+}

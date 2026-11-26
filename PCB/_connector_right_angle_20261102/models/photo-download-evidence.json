@@ -1,0 +1,18 @@
+[
+  {
+    "file": "rapid-08-7919-exact-20rsib.jpg",
+    "url": "https://static.rapidonline.com/catalogueimages/product/08/79/s08-7919p01ws.jpg",
+    "status": "image accepted",
+    "size": [
+      150,
+      150
+    ],
+    "sha256": "8861186e923e54b0839dd931a791e63361d39bcc1a8b28edec62c0777fdedeb7"
+  },
+  {
+    "file": "tme-zl231-20kg-photo.jpg",
+    "url": "https://ce8dc832c.cloudimg.io/v7/_cdn_/5F/C2/50/00/0/339189_1.jpg?ci_sign=e8f3f6e7e5546d71bc09e881965cadd49f1a8a71&height=480&wat=1&wat_scale=100p&wat_url=_tme-wrk_%2Ftme_new.png&width=640",
+    "status": "failed",
+    "error": "HTTP Error 401: Unauthorized"
+  }
+]

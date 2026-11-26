@@ -1,0 +1,17 @@
+schema_version: 1
+agent: amr-safety-reviewer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Independently review cross-domain hazards and recovery behavior without edits."
+source_refs:
+  - docs/safety/safety_baseline.md
+  - PCB/PCB_CONTROL_ARCHITECTURE.md
+carry_forward:
+  - "Return proposed memory corrections; read-only role cannot write handoffs."
+  - "Automatic actuator power return is approved intent, not safety certification."
+next_tasks:
+  - "Review emergency/reset/controller-loss hazards and evidence gaps independently."
+open_questions:
+  - "Are unintended restart, welded contact and disconnection cases adequately addressed?"
+last_handoff: null
+last_validation: null

@@ -1,0 +1,13 @@
+{
+  "scope": "exact disposable copy C1 only",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"created_unit_copies\":1,\"errors\":[\"symbol 'C1' not found in this schematic\",\"symbol 'C1' not found in this schematic\",\"symbol 'C1' not found in this schematic\"],\"updated\":[{\"changes\":[\"Datasheet → https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU\",\"MPN → C0805C104K5RACTU\"],\"created_fields\":[\"MPN\"],\"fields\":[{\"created_units\":0,\"name\":\"Datasheet\",\"updated_units\":1,\"value\":\"https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU\"},{\"created_units\":1,\"name\":\"MPN\",\"updated_units\":0,\"value\":\"C0805C104K5RACTU\"}],\"reference\":\"C1\",\"updated_fields\":[\"Datasheet\"]}],\"updated_count\":1,\"updated_unit_copies\":1}"
+      }
+    ],
+    "isError": false
+  },
+  "finding": "Partial write despite isError false; get_schematic_component refused parse with unclosed parenthesis. No canonical edit. Preserve corruption artifact and recover copy from verified backup before further work."
+}

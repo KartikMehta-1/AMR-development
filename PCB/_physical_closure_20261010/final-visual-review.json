@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-10",
+  "scope": "Bounded initial board staging and changed schematic note regions; not whole-project readability or routing certification",
+  "board_sha256": "04978c27fc831bda96f8e9013965d7cff187a9446275d828005e43280b6873c0",
+  "sheet01_sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+  "board_outputs": ["initial-board-preview.png", "board-f1-close.png"],
+  "schematic_outputs_final_f1": ["schematic-f1-note-close.png", "upper-page-02.png"],
+  "earlier_changed_notes_same_source": ["sheet-page-03.png", "regulator-notes.png"],
+  "primary_visual_gate": "PASS for bounded changed regions and nominal staging",
+  "independent_reviewer": "/root/component_closure_review, read-only",
+  "independent_visual_gate": "PASS; no significant overlap or ambiguous F1 ownership",
+  "independent_preservation_check": "Removing F1 reproduces the parsed pre-F1 board exactly; existing nodes, UUIDs, placements and nets unchanged",
+  "f1": "Three RAW-positive legs, three FUSED-positive legs, two unnetted mounting holes; three warnings 0.8mm; no ground pole or jumper",
+  "drc": {"violations": 0, "unconnected": 439, "schematic_parity": 6},
+  "automated_helper_visual_fields": "Remain PENDING because those helpers cannot perform visual inspection; this separate record captures actual human-readable image review",
+  "routing": "NOT STARTED",
+  "hardware_simulation": "NOT RUN",
+  "fabrication_current_thermal_release": "NOT APPROVED"
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-13T10:24:50+0530",
+    "kicad_version": "9.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/33cb7072-5a23-5e2d-abe8-c6753bb8f5f3",
+            "violations": []
+        }
+    ],
+    "source": "PCB_A_USB_Startup_DRAFT.kicad_sch"
+}

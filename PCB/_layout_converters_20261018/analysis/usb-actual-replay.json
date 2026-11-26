@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-19",
+  "status": "OFFLINE_ACTUAL_USB15_GEOMETRY_GO",
+  "verdict": "No coordinatecorrection recommended; keepactual15poses subjecttonativeDRC/renderedvisualandpreservationgates.",
+  "source": {
+    "saved_copy": "PCB\\_layout_converters_20261018\\copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "saved_copy_sha256": "5e3944740b7f174465743c245810edac880421d505238a947100397baca89998",
+    "baseline": "PCB\\_layout_converters_20261018\\backup-usb\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "baseline_sha256": "b395e12d0db4fd8280edc26a9886d10adc4a06af24e7df5b84fd2202a82dd9ff",
+    "geometry_snapshot": "PCB/_layout_phase1_20261017/native-main-reopened.json",
+    "reference_svg": "PCB/_layout_phase1_20261017/native-main-front.svg",
+    "held_actual_Orin8": "PCB/_layout_converters_20261018/analysis/orin-actual-replay.json",
+    "proposal": "PCB/_layout_converters_20261018/analysis/proposal-usb.json"
+  },
+  "saved_native_pose_readback": {
+    "actual_count": 211,
+    "actual15": {
+      "C56": [
+        250,
+        165,
+        0
+      ],
+      "C57": [
+        232.5,
+        162.524999,
+        90
+      ],
+      "C58": [
+        242,
+        162.524999,
+        90
+      ],
+      "C59": [
+        234.5,
+        177.475001,
+        -90
+      ],
+      "C60": [
+        244,
+        177.525,
+        -90
+      ],
+      "C61": [
+        235.5,
+        184.525,
+        -90
+      ],
+      "C62": [
+        244,
+        184.525,
+        -90
+      ],
+      "C63": [
+        229.95,
+        171.5,
+        0
+      ],
+      "C64": [
+        228.45,
+        181,
+        0
+      ],
+      "MOD3": [
+        237.250001,
+        170.075,
+        0
+      ],
+      "R91": [
+        225.4125,
+        176,
+        0
+      ],
+      "R92": [
+        230.4125,
+        176,
+        0
+      ],
+      "R93": [
+        224.9125,
+        181,
+        0
+      ],
+      "R94": [
+        243.4125,
+        173.5,
+        0
+      ],
+      "R95": [
+        229.4125,
+        167.5,
+        0
+      ]
+    },
+    "held_count": 196,
+    "held_pose_mismatches": [],
+    "reference_property_local_at": {
+      "C56": "1.75 -5.25 0",
+      "C57": "0 -2.3 90",
+      "C58": "0 -2.299999 90",
+      "C59": "0 -2.3 270",
+      "C60": "0 -2.3 270",
+      "C61": "0 -2.3 270",
+      "C62": "0 -2.3 270",
+      "C63": "0 -1.68 0",
+      "C64": "0 -1.68 0",
+      "MOD3": "0 -4.6 0",
+      "R91": "0 -1.65 0",
+      "R92": "0 -1.65 0",
+      "R93": "0 -1.65 0",
+      "R94": "0 -1.65 0",
+      "R95": "0 -1.65 0"
+    },
+    "tolerance_mm": 0.00001
+  },
+  "geometry": {
+    "courtyard_ordered_comparisons": 3150,
+    "courtyard_overlaps": [],
+    "minimum_expanded_courtyard_gap": [
+      0.09750099999999406,
+      [
+        "C64",
+        "R93"
+      ]
+    ],
+    "reference_envelope_hits": [],
+    "text_coverage": 211,
+    "outside": [],
+    "pad_distances_mm": {
+      "C57.1_MOD3.1": 3.731287,
+      "C58.1_MOD3.18": 3.731286,
+      "C59.1_MOD3.9": 3,
+      "C60.1_MOD3.10": 5.030158,
+      "R95.1_MOD3.2": 5.933012,
+      "R95.2_MOD3.3": 4.269809,
+      "R92.2_MOD3.8": 5.025561,
+      "R94.1_MOD3.12": 3.205562,
+      "C63.1_MOD3.5": 5.584858
+    },
+    "minimum_raw_courtyard_gap_mm": 0.157501,
+    "method": "Independentlyreadsaved15nativeposes; applytobaselineactualpads/courtyardloops/body/silkandall211F.SilkSreferenceglyphs, plusacceptedactualOrin8andphase2eightoverlays. ConservativeunionAABB0.03mmcourtyardexpansion,0.2mmreference/0.1mmpadenvelopeexpansions.",
+    "interpretation": "NewminimumC64/R93gapremainpositive. Text/body/pad/silkenvelopesshow no collision; nochangejusttoforceproposalcoordinates."
+  },
+  "electrical_proximity": "C57/C58VINpadcenters3.731mmfromcorrespondingVIN1/18;C59/C60nearestoutput3.000/5.030mm. Thesearegeometricproxies,notroutedlooplengths.",
+  "qualified_boundaries": [
+    "Exactactual15matchsuppliedposesincluding-90deg=270degrotation;196heldnativeposesmatchbackup-usb.",
+    "Localreferenceanchorsconsistentwithpreserved0/90/270fieldrotations. Finalnativeglyphrenderstillrequired.",
+    "No circuit/net/pin/rating/rail/library/rule/routingchangeauthorizedorclaimed.",
+    "FullnativepadUUID/unitmap/model/attributes/mask/pastepreservationrequiresindependentreview;thisgeometryreplaydoesnotreplaceit.",
+    "Overallbranchcurrent/thermal/protection,carrier/hub,stackup/processandmechanicalqualificationremainopen."
+  ],
+  "next_handoff": "PrimarysavednativeDRC/currentcloseview/targetedreadbackandindependentnativepreservationreview, thenboardonlyguardedpromotion. Keepactualpositionsunlessconcretefindingrequiresrepair."
+}

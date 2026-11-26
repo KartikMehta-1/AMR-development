@@ -1,0 +1,170 @@
+[
+  {
+    "type": "junction",
+    "uuid": "e35d19b8-e74b-4d80-9fe4-f0145db4a959"
+  },
+  {
+    "type": "junction",
+    "uuid": "d871997e-60ad-47b5-9ad0-f23b97d02034"
+  },
+  {
+    "type": "junction",
+    "uuid": "b19a3dd0-4e09-41d2-b94b-74178217dbbe"
+  },
+  {
+    "type": "junction",
+    "uuid": "b32ecc53-04c6-4569-812a-a7f7cb4ffa83"
+  },
+  {
+    "type": "junction",
+    "uuid": "0dd61ec8-9e8b-4753-808c-674f6a48ab44"
+  },
+  {
+    "type": "junction",
+    "uuid": "9806c349-ca8c-4119-8e51-ac1357bfce4f"
+  },
+  {
+    "type": "junction",
+    "uuid": "c2d24e35-8200-42b9-8420-57fceaf02679"
+  },
+  {
+    "type": "junction",
+    "uuid": "f64d54e4-4652-487d-a0de-a0729a58ddd0"
+  },
+  {
+    "type": "junction",
+    "uuid": "4640becd-9bd2-4dd9-b3a3-956e9691da27"
+  },
+  {
+    "type": "junction",
+    "uuid": "e70ee728-c1c0-431b-824e-e156b61e6ffa"
+  },
+  {
+    "type": "junction",
+    "uuid": "ff059be9-be97-4c2f-a59e-ce95806ec16d"
+  },
+  {
+    "type": "junction",
+    "uuid": "f7264e10-472d-4a64-b927-4ee3d6ffa7db"
+  },
+  {
+    "type": "junction",
+    "uuid": "1c68b056-3a64-4234-936e-35e5c8b626e1"
+  },
+  {
+    "type": "junction",
+    "uuid": "a8d343a7-a0fc-445a-8a7a-ba5b0d83425f"
+  },
+  {
+    "type": "junction",
+    "uuid": "aed48f17-b407-4cb9-bf10-a568b7d7e6f7"
+  },
+  {
+    "type": "junction",
+    "uuid": "000aa2d1-dd20-4a58-b568-c54ad62e56d9"
+  },
+  {
+    "type": "junction",
+    "uuid": "19a5c78e-2b2d-4299-95e4-9229c59d4f0a"
+  },
+  {
+    "type": "junction",
+    "uuid": "73078690-6d25-4a48-93b4-f6a79f59088c"
+  },
+  {
+    "type": "junction",
+    "uuid": "a207c42b-c5cb-41c1-a5c9-1ff5a93424da"
+  },
+  {
+    "type": "junction",
+    "uuid": "0d565d5d-68ba-4379-93e1-a750fa98094b"
+  },
+  {
+    "type": "junction",
+    "uuid": "9b131e3e-4e88-4c8d-b927-2c98f3a9bda2"
+  },
+  {
+    "type": "junction",
+    "uuid": "74770a57-00b8-4aa8-9883-6015962f2a5c"
+  },
+  {
+    "type": "junction",
+    "uuid": "857c2cc2-9c23-41e0-957f-83f35397c6a7"
+  },
+  {
+    "type": "junction",
+    "uuid": "c1a27f98-f436-4b9d-98e3-2aa3acc73965"
+  },
+  {
+    "type": "junction",
+    "uuid": "d32072e1-7aa8-40e9-a369-1b0fc560cef8"
+  },
+  {
+    "type": "junction",
+    "uuid": "74a11b56-7b99-44c5-a85b-21ddd1d19ffd"
+  },
+  {
+    "type": "junction",
+    "uuid": "9a7fe69a-cae1-49d3-817b-aaa344b4d176"
+  },
+  {
+    "type": "junction",
+    "uuid": "91d89c08-e306-41a9-827f-c9fae8b5f241"
+  },
+  {
+    "type": "no_connect",
+    "uuid": "8a150c59-3d49-4921-aa16-c078036f7b77"
+  },
+  {
+    "type": "no_connect",
+    "uuid": "f25a901a-1656-4f7b-955e-2b2c34818465"
+  },
+  {
+    "type": "no_connect",
+    "uuid": "d854758a-6382-424a-b9b1-efd87e41401e"
+  },
+  {
+    "type": "text",
+    "uuid": "9d6d9e5c-72d9-4906-9cfb-e4509fe34e2e"
+  },
+  {
+    "type": "text",
+    "uuid": "d2e71c9b-ca55-406f-a048-dc5fdc4df9ad"
+  },
+  {
+    "type": "text",
+    "uuid": "922b83d0-d7cf-4263-8a20-30d731207c4f"
+  },
+  {
+    "type": "label",
+    "uuid": "b46b5d69-9e7b-4907-985f-ba066b8b094a"
+  },
+  {
+    "type": "label",
+    "uuid": "a19e44a4-4dc5-4bdf-bd77-669f43c5b38f"
+  },
+  {
+    "type": "label",
+    "uuid": "4c46766c-9fd8-4c6f-8b81-68f3d0d7635d"
+  },
+  {
+    "type": "label",
+    "uuid": "3ec3d1bb-2264-4b3e-b1d6-0fe850235640"
+  },
+  {
+    "type": "label",
+    "uuid": "f8792cbb-a290-4db7-a2e2-3861d9c1d564"
+  },
+  {
+    "type": "label",
+    "uuid": "9f58273b-d3ce-4512-9a0b-c22e4147bcc7"
+  },
+  {
+    "type": "label",
+    "uuid": "9869e485-c7b0-4cd3-a7c6-5afcef01a997"
+  },
+  {
+    "type": "label",
+    "uuid": "6ed956bb-71a5-4c7f-8e80-57433af6ec24"
+  }
+]

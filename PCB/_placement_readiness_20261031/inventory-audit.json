@@ -1,0 +1,402 @@
+{
+  "source": "CLI-exported saved schematic BOM/netlist and saved PCB; live inventory IPC returned AS_UNHANDLED",
+  "schematic_rows": 223,
+  "assigned_footprint_references": 219,
+  "blank_footprints": [
+    {
+      "Reference": "J7",
+      "Value": "AUX_5V_PWR",
+      "DNP": "DNP"
+    },
+    {
+      "Reference": "J11",
+      "Value": "ORIN_POWER_BUTTON_TBD",
+      "DNP": "DNP"
+    },
+    {
+      "Reference": "K2",
+      "Value": "PRECHARGE_CONTACT_NO - DNP/TBD",
+      "DNP": "DNP"
+    },
+    {
+      "Reference": "RPRE1",
+      "Value": "PRECHARGE_RESISTOR - DNP/TBD",
+      "DNP": "DNP"
+    }
+  ],
+  "saved_board_footprints": 215,
+  "missing_on_saved_board": [
+    "C65",
+    "C66",
+    "C70",
+    "C83",
+    "C84",
+    "C85",
+    "D15",
+    "D16",
+    "L5",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R96",
+    "R97",
+    "U14"
+  ],
+  "board_only_references": [
+    "C50",
+    "C52",
+    "C53",
+    "C54",
+    "C55",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "MOD2",
+    "R90",
+    "R92"
+  ],
+  "footprint_id_mismatches": [
+    {
+      "reference": "F2",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F3",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F4",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F5",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F6",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F7",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F8",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "F9",
+      "schematic": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "saved_board": "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+    },
+    {
+      "reference": "J10",
+      "schematic": "AMR_CostMigration:Connfly_DS1013_40SSIB1_B_0_ProjectGrid",
+      "saved_board": "AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4"
+    },
+    {
+      "reference": "J8",
+      "schematic": "AMR_CostMigration:Connfly_DS1013_20SSIB1_B_0_ProjectGrid",
+      "saved_board": "AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4"
+    },
+    {
+      "reference": "MOD3",
+      "schematic": "AMR_CostMigration:TI_RPA0010A_VQFN-HR_3x3mm",
+      "saved_board": "USB_Candidates:TI_RDF0022A_MakerLand_DRAFT"
+    }
+  ],
+  "value_mismatches": [
+    {
+      "reference": "C51",
+      "schematic": "10uF 50V",
+      "saved_board": "10uF 100V"
+    },
+    {
+      "reference": "C56",
+      "schematic": "100uF50V",
+      "saved_board": "100uF 50V"
+    },
+    {
+      "reference": "C57",
+      "schematic": "10uF50V",
+      "saved_board": "10uF 50V"
+    },
+    {
+      "reference": "C58",
+      "schematic": "10uF50V",
+      "saved_board": "10uF 50V"
+    },
+    {
+      "reference": "C59",
+      "schematic": "22uF25V",
+      "saved_board": "47uF 10V"
+    },
+    {
+      "reference": "C60",
+      "schematic": "22uF25V",
+      "saved_board": "47uF 10V"
+    },
+    {
+      "reference": "C61",
+      "schematic": "22uF25V",
+      "saved_board": "47uF 10V"
+    },
+    {
+      "reference": "C62",
+      "schematic": "22uF25V",
+      "saved_board": "47uF 10V"
+    },
+    {
+      "reference": "C63",
+      "schematic": "100nF50VBOOT",
+      "saved_board": "100nF 50V"
+    },
+    {
+      "reference": "C64",
+      "schematic": "150pF50VC0G",
+      "saved_board": "22pF C0G"
+    },
+    {
+      "reference": "F6",
+      "schematic": "10 A ORIN INPUT - PROVISIONAL",
+      "saved_board": "15 A ORIN CONVERTER INPUT - PROVISIONAL"
+    },
+    {
+      "reference": "MOD3",
+      "schematic": "TPS56837RPAR",
+      "saved_board": "TPSM63610RDFR"
+    },
+    {
+      "reference": "R91",
+      "schematic": "73.2k0.1%",
+      "saved_board": "100k 0.1%"
+    },
+    {
+      "reference": "R93",
+      "schematic": "10k0.1%",
+      "saved_board": "24.6k 0.1%"
+    },
+    {
+      "reference": "R94",
+      "schematic": "30.1kMODE",
+      "saved_board": "15.8k 1MHz"
+    },
+    {
+      "reference": "R95",
+      "schematic": "0RBOOT",
+      "saved_board": "100R BOOT"
+    }
+  ],
+  "missing_mpn_populated": [
+    {
+      "Reference": "C85",
+      "Value": "4.7 nF, C0G, 50V",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    {
+      "Reference": "D6",
+      "Value": "GREEN DRIVE_ENABLED_LED - PROVISIONAL",
+      "Footprint": "LED_SMD:LED_0805_2012Metric"
+    },
+    {
+      "Reference": "D9",
+      "Value": "GREEN ARM_ENABLED_LED - PROVISIONAL",
+      "Footprint": "LED_SMD:LED_0805_2012Metric"
+    },
+    {
+      "Reference": "D15",
+      "Value": "SMBJ15A-E3/52",
+      "Footprint": "Diode_SMD:D_SMB"
+    },
+    {
+      "Reference": "D16",
+      "Value": "B540C-13-F",
+      "Footprint": "Diode_SMD:D_SMC"
+    },
+    {
+      "Reference": "MOD1",
+      "Value": "XL4016E1 PCB CARRIER - PROVISIONAL",
+      "Footprint": "AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT"
+    },
+    {
+      "Reference": "R112",
+      "Value": "182R 1%",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric"
+    },
+    {
+      "Reference": "R113",
+      "Value": "100k, 0.1%",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric"
+    },
+    {
+      "Reference": "R114",
+      "Value": "13k, 0.1%",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric"
+    },
+    {
+      "Reference": "R115",
+      "Value": "1k, 1%",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric"
+    },
+    {
+      "Reference": "TP1",
+      "Value": "PACK_MON_ALERT_N_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP2",
+      "Value": "ARM_MON_ALERT_N_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP3",
+      "Value": "PACK_SHUNT_KELVIN_P_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP4",
+      "Value": "PACK_SHUNT_KELVIN_N_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP5",
+      "Value": "ARM_SHUNT_KELVIN_P_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP6",
+      "Value": "ARM_SHUNT_KELVIN_N_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP7",
+      "Value": "TP_ARM_7V5",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP8",
+      "Value": "TP_LOGIC_5V",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP9",
+      "Value": "TP_MON_3V3",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP10",
+      "Value": "TP_ORIN_PWR",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP11",
+      "Value": "TP_GND",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP12",
+      "Value": "TP_LOGIC_5V_SENSE",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP13",
+      "Value": "TP_MON_3V3_SENSE",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP14",
+      "Value": "TP_USB_5V",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP15",
+      "Value": "USB_HUB_SHUNT_KELVIN_P_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP16",
+      "Value": "USB_HUB_SHUNT_KELVIN_N_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP17",
+      "Value": "ORIN_SHUNT_KELVIN_P_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP18",
+      "Value": "ORIN_SHUNT_KELVIN_N_TEST",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP19",
+      "Value": "PCB_B_5V_PROT",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "TP20",
+      "Value": "PANEL_5V_PROT",
+      "Footprint": "TestPoint:TestPoint_Pad_D2.0mm"
+    },
+    {
+      "Reference": "U14",
+      "Value": "TPS259824LNRGER",
+      "Footprint": "AMR_Orin_Input:TI_RGE0024M_QFN24_4x4mm_2EP"
+    }
+  ],
+  "conflicting_mpn_fields": [],
+  "unique_footprints": [
+    "AMR_CostMigration:Connfly_DS1013_20SSIB1_B_0_ProjectGrid",
+    "AMR_CostMigration:Connfly_DS1013_40SSIB1_B_0_ProjectGrid",
+    "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+    "AMR_CostMigration:TI_RPA0010A_VQFN-HR_3x3mm",
+    "AMR_CostMigration:Wurth_744325330_WE-HCI1050",
+    "AMR_Orin_Input:TI_RGE0024M_QFN24_4x4mm_2EP",
+    "AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD",
+    "AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT",
+    "AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT",
+    "AMR_Power:L_Bourns_SRP1265A",
+    "AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT",
+    "AMR_Power:Panasonic_CP1a_ACP331_DRAFT",
+    "AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012",
+    "AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT",
+    "AMR_Power:TI_YWP0012A",
+    "Capacitor_SMD:C_0805_2012Metric",
+    "Capacitor_SMD:C_1206_3216Metric",
+    "Capacitor_SMD:C_1210_3225Metric",
+    "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+    "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+    "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+    "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+    "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical",
+    "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+    "Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal",
+    "Diode_SMD:D_SMA",
+    "Diode_SMD:D_SMB",
+    "Diode_SMD:D_SMC",
+    "Diode_SMD:D_SOD-123F",
+    "Diode_THT:D_DO-201AD_P15.24mm_Horizontal",
+    "LED_SMD:LED_0805_2012Metric",
+    "Package_SO:SSOP-4_4.4x2.6mm_P1.27mm",
+    "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+    "Package_SO:VSSOP-8_3x3mm_P0.65mm",
+    "Package_TO_SOT_SMD:SOT-23",
+    "Package_TO_SOT_SMD:SOT-23-5",
+    "Package_TO_SOT_SMD:SOT-23-6",
+    "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+    "Resistor_SMD:R_0805_2012Metric",
+    "Resistor_SMD:R_1206_3216Metric",
+    "Resistor_SMD:R_2512_6332Metric",
+    "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm",
+    "TestPoint:TestPoint_Pad_D2.0mm"
+  ]
+}

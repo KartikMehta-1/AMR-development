@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "all_net_memberships_identical": true,
+  "all_references_identical": true,
+  "J8_J10_symbol_uuids_values_and_ports_preserved": true,
+  "components": 219,
+  "nets": 145,
+  "new_harness_contract": "PROJECTDEFINED TOP pin1 square upperleft; key bottom+y; odd/even horizontal continuation; matingface mirror and IDC wire continuity pending"
+}

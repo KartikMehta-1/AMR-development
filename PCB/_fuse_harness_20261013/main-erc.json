@@ -1,0 +1,141 @@
+{
+  "coordinates": {
+    "kicad_version": "10.0.6",
+    "reason": "KiCad 10.0.6 writes every ERC JSON coordinate at 1/100 of its true value (kicad#25582, fixed in 10.0.7); Konnect multiplied it back. A length quoted inside KiCad's own violation text is scaled the same way and is left as KiCad wrote it.",
+    "scale_applied": 100.0,
+    "status": "corrected"
+  },
+  "errors": 0,
+  "total": 8,
+  "violations": [
+    {
+      "description": "Footprint 'VSSOP-10_3x3mm_P0.5mm' not found in library 'Package_SO': Symbol U2 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U2 [INA226]",
+          "uuid": "64914c8c-ea94-4df8-88a2-f7223548235d",
+          "x": 100.33,
+          "y": 151.13
+        }
+      ],
+      "rule": "footprint_link_issues",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 100.33,
+      "y": 151.13
+    },
+    {
+      "description": "Symbol 'INA226' doesn't match copy in library 'Sensor_Energy': Symbol U2 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U2 [INA226]",
+          "uuid": "64914c8c-ea94-4df8-88a2-f7223548235d",
+          "x": 100.33,
+          "y": 151.13
+        }
+      ],
+      "rule": "lib_symbol_mismatch",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 100.33,
+      "y": 151.13
+    },
+    {
+      "description": "Footprint 'VSSOP-10_3x3mm_P0.5mm' not found in library 'Package_SO': Symbol U1 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U1 [INA226]",
+          "uuid": "7db11a9f-afe8-481a-acb4-33e3c8c90ead",
+          "x": 104.14,
+          "y": 66.04
+        }
+      ],
+      "rule": "footprint_link_issues",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 104.14,
+      "y": 66.04
+    },
+    {
+      "description": "Symbol 'INA226' doesn't match copy in library 'Sensor_Energy': Symbol U1 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U1 [INA226]",
+          "uuid": "7db11a9f-afe8-481a-acb4-33e3c8c90ead",
+          "x": 104.14,
+          "y": 66.04
+        }
+      ],
+      "rule": "lib_symbol_mismatch",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 104.14,
+      "y": 66.04
+    },
+    {
+      "description": "Footprint 'VSSOP-10_3x3mm_P0.5mm' not found in library 'Package_SO': Symbol U8 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U8 [INA226]",
+          "uuid": "03ddf42c-33f8-4df4-b745-defe0fafcf22",
+          "x": 209.55,
+          "y": 143.51
+        }
+      ],
+      "rule": "footprint_link_issues",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 209.55,
+      "y": 143.51
+    },
+    {
+      "description": "Symbol 'INA226' doesn't match copy in library 'Sensor_Energy': Symbol U8 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U8 [INA226]",
+          "uuid": "03ddf42c-33f8-4df4-b745-defe0fafcf22",
+          "x": 209.55,
+          "y": 143.51
+        }
+      ],
+      "rule": "lib_symbol_mismatch",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 209.55,
+      "y": 143.51
+    },
+    {
+      "description": "Footprint 'VSSOP-10_3x3mm_P0.5mm' not found in library 'Package_SO': Symbol U7 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U7 [INA226]",
+          "uuid": "5162cd3f-ac54-4368-af31-cb1a28d10bda",
+          "x": 223.52,
+          "y": 49.53
+        }
+      ],
+      "rule": "footprint_link_issues",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 223.52,
+      "y": 49.53
+    },
+    {
+      "description": "Symbol 'INA226' doesn't match copy in library 'Sensor_Energy': Symbol U7 [INA226]",
+      "items": [
+        {
+          "description": "Symbol U7 [INA226]",
+          "uuid": "5162cd3f-ac54-4368-af31-cb1a28d10bda",
+          "x": 223.52,
+          "y": 49.53
+        }
+      ],
+      "rule": "lib_symbol_mismatch",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 223.52,
+      "y": 49.53
+    }
+  ],
+  "warnings": 8
+}

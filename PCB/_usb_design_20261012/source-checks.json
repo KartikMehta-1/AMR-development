@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "source/nominal placement only",
+  "usb_components": 17,
+  "usb_nets": 12,
+  "ov_components": 18,
+  "ov_physical": 11,
+  "ov_context_excluded": 7,
+  "ov_nets": 15,
+  "board_footprints": 21,
+  "numbered_pads": 62,
+  "npth_pads": 8,
+  "paste_coverage_percent": 81.83863898181816,
+  "drc_violations": 0,
+  "parity": 0,
+  "unconnected": 50,
+  "usb_board_sha256": "76e33cea48dfcd2c92a463d55cca3d52b4f22e22c3186941928717bf26dff820",
+  "main_and_orin_preserved": true,
+  "hardware_simulation_fabrication": "NOT RUN / NOT APPROVED"
+}

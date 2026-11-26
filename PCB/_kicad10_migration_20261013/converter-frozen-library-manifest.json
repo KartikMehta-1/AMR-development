@@ -1,0 +1,99 @@
+[
+  {
+    "kind": "orin",
+    "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin",
+    "footprint_bindings": [
+      {
+        "nickname": "Capacitor_SMD",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Capacitor_SMD.pretty"
+      },
+      {
+        "nickname": "Capacitor_THT",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Capacitor_THT.pretty"
+      },
+      {
+        "nickname": "Resistor_SMD",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Resistor_SMD.pretty"
+      }
+    ],
+    "symbol_bindings": [
+      {
+        "nickname": "Device",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Device.kicad_sym"
+      }
+    ],
+    "assets": [
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_1210_3225Metric.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Capacitor_SMD.pretty\\C_1210_3225Metric.kicad_mod",
+        "sha256": "D7F0D8432E14D8B2F312BC68BADB710C39F812561006A46048A4336966C7CC8F"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Capacitor_THT.pretty\\CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Capacitor_THT.pretty\\CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+        "sha256": "A345CF9E5308145983A93B29391F7D9C04AA40AEC1A2AAB35C50BBF38798FA9D"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+        "sha256": "30A603A36E9490057154502DFAA77AE5432389EA70F3C63B4AB328E5B1823378"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\symbols\\Device.kicad_sym",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin\\Frozen_KiCad9\\Device.kicad_sym",
+        "sha256": "B01B412A00901D1DCB1B8A77DC8C3AFEBF109A4770C97EC26559194326AB4219"
+      }
+    ]
+  },
+  {
+    "kind": "usb",
+    "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB",
+    "footprint_bindings": [
+      {
+        "nickname": "Capacitor_SMD",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Capacitor_SMD.pretty"
+      },
+      {
+        "nickname": "Capacitor_THT",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Capacitor_THT.pretty"
+      },
+      {
+        "nickname": "Resistor_SMD",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Resistor_SMD.pretty"
+      }
+    ],
+    "symbol_bindings": [
+      {
+        "nickname": "Device",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Device.kicad_sym"
+      }
+    ],
+    "assets": [
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+        "sha256": "7FF7930DC98C8FFF23974CBB70184BF03D1D3FAD1AC09B17CF198882C0F36308"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_1210_3225Metric.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Capacitor_SMD.pretty\\C_1210_3225Metric.kicad_mod",
+        "sha256": "D7F0D8432E14D8B2F312BC68BADB710C39F812561006A46048A4336966C7CC8F"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Capacitor_THT.pretty\\CP_Radial_D8.0mm_P3.50mm.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Capacitor_THT.pretty\\CP_Radial_D8.0mm_P3.50mm.kicad_mod",
+        "sha256": "1CFCE7BA029308B1245DE0C0E70E19347B8950808E2CC9D9746E2D74BD13CD1D"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0805_2012Metric.kicad_mod",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Resistor_SMD.pretty\\R_0805_2012Metric.kicad_mod",
+        "sha256": "3BE10A1D510F2DB8109E28050A0AC8495CC91C56EBD8A94084F4B8E4765A1F7E"
+      },
+      {
+        "source": "C:\\Program Files\\KiCad\\9.0\\share\\kicad\\symbols\\Device.kicad_sym",
+        "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB\\Frozen_KiCad9\\Device.kicad_sym",
+        "sha256": "B01B412A00901D1DCB1B8A77DC8C3AFEBF109A4770C97EC26559194326AB4219"
+      }
+    ]
+  }
+]

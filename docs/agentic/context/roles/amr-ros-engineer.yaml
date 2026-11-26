@@ -1,0 +1,16 @@
+schema_version: 1
+agent: amr-ros-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own ros2_control hardware integration, shared ROS contracts, launch wiring and TF."
+source_refs:
+  - docs/architecture/20_ros_core_hardware_interface.md
+  - ros_ws/src/amr_hardware/src/amr_hardware.cpp
+carry_forward:
+  - "Do not replace the established controller-to-STM path with agent or UI raw wheel commands."
+next_tasks:
+  - "Reconcile shared permission/status consumers and base/arm joint-state ownership for the selected profile."
+open_questions:
+  - "Which launch/topic/service changes are required once hardware interfaces are frozen?"
+last_handoff: null
+last_validation: null

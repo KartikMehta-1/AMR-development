@@ -1,0 +1,414 @@
+{
+  "id": "field-repairs",
+  "operations": [
+    {
+      "name": "edit_schematic_component",
+      "sheet": "01_pack_entry.kicad_sch",
+      "args": {
+        "reference": "R1",
+        "fieldPositions": {
+          "Reference": {
+            "x": 35.56,
+            "y": 117.475,
+            "angle": 90,
+            "justify": "center"
+          },
+          "Value": {
+            "x": 35.56,
+            "y": 120.015,
+            "angle": 90,
+            "justify": "center"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "C5",
+        "fieldPositions": {
+          "Value": {
+            "x": 43.18,
+            "y": 86.995,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "C6",
+        "fieldPositions": {
+          "Value": {
+            "x": 38.1,
+            "y": 177.8,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "C26",
+        "fieldPositions": {
+          "Value": {
+            "x": 165.1,
+            "y": 69.85,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "C27",
+        "fieldPositions": {
+          "Value": {
+            "x": 152.4,
+            "y": 170.18,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "TP1",
+        "fieldPositions": {
+          "Reference": {
+            "x": 132.08,
+            "y": 76.2,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 132.08,
+            "y": 78.74,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "R26",
+        "fieldPositions": {
+          "Value": {
+            "x": 114.3,
+            "y": 91.44,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "U8",
+        "fieldPositions": {
+          "Reference": {
+            "x": 211.6933,
+            "y": 162.56,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 211.6933,
+            "y": 165.1,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "R24",
+        "fieldPositions": {
+          "Reference": {
+            "x": 147.32,
+            "y": 104.14,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 147.32,
+            "y": 106.68,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "reference": "R25",
+        "fieldPositions": {
+          "Reference": {
+            "x": 147.32,
+            "y": 111.76,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 147.32,
+            "y": 114.30000000000001,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "reference": "RSH3",
+        "fieldPositions": {
+          "Reference": {
+            "x": 96.52,
+            "y": 160.02,
+            "angle": 90,
+            "justify": "center"
+          },
+          "Value": {
+            "x": 96.52,
+            "y": 162.56,
+            "angle": 90,
+            "justify": "center"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "reference": "MOD2",
+        "fieldPositions": {
+          "Reference": {
+            "x": 124.46,
+            "y": 160.02,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 124.46,
+            "y": 162.56,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "USB_5V",
+        "position": {
+          "x": 176.53,
+          "y": 82.55
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "USB_5V",
+        "position": [
+          176.53,
+          82.55
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 176.53,
+          "y": 91.44
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          176.53,
+          91.44
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "USB_5V",
+        "position": {
+          "x": 176.53,
+          "y": 105.41
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "USB_5V",
+        "position": [
+          176.53,
+          105.41
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 176.53,
+          "y": 114.3
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          176.53,
+          114.3
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "R66",
+        "fieldPositions": {
+          "Value": {
+            "x": 115.57,
+            "y": 222.25,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "reference": "Q12",
+        "fieldPositions": {
+          "Value": {
+            "x": 299.72,
+            "y": 239,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "01_pack_entry.kicad_sch",
+      "args": {
+        "x1": 20,
+        "y1": 106,
+        "x2": 95,
+        "y2": 144,
+        "width": 2000,
+        "height": 1000
+      },
+      "image": "after-01-gate.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "x1": 25,
+        "y1": 12,
+        "x2": 262,
+        "y2": 119,
+        "width": 2000,
+        "height": 1000
+      },
+      "image": "after-05-upper.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "05_current_monitoring.kicad_sch",
+      "args": {
+        "x1": 25,
+        "y1": 110,
+        "x2": 262,
+        "y2": 191,
+        "width": 2000,
+        "height": 1000
+      },
+      "image": "after-05-lower.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "x1": 15,
+        "y1": 145,
+        "x2": 230,
+        "y2": 211,
+        "width": 2000,
+        "height": 1000
+      },
+      "image": "after-06-modules-2.png"
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "x1": 15,
+        "y1": 170,
+        "x2": 410,
+        "y2": 275,
+        "width": 2000,
+        "height": 1000
+      },
+      "image": "after-07-aux.png"
+    }
+  ]
+}

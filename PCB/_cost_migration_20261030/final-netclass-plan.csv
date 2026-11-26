@@ -1,0 +1,28 @@
+﻿net_name,netclass,reason,status,pattern
+/Orin Converter/ORIN_BIAS,CONTROL_SIGNAL,Filtered IC bias supply; local capacitor placement and bias-current check remain,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_BIAS
+/Orin Converter/ORIN_COMP,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_COMP
+/Orin Converter/ORIN_CS,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_CS
+/Orin Converter/ORIN_DVDT,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_DVDT
+/Orin Converter/ORIN_EF_OVP,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_EF_OVP
+/Orin Converter/ORIN_EF_PGTH,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_EF_PGTH
+/Orin Converter/ORIN_EF_UVLO,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_EF_UVLO
+/Orin Converter/ORIN_FB,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_FB
+/Orin Converter/ORIN_GATE,SWITCH_LOCAL_UNSIZED,"Gate pulse loop;0.20mm existing class is UNSIZED placeholder, compact geometry and peak gate current must be reviewed",PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_GATE
+/Orin Converter/ORIN_ILIM,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_ILIM
+/Orin Converter/ORIN_RAW_19V,PWR_ORIN_OUT_UNSIZED,"Raw boost output bank / rectifier / eFuse input; conservative power class, hot and startup rating HOLD",PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_RAW_19V
+/Orin Converter/ORIN_RT,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_RT
+/Orin Converter/ORIN_SENSE_HI,PWR_ORIN_IN_UNSIZED,MOSFET-source / 8mohm sense-resistor power path; separate Kelvin sense pickup,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_SENSE_HI
+/Orin Converter/ORIN_SS,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_SS
+/Orin Converter/ORIN_SW,PWR_ORIN_IN_UNSIZED,"High-current switched node, not logic; compact broad copper and actual neck-down review required",PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_SW
+/Orin Converter/ORIN_UVLO,SENSE_ANALOG,Quiet analog control / sense node; route away from switch and power loops,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_UVLO
+/Orin Converter/ORIN_VCC,SWITCH_LOCAL_UNSIZED,Local gate-driver supply/capacitor pulse loop; UNSIZED width is not routing approval,PROPOSED_NOT_APPLIED,/Orin Converter/ORIN_VCC
+/USB Converter/USB_EN,CONTROL_SIGNAL,Local enable divider only,PROPOSED_NOT_APPLIED,/USB Converter/USB_EN
+/USB Converter/USB_FB,SENSE_ANALOG,Quiet Kelvin output feedback / feed-forward,PROPOSED_NOT_APPLIED,/USB Converter/USB_FB
+/USB Converter/USB_MODE,CONTROL_SIGNAL,Local MODE configuration only,PROPOSED_NOT_APPLIED,/USB Converter/USB_MODE
+/USB Converter/USB_SS,CONTROL_SIGNAL,Local soft-start capacitor only,PROPOSED_NOT_APPLIED,/USB Converter/USB_SS
+Net-(C63-Pad1),SWITCH_LOCAL_UNSIZED,"USB bootstrap-capacitor /0R pulse loop; short local route, not long signal trace",PROPOSED_NOT_APPLIED,Net-(C63-Pad1)
+Net-(C80-Pad1),SENSE_ANALOG,Orin compensation R/C series midpoint,PROPOSED_NOT_APPLIED,Net-(C80-Pad1)
+Net-(MOD2-GATE),SWITCH_LOCAL_UNSIZED,"Boost gate-driver output pulse loop, local/UNSIZED",PROPOSED_NOT_APPLIED,Net-(MOD2-GATE)
+Net-(MOD3-BOOT),SWITCH_LOCAL_UNSIZED,"USB bootstrap pulse loop, local/UNSIZED",PROPOSED_NOT_APPLIED,Net-(MOD3-BOOT)
+Net-(MOD3-SW),SWITCH_LOCAL_UNSIZED,HIGH CURRENT USB switch node:0.20mm is placeholder only. Full8A reserve/peak current requires short broad copper and explicit neck-down review before routing,PROPOSED_NOT_APPLIED,Net-(MOD3-SW)
+Net-(R115-Pad2),SENSE_ANALOG,Two-series-resistor OVP upper-leg midpoint,PROPOSED_NOT_APPLIED,Net-(R115-Pad2)

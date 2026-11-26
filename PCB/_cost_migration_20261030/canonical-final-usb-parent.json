@@ -1,0 +1,120 @@
+{
+  "status": "PASS_TRANSLATION",
+  "source_export": "PCB\\_cost_migration_20261030\\canonical-final.net",
+  "checks": [
+    {
+      "check": "MOD3 is the exact TPS56837RPAR",
+      "pass": true
+    },
+    {
+      "check": "Obsolete series feedback R92 removed",
+      "pass": true
+    },
+    {
+      "check": "F8 feeds VIN/input capacitors/EN upper",
+      "pass": true
+    },
+    {
+      "check": "EN divider midpoint drives EN",
+      "pass": true
+    },
+    {
+      "check": "Both grounds share common return",
+      "pass": true
+    },
+    {
+      "check": "Switch node only intended local components",
+      "pass": true
+    },
+    {
+      "check": "Bootstrap uses populated 0R feed",
+      "pass": true
+    },
+    {
+      "check": "Bootstrap cap upper connected after feed resistor",
+      "pass": true
+    },
+    {
+      "check": "Buck output reaches existing protection input",
+      "pass": true
+    },
+    {
+      "check": "Feedback divider and feedforward reach FB",
+      "pass": true
+    },
+    {
+      "check": "MODE resistor reaches MODE pin",
+      "pass": true
+    },
+    {
+      "check": "Soft-start capacitor reaches SS pin",
+      "pass": true
+    },
+    {
+      "check": "No unintended switch-node connections",
+      "pass": true
+    },
+    {
+      "check": "PG intentionally unused",
+      "pass": true
+    },
+    {
+      "check": "VIN/output/ground distinct",
+      "pass": true
+    },
+    {
+      "check": "R91 exact selected MPN RT0805BRD0773K2L",
+      "pass": true
+    },
+    {
+      "check": "R93 exact selected MPN RT0805BRD0710KL",
+      "pass": true
+    },
+    {
+      "check": "R94 exact selected MPN CRCW080530K1FKEA",
+      "pass": true
+    },
+    {
+      "check": "R95 exact selected MPN CRCW08050000Z0EA",
+      "pass": true
+    },
+    {
+      "check": "R96 exact selected MPN CRCW0805100KFKEA",
+      "pass": true
+    },
+    {
+      "check": "R97 exact selected MPN CRCW080527K4FKEA",
+      "pass": true
+    },
+    {
+      "check": "L5 exact selected MPN 744325330",
+      "pass": true
+    },
+    {
+      "check": "C66 exact selected MPN C0805C473K5RACTU",
+      "pass": true
+    },
+    {
+      "check": "C64 exact selected MPN C0805C151J5GACTU",
+      "pass": true
+    },
+    {
+      "check": "C59 exact selected MPN GRM32ER71E226KE15L",
+      "pass": true
+    },
+    {
+      "check": "C60 exact selected MPN GRM32ER71E226KE15L",
+      "pass": true
+    },
+    {
+      "check": "C61 exact selected MPN GRM32ER71E226KE15L",
+      "pass": true
+    },
+    {
+      "check": "C62 exact selected MPN GRM32ER71E226KE15L",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "limits": "Exact translation only; ERC/readability/library/PCB and physical qualification separate."
+}

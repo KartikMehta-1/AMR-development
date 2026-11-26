@@ -1,0 +1,7 @@
+kicad_cli = "C:/Users/Kartik/AppData/Local/Programs/KiCad/10.0/bin/kicad-cli.exe"
+kicad_binary = "C:/Users/Kartik/AppData/Local/Programs/KiCad/10.0/bin/kicad.exe"
+transport = "stdio"
+log_level = "warn"
+eager_toolsets = false
+auto_load_toolsets = false
+ipc_address = 'ipc://C:\Users\Kartik\AppData\Local\Temp\kicad\api.sock'

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "removed_components": [
+    "C61",
+    "C62"
+  ],
+  "retained_components": 221,
+  "nets": 149,
+  "all_retained_component_records_unchanged": true,
+  "all_retained_pin_net_assignments_unchanged": true,
+  "root_erc_errors": 0,
+  "root_erc_warnings": 0,
+  "nominal_output_bank_uF": 44,
+  "effective_capacitance_typical_uF_at5V": 35,
+  "limits": "TI reference and analytical prototype screen only; no physical load-step, hot, cable or OVLO qualification."
+}

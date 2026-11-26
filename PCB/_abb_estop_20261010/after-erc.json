@@ -1,0 +1,49 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-10T11:57:37+0530",
+    "kicad_version": "9.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65",
+            "violations": []
+        },
+        {
+            "path": "/Pack Entry/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578",
+            "violations": []
+        },
+        {
+            "path": "/Branch Fuses/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a",
+            "violations": []
+        },
+        {
+            "path": "/Drive Safety/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe",
+            "violations": []
+        },
+        {
+            "path": "/Arm Safety/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b",
+            "violations": []
+        },
+        {
+            "path": "/Current Monitoring/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7",
+            "violations": []
+        },
+        {
+            "path": "/Regulators Logic/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d",
+            "violations": []
+        },
+        {
+            "path": "/Connectors/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d",
+            "violations": []
+        }
+    ],
+    "source": "AMR_Power_Safety_A.kicad_sch"
+}

@@ -1,0 +1,7 @@
+{
+  "chunk_id": "4b8eaf",
+  "wall_time_seconds": 0.8777072,
+  "exit_code": 1,
+  "original_token_count": 248,
+  "output": "Traceback (most recent call last):\r\n  File \"D:\\Kartik\\Projects\\AMR\\PCB\\_direct_converter_integration_20261013\\verify_integration.py\", line 161, in <module>\r\n    print(json.dumps(verify(graph_only='--graph-only' in sys.argv), indent=2))\r\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"D:\\Kartik\\Projects\\AMR\\PCB\\_direct_converter_integration_20261013\\verify_integration.py\", line 149, in verify\r\n    assert not byte_differences, f'Unexpected byte changes: {byte_differences}'\r\n           ^^^^^^^^^^^^^^^^^^^^\r\nAssertionError: Unexpected byte changes: {'AMR_Power_Safety_A.kicad_prl': {'backup_sha256': '3c34f1b4fa9e81c2fee1fbc3b71c0ac3c89a5e884577c36f87a63cb9f61e435f', 'current_sha256': '9b1ed46eb0270704761d6fa2be2b2633f426f85dadb1deb9ede4229e42402c58'}, 'AMR_Power_Safety_A.kicad_pro': {'backup_sha256': '344fb7c470af7d4f5a4acb9fff53d0e401183ec19b34438289a35d613c8f7f68', 'current_sha256': 'c738c9bc640cc6d85e2e9aa3fc19824d9cd155d71422a6e45927867e8c6b7642'}}\r\n"
+}

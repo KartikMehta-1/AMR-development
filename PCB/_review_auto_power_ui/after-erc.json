@@ -1,0 +1,412 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-08T08:40:03+0530",
+    "kicad_version": "9.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Hierarchical Sheet Pin ORIN_PGOOD",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.27
+                            },
+                            "uuid": "5dd644fc-6d39-4d61-9c24-1eddfeef7b12"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Hierarchical Sheet Pin ORIN_PWR_SENSE_DIV",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.2954
+                            },
+                            "uuid": "017ca17a-1cd8-4b3c-a85e-e81f1391812f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Hierarchical Sheet Pin AUX_5V_PROT",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.3208
+                            },
+                            "uuid": "555db70e-4dae-47e5-965b-a71c16b57ec1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'AUX_5V_PROT'",
+                            "pos": {
+                                "x": 0.3937,
+                                "y": 1.0795
+                            },
+                            "uuid": "95b06e69-3654-454f-9d25-19c9b8e71992"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'DRIVE_LED_DRV'",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 0.381
+                            },
+                            "uuid": "f57e127a-17f9-4b2c-bfc5-d985f8fabdfe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'ESTOP_LED_DRV'",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 0.4064
+                            },
+                            "uuid": "0bfee7a0-4a0c-4c0a-8ea0-3d18f0c888de"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'ORIN_BTN_PANEL_A'",
+                            "pos": {
+                                "x": 1.6383,
+                                "y": 0.4826
+                            },
+                            "uuid": "79ad4818-8e54-4fd7-affa-b650fef38b23"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'MAIN_LED_DRV'",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.3556
+                            },
+                            "uuid": "501207f1-99c5-4b73-9a0c-b144f5a37dd6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'ARM_LED_DRV'",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.381
+                            },
+                            "uuid": "74859207-7c1b-478b-af26-e2582be2f880"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'FAULT_LED_DRV'",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.4064
+                            },
+                            "uuid": "f8235804-4825-4456-84ed-746ec5e5a64a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'ORIN_BTN_PANEL_B'",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.4826
+                            },
+                            "uuid": "6f761b39-e082-4cf4-ab1a-e2386432257f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'ESTOP_STATUS_N'",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.2573
+                            },
+                            "uuid": "9a1d2805-4569-4f16-8217-79d3e1ea91a3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ORIN_PWR_SENSE_DIV'",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.4859
+                            },
+                            "uuid": "f5f2b00f-b391-45a6-ad7d-acc798482439"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'FAULT_LED_REQ'",
+                            "pos": {
+                                "x": 1.9685,
+                                "y": 1.3335
+                            },
+                            "uuid": "2b400692-f8f8-4f5b-b7b4-4bdd047283f8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ORIN_PGOOD'",
+                            "pos": {
+                                "x": 1.9685,
+                                "y": 1.4605
+                            },
+                            "uuid": "fb97c061-83c7-4a93-8d55-51b82ddf9823"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                }
+            ]
+        },
+        {
+            "path": "/Pack Entry/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578",
+            "violations": []
+        },
+        {
+            "path": "/Branch Fuses/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/5ff7424b-817e-4b1c-a765-80421459327a",
+            "violations": []
+        },
+        {
+            "path": "/Drive Safety/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/b3f0395d-dca5-4110-be60-aee1fcf1fffe",
+            "violations": []
+        },
+        {
+            "path": "/Arm Safety/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/74d21aaf-6860-4a67-9b42-381c6335c06b",
+            "violations": []
+        },
+        {
+            "path": "/Current Monitoring/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/246bdcef-e331-40d8-bb51-7bce83312ff7",
+            "violations": []
+        },
+        {
+            "path": "/Regulators Logic/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/ec8c3de3-5daa-4857-8577-9c1af2728d5d",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol MOD2 Pin 5 [Pin_5, Passive, Line]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 1.7526
+                            },
+                            "uuid": "27b914be-80a2-4398-b785-eab8f9110508"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol MOD2 Pin 6 [Pin_6, Passive, Line]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 1.778
+                            },
+                            "uuid": "55a6d35b-f91f-4dc7-8606-7e8f6af9d1eb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        },
+        {
+            "path": "/Connectors/",
+            "uuid_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J11 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 1.3208
+                            },
+                            "uuid": "6c2087e0-0de7-464f-82fe-89522512b260"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J11 Pin 2 [Pin_2, Passive, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 1.3462
+                            },
+                            "uuid": "de1c57e5-cae8-43f9-9dba-d22dd56ddb66"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J8 Pin 11 [Pin_11, Passive, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.4318
+                            },
+                            "uuid": "e5dee6ef-9f15-4c6c-a838-be13c0f42caf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J10 Pin 29 [Pin_29, Passive, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.3843
+                            },
+                            "uuid": "adb9f39f-2562-4179-8036-1fd5b82b41a3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J10 Pin 33 [Pin_33, Passive, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.4351
+                            },
+                            "uuid": "f6675805-020d-4271-a60c-914698c170a7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J10 Pin 35 [Pin_35, Passive, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.4605
+                            },
+                            "uuid": "55fa864f-fa7f-41b8-8253-0a7df9c76030"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J10 Pin 34 [Pin_34, Passive, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.4351
+                            },
+                            "uuid": "edef1e69-fb94-4f7e-a0e0-4532a87d9dcc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        }
+    ],
+    "source": "AMR_Power_Safety_A.kicad_sch"
+}

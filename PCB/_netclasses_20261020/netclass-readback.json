@@ -1,0 +1,495 @@
+{
+  "count": 17,
+  "file": "D:/Kartik/Projects/AMR/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pro",
+  "netclasses": [
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": true,
+      "matched_nets": [],
+      "missing_fields": [],
+      "name": "Default",
+      "patterns": [],
+      "priority": 2147483647,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Arm Safety/ARM_GATE",
+        "/Arm Safety/ARM_LED_A",
+        "/Arm Safety/Q5_GATE",
+        "/Arm Safety{slash}ARM_INHIBIT_HI",
+        "/Connectors/ARM_LED_DRV",
+        "/Connectors/AUX_BUF_OUT",
+        "/Connectors/AUX_HEALTHY_NODE",
+        "/Connectors/B_LOCAL3V3_RX_BIAS",
+        "/Connectors/CLEAR_INVALID_BASE",
+        "/Connectors/DRIVE_LED_DRV",
+        "/Connectors/ESTOP_AUX_LOOP",
+        "/Connectors/ESTOP_LED_BASE",
+        "/Connectors/ESTOP_LED_DRV",
+        "/Connectors/ESTOP_STATUS_N",
+        "/Connectors/FAULT_LED_DRV",
+        "/Connectors/FAULT_LED_REQ",
+        "/Connectors/INVALID_LED_BASE",
+        "/Connectors/MAIN_LED_DRV",
+        "/Connectors/OPTO_ANODE",
+        "/Connectors/OPTO_CATHODE",
+        "/Connectors/OPTO_DRIVER_GATE",
+        "/Connectors/ORIN_BTN_PANEL_A",
+        "/Connectors/ORIN_BTN_PANEL_B",
+        "/Connectors/PANEL_DATA_A",
+        "/Connectors/PANEL_DATA_B",
+        "/Connectors/Q10_BASE",
+        "/Connectors/Q7_BASE",
+        "/Connectors/Q8_BASE",
+        "/Connectors/Q9_BASE",
+        "/Connectors/STM_RESET_CONTACT_A",
+        "/Connectors/STM_RESET_CONTACT_B",
+        "/Connectors{slash}ARM_MON_ALERT_N",
+        "/Connectors{slash}DRIVE_INHIBIT_HI",
+        "/Connectors{slash}I2C_SCL",
+        "/Connectors{slash}I2C_SDA",
+        "/Connectors{slash}PACK_MON_ALERT_N",
+        "/Connectors{slash}USB_HUB_FAULT_N",
+        "/Connectors{slash}USB_HUB_OFF_REQ",
+        "/Drive Safety/DRIVE_LED_A",
+        "/Drive Safety/K3_GATE",
+        "/Drive Safety/Q3_GATE",
+        "/Pack Entry/K1_GATE",
+        "Net-(MOD2-ON{slash}OFF_N)",
+        "Net-(MOD3-SYNC_MODE)",
+        "Net-(Q6-G)",
+        "Net-(U9-FLT)"
+      ],
+      "name": "CONTROL_SIGNAL",
+      "patterns": [
+        "/Arm Safety/ARM_GATE",
+        "/Arm Safety/ARM_LED_A",
+        "/Arm Safety/Q5_GATE",
+        "/Arm Safety{slash}ARM_INHIBIT_HI",
+        "/Connectors/ARM_LED_DRV",
+        "/Connectors/AUX_BUF_OUT",
+        "/Connectors/AUX_HEALTHY_NODE",
+        "/Connectors/B_LOCAL3V3_RX_BIAS",
+        "/Connectors/CLEAR_INVALID_BASE",
+        "/Connectors/DRIVE_LED_DRV",
+        "/Connectors/ESTOP_AUX_LOOP",
+        "/Connectors/ESTOP_LED_BASE",
+        "/Connectors/ESTOP_LED_DRV",
+        "/Connectors/ESTOP_STATUS_N",
+        "/Connectors/FAULT_LED_DRV",
+        "/Connectors/FAULT_LED_REQ",
+        "/Connectors/INVALID_LED_BASE",
+        "/Connectors/MAIN_LED_DRV",
+        "/Connectors/OPTO_ANODE",
+        "/Connectors/OPTO_CATHODE",
+        "/Connectors/OPTO_DRIVER_GATE",
+        "/Connectors/ORIN_BTN_PANEL_A",
+        "/Connectors/ORIN_BTN_PANEL_B",
+        "/Connectors/PANEL_DATA_A",
+        "/Connectors/PANEL_DATA_B",
+        "/Connectors/Q10_BASE",
+        "/Connectors/Q7_BASE",
+        "/Connectors/Q8_BASE",
+        "/Connectors/Q9_BASE",
+        "/Connectors/STM_RESET_CONTACT_A",
+        "/Connectors/STM_RESET_CONTACT_B",
+        "/Connectors{slash}ARM_MON_ALERT_N",
+        "/Connectors{slash}DRIVE_INHIBIT_HI",
+        "/Connectors{slash}I2C_SCL",
+        "/Connectors{slash}I2C_SDA",
+        "/Connectors{slash}PACK_MON_ALERT_N",
+        "/Connectors{slash}USB_HUB_FAULT_N",
+        "/Connectors{slash}USB_HUB_OFF_REQ",
+        "/Drive Safety/DRIVE_LED_A",
+        "/Drive Safety/K3_GATE",
+        "/Drive Safety/Q3_GATE",
+        "/Pack Entry/K1_GATE",
+        "Net-(MOD2-ON{slash}OFF_N)",
+        "Net-(MOD3-SYNC_MODE)",
+        "Net-(Q6-G)",
+        "Net-(U9-FLT)"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Branch Fuses{slash}ARM_CONV_FUSED_POS"
+      ],
+      "name": "PWR_ARM_IN_UNSIZED",
+      "patterns": [
+        "/Branch Fuses{slash}ARM_CONV_FUSED_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Arm Safety/ARM_RELAY_OUT_POS",
+        "/Arm Safety/ARM_SHUNT_OUT_POS",
+        "/Arm Safety{slash}ARM_7V5_UNSW_POS",
+        "/Arm Safety{slash}ARM_PWR_OUT_POS"
+      ],
+      "name": "PWR_ARM_OUT_UNSIZED",
+      "patterns": [
+        "/Arm Safety/ARM_RELAY_OUT_POS",
+        "/Arm Safety/ARM_SHUNT_OUT_POS",
+        "/Arm Safety{slash}ARM_7V5_UNSW_POS",
+        "/Arm Safety{slash}ARM_PWR_OUT_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Connectors{slash}PANEL_5V_PROT",
+        "/Connectors{slash}PCB_B_5V_PROT"
+      ],
+      "name": "PWR_AUX5V_UNSIZED",
+      "patterns": [
+        "/Connectors{slash}PANEL_5V_PROT",
+        "/Connectors{slash}PCB_B_5V_PROT"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Branch Fuses{slash}DRIVE_FUSED_POS",
+        "/Connectors{slash}DRIVE_SW_POS"
+      ],
+      "name": "PWR_DRIVE_UNSIZED",
+      "patterns": [
+        "/Branch Fuses{slash}DRIVE_FUSED_POS",
+        "/Connectors{slash}DRIVE_SW_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Branch Fuses{slash}LOGIC_CONV_FUSED_POS"
+      ],
+      "name": "PWR_LOGIC_IN_UNSIZED",
+      "patterns": [
+        "/Branch Fuses{slash}LOGIC_CONV_FUSED_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/LOGIC_3V3",
+        "/Regulators Logic/LOGIC_5V"
+      ],
+      "name": "PWR_LOGIC_OUT_UNSIZED",
+      "patterns": [
+        "/LOGIC_3V3",
+        "/Regulators Logic/LOGIC_5V"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Pack Entry/MASTER_CONTACT_OUT_POS",
+        "/Pack Entry/PACK_FUSED_POS",
+        "/Pack Entry/PACK_RAW_POS",
+        "/SYS_BUS_POS"
+      ],
+      "name": "PWR_MAIN_UNSIZED",
+      "patterns": [
+        "/Pack Entry/MASTER_CONTACT_OUT_POS",
+        "/Pack Entry/PACK_FUSED_POS",
+        "/Pack Entry/PACK_RAW_POS",
+        "/SYS_BUS_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Branch Fuses{slash}ORIN_CONV_FUSED_POS"
+      ],
+      "name": "PWR_ORIN_IN_UNSIZED",
+      "patterns": [
+        "/Branch Fuses{slash}ORIN_CONV_FUSED_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Connectors{slash}ORIN_PWR_POS",
+        "/Regulators Logic{slash}ORIN_CONV_OUT_POS"
+      ],
+      "name": "PWR_ORIN_OUT_UNSIZED",
+      "patterns": [
+        "/Connectors{slash}ORIN_PWR_POS",
+        "/Regulators Logic{slash}ORIN_CONV_OUT_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Branch Fuses{slash}USB_AUX_FUSED_POS"
+      ],
+      "name": "PWR_USB_IN_UNSIZED",
+      "patterns": [
+        "/Branch Fuses{slash}USB_AUX_FUSED_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Connectors{slash}HUB_5V_PROT",
+        "/Regulators Logic/HUB_SWITCH_OUT_POS",
+        "/Regulators Logic{slash}USB_5V"
+      ],
+      "name": "PWR_USB_OUT_UNSIZED",
+      "patterns": [
+        "/Connectors{slash}HUB_5V_PROT",
+        "/Regulators Logic/HUB_SWITCH_OUT_POS",
+        "/Regulators Logic{slash}USB_5V"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Arm Safety{slash}PACK_NEG"
+      ],
+      "name": "RETURN_UNSIZED",
+      "patterns": [
+        "/Arm Safety{slash}PACK_NEG"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Arm Safety/K5_COIL_LOW",
+        "/Arm Safety{slash}ARM_ESTOP_OK_POS",
+        "/Connectors{slash}MAIN_SW_CMD_POS",
+        "/Connectors{slash}SAFETY_MON_FUSED_POS",
+        "/Drive Safety/K3_COIL_LOW",
+        "/Drive Safety{slash}DRIVE_ESTOP_OK_POS",
+        "/Pack Entry/K1_COIL_LOW",
+        "/Pack Entry{slash}MAIN_CTRL_FUSED_POS"
+      ],
+      "name": "SAFETY_COIL_UNSIZED",
+      "patterns": [
+        "/Arm Safety/K5_COIL_LOW",
+        "/Arm Safety{slash}ARM_ESTOP_OK_POS",
+        "/Connectors{slash}MAIN_SW_CMD_POS",
+        "/Connectors{slash}SAFETY_MON_FUSED_POS",
+        "/Drive Safety/K3_COIL_LOW",
+        "/Drive Safety{slash}DRIVE_ESTOP_OK_POS",
+        "/Pack Entry/K1_COIL_LOW",
+        "/Pack Entry{slash}MAIN_CTRL_FUSED_POS"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Arm Safety{slash}ARM_SHUNT_KELVIN_N",
+        "/Arm Safety{slash}ARM_SHUNT_KELVIN_P",
+        "/Connectors/AUX_REF_HI",
+        "/Connectors/AUX_REF_LO",
+        "/Connectors/ESTOP_AUX_FILTER",
+        "/Connectors{slash}LOGIC_5V_SENSE_DIV",
+        "/Connectors{slash}MON_3V3_SENSE_DIV",
+        "/Connectors{slash}SYS_BUS_SENSE_DIV",
+        "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_N",
+        "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_P",
+        "/Current Monitoring{slash}PACK_SHUNT_KELVIN_N",
+        "/Current Monitoring{slash}PACK_SHUNT_KELVIN_P",
+        "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_N",
+        "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_P",
+        "/Drive Safety{slash}DRIVE_BUS_SENSE_DIV",
+        "/Regulators Logic/USB_HUB_EN_UVLO",
+        "/USB Converter/FB_LOCAL",
+        "Net-(MOD3-RT)",
+        "Net-(R91-Pad2)",
+        "Net-(U1-Vbus)",
+        "Net-(U1-Vin+)",
+        "Net-(U1-Vin-)",
+        "Net-(U2-Vbus)",
+        "Net-(U2-Vin+)",
+        "Net-(U2-Vin-)",
+        "Net-(U5-ILIM)",
+        "Net-(U6-ILIM)",
+        "Net-(U7-Vbus)",
+        "Net-(U7-Vin+)",
+        "Net-(U7-Vin-)",
+        "Net-(U8-Vbus)",
+        "Net-(U8-Vin+)",
+        "Net-(U8-Vin-)",
+        "Net-(U9-DVDT)",
+        "Net-(U9-ILM)",
+        "Net-(U9-OVLO)"
+      ],
+      "name": "SENSE_ANALOG",
+      "patterns": [
+        "/Arm Safety{slash}ARM_SHUNT_KELVIN_N",
+        "/Arm Safety{slash}ARM_SHUNT_KELVIN_P",
+        "/Connectors/AUX_REF_HI",
+        "/Connectors/AUX_REF_LO",
+        "/Connectors/ESTOP_AUX_FILTER",
+        "/Connectors{slash}LOGIC_5V_SENSE_DIV",
+        "/Connectors{slash}MON_3V3_SENSE_DIV",
+        "/Connectors{slash}SYS_BUS_SENSE_DIV",
+        "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_N",
+        "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_P",
+        "/Current Monitoring{slash}PACK_SHUNT_KELVIN_N",
+        "/Current Monitoring{slash}PACK_SHUNT_KELVIN_P",
+        "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_N",
+        "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_P",
+        "/Drive Safety{slash}DRIVE_BUS_SENSE_DIV",
+        "/Regulators Logic/USB_HUB_EN_UVLO",
+        "/USB Converter/FB_LOCAL",
+        "Net-(MOD3-RT)",
+        "Net-(R91-Pad2)",
+        "Net-(U1-Vbus)",
+        "Net-(U1-Vin+)",
+        "Net-(U1-Vin-)",
+        "Net-(U2-Vbus)",
+        "Net-(U2-Vin+)",
+        "Net-(U2-Vin-)",
+        "Net-(U5-ILIM)",
+        "Net-(U6-ILIM)",
+        "Net-(U7-Vbus)",
+        "Net-(U7-Vin+)",
+        "Net-(U7-Vin-)",
+        "Net-(U8-Vbus)",
+        "Net-(U8-Vin+)",
+        "Net-(U8-Vin-)",
+        "Net-(U9-DVDT)",
+        "Net-(U9-ILM)",
+        "Net-(U9-OVLO)"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    },
+    {
+      "clearance": 0.2,
+      "inherits": [],
+      "is_default": false,
+      "matched_nets": [
+        "/Regulators Logic/LM2596_SW",
+        "Net-(MOD3-CBOOT)",
+        "Net-(MOD3-RBOOT)"
+      ],
+      "name": "SWITCH_LOCAL_UNSIZED",
+      "patterns": [
+        "/Regulators Logic/LM2596_SW",
+        "Net-(MOD3-CBOOT)",
+        "Net-(MOD3-RBOOT)"
+      ],
+      "priority": -1,
+      "trace_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3
+    }
+  ],
+  "nets_on_board": 144,
+  "nets_source": "board file as last saved. board_source='saved' was requested. Konnect observed this board live in KiCad during this server session, so the saved file may be older than that editor's state.",
+  "note": "A net can match several classes; KiCad then takes each property from the highest-priority class that sets it and falls back to Default. Lower priority numbers rank higher.",
+  "orphan_patterns": [],
+  "source_evidence": {
+    "board_state": "saved_board",
+    "detail": "board_source='saved' was requested. Konnect observed this board live in KiCad during this server session, so the saved file may be older than that editor's state.",
+    "excludes_unsaved_editor_state": true,
+    "reason": "explicitly_requested_after_live_observation"
+  },
+  "sources": {
+    "board_nets": "saved_board",
+    "definitions": "project_file",
+    "matched_nets": "derived",
+    "patterns": "project_file",
+    "unmatched_patterns": "derived"
+  },
+  "unmatched_patterns": []
+}

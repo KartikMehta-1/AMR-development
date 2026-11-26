@@ -1,0 +1,606 @@
+{
+  "stage": "GROUPING_ONLY_NOT_ROUTING_APPROVAL",
+  "settings": {
+    "trace_width": 0.2,
+    "clearance": 0.2,
+    "via_diameter": 0.6,
+    "via_drill": 0.3
+  },
+  "netCount": 144,
+  "classes": [
+    "CONTROL_SIGNAL",
+    "PWR_ARM_IN_UNSIZED",
+    "PWR_ARM_OUT_UNSIZED",
+    "PWR_AUX5V_UNSIZED",
+    "PWR_DRIVE_UNSIZED",
+    "PWR_LOGIC_IN_UNSIZED",
+    "PWR_LOGIC_OUT_UNSIZED",
+    "PWR_MAIN_UNSIZED",
+    "PWR_ORIN_IN_UNSIZED",
+    "PWR_ORIN_OUT_UNSIZED",
+    "PWR_USB_IN_UNSIZED",
+    "PWR_USB_OUT_UNSIZED",
+    "RETURN_UNSIZED",
+    "SAFETY_COIL_UNSIZED",
+    "SENSE_ANALOG",
+    "SWITCH_LOCAL_UNSIZED"
+  ],
+  "assignments": [
+    {
+      "net": "/Arm Safety/ARM_GATE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Arm Safety/ARM_LED_A",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Arm Safety/ARM_RELAY_OUT_POS",
+      "netclass": "PWR_ARM_OUT_UNSIZED"
+    },
+    {
+      "net": "/Arm Safety/ARM_SHUNT_OUT_POS",
+      "netclass": "PWR_ARM_OUT_UNSIZED"
+    },
+    {
+      "net": "/Arm Safety/K5_COIL_LOW",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Arm Safety/Q5_GATE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Arm Safety{slash}ARM_7V5_UNSW_POS",
+      "netclass": "PWR_ARM_OUT_UNSIZED"
+    },
+    {
+      "net": "/Arm Safety{slash}ARM_ESTOP_OK_POS",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Arm Safety{slash}ARM_INHIBIT_HI",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Arm Safety{slash}ARM_PWR_OUT_POS",
+      "netclass": "PWR_ARM_OUT_UNSIZED"
+    },
+    {
+      "net": "/Arm Safety{slash}ARM_SHUNT_KELVIN_N",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Arm Safety{slash}ARM_SHUNT_KELVIN_P",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Arm Safety{slash}PACK_NEG",
+      "netclass": "RETURN_UNSIZED"
+    },
+    {
+      "net": "/Branch Fuses{slash}ARM_CONV_FUSED_POS",
+      "netclass": "PWR_ARM_IN_UNSIZED"
+    },
+    {
+      "net": "/Branch Fuses{slash}DRIVE_FUSED_POS",
+      "netclass": "PWR_DRIVE_UNSIZED"
+    },
+    {
+      "net": "/Branch Fuses{slash}LOGIC_CONV_FUSED_POS",
+      "netclass": "PWR_LOGIC_IN_UNSIZED"
+    },
+    {
+      "net": "/Branch Fuses{slash}ORIN_CONV_FUSED_POS",
+      "netclass": "PWR_ORIN_IN_UNSIZED"
+    },
+    {
+      "net": "/Branch Fuses{slash}USB_AUX_FUSED_POS",
+      "netclass": "PWR_USB_IN_UNSIZED"
+    },
+    {
+      "net": "/Connectors/ARM_LED_DRV",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/AUX_BUF_OUT",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/AUX_HEALTHY_NODE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/AUX_REF_HI",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Connectors/AUX_REF_LO",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Connectors/B_LOCAL3V3_RX_BIAS",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/CLEAR_INVALID_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/DRIVE_LED_DRV",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/ESTOP_AUX_FILTER",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Connectors/ESTOP_AUX_LOOP",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/ESTOP_LED_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/ESTOP_LED_DRV",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/ESTOP_STATUS_N",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/FAULT_LED_DRV",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/FAULT_LED_REQ",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/INVALID_LED_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/MAIN_LED_DRV",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/OPTO_ANODE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/OPTO_CATHODE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/OPTO_DRIVER_GATE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/ORIN_BTN_PANEL_A",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/ORIN_BTN_PANEL_B",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/PANEL_DATA_A",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/PANEL_DATA_B",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/Q10_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/Q7_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/Q8_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/Q9_BASE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/STM_RESET_CONTACT_A",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors/STM_RESET_CONTACT_B",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}ARM_MON_ALERT_N",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}DRIVE_INHIBIT_HI",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}DRIVE_SW_POS",
+      "netclass": "PWR_DRIVE_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}HUB_5V_PROT",
+      "netclass": "PWR_USB_OUT_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}I2C_SCL",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}I2C_SDA",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}LOGIC_5V_SENSE_DIV",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Connectors{slash}MAIN_SW_CMD_POS",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}MON_3V3_SENSE_DIV",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Connectors{slash}ORIN_PWR_POS",
+      "netclass": "PWR_ORIN_OUT_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}PACK_MON_ALERT_N",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}PANEL_5V_PROT",
+      "netclass": "PWR_AUX5V_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}PCB_B_5V_PROT",
+      "netclass": "PWR_AUX5V_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}SAFETY_MON_FUSED_POS",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Connectors{slash}SYS_BUS_SENSE_DIV",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Connectors{slash}USB_HUB_FAULT_N",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Connectors{slash}USB_HUB_OFF_REQ",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_N",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_P",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Current Monitoring{slash}PACK_SHUNT_KELVIN_N",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Current Monitoring{slash}PACK_SHUNT_KELVIN_P",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_N",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_P",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Drive Safety/DRIVE_LED_A",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Drive Safety/K3_COIL_LOW",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Drive Safety/K3_GATE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Drive Safety/Q3_GATE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Drive Safety{slash}DRIVE_BUS_SENSE_DIV",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Drive Safety{slash}DRIVE_ESTOP_OK_POS",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/LOGIC_3V3",
+      "netclass": "PWR_LOGIC_OUT_UNSIZED"
+    },
+    {
+      "net": "/Pack Entry/K1_COIL_LOW",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Pack Entry/K1_GATE",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "/Pack Entry/MASTER_CONTACT_OUT_POS",
+      "netclass": "PWR_MAIN_UNSIZED"
+    },
+    {
+      "net": "/Pack Entry/PACK_FUSED_POS",
+      "netclass": "PWR_MAIN_UNSIZED"
+    },
+    {
+      "net": "/Pack Entry/PACK_RAW_POS",
+      "netclass": "PWR_MAIN_UNSIZED"
+    },
+    {
+      "net": "/Pack Entry{slash}MAIN_CTRL_FUSED_POS",
+      "netclass": "SAFETY_COIL_UNSIZED"
+    },
+    {
+      "net": "/Regulators Logic/HUB_SWITCH_OUT_POS",
+      "netclass": "PWR_USB_OUT_UNSIZED"
+    },
+    {
+      "net": "/Regulators Logic/LM2596_SW",
+      "netclass": "SWITCH_LOCAL_UNSIZED"
+    },
+    {
+      "net": "/Regulators Logic/LOGIC_5V",
+      "netclass": "PWR_LOGIC_OUT_UNSIZED"
+    },
+    {
+      "net": "/Regulators Logic/USB_HUB_EN_UVLO",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "/Regulators Logic{slash}ORIN_CONV_OUT_POS",
+      "netclass": "PWR_ORIN_OUT_UNSIZED"
+    },
+    {
+      "net": "/Regulators Logic{slash}USB_5V",
+      "netclass": "PWR_USB_OUT_UNSIZED"
+    },
+    {
+      "net": "/SYS_BUS_POS",
+      "netclass": "PWR_MAIN_UNSIZED"
+    },
+    {
+      "net": "/USB Converter/FB_LOCAL",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(MOD2-ON{slash}OFF_N)",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "Net-(MOD3-CBOOT)",
+      "netclass": "SWITCH_LOCAL_UNSIZED"
+    },
+    {
+      "net": "Net-(MOD3-RBOOT)",
+      "netclass": "SWITCH_LOCAL_UNSIZED"
+    },
+    {
+      "net": "Net-(MOD3-RT)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(MOD3-SYNC_MODE)",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "Net-(Q6-G)",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "Net-(R91-Pad2)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U1-Vbus)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U1-Vin+)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U1-Vin-)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U2-Vbus)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U2-Vin+)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U2-Vin-)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U5-ILIM)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U6-ILIM)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U7-Vbus)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U7-Vin+)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U7-Vin-)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U8-Vbus)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U8-Vin+)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U8-Vin-)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U9-DVDT)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U9-FLT)",
+      "netclass": "CONTROL_SIGNAL"
+    },
+    {
+      "net": "Net-(U9-ILM)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "Net-(U9-OVLO)",
+      "netclass": "SENSE_ANALOG"
+    },
+    {
+      "net": "unconnected-(J10-Pin_20-Pad20)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_21-Pad21)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_22-Pad22)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_29-Pad29)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_33-Pad33)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_34-Pad34)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_35-Pad35)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_36-Pad36)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_37-Pad37)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J10-Pin_40-Pad40)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J8-Pin_14-Pad14)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J8-Pin_19-Pad19)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J8-Pin_20-Pad20)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J9-Pin_5-Pad5)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(J9-Pin_8-Pad8)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(MOD2-TRIM-Pad5)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(MOD3-NC-Pad16)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(MOD3-PG-Pad13)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(MOD3-SW-Pad4)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U13-NC-Pad1)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U4-NC-Pad4)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U5-FAULT-Pad4)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U6-FAULT-Pad4)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U7-~{Alert}-Pad3)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U8-~{Alert}-Pad3)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U9-ITIMER-Pad10)",
+      "netclass": "Default"
+    },
+    {
+      "net": "unconnected-(U9-SPLYGD-Pad3)",
+      "netclass": "Default"
+    }
+  ]
+}

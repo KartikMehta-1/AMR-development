@@ -1,0 +1,1662 @@
+[
+  {
+    "sheet": "01_pack_entry",
+    "edits": [
+      {
+        "reference": "R4",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "F1",
+        "fields": {
+          "MPN": "1720796"
+        }
+      },
+      {
+        "reference": "J1",
+        "fields": {
+          "MPN": "XT60PW-M",
+          "Datasheet": "https://www.china-amass.com/biao/289.html"
+        }
+      },
+      {
+        "reference": "R2",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R3",
+        "fields": {
+          "MPN": "CRCW080547K0FKEA",
+          "Manufacturer Part Number": "CRCW080547K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q1",
+        "fields": {
+          "MPN": "NVRGS055N06CLT1G"
+        }
+      },
+      {
+        "reference": "D2",
+        "fields": {
+          "MPN": "SMCJ18CA"
+        }
+      },
+      {
+        "reference": "D3",
+        "fields": {
+          "MPN": "BZT52H-C12,115"
+        }
+      },
+      {
+        "reference": "R1",
+        "fields": {
+          "MPN": "CRCW12064K70FKEAHP"
+        }
+      },
+      {
+        "reference": "C1",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "RSH1",
+        "fields": {
+          "MPN": "CSS4J-4026R-1L00F"
+        }
+      },
+      {
+        "reference": "C2",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "F2",
+        "fields": {
+          "MPN": "ATM-1"
+        }
+      },
+      {
+        "reference": "D1",
+        "fields": {
+          "MPN": "SS16-E3/61T"
+        }
+      },
+      {
+        "reference": "C3",
+        "fields": {
+          "MPN": "EEUFR1H100",
+          "Manufacturer Part Number": "EEUFR1H100",
+          "Manufacturer": "Panasonic",
+          "Datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "02_branch_fuses",
+    "edits": [
+      {
+        "reference": "F9",
+        "fields": {
+          "MPN": "ATM-2"
+        }
+      },
+      {
+        "reference": "F7",
+        "fields": {
+          "MPN": "ATM-3"
+        }
+      },
+      {
+        "reference": "F6",
+        "fields": {
+          "MPN": "ATM-15"
+        }
+      },
+      {
+        "reference": "F3",
+        "fields": {
+          "MPN": "ATM-15"
+        }
+      },
+      {
+        "reference": "F8",
+        "fields": {
+          "MPN": "ATM-5"
+        }
+      },
+      {
+        "reference": "F4",
+        "fields": {
+          "MPN": "ATM-7-1/2"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "03_drive_safety",
+    "edits": [
+      {
+        "reference": "D4",
+        "fields": {
+          "MPN": "SMAJ24CA"
+        }
+      },
+      {
+        "reference": "R10",
+        "fields": {
+          "MPN": "CRCW08053K30FKEA",
+          "Manufacturer Part Number": "CRCW08053K30FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q3",
+        "fields": {
+          "MPN": "2N7002P,215"
+        }
+      },
+      {
+        "reference": "R6",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R9",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R7",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "D5",
+        "fields": {
+          "MPN": "BZT52H-C12,115"
+        }
+      },
+      {
+        "reference": "C4",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R11",
+        "fields": {
+          "MPN": "CRCW08051K00FKEA",
+          "Manufacturer Part Number": "CRCW08051K00FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R5",
+        "fields": {
+          "MPN": "CRCW12064K70FKEAHP"
+        }
+      },
+      {
+        "reference": "R8",
+        "fields": {
+          "MPN": "CRCW080547K0FKEA",
+          "Manufacturer Part Number": "CRCW080547K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q2",
+        "fields": {
+          "MPN": "PMV280ENEA,115"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "04_arm_safety",
+    "edits": [
+      {
+        "reference": "RSH2",
+        "fields": {
+          "MPN": "WSK25125L000FEA"
+        }
+      },
+      {
+        "reference": "D7",
+        "fields": {
+          "MPN": "SMAJ24CA"
+        }
+      },
+      {
+        "reference": "Q4",
+        "fields": {
+          "MPN": "PMV280ENEA,115"
+        }
+      },
+      {
+        "reference": "Q5",
+        "fields": {
+          "MPN": "2N7002P,215"
+        }
+      },
+      {
+        "reference": "R17",
+        "fields": {
+          "MPN": "CRCW08051K00FKEA",
+          "Manufacturer Part Number": "CRCW08051K00FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R12",
+        "fields": {
+          "MPN": "CRCW12064K70FKEAHP"
+        }
+      },
+      {
+        "reference": "R13",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R14",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "D8",
+        "fields": {
+          "MPN": "BZT52H-C12,115"
+        }
+      },
+      {
+        "reference": "R16",
+        "fields": {
+          "MPN": "CRCW08051K50FKEA",
+          "Manufacturer Part Number": "CRCW08051K50FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "F5",
+        "fields": {
+          "MPN": "ATM-7-1/2"
+        }
+      },
+      {
+        "reference": "R15",
+        "fields": {
+          "MPN": "CRCW08051K00FKEA",
+          "Manufacturer Part Number": "CRCW08051K00FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "05_current_monitoring",
+    "edits": [
+      {
+        "reference": "C25",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U8",
+        "fields": {
+          "MPN": "INA226AIDGSR",
+          "Manufacturer Part Number": "INA226AIDGSR",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C26",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R36",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C6",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C28",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R20",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R27",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R26",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C8",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R21",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C29",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C5",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U7",
+        "fields": {
+          "MPN": "INA226AIDGSR",
+          "Manufacturer Part Number": "INA226AIDGSR",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R37",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C27",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U2",
+        "fields": {
+          "MPN": "INA226AIDGSR",
+          "Manufacturer Part Number": "INA226AIDGSR",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R25",
+        "fields": {
+          "MPN": "CRCW08054K70FKEA",
+          "Manufacturer Part Number": "CRCW08054K70FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U1",
+        "fields": {
+          "MPN": "INA226AIDGSR",
+          "Manufacturer Part Number": "INA226AIDGSR",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C24",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R39",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R23",
+        "fields": {
+          "MPN": "CRCW25121K00FKEG",
+          "Manufacturer Part Number": "CRCW25121K00FKEG",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R24",
+        "fields": {
+          "MPN": "CRCW08054K70FKEA",
+          "Manufacturer Part Number": "CRCW08054K70FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R18",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R19",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C9",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C11",
+        "fields": {
+          "MPN": "C1206C475K3RACTU",
+          "Manufacturer Part Number": "C1206C475K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C1206C475K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R38",
+        "fields": {
+          "MPN": "CRCW080510R0FKEA",
+          "Manufacturer Part Number": "CRCW080510R0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C7",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R41",
+        "fields": {
+          "MPN": "CRCW25121K00FKEG",
+          "Manufacturer Part Number": "CRCW25121K00FKEG",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C10",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R22",
+        "fields": {
+          "MPN": "CRCW25121K00FKEG",
+          "Manufacturer Part Number": "CRCW25121K00FKEG",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R40",
+        "fields": {
+          "MPN": "CRCW25121K00FKEG",
+          "Manufacturer Part Number": "CRCW25121K00FKEG",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "06_regulators_logic",
+    "edits": [
+      {
+        "reference": "C32",
+        "fields": {
+          "MPN": "C0805C103K5RACTU",
+          "Manufacturer Part Number": "C0805C103K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C103K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C15",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R32",
+        "fields": {
+          "MPN": "CRCW080526K1FKEA",
+          "Manufacturer Part Number": "CRCW080526K1FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C18",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C31",
+        "fields": {
+          "MPN": "C1206C106K3RACTU",
+          "Manufacturer Part Number": "C1206C106K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C1206C106K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R44",
+        "fields": {
+          "MPN": "TNPU080510K0BZEA00",
+          "Manufacturer Part Number": "TNPU080510K0BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q6",
+        "fields": {
+          "MPN": "2N7002P,215",
+          "Manufacturer Part Number": "2N7002P,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C12",
+        "fields": {
+          "MPN": "UPW1V681MHD"
+        }
+      },
+      {
+        "reference": "R42",
+        "fields": {
+          "MPN": "CRCW0805806RFKEA",
+          "Manufacturer Part Number": "CRCW0805806RFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "RSH3",
+        "fields": {
+          "MPN": "WSK2512R0100FEA"
+        }
+      },
+      {
+        "reference": "R34",
+        "fields": {
+          "MPN": "CRCW080537K4FKEA",
+          "Manufacturer Part Number": "CRCW080537K4FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R46",
+        "fields": {
+          "MPN": "TNPU080510K0BZEA00",
+          "Manufacturer Part Number": "TNPU080510K0BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C14",
+        "fields": {
+          "MPN": "UPW1C221MPD"
+        }
+      },
+      {
+        "reference": "C21",
+        "fields": {
+          "MPN": "C1206C106K3RACTU",
+          "Manufacturer Part Number": "C1206C106K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C1206C106K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U6",
+        "fields": {
+          "MPN": "TPS2553DBVR-1",
+          "Manufacturer Part Number": "TPS2553DBVR-1",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U4",
+        "fields": {
+          "MPN": "AP2112K-3.3TRG1",
+          "Manufacturer Part Number": "AP2112K-3.3TRG1",
+          "Manufacturer": "Diodes Incorporated",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U3",
+        "fields": {
+          "MPN": "LM2596SX-5.0/NOPB",
+          "Manufacturer Part Number": "LM2596SX-5.0/NOPB",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C17",
+        "fields": {
+          "MPN": "C1206C475K3RACTU",
+          "Manufacturer Part Number": "C1206C475K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C1206C475K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R28",
+        "fields": {
+          "MPN": "CRCW080547K0FKEA",
+          "Manufacturer Part Number": "CRCW080547K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C13",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R45",
+        "fields": {
+          "MPN": "TNPU080533K2BZEA00",
+          "Manufacturer Part Number": "TNPU080533K2BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C16",
+        "fields": {
+          "MPN": "C1206C475K3RACTU",
+          "Manufacturer Part Number": "C1206C475K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C1206C475K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R30",
+        "fields": {
+          "MPN": "CRCW080547K0FKEA",
+          "Manufacturer Part Number": "CRCW080547K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C30",
+        "fields": {
+          "MPN": "C3216X7R1H105K160AB",
+          "Manufacturer Part Number": "C3216X7R1H105K160AB",
+          "Manufacturer": "TDK",
+          "Datasheet": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R1H105K160AB",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C20",
+        "fields": {
+          "MPN": "C0805C105K3RACTU",
+          "Manufacturer Part Number": "C0805C105K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C105K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "D10",
+        "fields": {
+          "MPN": "SB560-E3/54"
+        }
+      },
+      {
+        "reference": "R47",
+        "fields": {
+          "MPN": "TNPU08051K00BZEA00",
+          "Manufacturer Part Number": "TNPU08051K00BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD",
+          "Procurement Specification": "Value as shown; 0.1% thin-film; >=0.125W; 0805; voltage rating >=50V; exact source candidate TNPU08051K00BZEA00; assembled qualification HOLD"
+        }
+      },
+      {
+        "reference": "L4",
+        "fields": {
+          "MPN": "SRP1265A-330M"
+        }
+      },
+      {
+        "reference": "C23",
+        "fields": {
+          "MPN": "C1206C106K3RACTU",
+          "Manufacturer Part Number": "C1206C106K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C1206C106K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C19",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "RSH4",
+        "fields": {
+          "MPN": "WSK25125L000FEA"
+        }
+      },
+      {
+        "reference": "R48",
+        "fields": {
+          "MPN": "TNPU0805100KBZEA00",
+          "Manufacturer Part Number": "TNPU0805100KBZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD",
+          "Procurement Specification": "Value as shown; 0.1% thin-film; >=0.125W; 0805; voltage rating >=50V; exact source candidate TNPU0805100KBZEA00; assembled qualification HOLD"
+        }
+      },
+      {
+        "reference": "R43",
+        "fields": {
+          "MPN": "TNPU080527K4BZEA00",
+          "Manufacturer Part Number": "TNPU080527K4BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R49",
+        "fields": {
+          "MPN": "TNPU08051K00BZEA00",
+          "Manufacturer Part Number": "TNPU08051K00BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD",
+          "Procurement Specification": "Value as shown; 0.1% thin-film; >=0.125W; 0805; voltage rating >=50V; exact source candidate TNPU08051K00BZEA00; assembled qualification HOLD"
+        }
+      },
+      {
+        "reference": "R29",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C22",
+        "fields": {
+          "MPN": "C0805C105K3RACTU",
+          "Manufacturer Part Number": "C0805C105K3RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C105K3RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U5",
+        "fields": {
+          "MPN": "TPS2553DBVR-1",
+          "Manufacturer Part Number": "TPS2553DBVR-1",
+          "Manufacturer": "Texas Instruments",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R31",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U9",
+        "fields": {
+          "MPN": "TPS259480LYWPR"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "07_connectors",
+    "edits": [
+      {
+        "reference": "J9",
+        "fields": {
+          "MPN": "39-30-1080",
+          "Datasheet": "https://www.molex.com/en-us/products/part-detail/39301080"
+        }
+      },
+      {
+        "reference": "J8",
+        "fields": {
+          "MPN": "90130-1120",
+          "Datasheet": "https://www.molex.com/en-us/products/part-detail/901301120"
+        }
+      },
+      {
+        "reference": "J2",
+        "fields": {
+          "MPN": "1720796",
+          "Datasheet": "https://www.phoenixcontact.com/en-us/products/pcb-header-pc-5-2-gf-762-1720796"
+        }
+      },
+      {
+        "reference": "J4",
+        "fields": {
+          "MPN": "XT30PW-M",
+          "Manufacturer Part Number": "XT30PW-M",
+          "Variant Constraint": "Legacy V1.2 only; NOT M30; factory polarity, exact sample and mate HOLD"
+        }
+      },
+      {
+        "reference": "J3",
+        "fields": {
+          "MPN": "43650-0215",
+          "Datasheet": "https://www.molex.com/en-us/products/part-detail/436500215"
+        }
+      },
+      {
+        "reference": "J6",
+        "fields": {
+          "MPN": "39-28-1023",
+          "Datasheet": "https://www.molex.com/en-us/products/part-detail/39281023"
+        }
+      },
+      {
+        "reference": "J10",
+        "fields": {
+          "MPN": "90130-1140",
+          "Datasheet": "https://www.molex.com/en-us/products/part-detail/901301140"
+        }
+      },
+      {
+        "reference": "Q7",
+        "fields": {
+          "MPN": "BC847B,215",
+          "Manufacturer Part Number": "BC847B,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R50",
+        "fields": {
+          "MPN": "CRCW080522K0FKEA",
+          "Manufacturer Part Number": "CRCW080522K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R51",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q8",
+        "fields": {
+          "MPN": "BC847B,215",
+          "Manufacturer Part Number": "BC847B,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R52",
+        "fields": {
+          "MPN": "CRCW080522K0FKEA",
+          "Manufacturer Part Number": "CRCW080522K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R53",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q9",
+        "fields": {
+          "MPN": "BC847B,215",
+          "Manufacturer Part Number": "BC847B,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R54",
+        "fields": {
+          "MPN": "CRCW080522K0FKEA",
+          "Manufacturer Part Number": "CRCW080522K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R55",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q10",
+        "fields": {
+          "MPN": "BC847B,215",
+          "Manufacturer Part Number": "BC847B,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R56",
+        "fields": {
+          "MPN": "CRCW08054K70FKEA",
+          "Manufacturer Part Number": "CRCW08054K70FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R57",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q11",
+        "fields": {
+          "MPN": "BC847B,215",
+          "Manufacturer Part Number": "BC847B,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R58",
+        "fields": {
+          "MPN": "CRCW08051K00FKEA",
+          "Manufacturer Part Number": "CRCW08051K00FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R59",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q13",
+        "fields": {
+          "MPN": "BC847B,215",
+          "Manufacturer Part Number": "BC847B,215",
+          "Manufacturer": "Nexperia",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R71",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R72",
+        "fields": {
+          "MPN": "CRCW08058K20FKEA",
+          "Manufacturer Part Number": "CRCW08058K20FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R74",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R63",
+        "fields": {
+          "MPN": "CRCW0805470RFKEA",
+          "Manufacturer Part Number": "CRCW0805470RFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R64",
+        "fields": {
+          "MPN": "CRCW08051K00FKEA",
+          "Manufacturer Part Number": "CRCW08051K00FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C33",
+        "fields": {
+          "MPN": "C0805C103K5RACTU",
+          "Manufacturer Part Number": "C0805C103K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C103K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R65",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R66",
+        "fields": {
+          "MPN": "CRCW080520K0FKEA",
+          "Manufacturer Part Number": "CRCW080520K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R67",
+        "fields": {
+          "MPN": "CRCW080510K0FKEA",
+          "Manufacturer Part Number": "CRCW080510K0FKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U10",
+        "fields": {
+          "MPN": "TLV1702AIDGKR"
+        }
+      },
+      {
+        "reference": "U11",
+        "fields": {
+          "MPN": "TLV803EA30DBZR"
+        }
+      },
+      {
+        "reference": "R68",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R60",
+        "fields": {
+          "MPN": "CRCW0805220RFKEA",
+          "Manufacturer Part Number": "CRCW0805220RFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R73",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R69",
+        "fields": {
+          "MPN": "CRCW0805220RFKEA",
+          "Manufacturer Part Number": "CRCW0805220RFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U12",
+        "fields": {
+          "MPN": "VOS617A-4T"
+        }
+      },
+      {
+        "reference": "R70",
+        "fields": {
+          "MPN": "CRCW0805100KFKEA",
+          "Manufacturer Part Number": "CRCW0805100KFKEA",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/20035/dcrcwe3.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C34",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C35",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "U13",
+        "fields": {
+          "MPN": "SN74LVC1G17DBVR"
+        }
+      },
+      {
+        "reference": "C36",
+        "fields": {
+          "MPN": "C0805C104K5RACTU",
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET",
+          "Datasheet": "https://search.kemet.com/component-documentation/download/specsheet/C0805C104K5RACTU",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "Q12",
+        "fields": {
+          "MPN": "PMV20XNER",
+          "Manufacturer Part Number": "PMV20XNER",
+          "Manufacturer": "Nexperia",
+          "Datasheet": "https://assets.nexperia.com/documents/data-sheet/PMV20XNE.pdf",
+          "Selection Status": "SOURCE SELECTION PROPOSAL; physical/thermal/process qualification HOLD"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "08_orin_converter",
+    "edits": [
+      {
+        "reference": "MOD2",
+        "fields": {
+          "Manufacturer Part Number": "I1C2W010A120V-001-R",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C50",
+        "fields": {
+          "Manufacturer Part Number": "UPW1H221MPD6",
+          "Datasheet": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upw.pdf",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C51",
+        "fields": {
+          "Manufacturer Part Number": "C3225X7R2A106K250AC",
+          "Datasheet": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R2A106K250AC",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C52",
+        "fields": {
+          "Manufacturer Part Number": "C3225X7R2A106K250AC",
+          "Datasheet": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R2A106K250AC",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C53",
+        "fields": {
+          "Manufacturer Part Number": "UPW1H331MPD",
+          "Datasheet": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upw.pdf",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C54",
+        "fields": {
+          "Manufacturer Part Number": "C3225X7R2A106K250AC",
+          "Datasheet": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R2A106K250AC",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "C55",
+        "fields": {
+          "Manufacturer Part Number": "C3225X7R2A106K250AC",
+          "Datasheet": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R2A106K250AC",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      },
+      {
+        "reference": "R90",
+        "fields": {
+          "Manufacturer Part Number": "RC0603JR-070RL",
+          "Datasheet": "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/pyu-rc_group_51_rohs_l_12.pdf",
+          "Selection Status": "SOURCE SELECTION; physical/thermal/process qualification HOLD"
+        }
+      }
+    ]
+  },
+  {
+    "sheet": "09_usb_converter",
+    "edits": [
+      {
+        "reference": "MOD3",
+        "fields": {
+          "Manufacturer Part Number": "TPSM63610RDFR",
+          "Manufacturer": "Texas Instruments"
+        }
+      },
+      {
+        "reference": "C56",
+        "fields": {
+          "Manufacturer Part Number": "UPW1H101MPD",
+          "Manufacturer": "Nichicon",
+          "Datasheet": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upw.pdf"
+        }
+      },
+      {
+        "reference": "C57",
+        "fields": {
+          "Manufacturer Part Number": "GRM32ER71H106KA12L",
+          "Manufacturer": "Murata",
+          "Datasheet": "https://www.murata.com/en-global/products/productdetail?partno=GRM32ER71H106KA12L"
+        }
+      },
+      {
+        "reference": "C58",
+        "fields": {
+          "Manufacturer Part Number": "GRM32ER71H106KA12L",
+          "Manufacturer": "Murata",
+          "Datasheet": "https://www.murata.com/en-global/products/productdetail?partno=GRM32ER71H106KA12L"
+        }
+      },
+      {
+        "reference": "C59",
+        "fields": {
+          "Manufacturer Part Number": "GRM32ER71A476ME15L",
+          "Manufacturer": "Murata",
+          "Datasheet": "https://www.murata.com/en-global/products/productdetail?partno=GRM32ER71A476ME15L"
+        }
+      },
+      {
+        "reference": "C60",
+        "fields": {
+          "Manufacturer Part Number": "GRM32ER71A476ME15L",
+          "Manufacturer": "Murata",
+          "Datasheet": "https://www.murata.com/en-global/products/productdetail?partno=GRM32ER71A476ME15L"
+        }
+      },
+      {
+        "reference": "C61",
+        "fields": {
+          "Manufacturer Part Number": "GRM32ER71A476ME15L",
+          "Manufacturer": "Murata",
+          "Datasheet": "https://www.murata.com/en-global/products/productdetail?partno=GRM32ER71A476ME15L"
+        }
+      },
+      {
+        "reference": "C62",
+        "fields": {
+          "Manufacturer Part Number": "GRM32ER71A476ME15L",
+          "Manufacturer": "Murata",
+          "Datasheet": "https://www.murata.com/en-global/products/productdetail?partno=GRM32ER71A476ME15L"
+        }
+      },
+      {
+        "reference": "C63",
+        "fields": {
+          "Manufacturer Part Number": "C0805C104K5RACTU",
+          "Manufacturer": "KEMET"
+        }
+      },
+      {
+        "reference": "C64",
+        "fields": {
+          "Manufacturer Part Number": "C0805C220J5GACTU",
+          "Manufacturer": "KEMET"
+        }
+      },
+      {
+        "reference": "R91",
+        "fields": {
+          "Manufacturer Part Number": "TNPU0805100KBZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf"
+        }
+      },
+      {
+        "reference": "R92",
+        "fields": {
+          "Manufacturer Part Number": "TNPU0805249RBZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf"
+        }
+      },
+      {
+        "reference": "R93",
+        "fields": {
+          "Manufacturer Part Number": "TNPU080524K6BZEA00",
+          "Manufacturer": "Vishay",
+          "Datasheet": "https://www.vishay.com/docs/28779/tnpue3.pdf"
+        }
+      },
+      {
+        "reference": "R94",
+        "fields": {
+          "Manufacturer Part Number": "CRCW080515K8FKEA",
+          "Manufacturer": "Vishay"
+        }
+      },
+      {
+        "reference": "R95",
+        "fields": {
+          "Manufacturer Part Number": "CRCW0805100RFKEA",
+          "Manufacturer": "Vishay"
+        }
+      }
+    ]
+  }
+]

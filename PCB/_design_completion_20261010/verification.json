@@ -1,0 +1,50 @@
+{
+  "components_before": 192,
+  "components_after": 194,
+  "nets_before": 135,
+  "nets_after": 137,
+  "erc_violations": 0,
+  "intended_net_delta_only": true,
+  "hierarchical_interfaces_unchanged": true,
+  "assigned_footprints": 181,
+  "blank_footprints": [
+    "F1",
+    "J10",
+    "J11",
+    "J2",
+    "J4",
+    "J7",
+    "J8",
+    "K1",
+    "K2",
+    "MOD1",
+    "MOD2",
+    "MOD3",
+    "RPRE1"
+  ],
+  "changed_component_metadata": 168,
+  "source_hashes": {
+    "01_pack_entry.kicad_sch": "e0e5eb3b972e24eddc49aead26233ac7bcc11775f6cdb9607b506f352d9ae8eb",
+    "02_branch_fuses.kicad_sch": "d9f80382afb96bd6b1ca932a221dbeee0d3760bccd3467f478a72ae598fc99f3",
+    "03_drive_safety.kicad_sch": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72",
+    "04_arm_safety.kicad_sch": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce",
+    "05_current_monitoring.kicad_sch": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442",
+    "06_regulators_logic.kicad_sch": "13ef3fc43421da35eec7c05f714cbd782cdbe18fdaeb705d3e9508aad873045d",
+    "07_connectors.kicad_sch": "cbab4a7721e6b0f7434964e512a087fe2af88a4d9f85cc0d943dbd4e08ca2f0a",
+    "AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6"
+  },
+  "package_source_hashes": {
+    "AMR_Power.kicad_sym": "675673e26866fa0acbe30d97d0ba6e82f44c7c2113137422416a74a38d36e9f9",
+    "AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod": "d21a34646979a635764f4b8f703186a1eef84c52f83e46ebd5f9a5a74ff4cfd7",
+    "AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod": "186f49b1561d4578900ea30a1d9ea61c8ca90587ae24f6bd170beddf9a29bcf1",
+    "AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod": "60a8c9f56ec27db289305e9ed977b7740180dfd5c8d2f419eb6f7deffebbf45e",
+    "AMR_Power.pretty\\TI_YWP0012A.kicad_mod": "b784bf65cbab4525c014357a1cf13967a5158c618a03ef0bbc0c02b08881294d",
+    "fp-lib-table": "58ee02b83c8c7fe92cd4614f4eb2969e880da26f201530f166b565b260503f2d"
+  },
+  "netlist_sha256": "92e3bbe8c3a2661c79148f8163b1f41fa0ccb1276b93422a861a68a3c02d52e7",
+  "rendered_pdf_sha256": "a2b100a1bbde5e928f4d7167968d463d39147a491528667a01401656f3c55d08",
+  "visual_review": "PENDING manual inspection of final renders",
+  "simulation": "NOT RUN",
+  "hardware": "NOT RUN",
+  "fabrication_release": false
+}

@@ -1,0 +1,536 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "kicad_symbol_editor")
+	(generator_version "9.0")
+(symbol "BC847B_PINNED" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "Q" (at 0 10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Value" "BC847B_PINNED" (at 0 -10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Description" "BC847B NPN pin1B pin2E pin3C; draft lamp/opto sinks; temperature and drive qualification required" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (symbol "BC847B_PINNED_0_1"
+(circle (center 0 0) (radius 5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy -5.08 0) (xy -2.54 0)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy -2.54 -2.54) (xy -2.54 2.54)) (stroke (width 0.508) (type default)) (fill (type none)))
+(polyline (pts (xy -2.54 1.27) (xy 0 3.81) (xy 0 5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy -2.54 -1.27) (xy 0 -3.81) (xy 0 -5.08)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy 0 -3.81) (xy -1.778 -3.556) (xy -0.254 -2.032) (xy 0 -3.81)) (stroke (width 0) (type default)) (fill (type outline)))
+)
+ (symbol "BC847B_PINNED_1_1" (pin passive line (at -7.62 0 0) (length 2.54) (name "B" (effects (font (size 0.762 0.762)))) (number "1" (effects (font (size 0.762 0.762)))))
+(pin passive line (at 0 -7.62 90) (length 2.54) (name "E" (effects (font (size 0.762 0.762)))) (number "2" (effects (font (size 0.762 0.762)))))
+(pin passive line (at 0 7.62 270) (length 2.54) (name "C" (effects (font (size 0.762 0.762)))) (number "3" (effects (font (size 0.762 0.762))))))
+)
+(symbol "TLV1702AIDGKR" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "U" (at 0 10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Value" "TLV1702AIDGKR" (at 0 -10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Footprint" "" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv1702.pdf" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Description" "PROVISIONAL - verify qualification before fabrication" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (symbol "TLV1702AIDGKR_0_1" (rectangle (start -10.16 7.62) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "TLV1702AIDGKR_1_1" (pin open_collector line (at 12.7 5.08 180) (length 2.54) (name "OUT_LO" (effects (font (size 0.762 0.762)))) (number "1" (effects (font (size 0.762 0.762)))))
+(pin input line (at -12.7 5.08 0) (length 2.54) (name "IN1-" (effects (font (size 0.762 0.762)))) (number "2" (effects (font (size 0.762 0.762)))))
+(pin input line (at -12.7 2.54 0) (length 2.54) (name "IN1+" (effects (font (size 0.762 0.762)))) (number "3" (effects (font (size 0.762 0.762)))))
+(pin power_in line (at 0 -10.16 90) (length 2.54) (name "V-" (effects (font (size 0.762 0.762)))) (number "4" (effects (font (size 0.762 0.762)))))
+(pin input line (at -12.7 -2.54 0) (length 2.54) (name "IN2+" (effects (font (size 0.762 0.762)))) (number "5" (effects (font (size 0.762 0.762)))))
+(pin input line (at -12.7 -5.08 0) (length 2.54) (name "IN2-" (effects (font (size 0.762 0.762)))) (number "6" (effects (font (size 0.762 0.762)))))
+(pin open_collector line (at 12.7 -5.08 180) (length 2.54) (name "OUT_HI" (effects (font (size 0.762 0.762)))) (number "7" (effects (font (size 0.762 0.762)))))
+(pin power_in line (at 0 10.16 270) (length 2.54) (name "V+" (effects (font (size 0.762 0.762)))) (number "8" (effects (font (size 0.762 0.762))))))
+)
+(symbol "TLV803EA29DBZR" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "U" (at 0 10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Value" "TLV803EA29DBZR" (at 0 -10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Footprint" "" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv803e.pdf" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Description" "2.93V active-low open-drain reset,200ms; GND1 RESET2 VDD3; low-rail load qualification required" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (symbol "TLV803EA29DBZR_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "TLV803EA29DBZR_1_1" (pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 0.762 0.762)))) (number "1" (effects (font (size 0.762 0.762)))))
+(pin open_collector line (at 10.16 0 180) (length 2.54) (name "RESET_N" (effects (font (size 0.762 0.762)))) (number "2" (effects (font (size 0.762 0.762)))))
+(pin power_in line (at 0 7.62 270) (length 2.54) (name "VDD" (effects (font (size 0.762 0.762)))) (number "3" (effects (font (size 0.762 0.762))))))
+)
+(symbol "VOS617A-4T" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "U" (at 0 10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Value" "VOS617A-4T" (at 0 -10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Footprint" "" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Datasheet" "https://www.vishay.com/docs/83497/vos617a.pdf" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Description" "CTR bin4 min160percent at5mA/5V/25C; shared return, domain separation not safety isolation" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (symbol "VOS617A-4T_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "VOS617A-4T_1_1" (pin passive line (at -10.16 2.54 0) (length 2.54) (name "A" (effects (font (size 0.762 0.762)))) (number "1" (effects (font (size 0.762 0.762)))))
+(pin passive line (at -10.16 -2.54 0) (length 2.54) (name "K" (effects (font (size 0.762 0.762)))) (number "2" (effects (font (size 0.762 0.762)))))
+(pin passive line (at 10.16 -2.54 180) (length 2.54) (name "E" (effects (font (size 0.762 0.762)))) (number "3" (effects (font (size 0.762 0.762)))))
+(pin passive line (at 10.16 2.54 180) (length 2.54) (name "C" (effects (font (size 0.762 0.762)))) (number "4" (effects (font (size 0.762 0.762))))))
+)
+(symbol "PMV20XNE_PINNED" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "Q" (at 0 10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Value" "PMV20XNE_PINNED" (at 0 -10.16 0) (effects (font (size 0.762 0.762))))
+ (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV20XNE.pdf" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (property "Description" "PMV20XNE logic NMOS; G1S2D3; RDSmax38mohm at1.8V/25C; low-voltage leakage/temp qualification required" (at 0 0 0) (effects (font (size 0.762 0.762)) (hide yes)))
+ (symbol "PMV20XNE_PINNED_0_1"
+(circle (center 0 0) (radius 5.08) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy -5.08 0) (xy -2.54 0)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy -2.54 -2.54) (xy -2.54 2.54)) (stroke (width 0.508) (type default)) (fill (type none)))
+(polyline (pts (xy 0 5.08) (xy 0 3.81) (xy 1.27 3.81) (xy 1.27 2.54)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy 0 -5.08) (xy 0 -3.81) (xy 1.27 -3.81) (xy 1.27 -2.54)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy 1.27 2.54) (xy 1.27 1.27)) (stroke (width 0.508) (type default)) (fill (type none)))
+(polyline (pts (xy 1.27 0.508) (xy 1.27 -0.508)) (stroke (width 0.508) (type default)) (fill (type none)))
+(polyline (pts (xy 1.27 -1.27) (xy 1.27 -2.54)) (stroke (width 0.508) (type default)) (fill (type none)))
+(polyline (pts (xy 1.27 -3.81) (xy 3.81 -3.81) (xy 3.81 0) (xy 1.27 0)) (stroke (width 0.254) (type default)) (fill (type none)))
+(polyline (pts (xy 1.27 0) (xy 2.54 0.762) (xy 2.54 -0.762) (xy 1.27 0)) (stroke (width 0) (type default)) (fill (type outline)))
+)
+ (symbol "PMV20XNE_PINNED_1_1" (pin passive line (at -7.62 0 0) (length 2.54) (name "G" (effects (font (size 0.762 0.762)))) (number "1" (effects (font (size 0.762 0.762)))))
+(pin passive line (at 0 -7.62 90) (length 2.54) (name "S" (effects (font (size 0.762 0.762)))) (number "2" (effects (font (size 0.762 0.762)))))
+(pin passive line (at 0 7.62 270) (length 2.54) (name "D" (effects (font (size 0.762 0.762)))) (number "3" (effects (font (size 0.762 0.762))))))
+)
+	(symbol "TPS2553DBVR-1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS2553DBVR-1_0_1"
+			(rectangle
+				(start -6.35 6.35)
+				(end 6.35 -7.62)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TPS2553DBVR-1_1_1"
+			(pin power_in line
+				(at -8.89 3.81 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -8.89 -5.08 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 8.89 3.81 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 8.89 0 180)
+				(length 2.54)
+				(name "FAULT"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 8.89 -5.08 180)
+				(length 2.54)
+				(name "ILIM"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TPS259480LYWPR"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS259480LYWPR_0_1"
+			(rectangle
+				(start -8.89 13.335)
+				(end 8.89 -13.335)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TPS259480LYWPR_1_1"
+			(pin power_in line
+				(at -11.43 10.16 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -11.43 6.35 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -11.43 2.54 0)
+				(length 2.54)
+				(name "EN/UVLO"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -11.43 -2.54 0)
+				(length 2.54)
+				(name "OVLO"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -11.43 -6.35 0)
+				(length 2.54)
+				(name "DVDT"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -11.43 -10.16 0)
+				(length 2.54)
+				(name "ILM"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 11.43 10.16 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 11.43 6.35 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 11.43 2.54 180)
+				(length 2.54)
+				(name "SPLYGD"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 11.43 -2.54 180)
+				(length 2.54)
+				(name "FLT"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 11.43 -6.35 180)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 11.43 -10.16 180)
+				(length 2.54)
+				(name "ITIMER"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

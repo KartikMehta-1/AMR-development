@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Kartik\Projects\AMR\PCB\_usb_startup_20261013\Startup_Detail\PCB_A_USB_Startup_DRAFT.kicad_sch</source>
+    <date>2026-10-13T10:24:50+0530</date>
+    <tool>Eeschema 9.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>USB STARTUP GUARD - ISOLATED PROPOSAL</title>
+        <company/>
+        <rev>DRAFT</rev>
+        <date>2026-10-13</date>
+        <source>PCB_A_USB_Startup_DRAFT.kicad_sch</source>
+        <comment number="1" value="NOT SOURCE-CLOSED / NOT IN MAIN PCB-A / DO NOT FABRICATE"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://yageogroup.com/download/specsheet/C0805C104K5RACTU</datasheet>
+      <fields>
+        <field name="MPN">C0805C104K5RACTU</field>
+        <field name="Selection Status">PROPOSAL; startup/leakage/dynamic qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://yageogroup.com/download/specsheet/C0805C104K5RACTU</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C104K5RACTU"/>
+      <property name="Selection Status" value="PROPOSAL; startup/leakage/dynamic qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee631c97-3a1f-59f4-9f73-672ce1828618</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://yageogroup.com/download/specsheet/C0805C104K5RACTU</datasheet>
+      <fields>
+        <field name="MPN">C0805C104K5RACTU</field>
+        <field name="Selection Status">PROPOSAL; startup/leakage/dynamic qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://yageogroup.com/download/specsheet/C0805C104K5RACTU</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C104K5RACTU"/>
+      <property name="Selection Status" value="PROPOSAL; startup/leakage/dynamic qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3252a3fc-3f85-5bb7-9e9c-23db886dbe96</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>150k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/20035/dcrcwe3.pdf</datasheet>
+      <fields>
+        <field name="MPN">CRCW0805150KFKEA</field>
+        <field name="Selection Status">PROPOSAL; startup/leakage/dynamic qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/20035/dcrcwe3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW0805150KFKEA"/>
+      <property name="Selection Status" value="PROPOSAL; startup/leakage/dynamic qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58391ced-1901-5918-a255-a16217cc28a7</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>220k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/20035/dcrcwe3.pdf</datasheet>
+      <fields>
+        <field name="MPN">CRCW0805220KFKEA</field>
+        <field name="Selection Status">PROPOSAL; startup/leakage/dynamic qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/20035/dcrcwe3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW0805220KFKEA"/>
+      <property name="Selection Status" value="PROPOSAL; startup/leakage/dynamic qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d11490b7-3f46-5879-997e-e3c6d3a1373f</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>TLV803EA24DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-323_SC-70</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv803e.pdf</datasheet>
+      <fields>
+        <field name="MPN">TLV803EA24DCKR</field>
+        <field name="Selection Status">PROPOSAL; startup/leakage/dynamic qualification HOLD</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-323_SC-70</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv803e.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Startup" part="TLV803EA24DCKR" description=""/>
+      <property name="MPN" value="TLV803EA24DCKR"/>
+      <property name="Selection Status" value="PROPOSAL; startup/leakage/dynamic qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd392bf0-e7af-514c-b3fb-92fadf314c2d</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>74AUP1G07GW</value>
+      <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/74AUP1G07.pdf</datasheet>
+      <fields>
+        <field name="MPN">74AUP1G07GW,125</field>
+        <field name="Selection Status">PROPOSAL; startup/leakage/dynamic qualification HOLD</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/74AUP1G07.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Startup" part="74AUP1G07GW" description=""/>
+      <property name="MPN" value="74AUP1G07GW,125"/>
+      <property name="Selection Status" value="PROPOSAL; startup/leakage/dynamic qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>966b69fc-b44b-5c48-b5c4-473a71e70d18</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>Existing U9 EN</value>
+      <fields>
+        <field name="MPN"/>
+        <field name="Selection Status">EXCLUDED EXISTING ENDPOINT CONTEXT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Startup" part="U9_EN_CONTEXT" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Selection Status" value="EXCLUDED EXISTING ENDPOINT CONTEXT"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a0103ec-47aa-5c7f-a697-d64d306cf6a9</tstamps>
+    </comp>
+    <comp ref="X1">
+      <value>RevB ALLOW</value>
+      <fields>
+        <field name="MPN"/>
+        <field name="Selection Status">EXCLUDED EXISTING ENDPOINT CONTEXT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Startup" part="REV_B_ALLOW_CONTEXT" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Selection Status" value="EXCLUDED EXISTING ENDPOINT CONTEXT"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PCB_A_USB_Startup_DRAFT.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4724a3cf-f851-5cf0-b406-f9d514f9c2b2</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Startup" part="74AUP1G07GW">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74AUP1G07GW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A_ALLOW" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y_OD" type="open_collector"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Startup" part="REV_B_ALLOW_CONTEXT">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">REV_B_ALLOW_CONTEXT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ALLOW" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Startup" part="TLV803EA24DCKR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV803EA24DCKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="open_collector"/>
+        <pin num="3" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Startup" part="U9_EN_CONTEXT">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U9_EN_CONTEXT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN_UVLO" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Device.kicad_sym</uri>
+    </library>
+    <library logical="USB_Startup">
+      <uri>D:\Kartik\Projects\AMR\PCB\_usb_startup_20261013\Startup_Detail/USB_Startup.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GUARDED_EN" class="Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="RESET_N" pintype="open_collector"/>
+      <node ref="U5" pin="4" pinfunction="Y_OD" pintype="open_collector"/>
+      <node ref="U9" pin="1" pinfunction="EN_UVLO" pintype="input"/>
+    </net>
+    <net code="2" name="/PACK_NEG" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="3" name="/REF_2V5" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="4" name="/USB_ALLOW" class="Default">
+      <node ref="U5" pin="2" pinfunction="A_ALLOW" pintype="input"/>
+      <node ref="X1" pin="1" pinfunction="ALLOW" pintype="output"/>
+    </net>
+    <net code="5" name="unconnected-(U5-NC-Pad1)" class="Default">
+      <node ref="U5" pin="1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

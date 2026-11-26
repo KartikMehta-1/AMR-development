@@ -1,0 +1,51 @@
+{
+  "status": "PASS_PRIMARY_BOUNDED_AFTER_P3_REPAIR",
+  "native_source_hashes": {
+    "AMR_Power_Safety_A.kicad_sch": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3",
+    "06_regulators_logic.kicad_sch": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2",
+    "08_orin_converter.kicad_sch": "61e680cd0707bec86ea502e9c96d7a5dec32da7b1663658cd72b8b311ee9ba13",
+    "09_usb_converter.kicad_sch": "a5da4d7cb345bd747feb6afed6dee5d425212e6f43a8fd969ed8b0761e952c0d"
+  },
+  "overview_pngs": [
+    {
+      "path": "root-final.png",
+      "sha256": "c5a7e42bb6d8c95d4d16e6a297b053475a453756465ab75aec1e5aaefbac0ae1",
+      "bytes": 641071,
+      "native": "AMR_Power_Safety_A.kicad_sch",
+      "native_sha256": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3"
+    },
+    {
+      "path": "regulators-final.png",
+      "sha256": "d355367eda849a51ee2f7e30d6de5de45adc644edda1c37c4c9aca9fd15793e0",
+      "bytes": 882050,
+      "native": "06_regulators_logic.kicad_sch",
+      "native_sha256": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2"
+    },
+    {
+      "path": "orin-final.png",
+      "sha256": "c1858fe1acf207db68dd51190a87cdcd3ed5e72c5635ddc8e6d436c1491c507e",
+      "bytes": 226277,
+      "native": "08_orin_converter.kicad_sch",
+      "native_sha256": "61e680cd0707bec86ea502e9c96d7a5dec32da7b1663658cd72b8b311ee9ba13"
+    },
+    {
+      "path": "usb-final.png",
+      "sha256": "af0a6f2218a2c20f809d617b05ea0fe1aa87edc83766ab004d631af1ba8dc36c",
+      "bytes": 320407,
+      "native": "09_usb_converter.kicad_sch",
+      "native_sha256": "a5da4d7cb345bd747feb6afed6dee5d425212e6f43a8fd969ed8b0761e952c0d"
+    }
+  ],
+  "width_px": 4096,
+  "close_views": 10,
+  "close_manifest": "label-repair-crop-manifest.json",
+  "untouched_pages": "01,02,03,04,05,07 not re-reviewed",
+  "independent_final_review": "PASS four changed pages; coordinator confirmed final reviewer closure after the two P3 repairs",
+  "physical_board": "NOT APPLIED; supported live dryrun reports 190 reference_identity_conflict diagnostics",
+  "notes": "Both input local labels moved 5.08mm east on unchanged wires with ports/flags/components/wire UUIDs preserved. Full-root ERC zero and exported graph exactly unchanged. Original 11-crop count and Sheet06 594mm crop basis were incorrect and superseded; actual ten crops now checked, Sheet06 uses A3 420x297mm. Current close views show U9 and RSH3. Prior visual evidence retained in visual-before-label-repair. Final independent changed-page QA confirmed. Project defaults/severities auto-added on GUI close are separate compatibility review, not part of visual PASS.",
+  "project_configuration": {
+    "status": "COMPATIBILITY_HOLD",
+    "current_sha256": "c738c9bc640cc6d85e2e9aa3fc19824d9cd155d71422a6e45927867e8c6b7642",
+    "diff": "post-close-metadata-diff.json"
+  }
+}

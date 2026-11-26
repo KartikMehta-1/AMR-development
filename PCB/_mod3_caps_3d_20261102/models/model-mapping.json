@@ -1,0 +1,690 @@
+{
+  "format": 1,
+  "generated": "2026-11-02",
+  "coordinate_policy": "All WRLs have absolute flat meshes in mm/2.54; KiCad scale 1, rotation 0, offset 0. MOD1 uses same terminal WRL twice at X offsets 0 and 20mm.",
+  "assets": [
+    {
+      "file": "Wurth_691137710002_PROVISIONAL.wrl",
+      "refs": [
+        "J3",
+        "J4",
+        "J6",
+        "MOD1"
+      ],
+      "mpn": "691137710002",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.we-online.com/en/components/products/TBL_5_00_1377_HORIZONTAL_ENTRY_W_PRESSURE_CLAMP_GLOW_WIRE_6911377100XX",
+      "nominal_mm": {
+        "pitch": 5,
+        "body": [
+          10,
+          7.5,
+          11.5
+        ],
+        "left_interlock": 0.0
+      },
+      "omissions": [
+        "Screw, aperture and pin cross sections approximate; internal clamp, moulding and fillets omitted.",
+        "Nominal body; tolerance envelope and wire/tool access not qualified."
+      ],
+      "anchors_mm": {
+        "pin1": [
+          0,
+          0,
+          0
+        ],
+        "pin2": [
+          5,
+          0,
+          0
+        ],
+        "wire_entry": "negative model Y / positive footprint Y",
+        "MOD1_second_block_offset": [
+          20,
+          0,
+          0
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -2.5,
+          7.5
+        ],
+        [
+          -3.515,
+          4
+        ],
+        [
+          -3.5,
+          11.54
+        ]
+      ],
+      "sha256": "59b6fa03ee8d7e0b8efdd91ba8c7c4d32d59d9c6a5b84c276cc66f06f888bb59",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "Wurth_691218410002_PROVISIONAL.wrl",
+      "refs": [
+        "J2"
+      ],
+      "mpn": "691218410002",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.we-online.com/en/components/products/TBL_7_62_2184_HORIZONTAL_ENTRY_MODULAR_69121841000X",
+      "nominal_mm": {
+        "pitch": 7.62,
+        "body": [
+          15.24,
+          12.5,
+          21.5
+        ],
+        "left_interlock": 0.6
+      },
+      "omissions": [
+        "Screw, aperture and pin cross sections approximate; internal clamp, moulding and fillets omitted.",
+        "Nominal body; tolerance envelope and wire/tool access not qualified."
+      ],
+      "anchors_mm": {
+        "pin1": [
+          0,
+          0,
+          0
+        ],
+        "pin2": [
+          7.62,
+          0,
+          0
+        ],
+        "wire_entry": "negative model Y / positive footprint Y"
+      },
+      "model_bounds_mm": [
+        [
+          -4.41,
+          11.43
+        ],
+        [
+          -7.915,
+          4.6
+        ],
+        [
+          -3.5,
+          21.54
+        ]
+      ],
+      "sha256": "8acca35573e557e5804e5275b21effb73004302692db6a4f0258b1a7e4e9073b",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "Wurth_744325330_WE_HCI1050_PROVISIONAL.wrl",
+      "refs": [
+        "L5"
+      ],
+      "mpn": "744325330",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.we-online.com/en/components/products/WE-HCI",
+      "nominal_mm": {
+        "body": [
+          10.2,
+          10.2,
+          4.7
+        ],
+        "terminal_extent_x": 10.5
+      },
+      "omissions": [
+        "Square-corner ferrite envelope; corner radii, print, winding and detailed metal forming omitted.",
+        "Nominal envelope; maker tolerance X/Y +/-0.5, total terminal extent +/-1.0 and height +/-0.3 not represented."
+      ],
+      "anchors_mm": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "terminal_centers_footprint": [
+          [
+            -3.825,
+            0
+          ],
+          [
+            3.825,
+            0
+          ]
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -5.25,
+          5.25
+        ],
+        [
+          -5.1,
+          5.1
+        ],
+        [
+          0.0,
+          4.7
+        ]
+      ],
+      "sha256": "e2a0aabfec3af19beaa619e310520321eca324d1e94b029aae6d6c7b1a0f08ae",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "Keystone_3557_2_HOLDER_ONLY_PROVISIONAL.wrl",
+      "refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "mpn": "3557-2",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.keyelco.com/product.cfm/product_id/296",
+      "nominal_mm": {
+        "body": [
+          19.81,
+          6.73,
+          7.37
+        ],
+        "leg_grid": [
+          13.47,
+          3.4
+        ],
+        "leg_below_board": 2.79
+      },
+      "omissions": [
+        "Holder only: Littelfuse ATO fuse element and installed fuse height NOT modeled.",
+        "Internal contacts, cavities, wall thickness and nylon ribs simplified; no assembly service-clearance qualification."
+      ],
+      "anchors_mm": {
+        "common_pole1": [
+          [
+            -6.735,
+            -1.7
+          ],
+          [
+            -6.735,
+            1.7
+          ]
+        ],
+        "common_pole2": [
+          [
+            6.735,
+            -1.7
+          ],
+          [
+            6.735,
+            1.7
+          ]
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -9.905,
+          9.905
+        ],
+        [
+          -3.365,
+          3.365
+        ],
+        [
+          -2.79,
+          7.37
+        ]
+      ],
+      "sha256": "30e912d9abed212fea4ebfd74572c9e1a389bbd54b3c1563987ef29a352f305b",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "Connfly_DS1013_20_ProjectGrid_PROVISIONAL.wrl",
+      "refs": [
+        "J8"
+      ],
+      "mpn": "DS1013-20SSIB1-B-0",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://en.connfly.com/static/upload/file/pdf/DS1013.pdf",
+      "nominal_mm": {
+        "body": [
+          33,
+          9.1,
+          8.8
+        ],
+        "pitch": 2.54,
+        "pin_square": 0.64,
+        "solder_tail": 3.1
+      },
+      "omissions": [
+        "Project pin grid, not factory numbering: verify cable pin assignment separately.",
+        "Nominal shell, approximate inner wall/key gap and mating pin height; latches, moulding fillets and embossed lettering omitted.",
+        "No mated cable envelope."
+      ],
+      "anchors_mm": {
+        "pin1": [
+          0,
+          0,
+          0
+        ],
+        "pin2": [
+          0,
+          -2.54,
+          0
+        ],
+        "key": "negative model Y / positive footprint Y",
+        "body_center": [
+          11.43,
+          -1.27,
+          0
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -5.07,
+          27.93
+        ],
+        [
+          -5.82,
+          3.28
+        ],
+        [
+          -3.1,
+          8.82
+        ]
+      ],
+      "sha256": "db8e74331769f1d47d6ffb86e21e11f8fff48bcc12dfd0b45442bd2f937e7611",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "Connfly_DS1013_40_ProjectGrid_PROVISIONAL.wrl",
+      "refs": [
+        "J10"
+      ],
+      "mpn": "DS1013-40SSIB1-B-0",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://en.connfly.com/static/upload/file/pdf/DS1013.pdf",
+      "nominal_mm": {
+        "body": [
+          58.4,
+          9.1,
+          8.8
+        ],
+        "pitch": 2.54,
+        "pin_square": 0.64,
+        "solder_tail": 3.1
+      },
+      "omissions": [
+        "Project pin grid, not factory numbering: verify cable pin assignment separately.",
+        "Nominal shell, approximate inner wall/key gap and mating pin height; latches, moulding fillets and embossed lettering omitted.",
+        "No mated cable envelope."
+      ],
+      "anchors_mm": {
+        "pin1": [
+          0,
+          0,
+          0
+        ],
+        "pin2": [
+          0,
+          -2.54,
+          0
+        ],
+        "key": "negative model Y / positive footprint Y",
+        "body_center": [
+          24.13,
+          -1.27,
+          0
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -5.07,
+          53.33
+        ],
+        [
+          -5.82,
+          3.28
+        ],
+        [
+          -3.1,
+          8.82
+        ]
+      ],
+      "sha256": "cca2c3c46079520574b34e972b91f80a7d50dfb4671d3fced18396cf641094e7",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "TI_RPA0010A_3x3_BODY_ONLY_PROVISIONAL.wrl",
+      "refs": [
+        "MOD3"
+      ],
+      "mpn": "TPS56837RPAR / RPA0010A",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.ti.com/lit/ds/symlink/tps56837.pdf",
+      "nominal_mm": {
+        "body": [
+          3,
+          3,
+          1.0
+        ]
+      },
+      "omissions": [
+        "Body-only visualization: complex HotRod bottom terminals intentionally omitted.",
+        "Nominal body plan, maximum stated package height; not solder geometry.",
+        "Pin-1 dot is a visual index in footprint upper-left quadrant, not laser-mark artwork."
+      ],
+      "anchors_mm": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "index_quadrant": [
+          -1,
+          1,
+          1
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -1.5,
+          1.5
+        ],
+        [
+          -1.5,
+          1.5
+        ],
+        [
+          0.05,
+          1.011
+        ]
+      ],
+      "sha256": "a205ecf0587344815d92b5ff1be7caa225da088947484ca856ec4829740f11ae",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "TI_RGE0024M_4x4_2EP_PROVISIONAL.wrl",
+      "refs": [
+        "U14"
+      ],
+      "mpn": "TPS259824LNRGER / RGE0024M",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.ti.com/lit/ds/symlink/tps25982.pdf",
+      "nominal_mm": {
+        "body": [
+          4,
+          4,
+          1.0
+        ],
+        "pitch": 0.5,
+        "exposed_pads": [
+          [
+            2.7,
+            1.45
+          ],
+          [
+            2.7,
+            0.85
+          ]
+        ]
+      },
+      "omissions": [
+        "Nominal terminals represented with rectangular faces; wettable finish, fillets and side recesses omitted.",
+        "Body uses nominal plan and maximum stated height. No assembly or thermal qualification."
+      ],
+      "anchors_mm": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "EP25_center": [
+          0,
+          0.625,
+          0
+        ],
+        "EP26_center": [
+          0,
+          -0.925,
+          0
+        ],
+        "pin1": [
+          -1.8125,
+          1.25,
+          0
+        ]
+      },
+      "model_bounds_mm": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          0,
+          1.011
+        ]
+      ],
+      "sha256": "b26e1d3c7e6a204ec7bd10f93c6d9a4e03cc535ecc567dde15048a32e1e9a7c8",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated"
+    },
+    {
+      "file": "Littelfuse_0287_ATOF_INSERTED_ASSUMED_PROVISIONAL.wrl",
+      "refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "mpn": "Littelfuse 0287 ATOF family - neutral colour, no rating claim",
+      "status": "original-drawing-derived-provisional",
+      "source": "https://www.littelfuse.com/assetdocs/littelfuse-datasheet-287-atof?assetguid=43dcdce8-8ca2-426f-8998-7e566f048d40",
+      "nominal_mm": {
+        "overall": [
+          19.1,
+          5.1,
+          18.8
+        ],
+        "blade_extension": 6.5,
+        "blade_width": 5.2,
+        "blade_thickness": 0.7,
+        "blade_outer_extent": 14.5,
+        "ASSUMED_body_lower_face_z": 7.37,
+        "ASSUMED_installed_plastic_top_z": 19.67
+      },
+      "omissions": [
+        "ADDITIONAL fuse-element model: keep holder model.",
+        "Neither maker drawing defines installed seating: body lower face Z=7.37 at holder top is a visualization assumption, not installed-height or fit evidence.",
+        "Neutral gray does not identify ampere rating, fuse health or operating state.",
+        "Body shoulders, moulding, test points, fuse link and translucent material simplified.",
+        "Verify real installed height, seating, retention and removal clearance before packaging freeze."
+      ],
+      "anchors_mm": {
+        "holder_common_origin": [
+          0,
+          0,
+          0
+        ],
+        "blade_centers": [
+          [
+            -4.65,
+            0
+          ],
+          [
+            4.65,
+            0
+          ]
+        ],
+        "ASSUMED_body_lower_face_z": 7.37
+      },
+      "model_bounds_mm": [
+        [
+          -9.55,
+          9.55
+        ],
+        [
+          -2.55,
+          2.55
+        ],
+        [
+          0.8700000000000001,
+          19.69
+        ]
+      ],
+      "sha256": "62f7adc34c1e23f9c5d6bd08ba38eeee0bc0546a54cf0ddfb825f276d1e525bc",
+      "license": "Original generated geometry supplied for this project; source drawings retain their owners rights.",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ],
+      "model_axes": "X right, Y up, Z above board; footprint Y negated",
+      "attachment_role": "ADDITIONAL to Keystone_3557_2_HOLDER_ONLY_PROVISIONAL.wrl at same origin"
+    }
+  ]
+}

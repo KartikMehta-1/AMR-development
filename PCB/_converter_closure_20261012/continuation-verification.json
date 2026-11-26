@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "promoted_native_library_files_byte_identical": 8,
+  "portable_tables": "PASS",
+  "promoted_graph": "PASS10parts/5nets",
+  "promoted_erc": 0,
+  "promoted_drc_violations": 0,
+  "promoted_parity": 0,
+  "unconnected": 27,
+  "USB_model_JSON_report_numbers": "PASS4096corners/2.21M",
+  "Q6_leakage": "EXCLUDED HOLD before monitor/R45 integration",
+  "native_main_board_sheet06": "UNCHANGED final Oct12 boundary checkpoint",
+  "native_R45": "33.2k UNCHANGED",
+  "helper_AST_checks": 11,
+  "fabrication_simulation_hardware": "NOT RUN / NOT RELEASED"
+}

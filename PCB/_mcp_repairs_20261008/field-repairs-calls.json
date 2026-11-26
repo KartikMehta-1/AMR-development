@@ -1,0 +1,595 @@
+[
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R1",
+      "fieldPositions": {
+        "Reference": {
+          "x": 35.56,
+          "y": 117.475,
+          "angle": 90,
+          "justify": "center"
+        },
+        "Value": {
+          "x": 35.56,
+          "y": 120.015,
+          "angle": 90,
+          "justify": "center"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R1: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C5",
+      "fieldPositions": {
+        "Value": {
+          "x": 43.18,
+          "y": 86.995,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C5: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C6",
+      "fieldPositions": {
+        "Value": {
+          "x": 38.1,
+          "y": 177.8,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C6: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C26",
+      "fieldPositions": {
+        "Value": {
+          "x": 165.1,
+          "y": 69.85,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C26: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C27",
+      "fieldPositions": {
+        "Value": {
+          "x": 152.4,
+          "y": 170.18,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C27: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "TP1",
+      "fieldPositions": {
+        "Reference": {
+          "x": 132.08,
+          "y": 76.2,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 132.08,
+          "y": 78.74,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated TP1: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R26",
+      "fieldPositions": {
+        "Value": {
+          "x": 114.3,
+          "y": 91.44,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R26: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "U8",
+      "fieldPositions": {
+        "Reference": {
+          "x": 211.6933,
+          "y": 162.56,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 211.6933,
+          "y": 165.1,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated U8: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R24",
+      "fieldPositions": {
+        "Reference": {
+          "x": 147.32,
+          "y": 104.14,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 147.32,
+          "y": 106.68,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R24: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R25",
+      "fieldPositions": {
+        "Reference": {
+          "x": 147.32,
+          "y": 111.76,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 147.32,
+          "y": 114.30000000000001,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R25: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "RSH3",
+      "fieldPositions": {
+        "Reference": {
+          "x": 96.52,
+          "y": 160.02,
+          "angle": 90,
+          "justify": "center"
+        },
+        "Value": {
+          "x": 96.52,
+          "y": 162.56,
+          "angle": 90,
+          "justify": "center"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated RSH3: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "MOD2",
+      "fieldPositions": {
+        "Reference": {
+          "x": 124.46,
+          "y": 160.02,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 124.46,
+          "y": 162.56,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated MOD2: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "USB_5V",
+      "position": {
+        "x": 176.53,
+        "y": 82.55
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'USB_5V'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "USB_5V",
+      "position": [
+        176.53,
+        82.55
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'USB_5V' at [176.53, 82.55]\",\n  \"actual_position\": [\n    176.53,\n    82.55\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 176.53,
+        "y": 91.44
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        176.53,
+        91.44
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [176.53, 91.44]\",\n  \"actual_position\": [\n    176.53,\n    91.44\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "USB_5V",
+      "position": {
+        "x": 176.53,
+        "y": 105.41
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'USB_5V'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "USB_5V",
+      "position": [
+        176.53,
+        105.41
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'USB_5V' at [176.53, 105.41]\",\n  \"actual_position\": [\n    176.53,\n    105.41\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 176.53,
+        "y": 114.3
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        176.53,
+        114.3
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [176.53, 114.3]\",\n  \"actual_position\": [\n    176.53,\n    114.3\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R66",
+      "fieldPositions": {
+        "Value": {
+          "x": 115.57,
+          "y": 222.25,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R66: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "Q12",
+      "fieldPositions": {
+        "Value": {
+          "x": 299.72,
+          "y": 239,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated Q12: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 20,
+      "y1": 106,
+      "x2": 95,
+      "y2": 144,
+      "width": 2000,
+      "height": 1000,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\after-01-gate.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 25,
+      "y1": 12,
+      "x2": 262,
+      "y2": 119,
+      "width": 2000,
+      "height": 1000,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\after-05-upper.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 25,
+      "y1": 110,
+      "x2": 262,
+      "y2": 191,
+      "width": 2000,
+      "height": 1000,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\after-05-lower.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 15,
+      "y1": 145,
+      "x2": 230,
+      "y2": 211,
+      "width": 2000,
+      "height": 1000,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\after-06-modules-2.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 15,
+      "y1": 170,
+      "x2": 410,
+      "y2": 275,
+      "width": 2000,
+      "height": 1000,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\after-07-aux.png"
+      }
+    ],
+    "isError": false
+  }
+]

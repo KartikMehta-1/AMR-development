@@ -1,0 +1,17 @@
+{
+  "status": "FINDINGS",
+  "board_sha256": "db1c2cfad096b8f8d26c0c80f6f30591286de8190cc70e9c60e0537c08e16911",
+  "footprint_count": 223,
+  "logical_pin_count": 609,
+  "changed_refs": [
+    "J2",
+    "J6",
+    "MOD1"
+  ],
+  "all_poses_preserved": true,
+  "unaffected_native_objects_preserved": true,
+  "issues": [
+    "J2: identity/unit metadata changed"
+  ],
+  "limits": "Saved source and native preservation only; incomplete placement/routing and physical qualification remain."
+}

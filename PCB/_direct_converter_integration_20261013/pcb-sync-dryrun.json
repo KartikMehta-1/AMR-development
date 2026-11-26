@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"coverage\":{\"board_only_preserved\":{\"applied\":0,\"planned\":0},\"conflicts\":{\"applied\":0,\"planned\":1},\"footprints_added\":{\"applied\":0,\"planned\":0},\"footprints_updated\":{\"applied\":0,\"planned\":0},\"pads_reassigned\":{\"applied\":0,\"planned\":0},\"skipped_by_flag\":{\"applied\":0,\"planned\":0},\"transport\":\"live_kicad_ipc\",\"unassigned_footprint\":{\"applied\":0,\"planned\":0}},\"diagnostics\":[{\"code\":\"preflight_conflict\",\"footprint_id\":null,\"message\":\"KiCad IPC is unreachable. update_pcb_from_schematic is live-IPC-only and never edits the board file directly. Open the requested board in KiCad and retry.\",\"reference\":null,\"references\":[]}],\"status\":\"conflict\"}"
+    }
+  ],
+  "isError": true
+}

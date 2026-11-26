@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "status": "PROPOSED_OFFLINE_SCREEN_PASS_NOT_APPLIED",
+  "block": "Orin direct packaged converter, first8 of total23converter placement",
+  "source": {
+    "canonical_board_sha256": "91fca0eae38916d0b84685ef82f2624e38182c4b0142fcf20d058309ba145581",
+    "base_snapshot": "PCB/_layout_phase1_20261017/native-main-reopened.json",
+    "snapshot_sha256": "28a7415e4ea4d705e96f51c9594339bc854c72f7005a62dbfb900f20570f93ba",
+    "pose_overlay": "PCB/_layout_phase2_20261018/analysis/proposal.json",
+    "reference_strokes": "PCB/_layout_phase1_20261017/native-main-front.svg",
+    "requirements": [
+      "PCB/AMR_Orin_Converter/README.md",
+      "PCB/_converter_closure_20261012/orin_daughtercard.md",
+      "PCB/PCB_A_ROUTING_CONSTRAINTS.md"
+    ]
+  },
+  "units": "mm; native KiCadx/y angle convention",
+  "outline_mm": [
+    20,
+    20,
+    260,
+    200
+  ],
+  "allowlist": [
+    {
+      "reference": "MOD2",
+      "x": 180,
+      "y": 165,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "26.42mm packaged converter in free lower board area; input left/output right; common ground plane under module remains required."
+    },
+    {
+      "reference": "C50",
+      "x": 163,
+      "y": 174,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Input bulk/bypass grouped outside module left courtyard, positive to fused F6 rail; C51 nearestVIN bypass."
+    },
+    {
+      "reference": "C51",
+      "x": 174.5,
+      "y": 175.15,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "Input bulk/bypass grouped outside module left courtyard, positive to fused F6 rail; C51 nearestVIN bypass."
+    },
+    {
+      "reference": "C52",
+      "x": 174.5,
+      "y": 181.5,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "Input bulk/bypass grouped outside module left courtyard, positive to fused F6 rail; C51 nearestVIN bypass."
+    },
+    {
+      "reference": "C53",
+      "x": 217,
+      "y": 190,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Output bank outside module right courtyard to outgoing shunt rail; preserve polarity/commonreturn and readable exposed labels."
+    },
+    {
+      "reference": "C54",
+      "x": 208.5,
+      "y": 180,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "Output bank outside module right courtyard to outgoing shunt rail; preserve polarity/commonreturn and readable exposed labels."
+    },
+    {
+      "reference": "C55",
+      "x": 208.5,
+      "y": 187,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "Output bank outside module right courtyard to outgoing shunt rail; preserve polarity/commonreturn and readable exposed labels."
+    },
+    {
+      "reference": "R90",
+      "x": 174,
+      "y": 164,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Local fitted0R enable-to-PACK_NEG link beside enable pin; no GPIO/newcontrol."
+    }
+  ],
+  "held": {
+    "during_Orin_batch": 203,
+    "during_whole_converter_task": 188,
+    "description": "All nonallowlisted footprints, including accepted phase1seven, phase2eight, connectors,fuses,shunts,U9; USB15 are held at staging until separately qualified.",
+    "phase2_overlay": {
+      "U4": [
+        100,
+        180,
+        180
+      ],
+      "C16": [
+        104.7,
+        181,
+        0
+      ],
+      "C17": [
+        96.5,
+        180.3,
+        90
+      ],
+      "R30": [
+        99,
+        171,
+        0
+      ],
+      "R31": [
+        104,
+        171,
+        0
+      ],
+      "C19": [
+        104,
+        176,
+        0
+      ],
+      "TP9": [
+        97,
+        190,
+        0
+      ],
+      "TP13": [
+        102.5,
+        190,
+        0
+      ]
+    }
+  },
+  "geometry": {
+    "method": "Conservative unionAABB of every native courtyardloop,body andsilkgraphic with0.03mm expansion; all211actualsavedSVG F.SilkS referenceglyphs expanded0.2mm, pads0.1mm. Predicted rigid transforms only; primary nativeDRC/render is required.",
+    "ordered_courtyard_comparisons": 1680,
+    "courtyard_overlap_pairs": [],
+    "min_expanded_gap_mm": 0.34,
+    "raw_gap_mm": 0.4,
+    "minimum_pair": [
+      "MOD2",
+      "C52"
+    ],
+    "reference_body_pad_silk_hits": [],
+    "outside": [],
+    "pad_center_distances_mm": {
+      "C50.1_MOD2.1": 17.397989,
+      "C51.1_MOD2.1": 5.604072,
+      "C52.1_MOD2.1": 7.620737,
+      "C54.1_MOD2.6": 9.038607,
+      "C55.1_MOD2.6": 8.76735,
+      "R90.1_MOD2.3": 6.897871
+    },
+    "bounds": {
+      "MOD2": {
+        "courtyard": [
+          176.47,
+          161.47,
+          203.95000000000002,
+          188.95000100000001
+        ],
+        "ref": [
+          188.17670000000004,
+          159.05610000000001,
+          192.291,
+          160.4561
+        ],
+        "body": [
+          176.97,
+          161.97,
+          203.45000000000002,
+          188.45000100000001
+        ]
+      },
+      "C50": {
+        "courtyard": [
+          160.22,
+          168.72,
+          170.78,
+          179.28
+        ],
+        "ref": [
+          164.0381,
+          167.0061,
+          166.9619,
+          168.40609999999998
+        ],
+        "body": [
+          160.47,
+          168.97,
+          170.53,
+          179.03
+        ]
+      },
+      "C51": {
+        "courtyard": [
+          172.87,
+          172.82,
+          176.13,
+          177.48000000000002
+        ],
+        "ref": [
+          171.45610000000002,
+          173.6881,
+          172.8561,
+          176.61190000000002
+        ],
+        "body": [
+          173.22,
+          173.52,
+          175.78,
+          176.780001
+        ]
+      },
+      "C52": {
+        "courtyard": [
+          172.87,
+          179.17,
+          176.13,
+          183.83
+        ],
+        "ref": [
+          171.45610000000002,
+          180.0381,
+          172.8561,
+          182.9619
+        ],
+        "body": [
+          173.22,
+          179.87,
+          175.78,
+          183.130001
+        ]
+      },
+      "C53": {
+        "courtyard": [
+          214.22,
+          184.72,
+          224.78,
+          195.28
+        ],
+        "ref": [
+          218.0381,
+          183.0061,
+          220.9619,
+          184.40609999999998
+        ],
+        "body": [
+          214.47,
+          184.97,
+          224.53,
+          195.03
+        ]
+      },
+      "C54": {
+        "courtyard": [
+          206.87,
+          177.67,
+          210.13,
+          182.33
+        ],
+        "ref": [
+          205.4085,
+          178.4905,
+          206.85609999999997,
+          181.4619
+        ],
+        "body": [
+          207.22,
+          178.37,
+          209.78,
+          181.630001
+        ]
+      },
+      "C55": {
+        "courtyard": [
+          206.87,
+          184.67,
+          210.130001,
+          189.33
+        ],
+        "ref": [
+          205.4561,
+          185.5381,
+          206.85609999999997,
+          188.4619
+        ],
+        "body": [
+          207.22,
+          185.37,
+          209.78,
+          188.630001
+        ]
+      },
+      "R90": {
+        "courtyard": [
+          172.49,
+          163.24,
+          175.51,
+          164.76
+        ],
+        "ref": [
+          172.58570000000003,
+          161.8261,
+          175.4619,
+          163.22609999999997
+        ],
+        "body": [
+          173.17,
+          163.5575,
+          174.83,
+          164.4425
+        ]
+      }
+    },
+    "proposed_block_extent_mm": [
+      160.22,
+      161.47,
+      224.78,
+      195.28
+    ]
+  },
+  "electrical_contract": [
+    "F6->MOD2VIN1 with C50/C51/C52; allcapacitornegative andMOD2.2/.4 remain PACK_NEG.",
+    "MOD2.3enable negative tiedreturn throughfitted R90; MOD2.5TRIM staysNC, nominal12V unchanged.",
+    "MOD2.6->C53/C54/C55 andretained RSH3->J4. Noheader,shunt,fuse bypass or remote compensation.",
+    "Do not addunderbodyparts or arbitrarygroundkeepout; makerrequiresgroundplane beneathmodule."
+  ],
+  "limits": [
+    "Functional initial placement, not finalcurrent/thermal/routing/assembly acceptance; inputbypass5.604mm andoutputbypass8.77..9.04mm padcenters need actualreturn/copperreview.",
+    "F6andRSH3 remain distantheldstaging; final highcurrent corridor/drop/thermal review and potential later coordinated connector/branch rework remain.",
+    "63Wcarrierallocation,exactcarrier voltage,capacitance,inrush,hotmodule/hole/joint/stackup/process qualification remainHOLD.",
+    "Localreferencefield upright behavior may differ fromrigidSVGtransform; primary must inspect actualrender. No checked evidence ismanufacturingapproval."
+  ],
+  "required_primary_gate": [
+    "Exactcurrentdocument/preimage,savedcopybackup,soleGUIwriter",
+    "Readbackexact8poses/pads/nets andpreserveUUIDs/unitmaps/models/attrs/TPexclusions/customartwork",
+    "Save before nativeDRC andcloseview export; no newcourtyard/body/pad/silk violation",
+    "Saved/reopenedpersistence andguardedpromotion; do notrepeat211IPCloops unnecessarily"
+  ]
+}

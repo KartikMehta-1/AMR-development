@@ -1,0 +1,40 @@
+{
+  "scope": "disposable C1 representative refresh only",
+  "baseline": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"pad_count\":2,\"pads\":[{\"copper_layers\":[{\"chamfer_ratio\":0.2,\"corner_rounding_ratio\":0.25,\"layer\":\"F.Cu\",\"offset\":{\"x\":0.0,\"y\":0.0},\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45}}],\"drill\":{\"end_layer\":\"B.Cu\",\"shape\":\"circle\",\"size\":{\"x\":0.0,\"y\":0.0},\"start_layer\":\"F.Cu\"},\"layers\":[\"F.Cu\",\"F.Mask\",\"F.Paste\"],\"net\":\"/Connectors{slash}SYS_BUS_SENSE_DIV\",\"number\":\"1\",\"pad_type\":\"smd\",\"rotation_deg\":0.0,\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45},\"uuid\":\"313cf73f-4b5c-4aca-81da-d4a013525d70\",\"x\":236.275,\"y\":35.605},{\"copper_layers\":[{\"chamfer_ratio\":0.2,\"corner_rounding_ratio\":0.25,\"layer\":\"F.Cu\",\"offset\":{\"x\":0.0,\"y\":0.0},\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45}}],\"drill\":{\"end_layer\":\"B.Cu\",\"shape\":\"circle\",\"size\":{\"x\":0.0,\"y\":0.0},\"start_layer\":\"F.Cu\"},\"layers\":[\"F.Cu\",\"F.Mask\",\"F.Paste\"],\"net\":\"/Arm Safety{slash}PACK_NEG\",\"number\":\"2\",\"pad_type\":\"smd\",\"rotation_deg\":0.0,\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45},\"uuid\":\"648179c1-ecdc-4a6e-ba5e-1caf88c62692\",\"x\":238.175,\"y\":35.605}],\"reference\":\"C1\",\"source\":\"ipc\"}"
+      }
+    ],
+    "isError": false
+  },
+  "plan": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"changes\":[{\"changed_domains\":[\"pads\",\"graphics\",\"metadata\",\"models\"],\"library_id\":\"Capacitor_SMD:C_0805_2012Metric\",\"preserved\":{\"instance_overrides\":true,\"kiid\":true,\"layer\":true,\"locked\":true,\"pad_nets\":true,\"position\":true,\"rotation\":true,\"symbol_path\":true},\"reference\":\"C1\"}],\"coverage\":{\"atomicity\":\"single_kicad_undo_commit\",\"changed\":{\"applied\":0,\"planned\":1},\"conflicts\":{\"applied\":0,\"planned\":0},\"selected\":{\"applied\":0,\"planned\":1},\"skipped_unlinked\":{\"applied\":0,\"planned\":0},\"transport\":\"live_kicad_ipc\",\"unchanged\":{\"applied\":0,\"planned\":0}},\"diagnostics\":[],\"plan_revision\":\"de1335202b6a749824dccf517b5c6dc97a29b269cfa2eb814547fc24bd5b3b26\",\"status\":\"ready\",\"undo\":null}"
+      }
+    ],
+    "isError": false
+  },
+  "apply": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"changes\":[{\"changed_domains\":[\"pads\",\"graphics\",\"metadata\",\"models\"],\"library_id\":\"Capacitor_SMD:C_0805_2012Metric\",\"preserved\":{\"instance_overrides\":true,\"kiid\":true,\"layer\":true,\"locked\":true,\"pad_nets\":true,\"position\":true,\"rotation\":true,\"symbol_path\":true},\"reference\":\"C1\"}],\"coverage\":{\"atomicity\":\"single_kicad_undo_commit\",\"changed\":{\"applied\":1,\"planned\":1},\"conflicts\":{\"applied\":0,\"planned\":0},\"selected\":{\"applied\":1,\"planned\":1},\"skipped_unlinked\":{\"applied\":0,\"planned\":0},\"transport\":\"live_kicad_ipc\",\"unchanged\":{\"applied\":0,\"planned\":0}},\"diagnostics\":[],\"plan_revision\":\"de1335202b6a749824dccf517b5c6dc97a29b269cfa2eb814547fc24bd5b3b26\",\"status\":\"applied\",\"undo\":\"Ctrl-Z reverses the whole footprint library update.\"}"
+      }
+    ],
+    "isError": false
+  },
+  "after": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"pad_count\":2,\"pads\":[{\"copper_layers\":[{\"chamfer_ratio\":null,\"corner_rounding_ratio\":0.25,\"layer\":\"F.Cu\",\"offset\":{\"x\":0.0,\"y\":0.0},\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45}}],\"drill\":{\"end_layer\":\"Unknown\",\"shape\":null,\"size\":{\"x\":0.0,\"y\":0.0},\"start_layer\":\"Unknown\"},\"layers\":[\"F.Cu\",\"F.Mask\",\"F.Paste\"],\"net\":\"/Connectors{slash}SYS_BUS_SENSE_DIV\",\"number\":\"1\",\"pad_type\":\"smd\",\"rotation_deg\":0.0,\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45},\"uuid\":\"09f1bf55-8d9e-459b-b6a4-27f8776c4aee\",\"x\":236.275,\"y\":35.605},{\"copper_layers\":[{\"chamfer_ratio\":null,\"corner_rounding_ratio\":0.25,\"layer\":\"F.Cu\",\"offset\":{\"x\":0.0,\"y\":0.0},\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45}}],\"drill\":{\"end_layer\":\"Unknown\",\"shape\":null,\"size\":{\"x\":0.0,\"y\":0.0},\"start_layer\":\"Unknown\"},\"layers\":[\"F.Cu\",\"F.Mask\",\"F.Paste\"],\"net\":\"/Arm Safety{slash}PACK_NEG\",\"number\":\"2\",\"pad_type\":\"smd\",\"rotation_deg\":0.0,\"shape\":\"roundrect\",\"size\":{\"x\":1.0,\"y\":1.45},\"uuid\":\"834c8e24-6054-4317-9e0c-f1d2bdda62c8\",\"x\":238.174999,\"y\":35.605}],\"reference\":\"C1\",\"source\":\"ipc\"}"
+      }
+    ],
+    "isError": false
+  },
+  "finding": "Library warning removed (146 to145); active pad geometry/nets preserved, but padUUIDs regenerated. Do not promote this prototype."
+}

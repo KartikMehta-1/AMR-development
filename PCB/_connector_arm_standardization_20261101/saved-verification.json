@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "footprints": 223,
+  "logical_board_pins_checked": 609,
+  "all_poses_preserved": true,
+  "zone_comparison": "Exact definitions/settings preserved; native recomputed filled polygons excluded. Exact pre-refill preservation separately passed in saved-verification-before-refill.json.",
+  "issues": [],
+  "saved_sha256": "31b34c96c3e654da0a696db4c812e532c3e1aa7875f88f0311ebfd51e06ddcc5",
+  "limits": "Source/PCB preservation only. Placement, routing, thermal/current and manufacturing qualification remain unfinished."
+}

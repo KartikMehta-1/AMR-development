@@ -1,0 +1,23 @@
+{
+  "entity_counts": {
+    "LINE": 166,
+    "ARC": 33,
+    "CIRCLE": 3,
+    "TEXT": 12
+  },
+  "unsupported_entities": [],
+  "text": [
+    "CP RELAY",
+    "2012. 7. 2",
+    "ACP331 / CP1a-12V",
+    "1:1",
+    "Panasonic Industrial Devices Obihiro Co., Ltd.",
+    "All Rights Reserved Copyright, (C) Panasonic Industrial Devices Obihiro Co., Ltd.",
+    "Parts No.",
+    "Name",
+    "Date",
+    "Scale",
+    "Tolerance",
+    "Unit     mm"
+  ]
+}

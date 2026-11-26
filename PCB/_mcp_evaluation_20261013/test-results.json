@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-13",
+  "legacy_mcp_version": "2.8.2",
+  "konnect_version": "0.13.0",
+  "kicad_test_version": "10.0.6",
+  "disposable_components": 4,
+  "automatic_schematic_wiring": {
+    "tool_reported_connections": 5,
+    "expected_nets": 3,
+    "actual_exported_nets": 1,
+    "ERC_findings": 0,
+    "verdict": "FAIL: all eight pins inadvertently connected"
+  },
+  "explicit_path_repair": {
+    "actual_exported_nets": 3,
+    "ERC_findings": 0,
+    "net_membership": [
+      ["J1.1", "R1.1", "C1.1"],
+      ["R1.2", "D1.2"],
+      ["J1.2", "D1.1", "C1.2"]
+    ],
+    "verdict": "PASS: disposable fixture only"
+  },
+  "invalid_reference_refusal": {
+    "kind": "stale_target",
+    "unchanged_schematic_sha256": "4c73188a7066eb6af7a306b27ac599e484936bc7cb3583f38ce458314521a333",
+    "verdict": "PASS"
+  },
+  "live_board": {
+    "readback_source": "ipc",
+    "footprints": 4,
+    "nets": 3,
+    "outline_mm": [40, 30],
+    "positions_mm": {"J1": [50, 50], "R1": [60, 50], "D1": [70, 50], "C1": [55, 60]},
+    "D1_rotation_deg": 180,
+    "verified_traces": 1,
+    "test_trace_width_mm": 0.25,
+    "placement_score": 100,
+    "DRC_unconnected": 4,
+    "DRC_library_mismatch": 4,
+    "DRC_metadata_parity": 4,
+    "verdict": "CONTROLS VERIFIED; sync qualification INCOMPLETE, not a routed/clean design"
+  },
+  "main_source": {
+    "ERC_errors_after_library_binding": 0,
+    "ERC_warnings_after_library_binding": 0,
+    "components": 194,
+    "nets": 135,
+    "graph_preserved": true,
+    "unchanged_native_schematic_board_project_files": 10,
+    "changed_native_files": ["fp-lib-table", "sym-lib-table"],
+    "migration": "NOT performed; native source remains KiCad 9"
+  },
+  "recommendation": "Controlled Konnect use and staged copy pilot; no unconditional whole-AMR migration"
+}

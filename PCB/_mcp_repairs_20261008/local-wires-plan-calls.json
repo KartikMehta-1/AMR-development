@@ -1,0 +1,5079 @@
+[
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 35.56,
+        "y": 214.63
+      },
+      "end": {
+        "x": 30.48,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (35.56, 214.63) to (30.48, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 30.48,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 43.18,
+        "y": 214.63
+      },
+      "end": {
+        "x": 48.26,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (43.18, 214.63) to (48.26, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_LOOP",
+      "position": {
+        "x": 48.26,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_AUX_LOOP'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 71.12,
+        "y": 214.63
+      },
+      "end": {
+        "x": 66.04,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (71.12, 214.63) to (66.04, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 78.74,
+        "y": 214.63
+      },
+      "end": {
+        "x": 83.82,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (78.74, 214.63) to (83.82, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_FILTER",
+      "position": {
+        "x": 83.82,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_AUX_FILTER'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 85.09,
+        "y": 236.22
+      },
+      "end": {
+        "x": 80.01,
+        "y": 236.22
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (85.09, 236.22) to (80.01, 236.22)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_FILTER",
+      "position": {
+        "x": 80.01,
+        "y": 236.22
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_AUX_FILTER'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 85.09,
+        "y": 243.84
+      },
+      "end": {
+        "x": 80.01,
+        "y": 243.84
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (85.09, 243.84) to (80.01, 243.84)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 80.01,
+        "y": 243.84
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 110.49,
+        "y": 195.58
+      },
+      "end": {
+        "x": 105.41,
+        "y": 195.58
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (110.49, 195.58) to (105.41, 195.58)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 105.41,
+        "y": 195.58
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 110.49,
+        "y": 203.2
+      },
+      "end": {
+        "x": 105.41,
+        "y": 203.2
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (110.49, 203.2) to (105.41, 203.2)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_HI",
+      "position": {
+        "x": 105.41,
+        "y": 203.2
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_REF_HI'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 110.49,
+        "y": 215.9
+      },
+      "end": {
+        "x": 105.41,
+        "y": 215.9
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (110.49, 215.9) to (105.41, 215.9)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_HI",
+      "position": {
+        "x": 105.41,
+        "y": 215.9
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_REF_HI'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 110.49,
+        "y": 223.52
+      },
+      "end": {
+        "x": 105.41,
+        "y": 223.52
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (110.49, 223.52) to (105.41, 223.52)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_LO",
+      "position": {
+        "x": 105.41,
+        "y": 223.52
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_REF_LO'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 110.49,
+        "y": 236.22
+      },
+      "end": {
+        "x": 105.41,
+        "y": 236.22
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (110.49, 236.22) to (105.41, 236.22)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_LO",
+      "position": {
+        "x": 105.41,
+        "y": 236.22
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_REF_LO'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 110.49,
+        "y": 243.84
+      },
+      "end": {
+        "x": 105.41,
+        "y": 243.84
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (110.49, 243.84) to (105.41, 243.84)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 105.41,
+        "y": 243.84
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 172.72,
+        "y": 219.71
+      },
+      "end": {
+        "x": 177.8,
+        "y": 219.71
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (172.72, 219.71) to (177.8, 219.71)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": {
+        "x": 177.8,
+        "y": 219.71
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_HEALTHY_NODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 147.32,
+        "y": 219.71
+      },
+      "end": {
+        "x": 142.24,
+        "y": 219.71
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (147.32, 219.71) to (142.24, 219.71)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_LO",
+      "position": {
+        "x": 142.24,
+        "y": 219.71
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_REF_LO'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 147.32,
+        "y": 222.25
+      },
+      "end": {
+        "x": 142.24,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (147.32, 222.25) to (142.24, 222.25)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_FILTER",
+      "position": {
+        "x": 142.24,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_AUX_FILTER'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 160.02,
+        "y": 234.95
+      },
+      "end": {
+        "x": 154.94,
+        "y": 234.95
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (160.02, 234.95) to (154.94, 234.95)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 154.94,
+        "y": 234.95
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 147.32,
+        "y": 227.33
+      },
+      "end": {
+        "x": 142.24,
+        "y": 227.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (147.32, 227.33) to (142.24, 227.33)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_HI",
+      "position": {
+        "x": 142.24,
+        "y": 227.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_REF_HI'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 147.32,
+        "y": 229.87
+      },
+      "end": {
+        "x": 142.24,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (147.32, 229.87) to (142.24, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_FILTER",
+      "position": {
+        "x": 142.24,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_AUX_FILTER'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 172.72,
+        "y": 229.87
+      },
+      "end": {
+        "x": 177.8,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (172.72, 229.87) to (177.8, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": {
+        "x": 177.8,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_HEALTHY_NODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 160.02,
+        "y": 214.63
+      },
+      "end": {
+        "x": 154.94,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (160.02, 214.63) to (154.94, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 154.94,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 214.63,
+        "y": 232.41
+      },
+      "end": {
+        "x": 209.55,
+        "y": 232.41
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (214.63, 232.41) to (209.55, 232.41)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 209.55,
+        "y": 232.41
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 224.79,
+        "y": 224.79
+      },
+      "end": {
+        "x": 229.87,
+        "y": 224.79
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (224.79, 224.79) to (229.87, 224.79)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": {
+        "x": 229.87,
+        "y": 224.79
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_HEALTHY_NODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 214.63,
+        "y": 217.17
+      },
+      "end": {
+        "x": 209.55,
+        "y": 217.17
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (214.63, 217.17) to (209.55, 217.17)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 209.55,
+        "y": 217.17
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 205.74,
+        "y": 195.58
+      },
+      "end": {
+        "x": 200.66,
+        "y": 195.58
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (205.74, 195.58) to (200.66, 195.58)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 200.66,
+        "y": 195.58
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 213.36,
+        "y": 195.58
+      },
+      "end": {
+        "x": 218.44,
+        "y": 195.58
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (213.36, 195.58) to (218.44, 195.58)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": {
+        "x": 218.44,
+        "y": 195.58
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_HEALTHY_NODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 256.54,
+        "y": 229.87
+      },
+      "end": {
+        "x": 251.46,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (256.54, 229.87) to (251.46, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": {
+        "x": 251.46,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_HEALTHY_NODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 264.16,
+        "y": 229.87
+      },
+      "end": {
+        "x": 269.24,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (264.16, 229.87) to (269.24, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "OPTO_DRIVER_GATE",
+      "position": {
+        "x": 264.16,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'OPTO_DRIVER_GATE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 281.94,
+        "y": 229.87
+      },
+      "end": {
+        "x": 276.86,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (281.94, 229.87) to (276.86, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 289.56,
+        "y": 222.25
+      },
+      "end": {
+        "x": 294.64,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (289.56, 222.25) to (294.64, 222.25)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "OPTO_CATHODE",
+      "position": {
+        "x": 294.64,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'OPTO_CATHODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 285.75,
+        "y": 199.39
+      },
+      "end": {
+        "x": 280.67,
+        "y": 199.39
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (285.75, 199.39) to (280.67, 199.39)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 280.67,
+        "y": 199.39
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 293.37,
+        "y": 199.39
+      },
+      "end": {
+        "x": 298.45,
+        "y": 199.39
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (293.37, 199.39) to (298.45, 199.39)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "OPTO_ANODE",
+      "position": {
+        "x": 298.45,
+        "y": 199.39
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'OPTO_ANODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 330.2,
+        "y": 222.25
+      },
+      "end": {
+        "x": 325.12,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (330.2, 222.25) to (325.12, 222.25)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "OPTO_ANODE",
+      "position": {
+        "x": 325.12,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'OPTO_ANODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 330.2,
+        "y": 227.33
+      },
+      "end": {
+        "x": 325.12,
+        "y": 227.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (330.2, 227.33) to (325.12, 227.33)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "OPTO_CATHODE",
+      "position": {
+        "x": 325.12,
+        "y": 227.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'OPTO_CATHODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 350.52,
+        "y": 227.33
+      },
+      "end": {
+        "x": 355.6,
+        "y": 227.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (350.52, 227.33) to (355.6, 227.33)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_STATUS_N",
+      "position": {
+        "x": 355.6,
+        "y": 227.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_STATUS_N'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 350.52,
+        "y": 222.25
+      },
+      "end": {
+        "x": 355.6,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (350.52, 222.25) to (355.6, 222.25)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "B_LOCAL3V3_RX_BIAS",
+      "position": {
+        "x": 355.6,
+        "y": 222.25
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'B_LOCAL3V3_RX_BIAS'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 370.84,
+        "y": 245.11
+      },
+      "end": {
+        "x": 365.76,
+        "y": 245.11
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (370.84, 245.11) to (365.76, 245.11)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_STATUS_N",
+      "position": {
+        "x": 365.76,
+        "y": 245.11
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'ESTOP_STATUS_N'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 378.46,
+        "y": 245.11
+      },
+      "end": {
+        "x": 383.54,
+        "y": 245.11
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (378.46, 245.11) to (383.54, 245.11)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 383.54,
+        "y": 245.11
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 185.42,
+        "y": 251.46
+      },
+      "end": {
+        "x": 180.34,
+        "y": 251.46
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (185.42, 251.46) to (180.34, 251.46)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 180.34,
+        "y": 251.46
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 185.42,
+        "y": 259.08
+      },
+      "end": {
+        "x": 180.34,
+        "y": 259.08
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (185.42, 259.08) to (180.34, 259.08)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 180.34,
+        "y": 259.08
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 224.79,
+        "y": 251.46
+      },
+      "end": {
+        "x": 219.71,
+        "y": 251.46
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (224.79, 251.46) to (219.71, 251.46)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": {
+        "x": 219.71,
+        "y": 251.46
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'LOGIC_3V3'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 224.79,
+        "y": 259.08
+      },
+      "end": {
+        "x": 219.71,
+        "y": 259.08
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (224.79, 259.08) to (219.71, 259.08)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 219.71,
+        "y": 259.08
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 269.24,
+        "y": 229.87
+      },
+      "end": {
+        "x": 276.86,
+        "y": 229.87
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (269.24, 229.87) to (276.86, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 48.26,
+        "y": 214.63
+      },
+      "end": {
+        "x": 66.04,
+        "y": 214.63
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (48.26, 214.63) to (66.04, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 276.86,
+        "y": 229.87
+      },
+      "end": {
+        "x": 276.86,
+        "y": 238.76
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (276.86, 229.87) to (276.86, 238.76)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 276.86,
+        "y": 246.38
+      },
+      "end": {
+        "x": 276.86,
+        "y": 250.19
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (276.86, 246.38) to (276.86, 250.19)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 276.86,
+        "y": 250.19
+      },
+      "end": {
+        "x": 289.56,
+        "y": 250.19
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (276.86, 250.19) to (289.56, 250.19)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 289.56,
+        "y": 250.19
+      },
+      "end": {
+        "x": 289.56,
+        "y": 237.49
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (289.56, 250.19) to (289.56, 237.49)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 276.86,
+        "y": 250.19
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 361.95,
+        "y": 154.94
+      },
+      "end": {
+        "x": 356.87,
+        "y": 154.94
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (361.95, 154.94) to (356.87, 154.94)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 369.57,
+        "y": 162.56
+      },
+      "end": {
+        "x": 364.49,
+        "y": 162.56
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (369.57, 162.56) to (364.49, 162.56)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 369.57,
+        "y": 147.32
+      },
+      "end": {
+        "x": 374.65,
+        "y": 147.32
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (369.57, 147.32) to (374.65, 147.32)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 341.63,
+        "y": 180.34
+      },
+      "end": {
+        "x": 336.55,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (341.63, 180.34) to (336.55, 180.34)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 349.25,
+        "y": 180.34
+      },
+      "end": {
+        "x": 354.33,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (349.25, 180.34) to (354.33, 180.34)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 365.76,
+        "y": 180.34
+      },
+      "end": {
+        "x": 360.68,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (365.76, 180.34) to (360.68, 180.34)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 373.38,
+        "y": 180.34
+      },
+      "end": {
+        "x": 378.46,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (373.38, 180.34) to (378.46, 180.34)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "CLEAR_INVALID_BASE",
+      "position": {
+        "x": 356.87,
+        "y": 154.94
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'CLEAR_INVALID_BASE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 364.49,
+        "y": 162.56
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "INVALID_LED_BASE",
+      "position": {
+        "x": 374.65,
+        "y": 147.32
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'INVALID_LED_BASE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": {
+        "x": 336.55,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'AUX_HEALTHY_NODE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "CLEAR_INVALID_BASE",
+      "position": {
+        "x": 354.33,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'CLEAR_INVALID_BASE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "CLEAR_INVALID_BASE",
+      "position": {
+        "x": 360.68,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'CLEAR_INVALID_BASE'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 378.46,
+        "y": 180.34
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R71",
+      "position": {
+        "x": 345.44,
+        "y": 154.94
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R71 from (345.44, 180.34) to (345.44, 154.94)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R71",
+      "fieldPositions": {
+        "Reference": {
+          "x": 345.44,
+          "y": 147.32,
+          "angle": 90,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 345.44,
+          "y": 150.495,
+          "angle": 90,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R71: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "rotate_schematic_component",
+    "args": {
+      "reference": "R74",
+      "angle": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Rotated R74 to 0°"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R74",
+      "position": {
+        "x": 356.87,
+        "y": 165.1
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R74 from (369.57, 180.34) to (356.87, 165.1)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R74",
+      "fieldPositions": {
+        "Reference": {
+          "x": 353.06,
+          "y": 162.56,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 353.06,
+          "y": 165.735,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R74: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          341.63,
+          154.94
+        ],
+        [
+          336.55,
+          154.94
+        ],
+        [
+          336.55,
+          180.34
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": [
+        336.55,
+        180.34
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'AUX_HEALTHY_NODE' at [336.55, 180.34]\",\n  \"actual_position\": [\n    336.55,\n    180.34\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          349.25,
+          154.94
+        ],
+        [
+          356.87,
+          154.94
+        ],
+        [
+          361.95,
+          154.94
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "CLEAR_INVALID_BASE",
+      "position": [
+        349.25,
+        154.94
+      ],
+      "orientation": 90,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'CLEAR_INVALID_BASE' at [349.25, 154.94]\",\n  \"actual_position\": [\n    349.25,\n    154.94\n  ],\n  \"orientation\": 90,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          356.87,
+          154.94
+        ],
+        [
+          356.87,
+          161.29
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          356.87,
+          168.91
+        ],
+        [
+          356.87,
+          172.72
+        ],
+        [
+          369.57,
+          172.72
+        ],
+        [
+          369.57,
+          162.56
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        369.57,
+        172.72
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [369.57, 172.72]\",\n  \"actual_position\": [\n    369.57,\n    172.72\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          369.57,
+          147.32
+        ],
+        [
+          369.57,
+          140.97
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "INVALID_LED_BASE",
+      "position": [
+        369.57,
+        140.97
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'INVALID_LED_BASE' at [369.57, 140.97]\",\n  \"actual_position\": [\n    369.57,\n    140.97\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R65",
+      "fieldPositions": {
+        "Reference": {
+          "x": 105.41,
+          "y": 196.85,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 105.41,
+          "y": 200.025,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R65: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R66",
+      "fieldPositions": {
+        "Reference": {
+          "x": 105.41,
+          "y": 217.17000000000002,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 105.41,
+          "y": 220.345,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R66: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R67",
+      "fieldPositions": {
+        "Reference": {
+          "x": 105.41,
+          "y": 237.49,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 105.41,
+          "y": 240.665,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R67: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          110.49,
+          195.58
+        ],
+        [
+          110.49,
+          190.5
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": [
+        110.49,
+        190.5
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'LOGIC_3V3' at [110.49, 190.5]\",\n  \"actual_position\": [\n    110.49,\n    190.5\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          110.49,
+          203.2
+        ],
+        [
+          110.49,
+          209.55
+        ],
+        [
+          110.49,
+          215.9
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          110.49,
+          223.52
+        ],
+        [
+          110.49,
+          229.87
+        ],
+        [
+          110.49,
+          236.22
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          110.49,
+          243.84
+        ],
+        [
+          110.49,
+          254
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        110.49,
+        254
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [110.49, 254]\",\n  \"actual_position\": [\n    110.49,\n    254\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "U10",
+      "position": {
+        "x": 170.18,
+        "y": 243.84
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved U10 from (160.02, 224.79) to (170.18, 243.84)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "U10",
+      "fieldPositions": {
+        "Reference": {
+          "x": 177.8,
+          "y": 228.6,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 177.8,
+          "y": 231.775,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated U10: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          110.49,
+          209.55
+        ],
+        [
+          137.16,
+          209.55
+        ],
+        [
+          137.16,
+          246.38
+        ],
+        [
+          157.48,
+          246.38
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_HI",
+      "position": [
+        120.65,
+        209.55
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'AUX_REF_HI' at [120.65, 209.55]\",\n  \"actual_position\": [\n    120.65,\n    209.55\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          110.49,
+          229.87
+        ],
+        [
+          144.78,
+          229.87
+        ],
+        [
+          144.78,
+          238.76
+        ],
+        [
+          157.48,
+          238.76
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "AUX_REF_LO",
+      "position": [
+        115.57,
+        229.87
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'AUX_REF_LO' at [115.57, 229.87]\",\n  \"actual_position\": [\n    115.57,\n    229.87\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          40.64,
+          214.63
+        ],
+        [
+          35.56,
+          214.63
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": [
+        35.56,
+        214.63
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'LOGIC_3V3' at [35.56, 214.63]\",\n  \"actual_position\": [\n    35.56,\n    214.63\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          48.26,
+          214.63
+        ],
+        [
+          71.12,
+          214.63
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_LOOP",
+      "position": [
+        50.8,
+        214.63
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'ESTOP_AUX_LOOP' at [50.8, 214.63]\",\n  \"actual_position\": [\n    50.8,\n    214.63\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          78.74,
+          214.63
+        ],
+        [
+          85.09,
+          214.63
+        ],
+        [
+          151.13,
+          214.63
+        ],
+        [
+          151.13,
+          241.3
+        ],
+        [
+          151.13,
+          248.92
+        ],
+        [
+          157.48,
+          248.92
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_AUX_FILTER",
+      "position": [
+        90.17,
+        214.63
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'ESTOP_AUX_FILTER' at [90.17, 214.63]\",\n  \"actual_position\": [\n    90.17,\n    214.63\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          151.13,
+          241.3
+        ],
+        [
+          157.48,
+          241.3
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "C33",
+      "position": {
+        "x": 60.96,
+        "y": 248.92
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved C33 from (85.09, 240.03) to (60.96, 248.92)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C33",
+      "fieldPositions": {
+        "Reference": {
+          "x": 55.88,
+          "y": 246.38,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 55.88,
+          "y": 249.555,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C33: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          85.09,
+          214.63
+        ],
+        [
+          85.09,
+          228.6
+        ],
+        [
+          60.96,
+          228.6
+        ],
+        [
+          60.96,
+          245.11
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          60.96,
+          252.73
+        ],
+        [
+          60.96,
+          260.35
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        60.96,
+        260.35
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [60.96, 260.35]\",\n  \"actual_position\": [\n    60.96,\n    260.35\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          170.18,
+          254
+        ],
+        [
+          170.18,
+          259.08
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        170.18,
+        259.08
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [170.18, 259.08]\",\n  \"actual_position\": [\n    170.18,\n    259.08\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "C34",
+      "position": {
+        "x": 193.04,
+        "y": 219.71
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved C34 from (185.42, 255.27) to (193.04, 219.71)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C34",
+      "fieldPositions": {
+        "Reference": {
+          "x": 198.12,
+          "y": 217.17,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 198.12,
+          "y": 220.345,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C34: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          170.18,
+          233.68
+        ],
+        [
+          170.18,
+          210.82
+        ],
+        [
+          193.04,
+          210.82
+        ],
+        [
+          193.04,
+          215.9
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": [
+        170.18,
+        210.82
+      ],
+      "orientation": 90,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'LOGIC_3V3' at [170.18, 210.82]\",\n  \"actual_position\": [\n    170.18,\n    210.82\n  ],\n  \"orientation\": 90,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          193.04,
+          223.52
+        ],
+        [
+          193.04,
+          227.33
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        193.04,
+        227.33
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [193.04, 227.33]\",\n  \"actual_position\": [\n    193.04,\n    227.33\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          182.88,
+          238.76
+        ],
+        [
+          190.5,
+          238.76
+        ],
+        [
+          190.5,
+          248.92
+        ],
+        [
+          182.88,
+          248.92
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          190.5,
+          248.92
+        ],
+        [
+          248.92,
+          248.92
+        ],
+        [
+          265.43,
+          248.92
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "AUX_HEALTHY_NODE",
+      "position": [
+        195.58,
+        248.92
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'AUX_HEALTHY_NODE' at [195.58, 248.92]\",\n  \"actual_position\": [\n    195.58,\n    248.92\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "rotate_schematic_component",
+    "args": {
+      "reference": "R68",
+      "angle": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Rotated R68 to 0°"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R68",
+      "position": {
+        "x": 248.92,
+        "y": 224.79
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R68 from (209.55, 195.58) to (248.92, 224.79)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R68",
+      "fieldPositions": {
+        "Reference": {
+          "x": 254,
+          "y": 222.25,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 254,
+          "y": 225.425,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R68: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          248.92,
+          220.98
+        ],
+        [
+          248.92,
+          215.9
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": [
+        248.92,
+        215.9
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'LOGIC_3V3' at [248.92, 215.9]\",\n  \"actual_position\": [\n    248.92,\n    215.9\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          248.92,
+          228.6
+        ],
+        [
+          248.92,
+          248.92
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "U11",
+      "position": {
+        "x": 228.6,
+        "y": 266.7
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved U11 from (214.63, 224.79) to (228.6, 266.7)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "U11",
+      "fieldPositions": {
+        "Reference": {
+          "x": 238.76,
+          "y": 274.32,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 238.76,
+          "y": 277.495,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated U11: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          238.76,
+          266.7
+        ],
+        [
+          248.92,
+          266.7
+        ],
+        [
+          248.92,
+          248.92
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          228.6,
+          259.08
+        ],
+        [
+          228.6,
+          254
+        ],
+        [
+          207.01,
+          254
+        ],
+        [
+          207.01,
+          262.89
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": [
+        228.6,
+        254
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'LOGIC_3V3' at [228.6, 254]\",\n  \"actual_position\": [\n    228.6,\n    254\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "C35",
+      "position": {
+        "x": 207.01,
+        "y": 266.7
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved C35 from (224.79, 255.27) to (207.01, 266.7)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "C35",
+      "fieldPositions": {
+        "Reference": {
+          "x": 201.93,
+          "y": 264.16,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 201.93,
+          "y": 267.335,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated C35: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          207.01,
+          270.51
+        ],
+        [
+          207.01,
+          279.4
+        ],
+        [
+          228.6,
+          279.4
+        ],
+        [
+          228.6,
+          274.32
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        228.6,
+        279.4
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [228.6, 279.4]\",\n  \"actual_position\": [\n    228.6,\n    279.4\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R60",
+      "position": {
+        "x": 269.24,
+        "y": 248.92
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R60 from (260.35, 229.87) to (269.24, 248.92)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R60",
+      "fieldPositions": {
+        "Reference": {
+          "x": 269.24,
+          "y": 241.3,
+          "angle": 90,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 269.24,
+          "y": 244.475,
+          "angle": 90,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R60: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "Q12",
+      "position": {
+        "x": 298.45,
+        "y": 248.92
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved Q12 from (289.56, 229.87) to (298.45, 248.92)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "Q12",
+      "fieldPositions": {
+        "Reference": {
+          "x": 308.61,
+          "y": 252.73,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 308.61,
+          "y": 255.905,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated Q12: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R73",
+      "position": {
+        "x": 285.75,
+        "y": 261.62
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R73 from (276.86, 242.57) to (285.75, 261.62)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R73",
+      "fieldPositions": {
+        "Reference": {
+          "x": 281.94,
+          "y": 259.08,
+          "angle": 0,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 281.94,
+          "y": 262.255,
+          "angle": 0,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R73: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          273.05,
+          248.92
+        ],
+        [
+          285.75,
+          248.92
+        ],
+        [
+          290.83,
+          248.92
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "OPTO_DRIVER_GATE",
+      "position": [
+        285.75,
+        248.92
+      ],
+      "orientation": 90,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'OPTO_DRIVER_GATE' at [285.75, 248.92]\",\n  \"actual_position\": [\n    285.75,\n    248.92\n  ],\n  \"orientation\": 90,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          285.75,
+          248.92
+        ],
+        [
+          285.75,
+          257.81
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          285.75,
+          265.43
+        ],
+        [
+          285.75,
+          269.24
+        ],
+        [
+          298.45,
+          269.24
+        ],
+        [
+          298.45,
+          256.54
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        298.45,
+        269.24
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [298.45, 269.24]\",\n  \"actual_position\": [\n    298.45,\n    269.24\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R69",
+      "position": {
+        "x": 325.12,
+        "y": 214.63
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R69 from (289.56, 199.39) to (325.12, 214.63)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R69",
+      "fieldPositions": {
+        "Reference": {
+          "x": 325.12,
+          "y": 207.01,
+          "angle": 90,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 325.12,
+          "y": 210.185,
+          "angle": 90,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R69: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          321.31,
+          214.63
+        ],
+        [
+          316.23,
+          214.63
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "LOGIC_3V3",
+      "position": [
+        316.23,
+        214.63
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'LOGIC_3V3' at [316.23, 214.63]\",\n  \"actual_position\": [\n    316.23,\n    214.63\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "U12",
+      "position": {
+        "x": 350.52,
+        "y": 237.49
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved U12 from (340.36, 224.79) to (350.52, 237.49)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "U12",
+      "fieldPositions": {
+        "Reference": {
+          "x": 358.14,
+          "y": 207.01,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 358.14,
+          "y": 210.185,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated U12: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          328.93,
+          214.63
+        ],
+        [
+          332.74,
+          214.63
+        ],
+        [
+          332.74,
+          234.95
+        ],
+        [
+          340.36,
+          234.95
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "OPTO_ANODE",
+      "position": [
+        332.74,
+        227.33
+      ],
+      "orientation": 90,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'OPTO_ANODE' at [332.74, 227.33]\",\n  \"actual_position\": [\n    332.74,\n    227.33\n  ],\n  \"orientation\": 90,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          340.36,
+          240.03
+        ],
+        [
+          320.04,
+          240.03
+        ],
+        [
+          320.04,
+          241.3
+        ],
+        [
+          298.45,
+          241.3
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "OPTO_CATHODE",
+      "position": [
+        304.8,
+        241.3
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'OPTO_CATHODE' at [304.8, 241.3]\",\n  \"actual_position\": [\n    304.8,\n    241.3\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          360.68,
+          234.95
+        ],
+        [
+          365.76,
+          234.95
+        ],
+        [
+          365.76,
+          224.79
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "B_LOCAL3V3_RX_BIAS",
+      "position": [
+        365.76,
+        224.79
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'B_LOCAL3V3_RX_BIAS' at [365.76, 224.79]\",\n  \"actual_position\": [\n    365.76,\n    224.79\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "rotate_schematic_component",
+    "args": {
+      "reference": "R70",
+      "angle": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Rotated R70 to 0°"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "R70",
+      "position": {
+        "x": 391.16,
+        "y": 254
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved R70 from (374.65, 245.11) to (391.16, 254)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "R70",
+      "fieldPositions": {
+        "Reference": {
+          "x": 396.24,
+          "y": 251.46,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 396.24,
+          "y": 254.635,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated R70: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          360.68,
+          240.03
+        ],
+        [
+          391.16,
+          240.03
+        ],
+        [
+          391.16,
+          250.19
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "ESTOP_STATUS_N",
+      "position": [
+        391.16,
+        240.03
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'ESTOP_STATUS_N' at [391.16, 240.03]\",\n  \"actual_position\": [\n    391.16,\n    240.03\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          391.16,
+          257.81
+        ],
+        [
+          391.16,
+          265.43
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        391.16,
+        265.43
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [391.16, 265.43]\",\n  \"actual_position\": [\n    391.16,\n    265.43\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 156.21,
+        "y": 167.64
+      },
+      "end": {
+        "x": 157.48,
+        "y": 167.64
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (156.21, 167.64) to (157.48, 167.64)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 142.24,
+        "y": 172.72
+      },
+      "end": {
+        "x": 143.51,
+        "y": 172.72
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (142.24, 172.72) to (143.51, 172.72)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 157.48,
+        "y": 184.15
+      },
+      "end": {
+        "x": 156.21,
+        "y": 184.15
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (157.48, 184.15) to (156.21, 184.15)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 157.48,
+        "y": 167.64
+      },
+      "end": {
+        "x": 157.48,
+        "y": 170.18
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (157.48, 167.64) to (157.48, 170.18)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 157.48,
+        "y": 184.15
+      },
+      "end": {
+        "x": 157.48,
+        "y": 177.8
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (157.48, 184.15) to (157.48, 177.8)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 143.51,
+        "y": 172.72
+      },
+      "end": {
+        "x": 143.51,
+        "y": 175.26
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (143.51, 172.72) to (143.51, 175.26)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 133.35,
+        "y": 175.26
+      },
+      "end": {
+        "x": 143.51,
+        "y": 175.26
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (133.35, 175.26) to (143.51, 175.26)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 157.48,
+        "y": 170.18
+      },
+      "end": {
+        "x": 160.02,
+        "y": 170.18
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (157.48, 170.18) to (160.02, 170.18)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 157.48,
+        "y": 177.8
+      },
+      "end": {
+        "x": 160.02,
+        "y": 177.8
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (157.48, 177.8) to (160.02, 177.8)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 143.51,
+        "y": 175.26
+      },
+      "end": {
+        "x": 160.02,
+        "y": 175.26
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (143.51, 175.26) to (160.02, 175.26)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 156.21,
+        "y": 172.72
+      },
+      "end": {
+        "x": 160.02,
+        "y": 172.72
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (156.21, 172.72) to (160.02, 172.72)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 156.21,
+        "y": 184.15
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 156.21,
+        "y": 172.72
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 140.97,
+        "y": 172.72
+      },
+      "end": {
+        "x": 142.24,
+        "y": 172.72
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (140.97, 172.72) to (142.24, 172.72)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "USB_5V",
+      "position": {
+        "x": 140.97,
+        "y": 172.72
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'USB_5V'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "rotate_schematic_component",
+    "args": {
+      "reference": "MOD3",
+      "angle": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Rotated MOD3 to 180°"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "MOD3",
+      "position": {
+        "x": 180.34,
+        "y": 62.23
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved MOD3 from (165.1, 172.72) to (180.34, 62.23)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "MOD3",
+      "fieldPositions": {
+        "Reference": {
+          "x": 170.18,
+          "y": 58.42,
+          "angle": 180,
+          "justify": "right"
+        },
+        "Value": {
+          "x": 170.18,
+          "y": 61.595,
+          "angle": 180,
+          "justify": "right"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated MOD3: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_net_label",
+    "args": {
+      "netName": "USB_AUX_FUSED_POS",
+      "labelType": "hierarchical_label",
+      "currentPosition": {
+        "x": 156.21,
+        "y": 167.64
+      },
+      "newPosition": {
+        "x": 193.04,
+        "y": 69.85
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved net label 'USB_AUX_FUSED_POS' from (156.21, 167.64) to (193.04, 69.85)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          185.42,
+          64.77
+        ],
+        [
+          193.04,
+          64.77
+        ],
+        [
+          193.04,
+          69.85
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          185.42,
+          57.15
+        ],
+        [
+          198.12,
+          57.15
+        ],
+        [
+          198.12,
+          62.23
+        ],
+        [
+          185.42,
+          62.23
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          198.12,
+          62.23
+        ],
+        [
+          198.12,
+          76.2
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        198.12,
+        76.2
+      ],
+      "orientation": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [198.12, 76.2]\",\n  \"actual_position\": [\n    198.12,\n    76.2\n  ],\n  \"orientation\": 0,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "rotate_schematic_component",
+    "args": {
+      "reference": "TP14",
+      "angle": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Rotated TP14 to 0°"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "move_schematic_component",
+    "args": {
+      "reference": "TP14",
+      "position": {
+        "x": 213.36,
+        "y": 69.85
+      },
+      "preserveWires": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved TP14 from (143.51, 175.26) to (213.36, 69.85)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "TP14",
+      "fieldPositions": {
+        "Reference": {
+          "x": 217.17,
+          "y": 66.04,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 217.17,
+          "y": 69.215,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated TP14: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          185.42,
+          59.69
+        ],
+        [
+          213.36,
+          59.69
+        ],
+        [
+          213.36,
+          69.85
+        ],
+        [
+          213.36,
+          85.09
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "USB_HUB_EN_UVLO",
+      "position": {
+        "x": 232.41,
+        "y": 144.78
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'USB_HUB_EN_UVLO'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "USB_HUB_EN_UVLO",
+      "position": {
+        "x": 208.28,
+        "y": 100.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'USB_HUB_EN_UVLO'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          232.41,
+          144.78
+        ],
+        [
+          232.41,
+          147.32
+        ],
+        [
+          198.12,
+          147.32
+        ],
+        [
+          198.12,
+          100.33
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "USB_HUB_EN_UVLO",
+      "position": [
+        198.12,
+        139.7
+      ],
+      "orientation": 90,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'USB_HUB_EN_UVLO' at [198.12, 139.7]\",\n  \"actual_position\": [\n    198.12,\n    139.7\n  ],\n  \"orientation\": 90,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 200.66,
+        "y": 92.71
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          200.66,
+          92.71
+        ],
+        [
+          200.66,
+          96.52
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        200.66,
+        96.52
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [200.66, 96.52]\",\n  \"actual_position\": [\n    200.66,\n    96.52\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 320,
+      "y1": 120,
+      "x2": 425,
+      "y2": 185,
+      "width": 2600,
+      "height": 1600,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\local-wires-q13.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 20,
+      "y1": 185,
+      "x2": 445,
+      "y2": 295,
+      "width": 2600,
+      "height": 1600,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\local-wires-aux.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 165,
+      "y1": 45,
+      "x2": 295,
+      "y2": 160,
+      "width": 2600,
+      "height": 1600,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\local-wires-usb.png"
+      }
+    ],
+    "isError": false
+  }
+]

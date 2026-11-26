@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "OV_Candidate") (type "KiCad") (uri "${KIPRJMOD}/OV_Candidate.kicad_sym") (options "") (descr "Primary OV draft and explicit non-BOM context")))

@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-18",
+  "status": "PROPOSED_OFFLINE_SCREEN_PASS_NOT_APPLIED",
+  "block": "USB direct TPSM63610 module, remaining15of23converterparts",
+  "source": {
+    "canonical_preimage_sha256": "91fca0eae38916d0b84685ef82f2624e38182c4b0142fcf20d058309ba145581",
+    "base_snapshot": "PCB/_layout_phase1_20261017/native-main-reopened.json",
+    "snapshot_sha256": "28a7415e4ea4d705e96f51c9594339bc854c72f7005a62dbfb900f20570f93ba",
+    "held_pose_overlays": [
+      "PCB/_layout_phase2_20261018/analysis/proposal.json",
+      "PCB/_layout_converters_20261018/analysis/proposal-orin.json"
+    ],
+    "requirements": [
+      "PCB/AMR_USB_Converter/README.md",
+      "PCB/AMR_USB_Converter/USB_ROUTING_CONSTRAINTS.md",
+      "PCB/PCB_A_ROUTING_CONSTRAINTS.md"
+    ],
+    "reference_strokes": "PCB/_layout_phase1_20261017/native-main-front.svg"
+  },
+  "units": "mm; nativeKiCadx/yangle convention",
+  "outline_mm": [
+    20,
+    20,
+    260,
+    200
+  ],
+  "allowlist": [
+    {
+      "reference": "MOD3",
+      "x": 237,
+      "y": 170,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Module at quiet lower-right free area; VIN terminals above, VOUT below; preserve all22pads andcustomlands/mask/paste."
+    },
+    {
+      "reference": "C56",
+      "x": 250,
+      "y": 165,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "Inputbulk to rightoflocalVINbypass, keeping polarity andexposedreference."
+    },
+    {
+      "reference": "C57",
+      "x": 232.5,
+      "y": 162.5,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "LocalVINMLCC above corresponding VIN1/18; positive pad towardmodule input."
+    },
+    {
+      "reference": "C58",
+      "x": 242,
+      "y": 162.5,
+      "rotation": 90,
+      "layer": "F.Cu",
+      "reason": "LocalVINMLCC above corresponding VIN1/18; positive pad towardmodule input."
+    },
+    {
+      "reference": "C59",
+      "x": 235,
+      "y": 177.5,
+      "rotation": 270,
+      "layer": "F.Cu",
+      "reason": "Outputbank belowVOUT9/10; positivepads pointup towardmodule;firstrownearestVOUT,secondrowcompletesbank."
+    },
+    {
+      "reference": "C60",
+      "x": 244,
+      "y": 177.5,
+      "rotation": 270,
+      "layer": "F.Cu",
+      "reason": "Outputbank belowVOUT9/10; positivepads pointup towardmodule;firstrownearestVOUT,secondrowcompletesbank."
+    },
+    {
+      "reference": "C61",
+      "x": 235,
+      "y": 184.5,
+      "rotation": 270,
+      "layer": "F.Cu",
+      "reason": "Outputbank belowVOUT9/10; positivepads pointup towardmodule;firstrownearestVOUT,secondrowcompletesbank."
+    },
+    {
+      "reference": "C62",
+      "x": 244,
+      "y": 184.5,
+      "rotation": 270,
+      "layer": "F.Cu",
+      "reason": "Outputbank belowVOUT9/10; positivepads pointup towardmodule;firstrownearestVOUT,secondrowcompletesbank."
+    },
+    {
+      "reference": "C63",
+      "x": 230,
+      "y": 171.5,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "100nFVLDOIN/outputbypass leftofmodule, not externalVCCload."
+    },
+    {
+      "reference": "C64",
+      "x": 229,
+      "y": 181,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "22pF acrossCOMPLETEupperfeedbackchain;localOUTPUTtoFB_LOCAL,notR91/R92midpoint."
+    },
+    {
+      "reference": "R91",
+      "x": 225.5,
+      "y": 176,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "FeedbackR91/R92upperchain andR93lowerdivider groupedleftofFB8;localoutputvoltage sensingonly."
+    },
+    {
+      "reference": "R92",
+      "x": 230,
+      "y": 176,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "FeedbackR91/R92upperchain andR93lowerdivider groupedleftofFB8;localoutputvoltage sensingonly."
+    },
+    {
+      "reference": "R93",
+      "x": 224.5,
+      "y": 181,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "FeedbackR91/R92upperchain andR93lowerdivider groupedleftofFB8;localoutputvoltage sensingonly."
+    },
+    {
+      "reference": "R94",
+      "x": 244,
+      "y": 174,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "LocalRTsetting besideRT12 onrightmoduleflank; quietreturn required."
+    },
+    {
+      "reference": "R95",
+      "x": 230,
+      "y": 167.5,
+      "rotation": 0,
+      "layer": "F.Cu",
+      "reason": "LocalRBOOT2-to-CBOOT3resistor onleftflank; referenceclearofinputbypass."
+    }
+  ],
+  "held": {
+    "during_USB_batch": 196,
+    "during_total_converter_task": 188,
+    "description": "All otherparts inclqualifiedOrin8,phase2monitor8,phase1core7,connectors/fuses/shunts/U9. Do notapplyunacceptedproposal-next14poses; thisanalysisusestheiroriginalsavedposes.",
+    "pose_overlays": {
+      "U4": [
+        100,
+        180,
+        180
+      ],
+      "C16": [
+        104.7,
+        181,
+        0
+      ],
+      "C17": [
+        96.5,
+        180.3,
+        90
+      ],
+      "R30": [
+        99,
+        171,
+        0
+      ],
+      "R31": [
+        104,
+        171,
+        0
+      ],
+      "C19": [
+        104,
+        176,
+        0
+      ],
+      "TP9": [
+        97,
+        190,
+        0
+      ],
+      "TP13": [
+        102.5,
+        190,
+        0
+      ],
+      "MOD2": [
+        180,
+        165,
+        0
+      ],
+      "C50": [
+        163,
+        174,
+        0
+      ],
+      "C51": [
+        174.5,
+        175.15,
+        90
+      ],
+      "C52": [
+        174.5,
+        181.5,
+        90
+      ],
+      "C53": [
+        217,
+        190,
+        0
+      ],
+      "C54": [
+        208.5,
+        180,
+        90
+      ],
+      "C55": [
+        208.5,
+        187,
+        90
+      ],
+      "R90": [
+        174,
+        164,
+        0
+      ]
+    }
+  },
+  "geometry": {
+    "method": "Every nativecourtyardloop included in conservativeunionAABB with0.03mm expansion; nativeF.Fabbody/silkgeometry andall211SVG F.SilkSreferenceglyph groups. Referenceenvelopes0.2mmexpanded,padenvelopes0.1mm. No nativeCADwriteorIPCloop.",
+    "ordered_courtyard_comparisons": 3150,
+    "courtyard_overlap_pairs": [],
+    "min_expanded_courtyard_gap_mm": 0.19,
+    "min_raw_gap_mm": 0.25,
+    "min_pair": [
+      "C60",
+      "R94"
+    ],
+    "reference_body_pad_silk_hits": [],
+    "outside": [],
+    "pad_center_distances_mm": {
+      "C57.1_MOD3.1": 3.559844,
+      "C58.1_MOD3.18": 3.830469,
+      "C59.1_MOD3.9": 3.189435,
+      "C60.1_MOD3.10": 5.260465,
+      "R95.1_MOD3.2": 5.092289,
+      "R95.2_MOD3.3": 3.45274,
+      "R92.2_MOD3.8": 5.18497,
+      "R94.1_MOD3.12": 4.215615,
+      "C63.1_MOD3.5": 5.316014
+    },
+    "per_reference_bounds": {
+      "MOD3": {
+        "courtyard": [
+          233.269999,
+          165.92,
+          240.729999,
+          174.08
+        ],
+        "ref": [
+          234.9667,
+          164.6561,
+          239.08099999999996,
+          166.0561
+        ],
+        "body": [
+          233.719999,
+          166.22,
+          240.28,
+          173.78
+        ]
+      },
+      "C56": {
+        "courtyard": [
+          247.47,
+          160.72,
+          256.03,
+          169.28
+        ],
+        "ref": [
+          250.2881,
+          159.0061,
+          253.2119,
+          160.40609999999998
+        ],
+        "body": [
+          247.72,
+          160.97,
+          255.78,
+          169.03
+        ]
+      },
+      "C57": {
+        "courtyard": [
+          230.870001,
+          160.17,
+          234.13,
+          164.83
+        ],
+        "ref": [
+          229.45610000000002,
+          160.9905,
+          230.8561,
+          163.9619
+        ],
+        "body": [
+          231.22,
+          160.87,
+          233.78,
+          164.130001
+        ]
+      },
+      "C58": {
+        "courtyard": [
+          240.370001,
+          160.17,
+          243.63,
+          164.83
+        ],
+        "ref": [
+          238.95610000000002,
+          161.0381,
+          240.3561,
+          163.9619
+        ],
+        "body": [
+          240.72,
+          160.87,
+          243.28,
+          164.130001
+        ]
+      },
+      "C59": {
+        "courtyard": [
+          233.37,
+          175.17,
+          236.63,
+          179.83
+        ],
+        "ref": [
+          236.64390000000003,
+          176.0381,
+          238.0439,
+          178.9619
+        ],
+        "body": [
+          233.72,
+          175.869999,
+          236.28,
+          179.13
+        ]
+      },
+      "C60": {
+        "courtyard": [
+          242.37,
+          175.17,
+          245.63,
+          179.83
+        ],
+        "ref": [
+          245.64390000000003,
+          176.0381,
+          247.0439,
+          178.9619
+        ],
+        "body": [
+          242.72,
+          175.869999,
+          245.28,
+          179.13
+        ]
+      },
+      "C61": {
+        "courtyard": [
+          233.37,
+          182.17,
+          236.63,
+          186.83
+        ],
+        "ref": [
+          236.64390000000003,
+          183.0381,
+          238.0439,
+          185.9619
+        ],
+        "body": [
+          233.72,
+          182.869999,
+          236.28,
+          186.13
+        ]
+      },
+      "C62": {
+        "courtyard": [
+          242.37,
+          182.17,
+          245.63,
+          186.83
+        ],
+        "ref": [
+          245.64390000000003,
+          183.0381,
+          247.0439,
+          185.9619
+        ],
+        "body": [
+          242.72,
+          182.869999,
+          245.28,
+          186.13
+        ]
+      },
+      "C63": {
+        "courtyard": [
+          228.27,
+          170.49,
+          231.73,
+          172.51
+        ],
+        "ref": [
+          228.5381,
+          169.0761,
+          231.4619,
+          170.47609999999997
+        ],
+        "body": [
+          228.97,
+          170.845,
+          231.03,
+          172.155
+        ]
+      },
+      "C64": {
+        "courtyard": [
+          227.27,
+          179.99,
+          230.73,
+          182.01
+        ],
+        "ref": [
+          227.5381,
+          178.5285,
+          230.5095,
+          179.97609999999997
+        ],
+        "body": [
+          227.97,
+          180.345,
+          230.03,
+          181.655
+        ]
+      },
+      "R91": {
+        "courtyard": [
+          223.79,
+          175.02,
+          227.209999,
+          176.98
+        ],
+        "ref": [
+          224.08570000000003,
+          173.60610000000003,
+          226.9619,
+          175.0061
+        ],
+        "body": [
+          224.47,
+          175.345,
+          226.53,
+          176.655
+        ]
+      },
+      "R92": {
+        "courtyard": [
+          228.29,
+          175.02,
+          231.709999,
+          176.98
+        ],
+        "ref": [
+          228.58570000000003,
+          173.60610000000003,
+          231.4619,
+          175.0061
+        ],
+        "body": [
+          228.97,
+          175.345,
+          231.03,
+          176.655
+        ]
+      },
+      "R93": {
+        "courtyard": [
+          222.79,
+          180.02,
+          226.209999,
+          181.98
+        ],
+        "ref": [
+          223.08570000000003,
+          178.60610000000003,
+          225.9619,
+          180.0061
+        ],
+        "body": [
+          223.47,
+          180.345,
+          225.53,
+          181.655
+        ]
+      },
+      "R94": {
+        "courtyard": [
+          242.29,
+          173.02,
+          245.709999,
+          174.98
+        ],
+        "ref": [
+          242.58570000000003,
+          171.5585,
+          245.5095,
+          173.0061
+        ],
+        "body": [
+          242.97,
+          173.345,
+          245.03,
+          174.655
+        ]
+      },
+      "R95": {
+        "courtyard": [
+          228.29,
+          166.52,
+          231.709999,
+          168.48
+        ],
+        "ref": [
+          228.58570000000003,
+          165.10610000000003,
+          231.4619,
+          166.5061
+        ],
+        "body": [
+          228.97,
+          166.845,
+          231.03,
+          168.155
+        ]
+      }
+    },
+    "block_expanded_courtyard_extent_mm": [
+      222.79,
+      160.17,
+      256.03,
+      186.83
+    ],
+    "text_coverage": 211
+  },
+  "electrical_contract": [
+    "F8fusedinput->MOD3VIN1/18 andEN17, C56/C57/C58positive; commonreturnunchanged.",
+    "MOD3VOUT9/10 andVLDOIN5->C59..C63outputrail->retainedU9->RSH4->J6. No U9/shunt/fusebypass.",
+    "R91/R92seriesupperdivider,R93lowerdivider, C64acrosswholeupperchain. LocalFB8sensesrawoutput,notprotectedhub/harnessdrop.",
+    "R95linksRBOOT2/CBOOT3;R94RT12toground;VCC6/MODE15andSPSP14remainlocal;SW4/PG13/NC16stayintentionalNC.",
+    "AGND7/11/21/22andPGND19/20remainSAMEreturnwithquietfeedbackandpowerreturnplacement;noarbitrarygroundisland.",
+    "Preservefourcustompowerlands, all22padidentities/nets, customcoppergeometry,0.05mmmaskmarginand12EPpastewindows."
+  ],
+  "physical_constraints": [
+    "Do notmovetheheld188tosqueeze. These23partsfitexisting20..260/20..200outlinewith no proposedheldmoves.",
+    "Reservecontinuousreturnplaneandthermalspreading under/aroundmodule;thermalvia/stackup/processstillunqualified.",
+    "Keepquietfeedback/localgroundawayfrombroadVIN/VOUTcurrentcorridors. Shortbroadpowerpathsandactualreturnloopreviewtakeprioritybeforerouting.",
+    "F8andU9/RSH4remaindistantheldstaging. Thisplacementdoesnotfreezeoverallbranchroute/drop/thermalcoordination.",
+    "AABBreferenceglyphscreencannotfullypredictnativekeepuprightsettings;actualrenderafterGUIandnativeDRCaremandatory."
+  ],
+  "required_primary_gate": [
+    "Applyonly15posesafterexactpreimage/copyandacceptedOrinoverlayconfirmed.",
+    "Save, targetedpose/pad/readback, nativeunitmaps/UUIDs/models/attrs/TPexclusions/custompad/mask/pastepreservation.",
+    "NativeDRC no newphysical/courtyard/silk/parityfinding;currentfrontcloseviewsandinstalledbody/readabilitygate.",
+    "Saved/reopenedpersistence;all23insidewith188held, no routing/library/circuit/rulechange.",
+    "No fabrication/hardware/currentcapacityclaim fromplacement; startup/OV/backfeed/effectivecapacitance/stability/thermal/assemblyholdsremain."
+  ]
+}

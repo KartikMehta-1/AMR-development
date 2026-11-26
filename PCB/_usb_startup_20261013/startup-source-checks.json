@@ -1,0 +1,27 @@
+{
+  "source_gate": "PASS",
+  "physical_components": 6,
+  "excluded_contexts": 2,
+  "nets": 5,
+  "ERC": 0,
+  "exact_pin_net_MPN_nominal_pad_number_checks": "PASS",
+  "conditional_EN_HIGH_V": [
+    1.3537293543136195,
+    1.6182901453957994
+  ],
+  "conditional_enable_margin_mV": 123.72935431361954,
+  "conditional_supervisor_clamp_load_uA": [
+    3.571088435374149,
+    10.373809523809523
+  ],
+  "conditional_buffer_OFF_load_uA": 17.4704081632653,
+  "conditional_below_0V7_passive_EN_max_V": 0.49843505654281095,
+  "below_0V7_injection_uA_excluding_supervisor": 0.85,
+  "conditional_below_0V7_with_allocated_supervisor_EN_max_V": 0.5295211631663973,
+  "held_zero_buffer_plus_U9_including_additional_Ioff_screen_V": 0.14555675675675675,
+  "conditional_REF_0V2_buffer_plus_U9_including_additional_Ioff_screen_V": 0.2644756756756757,
+  "required_max_intermediate_buffer_injection_uA": 5.3761904761904775,
+  "unchanged_native_sources": 6,
+  "schematic_sha256": "bb800135a67613b775d9244954d4669547070e39c68187da6680919381a214fb",
+  "qualification": "HOLD: intermediate-input leakage, exact-rail supervisor leakage, low/open/backpowered rail and dynamics; RevB accuracy/ICC holds remain"
+}

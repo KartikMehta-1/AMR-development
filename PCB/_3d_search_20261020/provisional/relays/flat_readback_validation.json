@@ -1,0 +1,77 @@
+{
+  "passed": [
+    {
+      "file": "Panasonic_ACB36101_CB1a_T_P_12V_PROVISIONAL.wrl",
+      "body_bounds_mm": {
+        "min": [
+          -20.499999999994202,
+          -11.0000000000068,
+          1.00000000000108
+        ],
+        "max": [
+          5.5000000000034,
+          11.0000000000068,
+          25.999999999895998
+        ]
+      },
+      "terminal_centres_mm": {
+        "30": [
+          0.0,
+          0.0
+        ],
+        "87": [
+          -17.9000000000046,
+          0.0
+        ],
+        "86": [
+          -9.5000000000001,
+          8.3999999999918
+        ],
+        "85": [
+          -9.5000000000001,
+          -8.3999999999918
+        ]
+      },
+      "absolute_legacy_vertices_PASS": true,
+      "closed_outward_meshes_PASS": true,
+      "no_Transform_PASS": true
+    },
+    {
+      "file": "Panasonic_ACP331_CP1a_12V_PROVISIONAL.wrl",
+      "body_bounds_mm": {
+        "min": [
+          -12.400000000001201,
+          -6.000000000001401,
+          0.0
+        ],
+        "max": [
+          1.60000000000122,
+          6.9999999999974,
+          9.4999999999874
+        ]
+      },
+      "terminal_centres_mm": {
+        "1": [
+          -2.7000000000057103,
+          -4.5000000000074
+        ],
+        "2": [
+          -8.6999999999906,
+          -4.5000000000074
+        ],
+        "3": [
+          0.0,
+          0.0
+        ],
+        "4": [
+          -10.700000000008,
+          0.0
+        ]
+      },
+      "absolute_legacy_vertices_PASS": true,
+      "closed_outward_meshes_PASS": true,
+      "no_Transform_PASS": true
+    }
+  ],
+  "failed": []
+}

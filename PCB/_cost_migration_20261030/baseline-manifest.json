@@ -1,0 +1,382 @@
+[
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch",
+    "SHA256": "AE3DB3B437D2CCECDB6EE2BDC758C7281C971F18056A0D3E2842AA0228209406"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\02_branch_fuses.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\02_branch_fuses.kicad_sch",
+    "SHA256": "8F9BDC178F2DF8A24A1ACA1EB143B016C97F5115676FF5668C1968871B4C8977"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\03_drive_safety.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\03_drive_safety.kicad_sch",
+    "SHA256": "9749F0F9BA9DA3449AA1B70CDBF274A71A527DA8927C63C054EA6B197592A8C3"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\04_arm_safety.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\04_arm_safety.kicad_sch",
+    "SHA256": "A016596D79E2860B7E810E399C1C1471F0898680C483C8A44867BF143CC51677"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch",
+    "SHA256": "12FBDF2F66CD4FA91D6817F1CB4FBED4C44C67468AD8540BF5E0B2FC7264DC17"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch",
+    "SHA256": "ABEF736F3C2478D7267436D7C2704D316F1204EEAE8EC377C3C1D0FED6E9B5CB"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch",
+    "SHA256": "30320FDAA7A3AC8341E1B373902D6A698F51D1F46F4E2F392F2883397DE70E2B"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\08_orin_converter.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\08_orin_converter.kicad_sch",
+    "SHA256": "182DA123C0C48A2BD4716B07A82EB19A9B23641CB516CD43F23B4A4122883817"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\09_usb_converter.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\09_usb_converter.kicad_sch",
+    "SHA256": "FF1E78C019DE752E04F35D07CB7F77A6833CD2F69017B962C7AB2D06317AD223"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_dru",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_dru",
+    "SHA256": "832FA074D221A3226F12A5B8025A92D30CE9FE1B9104DEFE6507EA13C6D7A0B0"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "SHA256": "D74B0819D1F254A433CF89F2BD56F99043C4C00A31833DFEF43664104520AF9D"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_prl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_prl",
+    "SHA256": "144D1760829E2C6563B1685760A23ACAA45FAB80ED92C9FE5E04B6F6BA6D0EEB"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pro",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pro",
+    "SHA256": "31E7EF7BFB8CCBC44473E1BDC4149E3F1F3E7C78DFE561A3EBF47351710F847A"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+    "SHA256": "D47777F1A1B1FAD09E6CC51ADAA00F051F6FBE02CF03BF6A994973EA06686AC3"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.bak",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.bak",
+    "SHA256": "47BE67F68803A51BDC3B42702708113882639847026405CEE53C1B29601BCB0F"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.kicad_sym",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.kicad_sym",
+    "SHA256": "675673E26866FA0ACBE30D97D0BA6E82F44C7C2113137422416A74A38D36E9F9"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table",
+    "SHA256": "C4D1865A38A77AD07A571D838EA1018991C0A7912A3FD8D2C714EB4624946F02"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\sym-lib-table",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\sym-lib-table",
+    "SHA256": "3F2AAD2C7D7A9AD8F23325CC10A35702A347C7A1E125D344142015B6123B7016"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\C_0805_2012Metric.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\C_0805_2012Metric.step",
+    "SHA256": "9A669C1A2F1EA25B88B401ACEF6EFEAA80A067BD7DA9DB6993DE719A7FBE155C"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\C_1210_3225Metric.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\C_1210_3225Metric.step",
+    "SHA256": "F8510481C5044113CF49B0FA6DD54DDAB9224508BD6808E1AFAB8EF0CEFDEFC9"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\CP_Radial_D10.0mm_P5.00mm.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\CP_Radial_D10.0mm_P5.00mm.step",
+    "SHA256": "7367F35DD5439E325BA3912DE65E9200831FDC6698080FFD056CD268649BA41D"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\CP_Radial_D8.0mm_P3.50mm.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\CP_Radial_D8.0mm_P3.50mm.step",
+    "SHA256": "ABEDFE603CD28231E16FB158D7B3F8875BE74514F602E356364F48F073D0EF8E"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\IC_TPSM63610RDFR_B3QFN22.STEP",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\IC_TPSM63610RDFR_B3QFN22.STEP",
+    "SHA256": "A722DE37CFEF44317C53B47831D1F244C4AFF5D689A4CD4E35BFAEBBE221D40D"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\LICENSE.mjbots-moteus.txt",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\LICENSE.mjbots-moteus.txt",
+    "SHA256": "C71D239DF91726FC519C6EB72D318EC65820627232B2F796219E87DCF35D0AB4"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\LICENSES.formicidae-tracker.txt",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\LICENSES.formicidae-tracker.txt",
+    "SHA256": "D2E38E8DDFBE9DECA178D0C5683D9A1BBBA1E11A059A5AD7E5F89FE13F18AC95"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\MiniFit-JR-5569-08A2_2.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\MiniFit-JR-5569-08A2_2.step",
+    "SHA256": "20BC7601E466C5023D77CBC547A219D491C6096B1C17075B7C47FD99F3928B7B"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_43650-0215_J3_PROVISIONAL.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_43650-0215_J3_PROVISIONAL.wrl",
+    "SHA256": "00AC0034DDFE0B3AC6CD3C5798F4ABC315A7C33F54440E40E26EE2AA7835DDA8"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_90130-1120_J8_PROVISIONAL.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_90130-1120_J8_PROVISIONAL.wrl",
+    "SHA256": "A5ADC61AD5291F9A03C5C64225C3B2790AD8C58B72A059D80D6E8A748CF3B01B"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_90130-1140_J10_PROVISIONAL.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_90130-1140_J10_PROVISIONAL.wrl",
+    "SHA256": "D670D4B58C1085331C2F283A9387B1DC39C828A126C3257BEE5F8B16E94E4B3C"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical.step",
+    "SHA256": "D554BB3728273FABDA8E977794E79BE847D95DE3337F8503211910BBF143B883"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Panasonic_ACB36101_CB1a_T_P_12V_PROVISIONAL.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Panasonic_ACB36101_CB1a_T_P_12V_PROVISIONAL.wrl",
+    "SHA256": "C80CE3309106904F1A6EDB1D5688EEB0BC1782693DCD9896BC2DA75B0977E58B"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Panasonic_ACP331_CP1a_12V_PROVISIONAL.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Panasonic_ACP331_CP1a_12V_PROVISIONAL.wrl",
+    "SHA256": "AA03BCFDFFB1CB45F749A74BF5AD7BE675812D6B5361C29E0E6005CB4C9FE6F1"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Phoenix_1720796.stp",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Phoenix_1720796.stp",
+    "SHA256": "E7267B1D01332F12EA12CA6EA2971533DA046811FC5AA1073D4F2DFCC85564C3"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\PROVISIONAL_L4_Bourns_SRP1265A-330M_LEADFRAME.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\PROVISIONAL_L4_Bourns_SRP1265A-330M_LEADFRAME.wrl",
+    "SHA256": "6F18A0FA20C3DDE1D4B4BE0FD9C067C222B4017CB409644246BF4E96B219056E"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\PROVISIONAL_MOD2_TDK_i1C2W010A120V-001-R_STANDARD3p68.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\PROVISIONAL_MOD2_TDK_i1C2W010A120V-001-R_STANDARD3p68.wrl",
+    "SHA256": "27F44C71AB5373CA472EC0C7159B2B5FD78D87BE19F5CA0D18FCBBDFBE6A5912"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\PROVISIONAL_RSH1_Bourns_CSS4J-4026R-1L00F_HMAX2p70.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\PROVISIONAL_RSH1_Bourns_CSS4J-4026R-1L00F_HMAX2p70.wrl",
+    "SHA256": "74DDAAF64C9B6155D2F41CEEC1581F97A772A1B9A94E01E93C04A06AD4647916"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\R_0603_1608Metric.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\R_0603_1608Metric.step",
+    "SHA256": "1875571C326D0D9E96F36B4EFEB8094068EF7619F0A449C781CAF0B49C2E5861"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\R_0805_2012Metric.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\R_0805_2012Metric.step",
+    "SHA256": "DED342CDB394FB45395227BEAAA75CC390613CF2581B29CD6D22C12ABD6103B2"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\ssyz019j.pdf",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\ssyz019j.pdf",
+    "SHA256": "90E8EE02956214D92BA6BDF7EDF2E1C921AB1440D71F7135A03429A05E5F2225"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\TI_YWP0012A_PROVISIONAL.wrl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\TI_YWP0012A_PROVISIONAL.wrl",
+    "SHA256": "A0089E0A2873BE05D67385FB8B93610EAA3D161D3E807E836748F05332DBD772"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Vishay_SSOP-4.STEP",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Vishay_SSOP-4.STEP",
+    "SHA256": "72E9BCB76BAE46B9803643A797D86A99B86E1D289708AF7797507DD4137479FD"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Vishay_WSK2512_5m_to_200m.stp",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\Vishay_WSK2512_5m_to_200m.stp",
+    "SHA256": "5DB533DD5423847B51D33E38AAE9731AD1C178A526C6B0A4E40B933719442BF3"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\XT30PW-M.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\XT30PW-M.step",
+    "SHA256": "07FEEEF65874564B2BEA27CF7E6E8FF5AAAD157E80C07D0404778B874427112E"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\XT60PW-M.step",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\3dmodels\\XT60PW-M.step",
+    "SHA256": "400DF5CEF1D84542395E0E8BB85782D2437467BCCC672224FE08AD39185DF964"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod",
+    "SHA256": "4F68E2F3305C59E631EA13C3A00CB6BC8A15F1B78B8BF34310590CB57FB5EF2C"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod",
+    "SHA256": "344431826F087EBA13EFC0E5699362B0487FC79728548CB9CA879FB834EFF376"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+    "SHA256": "F09AFDACC6FF580FF359C957F3A41E5D08EBD53BDC853C98F1C94D9532415434"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod",
+    "SHA256": "D21A34646979A635764F4B8F703186A1EEF84C52F83E46EBD5F9A5A74FF4CFD7"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod",
+    "SHA256": "0A1BB46168DA2D2F837E36F362E0DD7AB216FB93D1264852EC04079B337CD3C8"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod",
+    "SHA256": "A0609A30E0B291BB1FB8288F1317120C51A4D5364A4063A7C3643C9B2DCCB621"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod",
+    "SHA256": "3C91A34C849D27A6C8843ABB0101FC0381005FB43709B444F9323CC15A34E3A2"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod",
+    "SHA256": "186F49B1561D4578900EA30A1D9EA61C8CA90587AE24F6BD170BEDDF9A29BCF1"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "SHA256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod",
+    "SHA256": "60A8C9F56EC27DB289305E9ED977B7740180DFD5C8D2F419EB6F7DEFFEBBF45E"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\TI_YWP0012A.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\TI_YWP0012A.kicad_mod",
+    "SHA256": "B784BF65CBAB4525C014357A1CF13967A5158C618A03EF0BBC0C02B08881294D"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\fp-lib-table",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\fp-lib-table",
+    "SHA256": "1186A55D7A185382BA59E7E0E908147AB275310C4E8AA75294FEE9BA492BAF58"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_pcb",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_pcb",
+    "SHA256": "25D646F55F4B71F16806FF22EEF35B88DC5EAA386084111568BDE67E121CBEB9"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_prl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_prl",
+    "SHA256": "C0D1674014BFE24E32C64E181BDE2BB69269ADB6D5D2FD46DEAADBFB721CF946"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_pro",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_pro",
+    "SHA256": "2271F9E6FFF215108F706DC0FACACB6332861DF9B815201C98E6C13F933A2470"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_12V_Daughtercard_DRAFT.kicad_sch",
+    "SHA256": "F8FBB5D6B3CFD289CED3C0082A02E3B548ED43CF7D193BDD8D712FC2751F1C65"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_Candidates.kicad_sym",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_Candidates.kicad_sym",
+    "SHA256": "250151020B444CFD1CE1759EA657FA461CF36B063EF6F936E37E49BFE37AD12E"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\README.md",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\README.md",
+    "SHA256": "269D4F1D0BEB2B0E85842D58ACC8B59066A76847CEADF172A7B22707797D9424"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\sym-lib-table",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\sym-lib-table",
+    "SHA256": "0BA8665985EB72300F889AE0F6280B3CD314422303004D655D127A544ACA459A"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "SHA256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\TDK_i1C_6Pin_TOP_rev6_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\TDK_i1C_6Pin_TOP_rev6_DRAFT.kicad_mod",
+    "SHA256": "CDEA7282391D19EA158D6AE2C9EDD6460076119285E745F8187BA72837D0FB5A"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\fp-lib-table",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\fp-lib-table",
+    "SHA256": "1EC0E9BECA64453A48E2729776A1E7408981D286F46AEEF2275C87485CF01F0A"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\README.md",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\README.md",
+    "SHA256": "01CF36DEF3901185E2FD368BCB856E3124E1C5C65E173CB7F93EEDCE8619A0C3"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\sym-lib-table",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\sym-lib-table",
+    "SHA256": "77701A7D73CDC6C97E5F42DB7B0C14FB2AF2721E4CF989BDE001481748376DF2"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_pcb",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_pcb",
+    "SHA256": "76E33CEA48DFCD2C92A463D55CCA3D52B4F22E22C3186941928717BF26DFF820"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_prl",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_prl",
+    "SHA256": "1A62C8A50F4A79A91E78D188667A3B916916625B8BD54689E120EBEA97C90153"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_pro",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_pro",
+    "SHA256": "39D9DF5B8047C966DB64C5E18C6319EE0F65D8067EB808808425AA5DC4737A38"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_sch",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_5V_Daughtercard_DRAFT.kicad_sch",
+    "SHA256": "497FF5DF2F7D84FFB007317A6E938C0609674ACF5F916307CE071FC180AF798B"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_Candidates.kicad_sym",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_Candidates.kicad_sym",
+    "SHA256": "A63601B8A3C075F4C5225B7E03E5DA33200E03CB3B47136F0C7DBBFD05470B93"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_ROUTING_CONSTRAINTS.md",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_ROUTING_CONSTRAINTS.md",
+    "SHA256": "F6B3EA3B1F0217F1F03A8C4BD54236FB140A6D096C8DCDE3A6CFC50819D14B23"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+    "SHA256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050"
+  },
+  {
+    "Source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\TI_RDF0022A_MakerLand_DRAFT.kicad_mod",
+    "Backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_cost_migration_20261030\\baseline\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\TI_RDF0022A_MakerLand_DRAFT.kicad_mod",
+    "SHA256": "2C05B003169D8F8267CABC898FC02C4CDCF39EB48403CB0D6865F0C11B5FE7BF"
+  }
+]

@@ -1,0 +1,692 @@
+[
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "MAIN POWER CONNECTION AND LOAD-CURRENT SENSING\n\nEnergizing the relay coil closes normally-open contact K1. Battery power then\nflows through K1 and RSH1 to SYS_BUS_POS, which supplies the downstream branch\nfuses.\n\nRSH1 is a very low-resistance shunt. Load current creates a small voltage\nacross it. Separate Kelvin connections carry this voltage to the\ncurrent-monitoring sheet without carrying the main load current.\n\nIMPORTANT: The F2 control branch is upstream of RSH1. Therefore, this\nmeasurement covers downstream system loads but excludes the\nmaster-coil/control-branch consumption.\n\nOpening K1 removes the normal battery feed to SYS_BUS_POS; stored energy or\nanother connected supply can keep voltage present temporarily. K1 is not the\nseparate actuator E-stop.",
+    "at": [
+      "300.99",
+      "51.26",
+      "0"
+    ],
+    "uuid": "1bcb508d-5a98-4fc9-9518-7b5fde8e5be0"
+  },
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "CONTROL POWER AVAILABLE BEFORE MAIN RELAY CLOSES\n\nF2 supplies MAIN_CTRL_FUSED_POS from the fused battery side, upstream of K1.\nThis allows the main-switch circuit to operate even while the main power\ncontact is open.\n\nF2 protects the smaller control wiring. C2 provides local high-frequency\nsupply bypassing. C3 provides additional local energy storage and smoothing;\nC3 is polarized and must be fitted with correct polarity.\n\nThis control rail remains battery-connected when the main switch is OFF. Main\nOFF is not battery isolation.",
+    "at": [
+      "300.99",
+      "94.92",
+      "0"
+    ],
+    "uuid": "3f0ce4be-06cc-4367-8850-bf357fd96907"
+  },
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "BATTERY-BUS TRANSIENT SUPPRESSION\n\nD2 is a TVS diode across PACK_FUSED_POS and PACK_NEG. It normally carries\nnegligible current, but conducts during sufficiently high voltage spikes to\nlimit their amplitude and divert transient current into the return.\n\nD2 is not a voltage regulator: the provisional \"18 V\" description does not\nmean an exact 18 V clamp.\n\nIts final voltage and pulse-energy ratings require coordination with the\nbattery, wiring and downstream parts. This sheet does not yet provide a\nqualified reverse- polarity protection circuit.",
+    "at": [
+      "300.99",
+      "127.98",
+      "0"
+    ],
+    "uuid": "4232ef76-0250-4d0e-b0fe-8835c8a3968c"
+  },
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "RELAY-COIL FLYBACK PROTECTION\n\nThe energized relay coil stores magnetic energy. When Q1 turns off, the coil\ncurrent cannot stop instantly.\n\nD1 provides a recirculation path for this current, limiting the voltage spike\nat Q1's drain while the stored energy decays.\n\nD1 is normally reverse-biased while the coil is powered. Its final selection\nmust suit the coil current and the required relay release time; a flyback\ndiode can slow release.",
+    "at": [
+      "300.99",
+      "161.04",
+      "0"
+    ],
+    "uuid": "527619bb-e11a-40e2-a27b-fe9e76b5bb62"
+  },
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "LOW-CURRENT MAIN SWITCH AND RELAY DRIVER\n\nPURPOSE Allow the small panel ON/OFF switch to control the robot's main power\nwithout carrying the robot's high current.\n\nHOW IT WORKS Q1 is a MOSFET: an electronic switch controlled by voltage at its\ngate.\n\nTurning the panel switch ON applies MAIN_SW_CMD_POS to Q1's gate through R1.\nQ1 turns on and completes this path:\n\nMAIN_CTRL_FUSED_POS -> relay coil K1B -> Q1 -> PACK_NEG\n\nCurrent through K1B creates a magnetic field that closes the main power contact\nK1, supplying the downstream robot.\n\nTurning the panel switch OFF lets R2 pull Q1's gate low. Q1 stops conducting,\nthe coil releases, and K1 opens.\n\nCOMPONENT ROLES K1B: Is the electromagnet inside the K1 relay. K1:\nCarries and switches the robot's main load current. Q1: Switches only the\nrelay-coil current. R1: Limits gate charging and gate-clamp current. R2: Keeps\nQ1 off when the panel switch is open. D3: Protects Q1's gate against excessive\nvoltage. R1/D3 can carry CONTINUOUS clamp current while Main is ON. R1 is\n4.7k,1%,>=0.125W:14.7V normal DC gives D3<=11.7mW for any passive clamp;\nlow-current clamp/transient/timing qualification remains open. D1 suppresses\nthe coil's voltage spike during turn-off.\n\nK1B and K1 are parts of ONE physical relay, not two separate components. The\npanel switch carries only the small gate-control current.\n\nMain OFF cuts power; it does not automatically shut down Orin gracefully. Shut\ndown Orin before normal main OFF.",
+    "at": [
+      "25.4",
+      "213.36",
+      "0"
+    ],
+    "uuid": "76d5fe9a-6d8f-40ac-97f1-f25626703041"
+  },
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "SCALED SYSTEM-BUS VOLTAGE FOR STM MONITORING\n\nR3 and R4 divide SYS_BUS_POS into a lower voltage at SYS_BUS_SENSE_DIV for the\nplanned STM measurement input.\n\nWith R3 = 47 kOhm and R4 = 10 kOhm: sense voltage = bus voltage x 10 / 57. For\nexample, a 14.6 V bus produces approximately 2.56 V.\n\nC1 filters rapid disturbances at the divider midpoint.\n\nThis measures the switched system bus, not raw battery voltage when K1 is\nopen. It is a measurement signal, not a power output or a safety interlock.",
+    "at": [
+      "300.99",
+      "191.98",
+      "0"
+    ],
+    "uuid": "bc3ab1b1-9c29-4586-97c7-596324b95201"
+  },
+  {
+    "sheet": "01_pack_entry.kicad_sch",
+    "text": "BATTERY INPUT AND ONBOARD MAIN FUSE\n\nJ1 brings PACK_RAW_POS and PACK_NEG onto the board.\nF1 is a replaceable Littelfuse0299030.TXN MAXI30A32V fuse,\nmounted in Keystone3555-2 PCB holder. No external MIDI loop.\nF1.1 RAW+ -> fuse -> F1.2 FUSED+. BOTH POSITIVE.\nNeither pole is PACK_NEG. Do not bridge the fuse poles.\n\n30A is provisional: validate hot current, inrush and fault duty.\nKeep J1-to-F1 raw-positive copper short and protected.\nAn onboard fuse does not protect battery wiring upstream of it.",
+    "at": [
+      "300.99",
+      "20.32",
+      "0"
+    ],
+    "uuid": "81609718-4a11-43f3-85c4-bd81b20701d4"
+  },
+  {
+    "sheet": "02_branch_fuses.kicad_sch",
+    "text": "BRANCH FUSES - POWER DISTRIBUTION AND PROTECTION\n\nThis sheet splits SYS_BUS_POS, received from the master\nrelay and pack shunt, into separately fused power branches.\n\nF3 - DRIVE:\nFeeds the Drive Safety circuit and then the motor driver.\nThe fuse protects the branch against excessive current;\nthe drive safety contact separately switches motor power.\n\nF4 - ARM:\nFeeds MOD1, the converter producing the arm's 7.5 V supply.\nThis fuse protects the converter input branch. Arm output\nswitching and output-fuse protection are handled separately.\n\nF6 - ORIN:\nFeeds MOD2, the dedicated Orin power converter.\nOrin remains powered during actuator E-stop, provided main\npower remains on. Shut down Orin before normal main OFF.\n\nF7 - LOGIC:\nFeeds U3, the 5 V logic converter supplying the planned\nPCB-B and panel branches and monitoring circuitry.\nInput-fuse protection does not replace the separate\n5 V output-branch protection.\n\nF8 - USB:\nFeeds MOD3, the dedicated powered-USB-hub converter.\nHub output protection and controlled switching are handled\ndownstream. Populate F8 for the intended USB supply path;\nits nominal5 A rating still needs hot/inrush qualification.\n\nF9 - SAFETY CONTROL:\nFeeds the panel mushroom's two independent NC\ncoil/control paths; NO physical UI Disable contact. It carries control-circuit current, not\nmotor load current. Monitoring electronics are powered\nfrom the regulated logic supplies elsewhere.\n\nIMPORTANT:\nFuses open according to their current-versus-time\ncharacteristics. They do not regulate voltage, clamp\ncurrent to their marked rating, or replace E-stop contacts.\n\nAll ratings are provisional. Final selection must consider\nload and startup current, wiring, connectors, and\ncoordination with the main fuse. A branch fault is not\nguaranteed to leave the other branches powered until this\ncoordination has been verified.",
+    "at": [
+      "215.646",
+      "74.93",
+      "0"
+    ],
+    "uuid": "95ce9be9-c376-4d46-a9e7-aca0c00359a2"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "ELECTRONIC SWITCH FOR THE DRIVE RELAY COIL\n\nDRIVE_ESTOP_OK_POS feeds Q2 gate through R5. With the NC emergency loop closed\nand power inhibit LOW, Q2 completes the coil-current path:\n\nDRIVE_ESTOP_OK_POS -> K3B -> Q2 -> PACK_NEG\n\nThe energized coil closes K3. Q2 carries coil current, not motor current. No\nholding contact.\n\nR5 limits feed current, including during inhibit. R6 pulls the gate low when\nthe feed disappears. D5 clamps gate voltage. K3B represents the coil inside the\nselected relay, not a separate part. Exact relay, MOSFET and ratings remain\nprovisional.",
+    "at": [
+      "300.99",
+      "20.32",
+      "0"
+    ],
+    "uuid": "1cd1c65d-cf7e-4c3f-a901-9b829aa95378"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "HARDWIRED DRIVE EMERGENCY STOP\n\nPanel IDEC XW1E-BV412MR: one independent NC contact dedicated to drive.\nJ9.3 feed -> NC -> J9.4 DRIVE_ESTOP_OK_POS. Press/open removes coil power\nindependently of STM, Orin and UI. Panel supported, not PCB-A mounted.\n\nRelease restores POWER if inhibit LOW; UI Disable stops motion, not power.\nNC duty and actual suppressed release/endurance require qualification.\nReturned voltage and separate auxiliary NO do not prove contact integrity.",
+    "at": [
+      "300.99",
+      "57.62",
+      "0"
+    ],
+    "uuid": "37047f3e-0592-4770-8101-ee4ef0322111"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "DRIVE MOTOR POWER SWITCHING\n\nK3 connects DRIVE_FUSED_POS to DRIVE_SW_POS, supplying the motor driver when\nK3B is energized. K3 and the relay coil K3B belong to the same selected\nrelay/contactor. K4 self-hold is removed.\n\nOpening K3 interrupts the normal battery feed, without intentionally switching\noff logic or Orin. Driver power may return before UI motion Enable.\n\nRemoving power does not guarantee immediate stop. Consider coasting,\nregeneration and stored energy. Relay/contact ratings and release time need\nreview.",
+    "at": [
+      "300.99",
+      "84.32",
+      "0"
+    ],
+    "uuid": "536022fd-ab77-422b-870a-6e42f6d7ff58"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "RELAY TURN-OFF VOLTAGE SUPPRESSION\n\nD4 SMAJ24CA is bidirectional suppression across the K3 coil; it limits the\nturn-off spike without an ordinary slow-release flyback substitution.\nCatalog supply + clamp screen: 14.7 + 38.9 = 53.6V; Q2 PMV280ENEA is 100V.\nR5 is a 0.75W 1206 high-power part for negative coil-node stress as well.\n\nThese are static selection screens, not measured waveforms or release time.\nValidate inductive energy, repetition, overshoot and emergency interruption.",
+    "at": [
+      "300.99",
+      "117.38",
+      "0"
+    ],
+    "uuid": "76a3b250-f04d-4d0e-8ee0-d2918ce403a2"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "DRIVE OUTPUT VOLTAGE INDICATOR\n\nR10 and LED D6 connect to DRIVE_SW_POS. R10 limits LED current; D6 lights when\nsufficient voltage is present on the switched drive output.\n\nThis indicates output voltage, not motor movement, software permission, or\nverified relay-contact position. Stored or externally supplied energy can also\nkeep the output energized.",
+    "at": [
+      "300.99",
+      "148.32",
+      "0"
+    ],
+    "uuid": "96ad4ade-4a15-4a06-8d50-dbc5746fdd4b"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "AUTOMATIC POWER / SEPARATE UI MOTION PERMISSION\n\nMain ON + mushroom released + inhibit LOW: K3 energizes without a start button\nor self-hold. Emergency release restores POWER, not motion.\n\nSTM must latch drive motion DISABLED after boot, reset, emergency or fault\nrecovery. Fresh UI Enable permits only fresh commands after readiness checks.\nUI Disable stops and rejects motion, power stays ON.\n\nFirmware changes deferred until board design. PWM reset/boot conditioning\nbelongs on PCB-B. DO NOT OPERATE WITH UNCHANGED FIRMWARE. Controller-loss\nresponse still needs qualification.",
+    "at": [
+      "300.99",
+      "172.9",
+      "0"
+    ],
+    "uuid": "ba25d37b-849b-4468-aad5-865fb147e5ba"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "DRIVE OUTPUT VOLTAGE MEASUREMENT\n\nR8 and R9 scale DRIVE_SW_POS down to DRIVE_BUS_SENSE_DIV for the planned STM\nmeasurement input.\n\nWith R8 = 47 kOhm and R9 = 10 kOhm: sense voltage = drive-bus voltage x 10 /\n57.\n\nC4 filters rapid voltage disturbances at the sense node.\n\nThis lets STM monitor voltage after the drive contact and report it to the\ndisplay. It does not measure individual motor current or prove a safe stopped\nstate.",
+    "at": [
+      "300.99",
+      "205.96",
+      "0"
+    ],
+    "uuid": "d2ef513c-6081-431d-b6e0-81b79da9f188"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "PCB-A LOCAL DRIVE RAIL INDICATOR\nR10 and D6 in series; power present, NOT motion permission.",
+    "at": [
+      "205.74",
+      "101.6",
+      "0"
+    ],
+    "uuid": "d5d15f75-a9b5-47af-9b6f-d0cdb7f7bead"
+  },
+  {
+    "sheet": "03_drive_safety.kicad_sch",
+    "text": "DRIVE POWER INHIBIT - NOT UI DISABLE\n\nDRIVE_INHIBIT_HI HIGH drives Q3 through R11. Q3 pulls Q2 gate LOW and releases\nthe power relay. R7 pulls Q3 gate LOW when its input is undriven. With inhibit\nLOW and emergency return present, the drive relay energizes automatically.\n\nRetained for an explicit power-removal function. Do not use it for ordinary UI\nmotion Disable. STM owns motion permission and safe PWM outputs. Reset/cable\nloss does not assert this inhibit. This is not a completed controller-loss\ninterlock. Drawn circuitry and parts are not safety-qualified.",
+    "at": [
+      "25.4",
+      "213.36",
+      "0"
+    ],
+    "uuid": "db133eac-75de-446a-8d7d-f309085135d4"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "ELECTRONIC SWITCH FOR THE ARM RELAY COIL\n\nARM_ESTOP_OK_POS feeds Q4 gate through R12. With emergency NC closed and power\ninhibit LOW, Q4 completes the relay-coil current path:\n\nARM_ESTOP_OK_POS -> K5B -> Q4 -> PACK_NEG\n\nThe energized coil closes K5. No holding contact. Q4 carries coil current, not\nservo load current. R12 limits feed current, including during inhibit. R13\npulls the gate low when the feed disappears. D8 clamps gate voltage. K5B\nrepresents the coil inside K5, not a separate purchased inductor. Relay/MOSFET\nduty/thermal/suppression remain HOLD.",
+    "at": [
+      "300.99",
+      "59.74",
+      "0"
+    ],
+    "uuid": "32a0ca4a-25a7-4a14-8ee7-a397b57bf7a7"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "ARM OUTPUT DISCHARGE RESISTOR\n\nR17 connects ARM_PWR_OUT_POS to PACK_NEG and provides a continuous discharge\npath for downstream capacitance.\n\nAfter K5 opens, it helps residual output voltage decay. While power is on, it\ndraws a small continuous current.\n\nThe discharge time depends on total connected capacitance and any other\nsources feeding the output. The provisional 1 kOhm value does not guarantee\nrapid or safety-rated discharge.\n\nR17 is not a servo brake or a regenerative-energy dump.",
+    "at": [
+      "300.99",
+      "92.8",
+      "0"
+    ],
+    "uuid": "450addfc-7503-4a6d-96ab-cec0c32ad3e0"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "ARM OUTPUT OVERCURRENT PROTECTION\n\nThe arm power path is:\n\n7.5 V converter -> F5 -> K5 -> RSH2 -> ARM_PWR_OUT_POS\n\nF5 is ahead of the safety relay and shunt, protecting the regulated arm supply\npath and downstream output wiring. F4 separately protects the converter's\nbattery-voltage input branch.\n\nThe shown 7.5 A rating is provisional. Fuse operation must be coordinated with\nthe converter's current limit, servo startup demand, wiring and connector\nratings.\n\nF5 is not an electronic current limiter and does not replace the relay's\ncommanded power disconnection.",
+    "at": [
+      "300.99",
+      "20.32",
+      "0"
+    ],
+    "uuid": "8c42f403-4b91-41fd-b9e0-9a9f87529ba3"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "ARM POWER INHIBIT - NOT UI DISABLE\n\nARM_INHIBIT_HI HIGH drives Q5 through R15. Q5 pulls Q4 gate LOW and releases\nK5. R14 pulls Q5 gate LOW when its input is undriven. Inhibit LOW + emergency\nreturn present gives power. Power removal may remove holding torque.\n\nUI Disable is enforced by Orin: stop/cancel and reject trajectories while\nretaining holding torque. Do not map it to this power-inhibit input. STM\nreset/cable loss does not assert this inhibit. Controller-loss/Orin timeout\nfallback remains TBD. No qualified safety interlock is implied.",
+    "at": [
+      "300.99",
+      "161.04",
+      "0"
+    ],
+    "uuid": "9d5a202b-6fcd-4165-b167-5f5aba2b955f"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "AUTOMATIC ARM POWER / ORIN MOTION PERMISSION\n\nMain ON + emergency released + inhibit LOW: K5 energizes without a physical\nstart or self-hold. User confirms power-up alone does not move SO-101; retain\na power-cycle check before commissioning.\n\nEmergency cancels trajectories and latches Orin arm permission OFF. Release\nrestores POWER only. Fresh UI Enable via STM to Orin needs acknowledged\nreadiness; no replay of old commands/trajectories. UI Disable stops/holds with\nservo torque retained.\n\nFirmware/Orin implementation is deferred. DO NOT OPERATE UNTIL THESE CONTRACTS\nARE TESTED.",
+    "at": [
+      "300.99",
+      "189.86",
+      "0"
+    ],
+    "uuid": "b074ec5a-6b84-471b-a4c6-a287910eb748"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "ARM POWER SWITCHING\n\nF5 feeds K5 from the 7.5 V converter. K5 connects the fused supply to RSH2\nand ARM_PWR_OUT_POS when relay coil K5B is energized. K5 and K5B are one\nrelay assembly. K6 auxiliary self-hold is removed.\n\nEmergency NC opening releases K5 independently of STM, Orin and UI;\nlogic/compute stay powered. Release restores power when inhibit is LOW.\n\nUI Disable is Orin stop/hold with torque retained. Emergency power removal can\nremove holding torque. The arm or payload may fall under gravity. Power\ninterruption is not a mechanical brake.",
+    "at": [
+      "300.99",
+      "127.98",
+      "0"
+    ],
+    "uuid": "bab59c79-1346-4e29-8e4b-269e7c48c20b"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "PCB-A LOCAL ARM RAIL INDICATOR\nR16 and D9 in series; power present, NOT motion permission.",
+    "at": [
+      "205.74",
+      "101.6",
+      "0"
+    ],
+    "uuid": "ca71c952-37df-47d9-82db-26a4c7b6eb10"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "HARDWIRED ARM EMERGENCY STOP\n\nSame IDEC XW1E-BV412MR mushroom; SECOND independent NC dedicated to arm.\nJ9.6 feed -> NC -> J9.7 ARM_ESTOP_OK_POS is coil/control voltage, NOT\narm load power or GPIO. Press/open removes coil power independently.\n\nRelease restores POWER, not permission. Orin owns UI arm stop/hold/Enable.\nNC duty and suppressed release/endurance require qualification.\nAuxiliary NO/EOL remains a separate floating status circuit, not proof of NC.",
+    "at": [
+      "25.4",
+      "213.36",
+      "0"
+    ],
+    "uuid": "f2234ed1-9f9b-4acf-8317-59f7cde893a8"
+  },
+  {
+    "sheet": "04_arm_safety.kicad_sch",
+    "text": "ARM-BRANCH CURRENT MEASUREMENT\n\nRSH2 is a very low-resistance shunt in the arm supply path. Current flowing\nthrough it produces a small voltage proportional to the total downstream\nbranch current.\n\nARM_SHUNT_KELVIN_P and ARM_SHUNT_KELVIN_N carry this voltage to the INA226\ncircuit on Current Monitoring. These sense connections do not carry servo load\ncurrent.\n\nThis measures the combined arm-branch current, not individual servo currents.\nIt also includes the small downstream indicator and discharge-resistor\ncurrents, but excludes the separately supplied relay coil.",
+    "at": [
+      "142.24",
+      "213.36",
+      "0"
+    ],
+    "uuid": "f66e535d-7b31-4ccd-b53a-218bd31f93c6"
+  },
+  {
+    "sheet": "05_current_monitoring.kicad_sch",
+    "text": "SYSTEM AND ARM VOLTAGE / CURRENT / POWER\n\nU1 monitors the system supply using shunt RSH1. U2 monitors the arm supply\nusing shunt RSH2. The high load currents pass through the shunts, not through\nthe INA226 chips.\n\nR18/R19/C5 filter U1's Kelvin shunt-sense inputs. R20/R21/C6 provide the same\nfiltering for U2. The small shunt voltage allows current calculation when the\ncorrect shunt calibration is configured.\n\nR22/C7 filter SYS_BUS_POS for U1's voltage input. R23/C8 filter\nARM_PWR_OUT_POS for U2's voltage input, after the arm relay and output fuse.\nThese are filters, not voltage dividers or complete overvoltage protection.\n\nU1 excludes the upstream master-control/coil branch. U2 measures combined\narm-branch current, including the output LED and discharge resistor, not\nindividual servo currents.\n\nThe monitors provide readings; they do not cut power.",
+    "at": [
+      "300.99",
+      "20.32",
+      "0"
+    ],
+    "uuid": "0ace8b97-f3c9-4435-9f9a-da4abe6de3f9"
+  },
+  {
+    "sheet": "05_current_monitoring.kicad_sch",
+    "text": "ORIN / USB MONITORS:\n\nSTM reads measurements periodically over I2C. ALERT outputs intentionally\nunused. Fault-current protection is provided separately.",
+    "at": [
+      "300.99",
+      "68.22",
+      "0"
+    ],
+    "uuid": "1397bdac-7526-417a-8267-9ffc1902dcd1"
+  },
+  {
+    "sheet": "05_current_monitoring.kicad_sch",
+    "text": "FOUR INA226 MONITORS / FIXED ADDRESS STRAPS\n\nLOGIC_3V3 supplies U1,U2,U7,U8; PACK_NEG return. C9/C10/C24/C25 bypass\nindividual VS supplies; C11 bulk. Bus-voltage inputs are NOT IC operating\nsupplies. U1:A1=GND,A0=GND =>0x40. U2:A1=GND,A0=VS =>0x41. U7:A1=VS,A0=GND\n=>0x44. U8:A1=VS,A0=VS =>0x45. These are fixed straps, NOT JP1-JP4 jumpers.\nFour distinct addresses share I2C; calibration/shunt selection remains TBD.",
+    "at": [
+      "300.99",
+      "84.32",
+      "0"
+    ],
+    "uuid": "26271edf-fb9b-453e-ac86-56bf7500598a"
+  },
+  {
+    "sheet": "05_current_monitoring.kicad_sch",
+    "text": "INA226 ARM 0x41 provisional",
+    "at": [
+      "102.4733",
+      "135.89",
+      "0"
+    ],
+    "uuid": "3f2186d1-aa41-44a7-a3c5-9dbb334d42ee"
+  },
+  {
+    "sheet": "05_current_monitoring.kicad_sch",
+    "text": "DIAGNOSTIC TEST POINTS\n\nTP1 / TP2: Pack / arm alert signals. TP3 / TP4: Pack shunt Kelvin positive /\nnegative. TP5 / TP6: Arm shunt Kelvin positive / negative. TP15 / TP16: USB\nshunt; TP17 / TP18: Orin shunt.\n\nKelvin points are not ground. Use suitable differential measurement; never\nconnect a grounded probe clip to them.\n\nValues and protection remain subject to final validation.",
+    "at": [
+      "300.99",
+      "106.78",
+      "0"
+    ],
+    "uuid": "443b4bd5-f46c-4bfd-87fc-832cd90b02be"
+  },
+  {
+    "sheet": "05_current_monitoring.kicad_sch",
+    "text": "STM COMMUNICATION AND ALERTS\n\nI2C_SCL and I2C_SDA connect all four monitors to STM. R24 pulls SDA high; R25\npulls SCL high, both to 3.3 V. Account for any additional pull-ups on PCB-B.\n\nSTM must configure calibration and read the measurements for logging and the\nplanned display. Missing or stale readings mean unknown, not zero current or\nhealthy power.\n\nPACK_MON_ALERT_N and ARM_MON_ALERT_N are intended active-low notifications of\nconfigured conditions. R26 and R27 pull these open-drain signals high.\n\nAlerts require firmware configuration and do not directly open a relay. They\ndo not replace hardwired stopping.",
+    "at": [
+      "300.99",
+      "135.6",
+      "0"
+    ],
+    "uuid": "f81f9679-9423-4172-b224-f6ca66bd536f"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "ORIN PROTECTED BATTERY FEED - SHEET 08\n\nF6 feeds U14 TPS259824L input protection directly from the battery branch.\nU14 -> ORIN_CONV_OUT_POS -> RSH3 -> Orin carrier supply.\nThe former MOD2 boost converter and its 19 V output are removed.\nMain ON supplies compute; actuator emergency stop leaves compute powered.\nCarrier operating range, low-battery behavior, inrush, fault coordination,\nvoltage drop and hot thermal performance still require qualification.",
+    "at": [
+      "300.99",
+      "116.12",
+      "0"
+    ],
+    "uuid": "0d3b5f47-5a55-412b-9d4c-00c98b737b05"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "INTEGRATION SCOPE AND HOLDS\n\nOrin/USB converter circuits are integrated; MOD1 retains its regulator module.\nMOD1 now uses two fixed terminals instead of pluggable Phoenix headers.\nAll sheets describe one physical PCB-A. No alternate feed or protection bypass.\nStandalone converter projects remain test/reference designs.\nUSB OV/RevB/startup candidates are NOT included; R45 stays 33.2 kOhm.\n8 A converter reserve does not guarantee the nominal 6 A protected hub path.\nCarrier/hub limits, inrush, thermal/current, layout and startup/backfeed remain\nqualification tasks. No fabrication or energizing approval.",
+    "at": [
+      "300.99",
+      "154.94",
+      "0"
+    ],
+    "uuid": "10ccd730-c1f9-48de-b7c4-f98b9dc7e1c5"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "ARM 7.5 V CONVERTER INTERFACE\n\nMOD1 represents TWO fixed Wurth 691137710002 terminal blocks on PCB-A.\nIt does not represent the REES52 module body or mounting holes.\nInput block: pins 1 IN+ / 2 IN-. Output block: pins 3 OUT+ / 4 OUT-.\nShort wires connect the existing XL4016E1 module; no mating plugs are used.\nThe module may sit above PCB-A on standoffs after its hole pattern is verified.\n\nInput ARM_CONV_FUSED_POS; output ARM_7V5_UNSW_POS feeds K5 on Arm Safety.\nThe converter can stay energized when emergency contacts remove arm power.\nTP7 measures voltage before K5.\n\nVerify 7.5 V setting, mounting, cooling, polarity and load before use.",
+    "at": [
+      "300.99",
+      "74.58",
+      "0"
+    ],
+    "uuid": "1580a251-1b0f-4818-9af6-db1a05a45fd5"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "5 V LOGIC POWER SUPPLY\n\nU3 converts LOGIC_CONV_FUSED_POS into LOGIC_5V. It is a switching regulator:\nit delivers short pulses of energy through L4 to maintain the output voltage.\n\nL4 stores energy and smooths the output current. D10 provides a path for\ninductor current while U3's internal switch is off.\n\nC12 provides input bulk energy storage. C13 bypasses fast input disturbances.\nC14 smooths the output voltage. C15 provides additional high-frequency output\nbypassing.\n\nU3 pin 2 is the pulsing switching node, LM2596_SW, not the regulated 5 V\noutput. Pin 4 senses LOGIC_5V after L4 to regulate the output. Pin 5 is\ngrounded so the converter remains enabled while its input supply is present.\n\nLOGIC_5V is intended to feed the protected PCB-B and panel branches, plus the\nmonitoring supply. U5/U6 protected branches are drawn; limits remain\nprovisional.\n\nTP8 measures LOGIC_5V. Component values, layout and continuous-current\ncapability require validation.",
+    "at": [
+      "300.99",
+      "20.32",
+      "0"
+    ],
+    "uuid": "3b07fab6-a460-4d15-ab9c-e235ca917f20"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "LOGIC-RAIL VOLTAGE FEEDBACK TO STM\n\nR28/R29 divide LOGIC_5V down to LOGIC_5V_SENSE_DIV. C18 filters the signal;\nTP12 provides measurement access.\n\nR30/R31 divide LOGIC_3V3 down to MON_3V3_SENSE_DIV. C19 filters the signal;\nTP13 provides measurement access.\n\nBoth dividers use 47 kOhm above and 10 kOhm below: sense voltage = rail\nvoltage x 10 / 57.\n\nThese signals allow STM to monitor the PCB-A supply voltages. They do not\nmeasure load current or control the regulators.\n\nThe 3.3 V measurement is of PCB-A's monitoring rail, not the STM's local 3.3 V\nsupply.\n\nTP11 provides the common PACK_NEG reference. ADC compatibility and\nunpowered-STM backfeed behavior remain part of the final interface review.",
+    "at": [
+      "300.99",
+      "196.22",
+      "0"
+    ],
+    "uuid": "ceed3ee9-f0a0-49e9-8b95-13bfe34685a0"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "3.3 V SUPPLY FOR PCB-A MONITORING\n\nU4 reduces LOGIC_5V to LOGIC_3V3 for the INA226 monitors and associated PCB-A\ninterface circuitry.\n\nUnlike U3, U4 is a linear regulator: it dissipates the voltage difference as\nheat rather than switching energy through an inductor.\n\nC16 bypasses its input. C17 supports output stability and transient response.\nIts enable pin is tied to the input, so it operates whenever sufficient\nLOGIC_5V is available.\n\nTP9 measures this 3.3 V rail.\n\nThis is NOT the Nucleo's own 3.3 V supply. Do not connect the two regulator\noutputs together.",
+    "at": [
+      "18.796",
+      "247.65",
+      "0"
+    ],
+    "uuid": "f9ecdd73-feb9-444b-b976-226833e60a90"
+  },
+  {
+    "sheet": "06_regulators_logic.kicad_sch",
+    "text": "INTEGRATED USB CONVERTER - SHEET 09\n\nMOD3 is TPS56836RPAR with Bourns3.3uH L5 and local support.\nF8 -> converter -> USB_5V -> U9 -> RSH4 -> J6/hub is retained.\nLocal EN divider gives normally-ON supply; STM service cycling\nremains through U9/Q6. 8A reserve; protected path nominal6A.\nTPS56836 uses Out-of-Audio light-load mode; R94 selects500kHz.",
+    "at": [
+      "300.99",
+      "135.16",
+      "0"
+    ],
+    "uuid": "91e89d86-89a9-4776-8835-86697616a4c0"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "USB_HUB_PGOOD - OPTIONAL / DEFERRED",
+    "at": [
+      "147.32",
+      "138.43",
+      "0"
+    ],
+    "uuid": "117c9677-0850-45f8-9ffd-6a6241c4a490"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "ORIN_SHUTDOWN_COMPLETE",
+    "at": [
+      "151.892",
+      "145.796",
+      "0"
+    ],
+    "uuid": "17fa6d40-04d3-4daf-8a10-2a110013e6b8"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "P17 AUX_SENSE / P18 PACK_NEG: NO CONTACT + REMOTE 470-OHM EOL",
+    "at": [
+      "139.7",
+      "57.15",
+      "0"
+    ],
+    "uuid": "1e9fea8b-7b60-4ead-91b6-7162c10c2009"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "IDEC GOLD NO: 3.3 V / 7 mA CLOSED; FLOATING REMOTE 470-OHM EOL",
+    "at": [
+      "139.7",
+      "60.96",
+      "0"
+    ],
+    "uuid": "1e9fea8b-7b60-4ead-91b6-7162c10c2010"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "ORIN / RESET / SOFTWARE RELEASE GATES\n\nJ11 floating dry-contact pass-through,DNP. Carrier limits and button\nbehavior TBD. Reset pair floats to PCB-B; conditioning TBD. Controller-loss\nwatchdog UNIMPLEMENTED. UI recovery needs fresh acknowledged Enable. NOT\nFOR FABRICATION OR OPERATION.",
+    "at": [
+      "449.58",
+      "20.32",
+      "0"
+    ],
+    "uuid": "6896a467-a65a-4f80-a29f-9c54c536ba57"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "RESERVED",
+    "at": [
+      "157.226",
+      "128.016",
+      "0"
+    ],
+    "uuid": "69252419-4803-471b-8f78-93390105d4ad"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "J8 PANEL / P4\n\nCommon-anode lamps:11protected5V,6-10sinks. PCB-C one470ohm perLED\nREQUIRED. Data layer/protocol/display limits TBD. Reset12/13 floating;\nOrin15/16 floating. Aux17sense/18return,REMOTE470-ohm EOL. UI Disable stops\nmotion,not actuator power.",
+    "at": [
+      "449.58",
+      "43.2",
+      "0"
+    ],
+    "uuid": "6eb56143-7f95-4a88-b78a-b36355f4ab0d"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "RESERVED",
+    "at": [
+      "199.644",
+      "127.762",
+      "0"
+    ],
+    "uuid": "6f25efb9-52b0-4d04-a3dd-5803ea2e863a"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "J10 PCB-B / P4\n\n19status;39B-local3V3 receiver bias ONLY. B2.2k pull-down atPB10 REQUIRED.\n31/32 floating reset pair,not fault clear. 17/18 power inhibits,not UI\nDisable. 33controller-loss watchdog DEFERRED/NC. USB OFF requestHIGH;\nresetreturnsON.",
+    "at": [
+      "449.58",
+      "66.08",
+      "0"
+    ],
+    "uuid": "83282618-2699-4fc2-87f2-3722d055b4c1"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "RESERVED",
+    "at": [
+      "199.898",
+      "125.73",
+      "0"
+    ],
+    "uuid": "8634db55-f0a5-4231-b74d-e37afbe3da21"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "POWER CONNECTIONS TO ROBOT SUBSYSTEMS\n\nJ2 drive: Wurth691218410002, fixed2way,7.62mm.\nJ3 arm7.5V / J4 Orin protected battery / J6 USB5V:\nWurth691137710002, fixed2way,5.00mm. No mating plugs.\nAll four: pin1 positive; pin2 PACK_NEG. Label destination/voltage.\nJ6 is U9-protected/switchable hub POWER ONLY. J7 AUX is DNP.\nWire/torque, strain relief, fit and hot-current qualification pending.\nSource-only circuits are NOT qualified hardware.",
+    "at": [
+      "449.58",
+      "88.96",
+      "0"
+    ],
+    "uuid": "8c6e8d05-8553-42c9-9fa1-a7173b5997c7"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "J9 HARDWIRED MAIN / EMERGENCY\n\nJ9 pins: main1/2; driveNC3/4; armNC6/7; 5/8 unused. No start/self-hold.\nIDEC XW1E-BV412MR: integral 2NC + 1NO, 22mm panel /40mm red head.\nOne panel-supported mushroom; screw terminals, NOT PCB-A BOM.\nSeparate floating NO/EOL uses J8.17/.18, never the battery coil loops.\nRelease restores POWER, not motion. Actual DC duty/release remains HOLD.\nMain feed can remain live with mainOFF; physical harness release HOLD.",
+    "at": [
+      "449.58",
+      "116.08",
+      "0"
+    ],
+    "uuid": "952d946c-6e28-4b38-8975-ccf6221dc3fa"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "ORIN_POWER_REQ",
+    "at": [
+      "201.676",
+      "143.51",
+      "0"
+    ],
+    "uuid": "9afa381e-94a4-45d0-9cc0-0f2709f77496"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "LED COMMON ANODE: PROTECTED 5 V (P4)",
+    "at": [
+      "139.7",
+      "64.77",
+      "0"
+    ],
+    "uuid": "9f0fd55e-1809-479c-9d85-3f172225e284"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "HEALTH OUTPUT BUFFER\nU13 separates the comparator/reset pull-up from Q12 gate and Q13 base.\nAUX_HEALTHY_NODE is input only; AUX_BUF_OUT drives both loads.\nFail-low qualification below 1.65V remains a commissioning gate.",
+    "at": [
+      "139.7",
+      "330.2",
+      "0"
+    ],
+    "uuid": "b358d325-7648-41e7-84f0-de345573789e"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "P4 PROVISIONAL PANEL SINK DRIVERS\n\nBare common-anode LEDs on PCB-C; one 470 ohm per LED. J8.11 protected5V;\nJ8.6-10 sinks return LED current. Rail present is NOT\ntorque/motion/contact-state proof. FAULT=STM request only; controller-loss\nindication UNIMPLEMENTED.",
+    "at": [
+      "449.58",
+      "138.96",
+      "0"
+    ],
+    "uuid": "e1ec7a10-2026-4008-a001-000000000301"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "P4 AUXILIARY WINDOW / SUPPLY VALIDITY DRAFT\n\nRemote PCB-C: floating NO with 470-ohm1% EOL across contact. R63=4701%.\nNO A-side EOL; broken harness must read HIGH/open. Do not join J8.18 to\nC display/LED ground J8.2/.5: doing so masks an auxiliary return break.\nReleased1.65V; pressed/short0V; open3.3V; window0.825-2.475V nominal.\nClosed contact approx7mA; released current3.5mA. OPEN contact sees only\nabout1.65V, below IDEC3V/5mA reference: low-level reliability remains HOLD.\nU10 outputs + U11 A30 RESET_N form AUX_HEALTHY_NODE, pull-up100k.\nU13 Schmitt buffer drives R60/Q12 AND R71/Q13 on AUX_BUF_OUT.\nU11 falling threshold3.08V,200ms; rising corner approx3.189V.\nStatic normal-rail logic margin improved; full-temperature proof NOT complete.\nBelow1.65V buffer undefined. Sweep brownout and opto/receiver leakage/CTR.\nR64/C33 filter is NOT qualified cable ESD/short-to-battery protection.",
+    "at": [
+      "449.58",
+      "161.84",
+      "0"
+    ],
+    "uuid": "e1ec7a10-2026-4008-a001-000000000302"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "B-SIDE RECEIVER REQUIREMENT\n\nJ10.39 = B LOCAL3V3 ONLY; NEVER A LOGIC_3V3. External2.2k pull-down\nphysically at PCB-B PB10 is MANDATORY. A R70=100k is not a substitute for\nreceiver pull-down. VOS617A-4T:160%minCTR at5mA/5V/25C; VCEsat<=0.4V\nat5mA/2.5mA. 220 ohm optoLED/PMV20XNE draft requires actual IF/CTR\nvalidation. Shared PACK_NEG: domain separation only, NOT safety isolation.\nE-stop/invalid lamp defaults on if panel5V exists without healthy sensing.",
+    "at": [
+      "449.58",
+      "203.8",
+      "0"
+    ],
+    "uuid": "e1ec7a10-2026-4008-a001-000000000303"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "STM_ALIVE",
+    "at": [
+      "156.718",
+      "143.002",
+      "0"
+    ],
+    "uuid": "ebfc7afb-f9e6-47a3-9737-3e9b8108ea8d"
+  },
+  {
+    "sheet": "07_connectors.kicad_sch",
+    "text": "J8 / J10: RIGHT-ANGLE KEYED IDC - NEW HARNESS\nCONNFLY DS1013-20RSIB-B-0 / -40RSIB-B-0. Logical signals unchanged.\nPROJECT PCB TOP: pad1(0,0), pad2(0,2.54); odd/even pairs continue +X.\nMating direction LOCAL -Y, outward at present 180-degree placement.\nKEYTOP 3D is provisional (20-pin photo; 40-pin family inference).\nUse matched DS1016-20MA2BB / -40MA2BB sockets; verify key and every wire.\nFactory numbering, cable current/drop, strain relief and sample fit remain HOLD.",
+    "at": [
+      "35.56",
+      "350.52",
+      "0"
+    ],
+    "uuid": "9ded6611-e7c0-49d6-ac6e-ef9c2f9ba358"
+  },
+  {
+    "sheet": "08_orin_converter.kicad_sch",
+    "text": "ORIN INPUT POWER PROTECTION\n\nThis circuit supplies the Orin carrier with protected battery voltage through branch fuse F6. U14 passes the voltage through; it does not boost it to 19 V. Its output feeds RSH3 and then the Orin power connector.\n\nR112 sets U14's nominal current limit to approximately 8.1 A. R113 and R114 prevent operation when the input voltage is too low. C85 controls how gradually power turns on, reducing startup current surges.\n\nC51/C70 provide input filtering, while C83/C84 provide output filtering. D15 suppresses input voltage spikes. D16 suppresses negative voltage spikes at the output. R115 loads U14's diagnostic current-monitor output; the robot's current measurements continue to come from RSH3 and U7.\n\nU14 also provides overvoltage cutoff, short-circuit protection and thermal shutdown. Short-circuit or thermal shutdown is configured to latch OFF until input power or U14's enable is cycled. Undervoltage and overvoltage protection can recover automatically when voltage returns to the permitted range.\n\nGraceful Orin shutdown uses the separate carrier power-button interface. Component settings and startup/transient performance remain subject to prototype verification.",
+    "at": [
+      "257.81",
+      "163.322",
+      "0"
+    ],
+    "uuid": "e6e43cbe-2e56-429b-91fd-a7bde07c1b15"
+  },
+  {
+    "sheet": "09_usb_converter.kicad_sch",
+    "text": "MODE / SOFT START",
+    "at": [
+      "149.86",
+      "132.08",
+      "0"
+    ],
+    "uuid": "10af709b-50e3-4b52-b9f2-bd201cba6c14"
+  },
+  {
+    "sheet": "09_usb_converter.kicad_sch",
+    "text": "EN DIVIDER",
+    "at": [
+      "68.58",
+      "132.08",
+      "0"
+    ],
+    "uuid": "242c924c-5dcf-4384-8251-1e301c6c7f5a"
+  },
+  {
+    "sheet": "09_usb_converter.kicad_sch",
+    "text": "PROTOTYPE HOLDS: hot output, startup/backfeed, effective C and transient / OVP margins.\nAGND / PGND share PACK_NEG with quiet local star. 8A reserve does not raise protected hub limit.\nNo physical USB switch or emergency-stop coupling. U9 / Q6 normally-ON STM-off contract retained.",
+    "at": [
+      "35.56",
+      "222.25",
+      "0"
+    ],
+    "uuid": "2559abec-f573-4537-85f0-09062f97674c"
+  },
+  {
+    "sheet": "09_usb_converter.kicad_sch",
+    "text": "4.992V FEEDBACK",
+    "at": [
+      "246.38",
+      "132.08",
+      "0"
+    ],
+    "uuid": "49fea858-a5ca-4a40-a40f-8ae69691bc29"
+  },
+  {
+    "sheet": "09_usb_converter.kicad_sch",
+    "text": "OUTPUT FILTER: TWO CERAMICS\nC59/C60: 22uF25V each, 44uF nominal total.\nSame Murata pair as TI 5V/500kHz example.\n~35uF effective at 5V is typical, not worst-case.\nLoad-step, cable and U9/startup checks pending.",
+    "at": [
+      "300.99",
+      "88.9",
+      "0"
+    ],
+    "uuid": "4b72f4b6-2367-4379-9c99-f2b10ad86cab"
+  },
+  {
+    "sheet": "09_usb_converter.kicad_sch",
+    "text": "USB BUCK - TPS56836RPAR + 3.3uH - 5V / 8A RESERVE\nF8 -> converter -> existing U9 -> RSH4 -> hub. U9 nominal6A path unchanged.",
+    "at": [
+      "35.56",
+      "30.48",
+      "0"
+    ],
+    "uuid": "73e86453-03be-409e-a2a4-7e6e94914e76"
+  },
+  {
+    "sheet": "AMR_Power_Safety_A.kicad_sch",
+    "text": "UI MOTION / AUTOMATIC ACTUATOR POWER\n\nDESIGN IN PROGRESS - NOT FOR FABRICATION\n\nPanel: Main, E-stop, STM Reset, Orin request. UI controls MOTION only.\nSTM owns drive; Orin owns arm. IDEC XW1E-BV412MR mushroom: Sheet 07.\n\nMain ON + emergency released + inhibits LOW restores actuator POWER.\nEmergency removes power independently; release never grants permission.\nFresh acknowledged UI Enable required; no stale replay after reset/reconnect.\n\nK4/K6 self-hold/start removed; J9.5/.8 unused. Reset pair J8 -> J10 retained.\nU13 health buffer, 470-ohm remote EOL; physical qualification remains open.\nExisting STM boots enabled: firmware commissioning HOLD, deferred by user.",
+    "at": [
+      "350",
+      "313",
+      "0"
+    ],
+    "uuid": "1e9fea8b-7b60-4ead-91b6-7162c10c2031"
+  },
+  {
+    "sheet": "AMR_Power_Safety_A.kicad_sch",
+    "text": "PCB-A HIERARCHY - matching local labels connect sheet ports; detailed circuits remain in child sheets.",
+    "at": [
+      "25.4",
+      "12.7",
+      "0"
+    ],
+    "uuid": "4ab6ccc1-fc6b-4191-9275-76550e6710af"
+  },
+  {
+    "sheet": "AMR_Power_Safety_A.kicad_sch",
+    "text": "Qualified labels preserve existing net names; their prefixes do not assign physical-board ownership.",
+    "at": [
+      "25.4",
+      "17.78",
+      "0"
+    ],
+    "uuid": "726bb06c-47b9-44af-9ae1-31482bf10522"
+  }
+]

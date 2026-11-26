@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"lib_id\":\"Orin_Candidates:I1C2W010A120V-001-R_RAW\",\"library\":\"Orin_Candidates\",\"name\":\"I1C2W010A120V-001-R_RAW\",\"pin_count\":6,\"pins\":[{\"name\":\"VIN+\",\"number\":\"1\",\"type\":\"power_in\",\"x\":-15.24,\"y\":7.62},{\"name\":\"VIN-\",\"number\":\"2\",\"type\":\"power_in\",\"x\":-15.24,\"y\":-7.62},{\"name\":\"ON/OFF_N\",\"number\":\"3\",\"type\":\"input\",\"x\":-15.24,\"y\":0.0},{\"name\":\"VOUT-\",\"number\":\"4\",\"type\":\"power_in\",\"x\":15.24,\"y\":-7.62},{\"name\":\"TRIM\",\"number\":\"5\",\"type\":\"input\",\"x\":15.24,\"y\":0.0},{\"name\":\"VOUT+\",\"number\":\"6\",\"type\":\"power_out\",\"x\":15.24,\"y\":7.62}],\"properties\":{\"Datasheet\":\"https://product.tdk.com/system/files/dam/doc/product/power/switching-power/dc-dc-converter/specification/i1c_spec.pdf\",\"Footprint\":\"Orin_Candidates:TDK_i1C_6Pin_TOP_rev6_DRAFT\",\"Reference\":\"U\",\"Value\":\"I1C2W010A120V-001-R_RAW\"}}"
+    }
+  ],
+  "isError": false
+}

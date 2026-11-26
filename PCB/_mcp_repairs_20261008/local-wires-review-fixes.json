@@ -1,0 +1,8 @@
+{"id":"local-wires-review-fixes","operations":[
+ {"sheet":"06_regulators_logic.kicad_sch","name":"edit_schematic_component","args":{"reference":"MOD3","fieldPositions":{"Reference":{"x":170.18,"y":58.42,"angle":0,"justify":"left"},"Value":{"x":170.18,"y":61.595,"angle":0,"justify":"left"}}}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"delete_schematic_wire","args":{"start":{"x":232.41,"y":147.32},"end":{"x":198.12,"y":147.32}}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"delete_schematic_wire","args":{"start":{"x":198.12,"y":147.32},"end":{"x":198.12,"y":100.33}}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"delete_schematic_net_label","args":{"netName":"USB_HUB_EN_UVLO","position":{"x":198.12,"y":139.7}}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"add_schematic_wire","args":{"waypoints":[[232.41,147.32],[208.28,147.32],[208.28,100.33]],"snapToPins":false}},
+ {"sheet":"06_regulators_logic.kicad_sch","name":"add_schematic_net_label","args":{"netName":"USB_HUB_EN_UVLO","position":[208.28,147.32],"orientation":180}}
+]}

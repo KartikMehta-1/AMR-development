@@ -1,0 +1,530 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-19",
+  "status": "GO_FOR_BOUNDED_COPY_PLACEMENT_NOT_FINAL_ACCEPTANCE",
+  "source": {
+    "saved_main": "PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "sha256": "b395e12d0db4fd8280edc26a9886d10adc4a06af24e7df5b84fd2202a82dd9ff",
+    "copy": "PCB/_layout_converters_20261018/copy/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pcb",
+    "checkpoint": "docs/agentic/work/pcb-a-converter-placement-20261019.md",
+    "proposal": "PCB/_layout_converters_20261018/analysis/proposal-usb.json",
+    "accepted_actual_Orin8": "PCB/_layout_converters_20261018/analysis/orin-actual-replay.json",
+    "geometry_snapshot": "PCB/_layout_phase1_20261017/native-main-reopened.json",
+    "reference_svg": "PCB/_layout_phase1_20261017/native-main-front.svg"
+  },
+  "replay": {
+    "courtyard_ordered_comparisons": 3150,
+    "courtyard_overlaps": [],
+    "minimum_expanded_courtyard_gap": [
+      0.18999999999999773,
+      [
+        "C60",
+        "R94"
+      ]
+    ],
+    "reference_envelope_hits": [],
+    "text_coverage": 211,
+    "outside": [],
+    "pad_distances_mm": {
+      "C57.1_MOD3.1": 3.559844,
+      "C58.1_MOD3.18": 3.830469,
+      "C59.1_MOD3.9": 3.189435,
+      "C60.1_MOD3.10": 5.260465,
+      "R95.1_MOD3.2": 5.092289,
+      "R95.2_MOD3.3": 3.45274,
+      "R92.2_MOD3.8": 5.18497,
+      "R94.1_MOD3.12": 4.215615,
+      "C63.1_MOD3.5": 5.316014
+    },
+    "min_raw_courtyard_gap_mm": 0.25,
+    "held_footprints": 196,
+    "pose_overlay": "Acceptedphase2eight + actualOrin8. No unaccepted14partlogicproposaloverlay.",
+    "verdict": "No proposal adjustment required by offline geometry; nativeactualpose/DRC/render/persistence gates remain."
+  },
+  "native_move_anchor_contract": {
+    "units": "mm; nativePCBcoordinates, counterclockwisefootprintangle representedbyx'=x*cos(a)+y*sin(a),y'=-x*sin(a)+y*cos(a)",
+    "known": "UUID/currentpose comesfromsavednativefootprintblocks;pad1offsetcomesfrompreservedfullpadreadback;targetpad1 is derivedafterrequestedrotation.",
+    "unknown": "InteractiveM pickupanchor dependsontheactualselection/cursor/snappingstateandcannotbeprovenfromstaticgeometryalone. Thesearegeometricanchoroffsets,notaguaranteednativeMbackendcontract.",
+    "use": [
+      "Place/querybytarget_origin_pose whennativeoperationanchorsatthefootprintorigin.",
+      "Ifactualpickupisvisiblypad1,usepad1_targetafterrotation;do nottreatpad1/bodycenterasfootprintorigin.",
+      "Ifactualpickupisvisiblybodycenter,usebody_center_target; C56bodycenteris+1.75mmrightofpin1/origin.",
+      "For1210MLCCs:at90degpad1 isorigin+(0,+1.475001),at270degorigin+(0,-1.475001).",
+      "ForC63/C64at0degpad1isorigin+(-0.95,0);R91..R95pad1isorigin+(-0.9125,0).",
+      "MOD3custompad1datumisorigin+(-2.750001,-2.925);bodycenterisorigin.",
+      "Readbackactual15posesafterplacementandrescreenratherthanforcingcosmeticexactness;correctonlyconcretecollisions/changedintent."
+    ]
+  },
+  "placement_rows": [
+    {
+      "reference": "MOD3",
+      "uuid": "664238a6-6671-445b-88e1-f33e855e5f99",
+      "starting_native_pose": [
+        390,
+        55,
+        0
+      ],
+      "target_origin_pose": [
+        237,
+        170,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -2.750001,
+        -2.925
+      ],
+      "pad1_target": [
+        234.249999,
+        167.075
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        237,
+        170
+      ]
+    },
+    {
+      "reference": "C56",
+      "uuid": "351d3874-fc47-4596-ba2a-b1044fa0d145",
+      "starting_native_pose": [
+        415,
+        50,
+        0
+      ],
+      "target_origin_pose": [
+        250,
+        165,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        0
+      ],
+      "pad1_target": [
+        250,
+        165
+      ],
+      "body_center_offset_at_target": [
+        1.75,
+        0
+      ],
+      "body_center_target": [
+        251.75,
+        165
+      ]
+    },
+    {
+      "reference": "C57",
+      "uuid": "92398152-4c8d-481b-aac8-1751b6b7fca3",
+      "starting_native_pose": [
+        415,
+        65,
+        0
+      ],
+      "target_origin_pose": [
+        232.5,
+        162.5,
+        90
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        1.475001
+      ],
+      "pad1_target": [
+        232.5,
+        163.975001
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        232.5,
+        162.5
+      ]
+    },
+    {
+      "reference": "C58",
+      "uuid": "bdaad739-ecb2-4175-9308-57c12e7e3807",
+      "starting_native_pose": [
+        430,
+        65,
+        0
+      ],
+      "target_origin_pose": [
+        242,
+        162.5,
+        90
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        1.475001
+      ],
+      "pad1_target": [
+        242,
+        163.975001
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        242,
+        162.5
+      ]
+    },
+    {
+      "reference": "C59",
+      "uuid": "7282ff0c-9e79-4dd7-9fa6-2c439cefc4d3",
+      "starting_native_pose": [
+        415,
+        80,
+        0
+      ],
+      "target_origin_pose": [
+        235,
+        177.5,
+        270
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        -1.475001
+      ],
+      "pad1_target": [
+        235,
+        176.024999
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        235,
+        177.5
+      ]
+    },
+    {
+      "reference": "C60",
+      "uuid": "1dab859d-26b1-4ed2-8eec-b5229ae1ad7e",
+      "starting_native_pose": [
+        430,
+        80,
+        0
+      ],
+      "target_origin_pose": [
+        244,
+        177.5,
+        270
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        -1.475001
+      ],
+      "pad1_target": [
+        244,
+        176.024999
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        244,
+        177.5
+      ]
+    },
+    {
+      "reference": "C61",
+      "uuid": "42b53fa9-b008-47cb-9df7-0d7ec8cfd5ab",
+      "starting_native_pose": [
+        415,
+        95,
+        0
+      ],
+      "target_origin_pose": [
+        235,
+        184.5,
+        270
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        -1.475001
+      ],
+      "pad1_target": [
+        235,
+        183.024999
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        235,
+        184.5
+      ]
+    },
+    {
+      "reference": "C62",
+      "uuid": "338b71eb-127a-40e8-9deb-2baecc77692e",
+      "starting_native_pose": [
+        430,
+        95,
+        0
+      ],
+      "target_origin_pose": [
+        244,
+        184.5,
+        270
+      ],
+      "pad1_offset_from_origin_at_target": [
+        0,
+        -1.475001
+      ],
+      "pad1_target": [
+        244,
+        183.024999
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        244,
+        184.5
+      ]
+    },
+    {
+      "reference": "C63",
+      "uuid": "c2206d3c-0968-48a5-a5f0-f21f903a2c3f",
+      "starting_native_pose": [
+        415,
+        110,
+        0
+      ],
+      "target_origin_pose": [
+        230,
+        171.5,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.95,
+        0
+      ],
+      "pad1_target": [
+        229.05,
+        171.5
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        230,
+        171.5
+      ]
+    },
+    {
+      "reference": "C64",
+      "uuid": "82f3ab45-123d-420d-80b6-2ed2c6e93b46",
+      "starting_native_pose": [
+        430,
+        110,
+        0
+      ],
+      "target_origin_pose": [
+        229,
+        181,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.95,
+        0
+      ],
+      "pad1_target": [
+        228.05,
+        181
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        229,
+        181
+      ]
+    },
+    {
+      "reference": "R91",
+      "uuid": "5bcc3b4e-4e3f-4c02-901a-be193fe410d1",
+      "starting_native_pose": [
+        380,
+        80,
+        0
+      ],
+      "target_origin_pose": [
+        225.5,
+        176,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.9125,
+        0
+      ],
+      "pad1_target": [
+        224.5875,
+        176
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        225.5,
+        176
+      ]
+    },
+    {
+      "reference": "R92",
+      "uuid": "8df3cb24-f32d-456a-8527-52ae3f7947bf",
+      "starting_native_pose": [
+        390,
+        80,
+        0
+      ],
+      "target_origin_pose": [
+        230,
+        176,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.9125,
+        0
+      ],
+      "pad1_target": [
+        229.0875,
+        176
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        230,
+        176
+      ]
+    },
+    {
+      "reference": "R93",
+      "uuid": "e8097ee2-6723-4849-a895-ce83039a31ef",
+      "starting_native_pose": [
+        400,
+        80,
+        0
+      ],
+      "target_origin_pose": [
+        224.5,
+        181,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.9125,
+        0
+      ],
+      "pad1_target": [
+        223.5875,
+        181
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        224.5,
+        181
+      ]
+    },
+    {
+      "reference": "R94",
+      "uuid": "3806bd8e-34d1-4820-8097-a394e0a740bb",
+      "starting_native_pose": [
+        380,
+        95,
+        0
+      ],
+      "target_origin_pose": [
+        244,
+        174,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.9125,
+        0
+      ],
+      "pad1_target": [
+        243.0875,
+        174
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        244,
+        174
+      ]
+    },
+    {
+      "reference": "R95",
+      "uuid": "a7b4a596-c187-4587-bddc-ee9e6c732551",
+      "starting_native_pose": [
+        390,
+        95,
+        0
+      ],
+      "target_origin_pose": [
+        230,
+        167.5,
+        0
+      ],
+      "pad1_offset_from_origin_at_target": [
+        -0.9125,
+        0
+      ],
+      "pad1_target": [
+        229.0875,
+        167.5
+      ],
+      "body_center_offset_at_target": [
+        0,
+        0
+      ],
+      "body_center_target": [
+        230,
+        167.5
+      ]
+    }
+  ],
+  "critical_pair": {
+    "references": [
+      "C60",
+      "R94"
+    ],
+    "raw_courtyard_gap_mm": 0.25,
+    "note": "Smallgriddeviationcanuseupthismargin. Rescreenactualposepairbeforefinalsaveacceptance; numericdialogcorrectiononlyifneeded."
+  },
+  "invariants": [
+    "Oneprimarynativewriter; onlyUSB15allowed; other196inclacceptedOrin8held.",
+    "Preservefootprint/padUUIDs,unitmaps/models/attributes/fields,padnets/localcustomcopper/mask/pasteandTPexclusions.",
+    "F8->MOD3->U9->RSH4->J6currentpathandcommonreturnunchanged;C64acrosscompleteupperfeedbackchain.",
+    "No library/source/circuit/rule/outline/copper/routingchange; nofabricationorhardwareclaim."
+  ],
+  "verification_required": [
+    "Currentexactdocumentbindingandpreimagehashguard",
+    "Targetedactual15pose/pad/netreadbackandsavednativepreservation",
+    "SavebeforesavedDRC/export;currentrenderedcloseviewandbody/referencegate",
+    "Saved/reopenedpersistenceandboardonlypromotion"
+  ]
+}

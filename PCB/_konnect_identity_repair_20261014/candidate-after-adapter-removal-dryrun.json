@@ -1,0 +1,124 @@
+{
+  "binary": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\konnect-src\\target\\debug\\konnect.exe",
+  "binary_sha256": "ba88c2139824e7d38a0271e5348957b8ade1dedc0e8b90074f7f3a3cc6b594e2",
+  "board": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+  "schematic": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+  "board_sha256_before": "b03c0f776c46c797e71eca9fa71d15c5d9ce51a7ddf5aab8f31c8639a0fd472c",
+  "board_sha256_after": "b03c0f776c46c797e71eca9fa71d15c5d9ce51a7ddf5aab8f31c8639a0fd472c",
+  "board_byte_preserved": true,
+  "records": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2024-11-05",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "AMR isolated sync validation",
+            "version": "1"
+          }
+        },
+        "id": 1
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "capabilities": {
+            "tools": {
+              "listChanged": true
+            }
+          },
+          "protocolVersion": "2025-06-18",
+          "serverInfo": {
+            "name": "konnect",
+            "version": "0.13.0"
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "list_toolboxes",
+          "arguments": {}
+        },
+        "id": 2
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "text": "{\"hint\":\"Only loaded toolsets contribute tools to tools/list. Call load_toolset(name) to expose a toolset's tools. Call unload_toolset(name) to prune tools you no longer need (keeps context small).\",\"loaded_count\":2,\"toolsets\":[{\"category\":\"project\",\"description\":\"Create, open, save, rename, snapshot KiCAD projects, and launch the live schematic viewer\",\"loaded\":true,\"name\":\"project\",\"tool_count\":7},{\"category\":\"project\",\"description\":\"Observe and semantically navigate exact KiCad editor, document, sheet, selection, and cross-probe context\",\"loaded\":false,\"name\":\"editor_navigation\",\"tool_count\":5},{\"category\":\"schematic\",\"description\":\"Add, edit, move, rotate, and delete schematic symbols\",\"loaded\":false,\"name\":\"sch_components\",\"tool_count\":18},{\"category\":\"schematic\",\"description\":\"Wires, net labels, power symbols, junctions, no-connects, pin-to-pin connections\",\"loaded\":false,\"name\":\"sch_wiring\",\"tool_count\":20},{\"category\":\"schematic\",\"description\":\"Buses, bus entries, and fanning a group of pins out onto a bus\",\"loaded\":false,\"name\":\"sch_bus\",\"tool_count\":4},{\"category\":\"schematic\",\"description\":\"Net connectivity, pin queries, trace paths, overlap/orphan detection\",\"loaded\":false,\"name\":\"sch_analysis\",\"tool_count\":15},{\"category\":\"schematic\",\"description\":\"Bulk add, edit, delete, and move schematic elements in one call\",\"loaded\":false,\"name\":\"sch_batch\",\"tool_count\":12},{\"category\":\"schematic\",\"description\":\"Export schematic to SVG/PDF/PNG/netlist, run ERC, and synchronize a live PCB\",\"loaded\":false,\"name\":\"sch_export\",\"tool_count\":10},{\"category\":\"schematic\",\"description\":\"Sheet files and hierarchical sheets: create a schematic file and set its page size, add/edit/move/delete/duplicate a sheet, hierarchy and page-numbering queries, import/add/edit/delete sheet pins, pin/label sync validation\",\"loaded\":false,\"name\":\"sch_hierarchy\",\"tool_count\":14},{\"category\":\"pcb\",\"description\":\"Board outline, layers, zones, mounting holes, board text, SVG logo import\",\"loaded\":false,\"name\":\"pcb_board\",\"tool_count\":13},{\"category\":\"pcb\",\"description\":\"Place, refresh, move, rotate, flip, align, duplicate and repair PCB footprints; inspect pads; inspect and edit a placed footprint's graphics\",\"loaded\":false,\"name\":\"pcb_components\",\"tool_count\":20},{\"category\":\"pcb\",\"description\":\"Traces, vias, copper pours, net classes, differential pairs, and strict Specctra SES import\",\"loaded\":false,\"name\":\"pcb_routing\",\"tool_count\":15},{\"category\":\"pcb\",\"description\":\"Placement quality and automation: score with named deductions, plan decoupling rows and BGA fanouts, first placement, force-directed refinement\",\"loaded\":false,\"name\":\"placement\",\"tool_count\":5},{\"category\":\"pcb\",\"description\":\"Gerber, PDF, SVG, 3D model, BOM, Specctra DSN, pick-and-place, DRC, DXF/GenCAD/IPC-2581/ODB++\",\"loaded\":false,\"name\":\"pcb_export\",\"tool_count\":14},{\"category\":\"library\",\"description\":\"Search, register, and author symbol and footprint libraries \u2014 create symbols and footprints, edit pads, graphics, metadata and 3D models\",\"loaded\":false,\"name\":\"library\",\"tool_count\":17},{\"category\":\"integration\",\"description\":\"JLCPCB parts database, local Freerouting MCP routing, datasheet URLs\",\"loaded\":false,\"name\":\"integration\",\"tool_count\":9},{\"category\":\"verification\",\"description\":\"DRC, design rules, layer constraints, clearance checks, KiCAD UI control (ERC is in sch_export)\",\"loaded\":false,\"name\":\"verification\",\"tool_count\":10},{\"category\":\"config\",\"description\":\"User preferences, project rules, design rules, fab constraints \u2014 call load_user_config at session start\",\"loaded\":true,\"name\":\"config\",\"tool_count\":7},{\"category\":\"review\",\"description\":\"AI-powered design audits: decoupling, connections, power rails, DFM, BOM health\",\"loaded\":false,\"name\":\"design_review\",\"tool_count\":6},{\"category\":\"templates\",\"description\":\"Reference circuit library: USB-C, LDO, buck converter, STM32, I2C, LED \u2014 verified component values\",\"loaded\":false,\"name\":\"templates\",\"tool_count\":4},{\"category\":\"manufacturing\",\"description\":\"Design-to-fab pipeline: export Gerber+BOM+positions package, validate for fab house, estimate cost\",\"loaded\":false,\"name\":\"manufacturing\",\"tool_count\":3}],\"total_tools\":228}",
+              "type": "text"
+            }
+          ],
+          "isError": false
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "load_toolset",
+          "arguments": {
+            "name": "sch_export"
+          }
+        },
+        "id": 3
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "text": "{\"loaded\":\"sch_export\",\"tools\":[{\"description\":\"Export a schematic sheet to an SVG file using kicad-cli. The result doubles as a              machine-readable geometry source: kicad-cli writes every string twice \u2014 visibly as              stroke paths, and again as an invisible <text opacity=\\\"0\\\"> element carrying x, y,              textLength, font-size and text-anchor \u2014 so text content, position and width are              checkable without rendering a pixel.\",\"name\":\"export_schematic_svg\"},{\"description\":\"Render a schematic sheet to PNG: kicad-cli SVG export rasterized in-process (deterministic stroke-font rendering, no system fonts consulted). Returns the PNG path and its actual pixel dimensions; with 'inline' true the response also carries the image as base64 so the caller can inspect its own output. Width is capped at 4096 px.\",\"name\":\"render_schematic_png\"},{\"description\":\"Capture the current render of a schematic sheet as its visual baseline, stored under the project's .konnect/baselines/ keyed by sheet name, with the source file's hash and the renderer identity recorded so a later compare can tell design drift from a stale renderer.\",\"name\":\"set_visual_baseline\"},{\"description\":\"Re-render a sheet at its stored baseline's width and report pixel drift: changed-pixel percentage against a 2% threshold, the changed region's pixel bounding box, and whether the source file changed since the baseline. 'No baseline stored' is an explicit result, not an error; a baseline made by a different renderer version is flagged, never silently trusted.\",\"name\":\"compare_visual_baseline\"},{\"description\":\"Export a schematic sheet to a PDF file using kicad-cli.\",\"name\":\"export_schematic_pdf\"},{\"description\":\"Generate a KiCAD netlist file from the schematic using kicad-cli.\",\"name\":\"generate_netlist\"},{\"description\":\"Return a human-readable JSON summary of the schematic netlist: all components, their nets, pin counts. Nets come from labels and from power symbols. Does not require kicad-cli.\",\"name\":\"export_netlist_summary\"},{\"description\":\"Run the Electrical Rules Check (ERC) on the schematic via kicad-cli and return a list of violations filtered by severity. Violation positions are millimetres on the sheet; the response's `coordinates` object says whether they were corrected for the KiCad versions that report them 100x too small, passed through, or withheld because the KiCad version could not be classified. A report that is not in kicad-cli's ERC shape is an error, never zero violations.\",\"name\":\"run_erc\"},{\"description\":\"Scan the schematic for near-miss wire endpoints (within snap_tolerance of a pin or label but not exactly on it) and snap them into place. Use dry_run to preview fixes without writing.\",\"name\":\"fix_connectivity\"},{\"description\":\"Plan or atomically apply saved schematic hierarchy changes to the live KiCad PCB. Defaults to a non-mutating dry run; apply requires its exact plan revision. Preserves placement, routing, board-only footprints, and footprint artwork. A symbol with no footprint assigned is reported under `unassigned_footprints` and the sync proceeds for every other component. A library footprint that cannot be placed, or a connected pad its footprint does not have, makes the dry run a conflict whose diagnostics name the footprint and every part that needs it.\",\"name\":\"update_pcb_from_schematic\"}],\"tools_added\":10}",
+              "type": "text"
+            }
+          ],
+          "isError": false
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "update_pcb_from_schematic",
+          "arguments": {
+            "board": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+            "schematic": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+            "dry_run": true
+          }
+        },
+        "id": 4
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": {
+          "content": [
+            {
+              "text": "{\"changes\":[],\"coverage\":{\"atomicity\":\"single_kicad_undo_commit\",\"board_only_preserved\":{\"applied\":0,\"planned\":0},\"conflicts\":{\"applied\":0,\"planned\":1},\"footprints_added\":{\"applied\":0,\"planned\":0},\"footprints_updated\":{\"applied\":0,\"planned\":0},\"hierarchy_files\":10,\"pads_reassigned\":{\"applied\":0,\"planned\":0},\"skipped_by_flag\":{\"applied\":0,\"planned\":0},\"source\":\"saved_schematic_hierarchy\",\"transport\":\"live_kicad_ipc\",\"unassigned_footprint\":{\"applied\":0,\"planned\":4}},\"diagnostics\":[{\"code\":\"unsupported_library_footprint\",\"footprint_id\":\"USB_Candidates:TI_RDF0022A_MakerLand_DRAFT\",\"message\":\"USB_Candidates:TI_RDF0022A_MakerLand_DRAFT cannot be placed (needed by MOD3): custom-shape pads are not supported by KiCad 10's typed placement path\",\"reference\":\"MOD3\",\"references\":[\"MOD3\"]}],\"plan_revision\":\"362e738588eb9bc07967b34a1e5d6397dc8c9a9da5aef4f2ab6a9ab222864ba9\",\"status\":\"conflict\",\"unassigned_footprints\":[{\"board_state\":\"absent\",\"lib_id\":\"Switch:SW_SPST\",\"reference\":\"K2\",\"symbol_path\":\"/a7b0dbf4-b4de-4305-a58d-5de0afa32578/ff639a77-4fda-4e0c-b72c-8a66b1b8c328\",\"value\":\"PRECHARGE_CONTACT_NO - DNP/TBD\"},{\"board_state\":\"absent\",\"lib_id\":\"Device:R\",\"reference\":\"RPRE1\",\"symbol_path\":\"/a7b0dbf4-b4de-4305-a58d-5de0afa32578/770c7553-e53d-4183-a062-7e6e9cd9b42c\",\"value\":\"PRECHARGE_RESISTOR - DNP/TBD\"},{\"board_state\":\"absent\",\"lib_id\":\"Connector_Generic:Conn_01x02\",\"reference\":\"J7\",\"symbol_path\":\"/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/d1ced774-a948-401f-9bc6-4e5cfa7fad32\",\"value\":\"AUX_5V_PWR\"},{\"board_state\":\"absent\",\"lib_id\":\"Connector_Generic:Conn_01x02\",\"reference\":\"J11\",\"symbol_path\":\"/850c3a96-b8e4-4d08-a0c9-92ef68f35d5d/498af0e0-3329-402c-be50-2de55ebf5f66\",\"value\":\"ORIN_POWER_BUTTON_TBD\"}],\"undo\":null}",
+              "type": "text"
+            }
+          ],
+          "isError": false
+        }
+      }
+    }
+  ],
+  "stderr": [],
+  "failure": null,
+  "process_exit": 0,
+  "scope": "actual served MCP; isolated board; dry run only"
+}

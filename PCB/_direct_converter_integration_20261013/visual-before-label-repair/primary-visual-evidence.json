@@ -1,0 +1,37 @@
+{
+  "status": "PASS_PRIMARY_BOUNDED",
+  "native_source_hashes": {
+    "AMR_Power_Safety_A.kicad_sch": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3",
+    "06_regulators_logic.kicad_sch": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2",
+    "08_orin_converter.kicad_sch": "9897a57ff5164046ad41cb62ef5252bee41f30732e937bc5d5393d00bb14bcaf",
+    "09_usb_converter.kicad_sch": "b49f15275866074b73e5f397db8ab4f6a9bdfd3806a6798b0ac73c7cfcb4bd74"
+  },
+  "overview_pngs": [
+    {
+      "path": "orin-final.png",
+      "sha256": "b444ea3ebefff0e998d9336c56c17f1982a8e163428da5ef7f4620b990c486d9",
+      "bytes": 226727
+    },
+    {
+      "path": "regulators-final.png",
+      "sha256": "d355367eda849a51ee2f7e30d6de5de45adc644edda1c37c4c9aca9fd15793e0",
+      "bytes": 882050
+    },
+    {
+      "path": "root-final.png",
+      "sha256": "c5a7e42bb6d8c95d4d16e6a297b053475a453756465ab75aec1e5aaefbac0ae1",
+      "bytes": 641071
+    },
+    {
+      "path": "usb-final.png",
+      "sha256": "bfbe75ee5a9cb17792dbcae4125ccafc08f170f34048d479ede870707259439e",
+      "bytes": 320611
+    }
+  ],
+  "width_px": 4096,
+  "close_views": 11,
+  "untouched_pages": "01,02,03,04,05,07 not re-reviewed",
+  "independent_final_review": "NOT RUN; coordinator model at capacity",
+  "physical_board": "NOT APPLIED",
+  "notes": "Overview and readable close views inspected independently of ERC; generated overlaps and orphan junction repaired then re-rendered."
+}

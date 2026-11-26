@@ -1,0 +1,297 @@
+{
+  "violations": [
+    {
+      "severity": "warning",
+      "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'",
+      "rule": "lib_footprint_mismatch",
+      "pos": {
+        "x": 60.0,
+        "y": 50.0
+      },
+      "items": [
+        {
+          "description": "Footprint R1",
+          "pos": {
+            "x": 60.0,
+            "y": 50.0
+          },
+          "uuid": "6df41a42-391e-4d44-b000-16fd983ac8ea",
+          "ownership_status": "resolved",
+          "item_kind": "footprint",
+          "layer": "F.Cu",
+          "owner": {
+            "kind": "board"
+          }
+        }
+      ]
+    }
+  ],
+  "unconnected_items": [
+    {
+      "severity": "error",
+      "description": "Missing connection between items",
+      "rule": "unconnected_items",
+      "pos": {
+        "x": 50.0,
+        "y": 50.0
+      },
+      "items": [
+        {
+          "description": "PTH pad 1 [Net-(J1-Pin_1)] of J1",
+          "pos": {
+            "x": 50.0,
+            "y": 50.0
+          },
+          "uuid": "c7f3d000-78cc-49b7-a90a-0d6764c06132",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "fd8c107d-0314-4849-8795-f033a6024793"
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(J1-Pin_1)] of C1 on F.Cu",
+          "pos": {
+            "x": 54.05,
+            "y": 60.0
+          },
+          "uuid": "d92bd977-71aa-488f-9abe-b55369585dee",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C1",
+            "uuid": "3304ff8f-3383-4e69-8db7-32642cb5d37f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "error",
+      "description": "Missing connection between items",
+      "rule": "unconnected_items",
+      "pos": {
+        "x": 59.0875,
+        "y": 50.0
+      },
+      "items": [
+        {
+          "description": "Pad 1 [Net-(J1-Pin_1)] of R1 on F.Cu",
+          "pos": {
+            "x": 59.0875,
+            "y": 50.0
+          },
+          "uuid": "179c16c1-ee36-49dd-b05b-2e0dfea02bcd",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "R1",
+            "uuid": "6df41a42-391e-4d44-b000-16fd983ac8ea"
+          }
+        },
+        {
+          "description": "PTH pad 1 [Net-(J1-Pin_1)] of J1",
+          "pos": {
+            "x": 50.0,
+            "y": 50.0
+          },
+          "uuid": "c7f3d000-78cc-49b7-a90a-0d6764c06132",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "fd8c107d-0314-4849-8795-f033a6024793"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "error",
+      "description": "Missing connection between items",
+      "rule": "unconnected_items",
+      "pos": {
+        "x": 50.0,
+        "y": 52.54
+      },
+      "items": [
+        {
+          "description": "PTH pad 2 [Net-(D1-K)] of J1",
+          "pos": {
+            "x": 50.0,
+            "y": 52.54
+          },
+          "uuid": "e5934eb7-8637-4a11-b087-5e62adba591a",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "J1",
+            "uuid": "fd8c107d-0314-4849-8795-f033a6024793"
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D1-K)] of C1 on F.Cu",
+          "pos": {
+            "x": 55.95,
+            "y": 60.0
+          },
+          "uuid": "c1f9dda5-9214-410b-9953-cb04e7d022b6",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C1",
+            "uuid": "3304ff8f-3383-4e69-8db7-32642cb5d37f"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "error",
+      "description": "Missing connection between items",
+      "rule": "unconnected_items",
+      "pos": {
+        "x": 55.95,
+        "y": 60.0
+      },
+      "items": [
+        {
+          "description": "Pad 2 [Net-(D1-K)] of C1 on F.Cu",
+          "pos": {
+            "x": 55.95,
+            "y": 60.0
+          },
+          "uuid": "c1f9dda5-9214-410b-9953-cb04e7d022b6",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "C1",
+            "uuid": "3304ff8f-3383-4e69-8db7-32642cb5d37f"
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(D1-K)] of D1 on F.Cu",
+          "pos": {
+            "x": 70.9375,
+            "y": 50.0
+          },
+          "uuid": "06b9778a-64c4-4ec6-b269-20e6d43bd4d7",
+          "ownership_status": "resolved",
+          "item_kind": "pad",
+          "owner": {
+            "kind": "footprint",
+            "reference": "D1",
+            "uuid": "7be670db-3192-46a8-9d26-d3cbf7588ba4"
+          }
+        }
+      ]
+    }
+  ],
+  "schematic_parity": [
+    {
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+      "rule": "footprint_symbol_field_mismatch",
+      "pos": {
+        "x": 55.0,
+        "y": 60.0
+      },
+      "items": [
+        {
+          "description": "Footprint C1",
+          "pos": {
+            "x": 55.0,
+            "y": 60.0
+          },
+          "uuid": "3304ff8f-3383-4e69-8db7-32642cb5d37f",
+          "ownership_status": "resolved",
+          "item_kind": "footprint",
+          "layer": "F.Cu",
+          "owner": {
+            "kind": "board"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Light emitting diode')",
+      "rule": "footprint_symbol_field_mismatch",
+      "pos": {
+        "x": 70.0,
+        "y": 50.0
+      },
+      "items": [
+        {
+          "description": "Footprint D1",
+          "pos": {
+            "x": 70.0,
+            "y": 50.0
+          },
+          "uuid": "7be670db-3192-46a8-9d26-d3cbf7588ba4",
+          "ownership_status": "resolved",
+          "item_kind": "footprint",
+          "layer": "F.Cu",
+          "owner": {
+            "kind": "board"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Field 'Description' differs (PCB: '', Schematic: 'Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+      "rule": "footprint_symbol_field_mismatch",
+      "pos": {
+        "x": 50.0,
+        "y": 50.0
+      },
+      "items": [
+        {
+          "description": "Footprint J1",
+          "pos": {
+            "x": 50.0,
+            "y": 50.0
+          },
+          "uuid": "fd8c107d-0314-4849-8795-f033a6024793",
+          "ownership_status": "resolved",
+          "item_kind": "footprint",
+          "layer": "F.Cu",
+          "owner": {
+            "kind": "board"
+          }
+        }
+      ]
+    },
+    {
+      "severity": "warning",
+      "description": "Missing symbol field 'Evaluation' in footprint",
+      "rule": "footprint_symbol_field_mismatch",
+      "pos": {
+        "x": 60.0,
+        "y": 50.0
+      },
+      "items": [
+        {
+          "description": "Footprint R1",
+          "pos": {
+            "x": 60.0,
+            "y": 50.0
+          },
+          "uuid": "6df41a42-391e-4d44-b000-16fd983ac8ea",
+          "ownership_status": "resolved",
+          "item_kind": "footprint",
+          "layer": "F.Cu",
+          "owner": {
+            "kind": "board"
+          }
+        }
+      ]
+    }
+  ]
+}

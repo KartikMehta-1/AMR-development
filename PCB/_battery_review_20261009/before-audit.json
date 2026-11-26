@@ -1,0 +1,480 @@
+{
+  "native_source_hashes": {
+    "01_pack_entry.kicad_sch": "c4749df38e346c438c54a1dd8bd636ed093b9136f712c78c62576516cf0c6bdf",
+    "02_branch_fuses.kicad_sch": "7c3c4a0200e5a739b18d0c8f0793a6f095339090011c77dc87d6a8b528f18b97",
+    "03_drive_safety.kicad_sch": "a3adf25d18a9a4d41e880dfe0bfe5310620faa331b6370f9b4ddf2a04dfc27d2",
+    "04_arm_safety.kicad_sch": "22ac9fdf8174682d113b698f2df955bea767d3c9ffeabd9ecf591a43fba0bc35",
+    "05_current_monitoring.kicad_sch": "c3d6ea68da5999018ea1d5668a60b1775fc007d20b3d37067b671f713e80d2f0",
+    "06_regulators_logic.kicad_sch": "10afc548c87d6713543eb8fb49f537f0422f19e51a7e8276e1068757922fd20f",
+    "07_connectors.kicad_sch": "3ee5836c7da28d2ded23263d1a64dc741be0a55c7dee75bc74eeec692170e5fc",
+    "AMR_Power_Safety_A.kicad_sch": "bf3f6b56ccc4419c51cad3a88954d1945a3306f8f3657ec869fb84620aab577e",
+    "AMR_Power.kicad_sym": "8e1206f995e273870e0332c12edcf48e0062bac7e2931f12b26b2943c8806c42",
+    "AMR_Power.bak": "47be67f68803a51bdc3b42702708113882639847026405cee53c1b29601bcb0f",
+    "AMR_Power_Safety_A.kicad_pcb": "3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b",
+    "AMR_Power_Safety_A.kicad_pro": "c21b949025ee96d690ae91b4220e6cc2efed4812bb47f6a5475d9d21a4c43e68",
+    "AMR_Power_Safety_A.kicad_prl": "8be2b3b077296f451e2c99376b562feb57edd45dad178973826113514e5060a0",
+    "sym-lib-table": "696c774244cb85b055f0785e58bf8147fc7bbdeca1cf90cc4f725d392fe83f78"
+  },
+  "native_unchanged_during_audit": true,
+  "components": 195,
+  "named_nets": 135,
+  "erc_violations": 0,
+  "changed_components_vs_relay_review": [],
+  "changed_nets_vs_relay_review": [],
+  "calculations": {
+    "assumptions": "All scenarios are algebraic screens, NOT measurements or simulations. 14.6V retained 4S LiFePO4 design assumption; coil initial temperatures and 0.00393/C copper model do not define the robot ambient requirement. Coil self-heating, harness drop and temperature-dependent zener curves omitted. 11.4V zener point is a 25C datasheet-point illustration, not a hot clamp bound. 344pF RC uses typical nonlinear-device capacitance and is not switching timing proof. Battery power retains unqualified historical5W control allowance; drive currents are hypothetical branch-input cases, not motor ratings. Fuse24A is maker typical load figure at65C, not an electronic cutoff or guaranteed clearing threshold.",
+    "photo_nominal_energy_Wh": 230.4,
+    "photo_3C_arithmetic_A": 54,
+    "coil_scenarios": [
+      {
+        "initial_coil_C": -20,
+        "reference_R_factor": 1.0,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 86.8084,
+            "power_W": 2.4555227374309396
+          },
+          "K3_CP": {
+            "R_ohm": 189.63,
+            "power_W": 1.1240837420239413
+          },
+          "K5_CPH": {
+            "R_ohm": 269.696,
+            "power_W": 0.7903713811105837
+          }
+        },
+        "total_W": 4.369977860565465
+      },
+      {
+        "initial_coil_C": -20,
+        "reference_R_factor": 0.9,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 78.12756,
+            "power_W": 2.7283585971454887
+          },
+          "K3_CP": {
+            "R_ohm": 170.667,
+            "power_W": 1.248981935582157
+          },
+          "K5_CPH": {
+            "R_ohm": 242.7264,
+            "power_W": 0.8781904234562041
+          }
+        },
+        "total_W": 4.85553095618385
+      },
+      {
+        "initial_coil_C": 0,
+        "reference_R_factor": 1.0,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 94.9042,
+            "power_W": 2.2460544422691515
+          },
+          "K3_CP": {
+            "R_ohm": 207.315,
+            "power_W": 1.0281938113498783
+          },
+          "K5_CPH": {
+            "R_ohm": 294.848,
+            "power_W": 0.7229487736053831
+          }
+        },
+        "total_W": 3.997197027224413
+      },
+      {
+        "initial_coil_C": 0,
+        "reference_R_factor": 0.9,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 85.41378,
+            "power_W": 2.495616046965724
+          },
+          "K3_CP": {
+            "R_ohm": 186.5835,
+            "power_W": 1.1424375681665313
+          },
+          "K5_CPH": {
+            "R_ohm": 265.3632,
+            "power_W": 0.8032764151170924
+          }
+        },
+        "total_W": 4.441330030249348
+      },
+      {
+        "initial_coil_C": 20,
+        "reference_R_factor": 1.0,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 103.0,
+            "power_W": 2.069514563106796
+          },
+          "K3_CP": {
+            "R_ohm": 225.0,
+            "power_W": 0.9473777777777778
+          },
+          "K5_CPH": {
+            "R_ohm": 320.0,
+            "power_W": 0.666125
+          }
+        },
+        "total_W": 3.683017340884574
+      },
+      {
+        "initial_coil_C": 20,
+        "reference_R_factor": 0.9,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 92.7,
+            "power_W": 2.2994606256742176
+          },
+          "K3_CP": {
+            "R_ohm": 202.5,
+            "power_W": 1.052641975308642
+          },
+          "K5_CPH": {
+            "R_ohm": 288.0,
+            "power_W": 0.7401388888888889
+          }
+        },
+        "total_W": 4.092241489871748
+      },
+      {
+        "initial_coil_C": 60,
+        "reference_R_factor": 1.0,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 119.1916,
+            "power_W": 1.7883810604102974
+          },
+          "K3_CP": {
+            "R_ohm": 260.37,
+            "power_W": 0.8186811076544916
+          },
+          "K5_CPH": {
+            "R_ohm": 370.304,
+            "power_W": 0.5756351538195645
+          }
+        },
+        "total_W": 3.1826973218843535
+      },
+      {
+        "initial_coil_C": 60,
+        "reference_R_factor": 0.9,
+        "coils": {
+          "K1_CB": {
+            "R_ohm": 107.27244,
+            "power_W": 1.9870900671225527
+          },
+          "K3_CP": {
+            "R_ohm": 234.333,
+            "power_W": 0.9096456751716574
+          },
+          "K5_CPH": {
+            "R_ohm": 333.2736,
+            "power_W": 0.6395946153550717
+          }
+        },
+        "total_W": 3.5363303576492817
+      }
+    ],
+    "gate_feed_comparison": [
+      {
+        "feed_ohm": 100,
+        "zener_ideal12V_W": 0.31055999999999995,
+        "resistor_ideal12V_W": 0.06759999999999998,
+        "network_input_ideal12V_W": 0.37959999999999994,
+        "illustrative_11p4V_point_minus1pct_feed_W": 0.3671981158115811,
+        "standard_pad_Tj_at60C_ideal_C": 162.48479999999998,
+        "standard_pad_Tj_at60C_illustrative_point_C": 181.1753782178218,
+        "unclamped_gate_at10V_nominal_V": 9.99000999000999,
+        "unclamped_gate_at10V_resistor_tolerance_V": 9.989808377312036,
+        "feed_parallel_pull_ohm": 99.9000999000999,
+        "illustrative_344pF_small_signal_RC_us": 0.03436563436563436
+      },
+      {
+        "feed_ohm": 4700,
+        "zener_ideal12V_W": 0.005198297872340425,
+        "resistor_ideal12V_W": 0.001438297872340425,
+        "network_input_ideal12V_W": 0.00807659574468085,
+        "illustrative_11p4V_point_minus1pct_feed_W": 0.006553370485984767,
+        "standard_pad_Tj_at60C_ideal_C": 61.71543829787234,
+        "standard_pad_Tj_at60C_illustrative_point_C": 62.16261226037497,
+        "unclamped_gate_at10V_nominal_V": 9.551098376313275,
+        "unclamped_gate_at10V_resistor_tolerance_V": 9.542444600807734,
+        "feed_parallel_pull_ohm": 4489.01623686724,
+        "illustrative_344pF_small_signal_RC_us": 1.5442215854823307
+      }
+    ],
+    "battery_scenarios": [
+      {
+        "name": "allocated_with_arm_ceiling",
+        "output_allowances_W": {
+          "logic": 6.4,
+          "usb": 23,
+          "orin": 63,
+          "arm": 37.5
+        },
+        "assumed_efficiencies": {
+          "logic": 0.85,
+          "usb": 0.9,
+          "orin": 0.9,
+          "arm": 0.85
+        },
+        "non_drive_battery_W": 152.20261437908496,
+        "converter_loss_only_W": 17.302614379084964,
+        "rows": [
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 10.42483660130719,
+            "total_A": 10.42483660130719,
+            "margin_to_24A_typical_65C_fuse_load_A": 13.57516339869281
+          },
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 10.42483660130719,
+            "total_A": 15.42483660130719,
+            "margin_to_24A_typical_65C_fuse_load_A": 8.57516339869281
+          },
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 10.42483660130719,
+            "total_A": 20.42483660130719,
+            "margin_to_24A_typical_65C_fuse_load_A": 3.57516339869281
+          },
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 10.42483660130719,
+            "total_A": 25.42483660130719,
+            "margin_to_24A_typical_65C_fuse_load_A": -1.4248366013071898
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 11.890829248366012,
+            "total_A": 11.890829248366012,
+            "margin_to_24A_typical_65C_fuse_load_A": 12.109170751633988
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 11.890829248366012,
+            "total_A": 16.89082924836601,
+            "margin_to_24A_typical_65C_fuse_load_A": 7.109170751633988
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 11.890829248366012,
+            "total_A": 21.89082924836601,
+            "margin_to_24A_typical_65C_fuse_load_A": 2.1091707516339877
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 11.890829248366012,
+            "total_A": 26.89082924836601,
+            "margin_to_24A_typical_65C_fuse_load_A": -2.8908292483660123
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 13.836601307189541,
+            "total_A": 13.836601307189541,
+            "margin_to_24A_typical_65C_fuse_load_A": 10.163398692810459
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 13.836601307189541,
+            "total_A": 18.83660130718954,
+            "margin_to_24A_typical_65C_fuse_load_A": 5.163398692810459
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 13.836601307189541,
+            "total_A": 23.83660130718954,
+            "margin_to_24A_typical_65C_fuse_load_A": 0.1633986928104587
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 13.836601307189541,
+            "total_A": 28.83660130718954,
+            "margin_to_24A_typical_65C_fuse_load_A": -4.836601307189541
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 15.220261437908496,
+            "total_A": 15.220261437908496,
+            "margin_to_24A_typical_65C_fuse_load_A": 8.779738562091504
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 15.220261437908496,
+            "total_A": 20.220261437908498,
+            "margin_to_24A_typical_65C_fuse_load_A": 3.779738562091504
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 15.220261437908496,
+            "total_A": 25.220261437908498,
+            "margin_to_24A_typical_65C_fuse_load_A": -1.220261437908496
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 15.220261437908496,
+            "total_A": 30.220261437908498,
+            "margin_to_24A_typical_65C_fuse_load_A": -6.220261437908496
+          }
+        ]
+      },
+      {
+        "name": "converter_capacity_case",
+        "output_allowances_W": {
+          "logic": 10,
+          "usb": 40,
+          "orin": 75,
+          "arm": 37.5
+        },
+        "assumed_efficiencies": {
+          "logic": 0.85,
+          "usb": 0.9,
+          "orin": 0.9,
+          "arm": 0.85
+        },
+        "non_drive_battery_W": 188.66013071895424,
+        "converter_loss_only_W": 21.160130718954242,
+        "rows": [
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 12.921926761572209,
+            "total_A": 12.921926761572209,
+            "margin_to_24A_typical_65C_fuse_load_A": 11.078073238427791
+          },
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 12.921926761572209,
+            "total_A": 17.92192676157221,
+            "margin_to_24A_typical_65C_fuse_load_A": 6.078073238427791
+          },
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 12.921926761572209,
+            "total_A": 22.92192676157221,
+            "margin_to_24A_typical_65C_fuse_load_A": 1.0780732384277911
+          },
+          {
+            "voltage_V": 14.6,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 12.921926761572209,
+            "total_A": 27.92192676157221,
+            "margin_to_24A_typical_65C_fuse_load_A": -3.921926761572209
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 14.739072712418299,
+            "total_A": 14.739072712418299,
+            "margin_to_24A_typical_65C_fuse_load_A": 9.260927287581701
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 14.739072712418299,
+            "total_A": 19.7390727124183,
+            "margin_to_24A_typical_65C_fuse_load_A": 4.260927287581701
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 14.739072712418299,
+            "total_A": 24.7390727124183,
+            "margin_to_24A_typical_65C_fuse_load_A": -0.7390727124182987
+          },
+          {
+            "voltage_V": 12.8,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 14.739072712418299,
+            "total_A": 29.7390727124183,
+            "margin_to_24A_typical_65C_fuse_load_A": -5.739072712418299
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 17.150920974450386,
+            "total_A": 17.150920974450386,
+            "margin_to_24A_typical_65C_fuse_load_A": 6.849079025549614
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 17.150920974450386,
+            "total_A": 22.150920974450386,
+            "margin_to_24A_typical_65C_fuse_load_A": 1.8490790255496137
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 17.150920974450386,
+            "total_A": 27.150920974450386,
+            "margin_to_24A_typical_65C_fuse_load_A": -3.1509209744503863
+          },
+          {
+            "voltage_V": 11.0,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 17.150920974450386,
+            "total_A": 32.150920974450386,
+            "margin_to_24A_typical_65C_fuse_load_A": -8.150920974450386
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 0,
+            "non_drive_A": 18.866013071895424,
+            "total_A": 18.866013071895424,
+            "margin_to_24A_typical_65C_fuse_load_A": 5.1339869281045765
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 5,
+            "non_drive_A": 18.866013071895424,
+            "total_A": 23.866013071895424,
+            "margin_to_24A_typical_65C_fuse_load_A": 0.13398692810457646
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 10,
+            "non_drive_A": 18.866013071895424,
+            "total_A": 28.866013071895424,
+            "margin_to_24A_typical_65C_fuse_load_A": -4.8660130718954235
+          },
+          {
+            "voltage_V": 10.0,
+            "illustrative_drive_bus_A": 15,
+            "non_drive_A": 18.866013071895424,
+            "total_A": 33.86601307189542,
+            "margin_to_24A_typical_65C_fuse_load_A": -9.866013071895424
+          }
+        ]
+      }
+    ],
+    "main_small_zener_standard_pad_power_at60C_absolute_ceiling_W": 0.2727272727272727,
+    "revised_all_gate_inputs_plus_nominal_coils_W": 3.7072471281186163
+  },
+  "visual": "NOT VERIFIED",
+  "hardware": "NOT RUN",
+  "simulation": "NOT RUN"
+}

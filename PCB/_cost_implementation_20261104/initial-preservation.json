@@ -1,0 +1,52 @@
+{
+  "status": "FINDINGS",
+  "before_sha256": "cfb95cf67caf39bb1d0cb4954a9ffb171036170270aad00e7b671e0fdd344575",
+  "after_sha256": "ab8fcc754d467fb43666fdf89240f749721224a3257c6c5d0978ce425f86413d",
+  "old_count": 221,
+  "new_count": 221,
+  "removed_refs": [],
+  "added_refs": [],
+  "allowed_modified_refs": [
+    "F1",
+    "K1",
+    "K3",
+    "K5",
+    "L5",
+    "MOD3",
+    "R43",
+    "R44",
+    "R45",
+    "R46",
+    "R47",
+    "R48",
+    "R49"
+  ],
+  "unexpected_retained_changes": [
+    "TP1",
+    "TP10",
+    "TP11",
+    "TP12",
+    "TP13",
+    "TP14",
+    "TP15",
+    "TP16",
+    "TP17",
+    "TP18",
+    "TP19",
+    "TP2",
+    "TP20",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "TP7",
+    "TP8",
+    "TP9"
+  ],
+  "retained_pose_changes": [],
+  "board_only_root_content_identical_excluding_net_table_headers": true,
+  "findings": [
+    "Unexpected content changes in retained footprints; inspect actual deltas"
+  ],
+  "limits": "Changed footprints need separate physical pad/net/model/UUID review. Project settings and netclass deltas require separate check."
+}

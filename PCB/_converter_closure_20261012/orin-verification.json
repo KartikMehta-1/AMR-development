@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "components": 10,
+  "nets": 5,
+  "assigned_footprints": 10,
+  "raw_footprint": "Maker rev6 TOP-view nominal6-pad map; engineer1.6mm drill/3mm pad DRAFT; fit/process HOLD",
+  "erc_violations": 0,
+  "trim_pin5": "intentional NC,12V default",
+  "enable_pin3": "R1 populated0R to local common return",
+  "exact_header_copy": "PASS",
+  "native_sha256": "f8fbb5d6b3cfd289ced3c0082a02e3b548ed43cf7d193bdd8d712fc2751f1c65",
+  "netlist_sha256": "53256c2f8bbb9fa31c06100bf77cabe74efa7e5b738e6629a80320077ff254a0",
+  "hardware": "NOT RUN",
+  "routing": "NOT STARTED"
+}

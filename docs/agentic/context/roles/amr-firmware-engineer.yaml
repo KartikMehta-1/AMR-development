@@ -1,0 +1,20 @@
+schema_version: 1
+agent: amr-firmware-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own active STM control, fault handling, sensing and micro-ROS behavior."
+source_refs:
+  - docs/architecture/STM_architecture.md
+  - PCB/PCB_CONTROL_ARCHITECTURE.md
+  - STM/STM_Firmware_AMR_v2/Core/Src/control_state.c
+  - STM/STM_Firmware_AMR_v2/Core/Src/control_loop.c
+  - STM/STM_Firmware_AMR_v2/Core/Src/fault_monitor.c
+carry_forward:
+  - "Firmware migration is deferred until board design; do not assume new UI/restart behavior is implemented."
+  - "Keep deterministic faults, watchdogs, overcurrent/stall and emergency boundaries."
+next_tasks:
+  - "Prepare the later UI drive-permission, emergency-status and reset/default interface work; do not flash."
+open_questions:
+  - "How will permission loss and fresh enable be acknowledged across reset and emergency recovery?"
+last_handoff: null
+last_validation: null

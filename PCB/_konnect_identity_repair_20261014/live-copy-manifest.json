@@ -1,0 +1,184 @@
+{
+  "status": "PASS_BYTE_IDENTICAL_COPY",
+  "purpose": "Isolated live sync reproduction, never the canonical board",
+  "count": 35,
+  "source_project": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A",
+  "copy_project": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A",
+  "files": [
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch",
+      "sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\02_branch_fuses.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\02_branch_fuses.kicad_sch",
+      "sha256": "2b8dd45aeb6032be900bbc288e4da03eb50a195698ae01ac58bf3aeb813d84cc"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\03_drive_safety.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\03_drive_safety.kicad_sch",
+      "sha256": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\04_arm_safety.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\04_arm_safety.kicad_sch",
+      "sha256": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch",
+      "sha256": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch",
+      "sha256": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch",
+      "sha256": "3d4ff472a1391a548a946758182ef6460f98a0bb763ab394acde5fdb9915de64"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\08_orin_converter.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\08_orin_converter.kicad_sch",
+      "sha256": "61e680cd0707bec86ea502e9c96d7a5dec32da7b1663658cd72b8b311ee9ba13"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\09_usb_converter.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\09_usb_converter.kicad_sch",
+      "sha256": "a5da4d7cb345bd747feb6afed6dee5d425212e6f43a8fd969ed8b0761e952c0d"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_dru",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_dru",
+      "sha256": "832fa074d221a3226f12a5b8025a92d30ce9fe1b9104defe6507ea13c6d7a0b0"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+      "sha256": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_prl",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_prl",
+      "sha256": "9b1ed46eb0270704761d6fa2be2b2633f426f85dadb1deb9ede4229e42402c58"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pro",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pro",
+      "sha256": "c738c9bc640cc6d85e2e9aa3fc19824d9cd155d71422a6e45927867e8c6b7642"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+      "sha256": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.kicad_sym",
+      "sha256": "675673e26866fa0acbe30d97d0ba6e82f44c7c2113137422416a74a38d36e9f9"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-info-cache",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-info-cache",
+      "sha256": "922fc31d1238e326cfc33a3f2581fa0e18d35afa21ce1dac24a0cdf9c8c7446a"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table",
+      "sha256": "c4d1865a38a77ad07a571d838ea1018991c0a7912a3fd8d2c714eb4624946f02"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\sym-lib-table",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\sym-lib-table",
+      "sha256": "3f2aad2c7d7a9ad8f23325cc10a35702a347c7a1e125d344142015b6123b7016"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod",
+      "sha256": "4f68e2f3305c59e631ea13c3a00cb6bc8a15f1b78b8bf34310590cb57fb5ef2c"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod",
+      "sha256": "344431826f087eba13efc0e5699362b0487fc79728548cb9ca879fb834eff376"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+      "sha256": "f09afdacc6ff580ff359c957f3a41e5d08ebd53bdc853c98f1c94d9532415434"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod",
+      "sha256": "d21a34646979a635764f4b8f703186a1eef84c52f83e46ebd5f9a5a74ff4cfd7"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod",
+      "sha256": "0a1bb46168da2d2f837e36f362e0dd7ab216fb93d1264852ec04079b337cd3c8"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod",
+      "sha256": "a0609a30e0b291bb1fb8288f1317120c51a4d5364a4063a7c3643c9b2dccb621"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod",
+      "sha256": "3c91a34c849d27a6c8843abb0101fc0381005fb43709b444f9323cc15a34e3a2"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod",
+      "sha256": "186f49b1561d4578900ea30a1d9ea61c8ca90587ae24f6bd170beddf9a29bcf1"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "sha256": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod",
+      "sha256": "60a8c9f56ec27db289305e9ed977b7740180dfd5c8d2f419eb6f7deffebbf45e"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\TI_YWP0012A.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\TI_YWP0012A.kicad_mod",
+      "sha256": "b784bf65cbab4525c014357a1cf13967a5158c618a03ef0bbc0c02b08881294d"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_Candidates.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Orin_Converter\\Orin_Candidates.kicad_sym",
+      "sha256": "250151020b444cfd1ce1759ea657fa461cf36b063ef6f936e37e49bfe37ad12e"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "sha256": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\TDK_i1C_6Pin_TOP_rev6_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_Orin_Converter\\Orin_Candidates.pretty\\TDK_i1C_6Pin_TOP_rev6_DRAFT.kicad_mod",
+      "sha256": "cdea7282391d19ea158d6ae2c9edd6460076119285e745f8187ba72837d0fb5a"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_Candidates.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_USB_Converter\\USB_Candidates.kicad_sym",
+      "sha256": "a63601b8a3c075f4c5225b7e03e5da33200e03cb3b47136f0c7dbbfd05470b93"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "sha256": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050"
+    },
+    {
+      "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\TI_RDF0022A_MakerLand_DRAFT.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\live-copy\\PCB\\AMR_USB_Converter\\USB_Candidates.pretty\\TI_RDF0022A_MakerLand_DRAFT.kicad_mod",
+      "sha256": "2c05b003169d8f8267cabc898fc02c4cdcf39eb48403cb0d6865f0c11b5fe7bf"
+    }
+  ]
+}

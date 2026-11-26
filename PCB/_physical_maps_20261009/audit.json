@@ -1,0 +1,26 @@
+{
+  "native_source_hashes": {
+    "01_pack_entry.kicad_sch": "a4033a7fc39001e2c7d96f3f63a2d693722dad10206b34ff8d11684161357ab4",
+    "02_branch_fuses.kicad_sch": "7c3c4a0200e5a739b18d0c8f0793a6f095339090011c77dc87d6a8b528f18b97",
+    "03_drive_safety.kicad_sch": "a3adf25d18a9a4d41e880dfe0bfe5310620faa331b6370f9b4ddf2a04dfc27d2",
+    "04_arm_safety.kicad_sch": "22ac9fdf8174682d113b698f2df955bea767d3c9ffeabd9ecf591a43fba0bc35",
+    "05_current_monitoring.kicad_sch": "c3d6ea68da5999018ea1d5668a60b1775fc007d20b3d37067b671f713e80d2f0",
+    "06_regulators_logic.kicad_sch": "10afc548c87d6713543eb8fb49f537f0422f19e51a7e8276e1068757922fd20f",
+    "07_connectors.kicad_sch": "3ee5836c7da28d2ded23263d1a64dc741be0a55c7dee75bc74eeec692170e5fc",
+    "AMR_Power_Safety_A.kicad_sch": "bf3f6b56ccc4419c51cad3a88954d1945a3306f8f3657ec869fb84620aab577e",
+    "AMR_Power.kicad_sym": "8e1206f995e273870e0332c12edcf48e0062bac7e2931f12b26b2943c8806c42",
+    "AMR_Power.bak": "47be67f68803a51bdc3b42702708113882639847026405cee53c1b29601bcb0f",
+    "AMR_Power_Safety_A.kicad_pcb": "3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b",
+    "AMR_Power_Safety_A.kicad_pro": "c21b949025ee96d690ae91b4220e6cc2efed4812bb47f6a5475d9d21a4c43e68",
+    "AMR_Power_Safety_A.kicad_prl": "8be2b3b077296f451e2c99376b562feb57edd45dad178973826113514e5060a0",
+    "sym-lib-table": "696c774244cb85b055f0785e58bf8147fc7bbdeca1cf90cc4f725d392fe83f78"
+  },
+  "native_unchanged": true,
+  "exact_components_and_connectivity_preserved": true,
+  "components": 195,
+  "named_nets": 135,
+  "erc_violations": 0,
+  "active_footprint_assignment": "NOT DONE",
+  "simulation": "NOT RUN",
+  "hardware": "NOT RUN"
+}

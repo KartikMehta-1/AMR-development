@@ -1,0 +1,9 @@
+# USB canonical replacement scope —2026-10-31
+
+Authorization: user authorized lower-cost schematic/footprint migration and continued it; placement deferred. Canonical Sheet09 preimage SHA256FF1E78C019DE752E04F35D07CB7F77A6833CD2F69017B962C7AB2D06317AD223 equals verified baseline. Full dependency backup baseline manifest retained. Other sheets/PCB are excluded from this replacement.
+
+Complete candidate exists with unchanged three hierarchical labels/ports,29 exact translation checks PASS (candidate-usb-translation-v2.json), external192ref graph PASS, root ERC0/0, independent visual review ofcandidate-usb-v3.png PASS. Actual custom copper/paste/mask readback and scratch Gerber reviewed; maskweb0.085mm corner remains vendor DFM confirmation hold, above published0.08minimum but below0.10guideline.
+
+Replace ONLY original Sheet09 module/support block: referencesMOD3,C56,C57,C58,C59,C60,C61,C62,C63,C64,R91,R92,R93,R94,R95 and originalpowerflag. Remove original local wires/labels/junctions/NCs/notes by exact UUID allowlist usb-retired-item-ids.json. Preserve Sheet09 UUID, page properties and all three hierarchical labels. Rebuild complete candidate via Konnect calls:21symbols including2flags,58wires,17local labels,1PGno-connect, candidateexplanationnotes. Add only requiredmidsegmentjunctions. SetexactMPNs onnewlyplacedprettycomponents. Each stage stops on any refusal/partial/error; no dependent action after denied removal.
+
+Postconditions: native rootnetlist/BOM/ERC, exact29bucktranslation and192externalgraphchecks, finalschematicrender; verify unchangedSheet01/02/04 fuse source. If mutation fails, preservefailedstate and restore ONLY Sheet09 byte-identical baseline, retaining unrelated fuse/sourcing work. No whole-project replacement, electricalbypass, PCBplacement/routing, purchase or hardware action.

@@ -1,0 +1,266 @@
+[
+  {
+    "type": "junction",
+    "uuid": "fe797c92-4794-4e54-ac95-74eadd81ca04"
+  },
+  {
+    "type": "junction",
+    "uuid": "f034c19d-ec12-44f4-9acc-583338816a7e"
+  },
+  {
+    "type": "junction",
+    "uuid": "fb0998c6-aeeb-489a-87f9-fb5f623b5b3a"
+  },
+  {
+    "type": "junction",
+    "uuid": "c40b3c98-cf2d-44a3-9d17-6d80d307290e"
+  },
+  {
+    "type": "junction",
+    "uuid": "77fe5869-e4a2-44fb-b2c9-3b13f69380a3"
+  },
+  {
+    "type": "junction",
+    "uuid": "9aba46f2-41a0-4fe9-8533-2fdf3a7a6b6b"
+  },
+  {
+    "type": "junction",
+    "uuid": "5ba4654c-7a52-4898-8c43-ed62e5042c44"
+  },
+  {
+    "type": "junction",
+    "uuid": "edb541ac-c101-4c8c-8b5d-4d3c353f907c"
+  },
+  {
+    "type": "junction",
+    "uuid": "78af02b9-5a44-4fe0-a359-a50486eecd11"
+  },
+  {
+    "type": "junction",
+    "uuid": "7154708f-21cc-4348-bf24-6301080e26b0"
+  },
+  {
+    "type": "junction",
+    "uuid": "1200da84-77bf-4ea2-a3e6-e9706ae954d8"
+  },
+  {
+    "type": "junction",
+    "uuid": "522e4863-0f31-4934-a592-f34a59cf5650"
+  },
+  {
+    "type": "junction",
+    "uuid": "e5199c0f-2dff-44f6-92b5-3a618ce7f929"
+  },
+  {
+    "type": "junction",
+    "uuid": "34771076-4a86-4dce-b982-60185792bbf6"
+  },
+  {
+    "type": "junction",
+    "uuid": "44c133b0-d2c2-452b-82f1-f2000086ec98"
+  },
+  {
+    "type": "no_connect",
+    "uuid": "db38fae4-72d9-4469-9c50-5dc7c7562dc6"
+  },
+  {
+    "type": "wire",
+    "uuid": "67498fb3-b5b3-4c4f-ae3f-591a3cd71fdb"
+  },
+  {
+    "type": "wire",
+    "uuid": "e4e5f530-97fb-4799-9140-02667db3098e"
+  },
+  {
+    "type": "wire",
+    "uuid": "291c5d25-7a7f-40ca-bfad-6ae11b2e3daa"
+  },
+  {
+    "type": "wire",
+    "uuid": "ddf42c70-416e-4145-a15d-8c54ec330ec8"
+  },
+  {
+    "type": "wire",
+    "uuid": "728856c2-ff59-471a-b0a3-5590f1714d51"
+  },
+  {
+    "type": "wire",
+    "uuid": "29330eac-5ccb-44a4-afbb-2f2f5c66c4b0"
+  },
+  {
+    "type": "wire",
+    "uuid": "bf83e232-75e1-4d1c-938a-c59c47a02770"
+  },
+  {
+    "type": "wire",
+    "uuid": "35f39708-0df0-4994-ac94-9bf9976871a4"
+  },
+  {
+    "type": "wire",
+    "uuid": "959c1252-e858-4ff4-9918-0a4639ced0ca"
+  },
+  {
+    "type": "wire",
+    "uuid": "2ab290ca-dbd0-4f8c-9d2a-bf8f1c96580f"
+  },
+  {
+    "type": "wire",
+    "uuid": "06962d30-c6f0-49f5-94a8-4f6f2907e289"
+  },
+  {
+    "type": "wire",
+    "uuid": "440fdc1d-1970-468f-9527-249a3583599c"
+  },
+  {
+    "type": "wire",
+    "uuid": "3755be57-ea33-4ba7-b7c1-3a547988f5c6"
+  },
+  {
+    "type": "wire",
+    "uuid": "280edb35-5e4b-4f5c-8581-c9714880cb10"
+  },
+  {
+    "type": "wire",
+    "uuid": "9cabe376-4a76-44e8-9f7a-cba470b63f03"
+  },
+  {
+    "type": "wire",
+    "uuid": "a2aaa1ac-ff06-4728-9352-265566dcd758"
+  },
+  {
+    "type": "wire",
+    "uuid": "acdaa3a9-e59c-40c0-8cb4-8fbf11a79552"
+  },
+  {
+    "type": "wire",
+    "uuid": "16e847c5-813f-444e-8604-9c5236ae19ef"
+  },
+  {
+    "type": "wire",
+    "uuid": "fdd6d548-b842-4bb4-b54e-3f14999a6e94"
+  },
+  {
+    "type": "wire",
+    "uuid": "e98749fa-657a-4b5d-9669-1e2a004b621d"
+  },
+  {
+    "type": "wire",
+    "uuid": "50a7179c-afc9-4eab-bac0-e4c31112e632"
+  },
+  {
+    "type": "wire",
+    "uuid": "8144219e-aaeb-430e-8b0a-13073b826616"
+  },
+  {
+    "type": "wire",
+    "uuid": "97b1bb05-f6ed-4569-83f7-ac3555060758"
+  },
+  {
+    "type": "wire",
+    "uuid": "66a209af-248c-4af1-9ca1-a5b203b141d0"
+  },
+  {
+    "type": "wire",
+    "uuid": "6255b1dc-b296-4c09-8ff4-5988898260ed"
+  },
+  {
+    "type": "wire",
+    "uuid": "8a14afa9-91b2-47a8-ac1e-d1dcee122422"
+  },
+  {
+    "type": "wire",
+    "uuid": "cf744ca0-8a2d-48c8-90db-ef9d8cc2c79c"
+  },
+  {
+    "type": "wire",
+    "uuid": "d6a57af4-0225-44ca-9de8-50ee7aa81222"
+  },
+  {
+    "type": "wire",
+    "uuid": "c545c4d5-b965-4686-bf6e-8b1a1fa5c205"
+  },
+  {
+    "type": "wire",
+    "uuid": "4ca3a0cd-2178-4aa0-85da-0ee79caecb08"
+  },
+  {
+    "type": "wire",
+    "uuid": "220b46dc-7a03-4fff-a23a-d0ce6a7d87d7"
+  },
+  {
+    "type": "wire",
+    "uuid": "26dae7c3-738f-4062-bb3a-c63db142a19b"
+  },
+  {
+    "type": "wire",
+    "uuid": "d1fd4898-4191-4fd1-a6e7-dd5b9b4fe556"
+  },
+  {
+    "type": "wire",
+    "uuid": "96df8c15-84db-42fc-9b32-84de07426eaa"
+  },
+  {
+    "type": "wire",
+    "uuid": "cc438916-2d84-4265-aa49-0ee7e0c288c5"
+  },
+  {
+    "type": "wire",
+    "uuid": "8fb4a95a-1d81-482b-9019-4123c9e73e11"
+  },
+  {
+    "type": "wire",
+    "uuid": "904b22a4-baff-4713-9be2-e81bc8124e56"
+  },
+  {
+    "type": "wire",
+    "uuid": "6de66490-9de7-4eea-9817-7525d7d42772"
+  },
+  {
+    "type": "wire",
+    "uuid": "c4423d23-7d89-4bac-808a-b9b2e4fc4d3d"
+  },
+  {
+    "type": "wire",
+    "uuid": "82c56d50-9c4d-4b71-a4d2-a993eb7891e2"
+  },
+  {
+    "type": "wire",
+    "uuid": "6aabb6d8-089f-48a8-9990-dafe01c553b3"
+  },
+  {
+    "type": "wire",
+    "uuid": "f517300d-2cef-4c2a-9e70-56dc89a5da07"
+  },
+  {
+    "type": "wire",
+    "uuid": "02fc5dcb-f893-4b73-87f5-f204d9447917"
+  },
+  {
+    "type": "text",
+    "uuid": "b7e1a917-4983-4dfa-8feb-ffcf0c3398ba"
+  },
+  {
+    "type": "text",
+    "uuid": "c3cc90aa-4919-4865-87b7-2f7e35315fdf"
+  },
+  {
+    "type": "text",
+    "uuid": "05254b3e-d3b7-475d-8028-4e13c3e4dfe1"
+  },
+  {
+    "type": "label",
+    "uuid": "fcd4d9e5-04e8-437d-ae6c-cb9e4b3344ae"
+  },
+  {
+    "type": "label",
+    "uuid": "06e5eeeb-9ef9-4cc3-865d-b4abed8339e5"
+  },
+  {
+    "type": "label",
+    "uuid": "20c5b3c1-f01c-47cd-9e20-a00daafb079d"
+  },
+  {
+    "type": "label",
+    "uuid": "431ac8e6-0cd3-4c91-b646-1a9763d1b7c0"
+  }
+]

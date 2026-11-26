@@ -1,0 +1,31 @@
+{
+  "components": 223,
+  "nets": 149,
+  "connectivity_unchanged": true,
+  "values_footprints_ids_hierarchy_unchanged": true,
+  "mpn_pairs_verified": [
+    "D6",
+    "D9"
+  ],
+  "changed_project_files": [
+    "03_drive_safety.kicad_sch",
+    "04_arm_safety.kicad_sch"
+  ],
+  "files_checked": 65,
+  "calculations": {
+    "drive": {
+      "supply_V": 14.6,
+      "R_ohm": 3300,
+      "nominal_I_mA_at_Vf_2V": 3.8181818181818183,
+      "conservative_I_mA_at_Vf_zero_Rminus1pct": 4.468931741659015,
+      "resistor_W_at_Vf_zero_Rminus1pct": 0.0652464034282216
+    },
+    "arm": {
+      "supply_V": 7.5,
+      "R_ohm": 1500,
+      "nominal_I_mA_at_Vf_2V": 3.6666666666666665,
+      "conservative_I_mA_at_Vf_zero_Rminus1pct": 5.05050505050505,
+      "resistor_W_at_Vf_zero_Rminus1pct": 0.03787878787878788
+    }
+  }
+}

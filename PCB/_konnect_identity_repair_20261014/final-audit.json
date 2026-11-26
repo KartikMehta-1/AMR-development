@@ -1,0 +1,57 @@
+{
+  "status": "PASS_IDENTITY_REPAIR_WITH_TRANSFER_HOLD",
+  "canonical_and_source_libraries_unchanged": true,
+  "source_files_verified": 35,
+  "installed_connector_unchanged": true,
+  "source_sha256": "19969d379cc6a972d01d70518efd357a3df7d897feb18d8b7217666666c0282a",
+  "candidate_sha256": "ba88c2139824e7d38a0271e5348957b8ade1dedc0e8b90074f7f3a3cc6b594e2",
+  "candidate_path": "D:\\Kartik\\Projects\\AMR\\PCB\\_konnect_identity_repair_20261014\\konnect-src\\target\\identity-candidate\\konnect.exe",
+  "full_workspace": {
+    "summaries": 39,
+    "passed": 2293,
+    "failed": 0,
+    "ignored": 45
+  },
+  "focused_coordinator_rerun": {
+    "passed": 21,
+    "failed": 0,
+    "ignored": 0
+  },
+  "strict_clippy": "FAIL: pre-existing Windows dead-code constant at router/meta_tools.rs:862; no suppression",
+  "independent_source_review": "No confirmed production findings; eligibility for pinned copy previews only",
+  "old_preview_identity_conflicts": 190,
+  "repaired_preview_remaining_identity_conflicts": [
+    "MOD2",
+    "MOD3"
+  ],
+  "repaired_preview_false_conflicts_removed": 188,
+  "copy_only_removals": [
+    "MOD2 obsolete adapter",
+    "MOD3 obsolete adapter"
+  ],
+  "copy_only_retained_list_entries_preserved": 188,
+  "copy_backup": "before-adapter-removal.kicad_pcb",
+  "final_pinned_preview": [
+    {
+      "code": "unsupported_library_footprint",
+      "footprint_id": "USB_Candidates:TI_RDF0022A_MakerLand_DRAFT",
+      "message": "USB_Candidates:TI_RDF0022A_MakerLand_DRAFT cannot be placed (needed by MOD3): custom-shape pads are not supported by KiCad 10's typed placement path",
+      "reference": "MOD3",
+      "references": [
+        "MOD3"
+      ]
+    }
+  ],
+  "sync_applied_on_any_board": false,
+  "canonical_board_footprints": 190,
+  "copy_board_footprints_after_test_removals": 188,
+  "integration_target_footprints_not_applied": 211,
+  "release": "NOT INSTALLED / NOT CANONICAL INTEGRATION / NOT FABRICATION OR HARDWARE READY",
+  "superseded_probe": "candidate-after-adapter-removal-dryrun.json used mutable shared debug output; pinned result is authoritative",
+  "limitations": [
+    "No live successful sync/apply/save/reopen through candidate; positive mutation tests use mock IPC",
+    "45 ignored tests and non-Windows platforms not claimed validated",
+    "Existing project-configuration compatibility hold remains separate",
+    "USB custom-pad creation is a separate capability limitation, not bypassed or simplified"
+  ]
+}

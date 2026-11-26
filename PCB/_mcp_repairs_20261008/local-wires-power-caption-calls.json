@@ -1,0 +1,75 @@
+[
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": {
+        "x": 198.12,
+        "y": 76.2
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'PACK_NEG'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "PACK_NEG",
+      "position": [
+        198.12,
+        76.2
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'PACK_NEG' at [198.12, 76.2]\",\n  \"actual_position\": [\n    198.12,\n    76.2\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "rotate_schematic_component",
+    "args": {
+      "reference": "#FLG04",
+      "angle": 0,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Rotated #FLG04 to 0°"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "#FLG04",
+      "fieldPositions": {
+        "Value": {
+          "x": 213.36,
+          "y": 54.61,
+          "angle": 0
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated #FLG04: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  }
+]

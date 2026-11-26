@@ -1,0 +1,228 @@
+{
+  "status": "PASS_TRANSLATION",
+  "source_export": "PCB\\_cost_migration_20261030\\candidate-orin-final.net",
+  "checks": [
+    {
+      "check": "MOD2 selects LM51551DSSR",
+      "pass": true
+    },
+    {
+      "check": "U14 selects TPS26630RGER",
+      "pass": true
+    },
+    {
+      "check": "Q14 selects CSD18540Q5B",
+      "pass": true
+    },
+    {
+      "check": "D14 selects STPS20L60CT",
+      "pass": true
+    },
+    {
+      "check": "L6 selects SRP1770TA-6R8M",
+      "pass": true
+    },
+    {
+      "check": "R100 selects WSL2512R0080FEA",
+      "pass": true
+    },
+    {
+      "check": "R109 selects RT0805BRD07180KL",
+      "pass": true
+    },
+    {
+      "check": "R110 selects RT0805BRD0710KL",
+      "pass": true
+    },
+    {
+      "check": "R112 selects RT0805BRD074K7L",
+      "pass": true
+    },
+    {
+      "check": "R113 selects RT0805BRD07140KL",
+      "pass": true
+    },
+    {
+      "check": "R114 selects RT0805BRD0710KL",
+      "pass": true
+    },
+    {
+      "check": "R115 selects RT0805BRD07150KL",
+      "pass": true
+    },
+    {
+      "check": "R116 selects RT0805BRD072K49L",
+      "pass": true
+    },
+    {
+      "check": "R117 selects RT0805BRD0710KL",
+      "pass": true
+    },
+    {
+      "check": "R118 selects RT0805BRD07140KL",
+      "pass": true
+    },
+    {
+      "check": "R119 selects RT0805BRD0710KL",
+      "pass": true
+    },
+    {
+      "check": "F6 feeds boost inductor",
+      "pass": true
+    },
+    {
+      "check": "Switch node joins inductor, drain, parallel diode anodes",
+      "pass": true
+    },
+    {
+      "check": "MOSFET sources join upper current sense",
+      "pass": true
+    },
+    {
+      "check": "Common source-resistor return and controller grounds",
+      "pass": true
+    },
+    {
+      "check": "Rectifier cathode feeds raw bank and eFuse IN/IN_SYS",
+      "pass": true
+    },
+    {
+      "check": "eFuse output feeds retained Orin shunt",
+      "pass": true
+    },
+    {
+      "check": "Raw input, protected output and common return remain distinct",
+      "pass": true
+    },
+    {
+      "check": "R102 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R103 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R104 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R105 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R106 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R107 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R108 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R109 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R110 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R112 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R113 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R114 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "OVP upper chain raw ->150k ->2.49k ->OVP",
+      "pass": true
+    },
+    {
+      "check": "R117 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R118 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "R119 connects only required endpoints",
+      "pass": true
+    },
+    {
+      "check": "U14.3 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.4 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.11 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.12 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.13 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.14 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.16 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.19 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.20 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.21 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.22 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.23 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "U14.24 deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "Boost PGOOD deliberately unused",
+      "pass": true
+    },
+    {
+      "check": "Every physical Orin part has a selected MPN",
+      "pass": true
+    },
+    {
+      "check": "Every physical Orin part has a footprint",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "limits": "Power/controller/divider mapping only. COMP/cap-bank mapping, library geometry, readability, startup/OV/thermal and PCB preservation need separate evidence."
+}

@@ -1,0 +1,16 @@
+{
+  "electrical_identity": "PASS",
+  "components": 195,
+  "named_nets": 135,
+  "erc": {
+    "before": 0,
+    "after": 0
+  },
+  "native_preservation": "PASS",
+  "changed_sheets": [
+    "06_regulators_logic.kicad_sch",
+    "07_connectors.kicad_sch"
+  ],
+  "other_project_files": "byte-identical",
+  "moved_pins_visibly_wired": "PASS"
+}

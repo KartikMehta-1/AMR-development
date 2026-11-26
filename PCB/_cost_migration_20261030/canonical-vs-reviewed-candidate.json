@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "all_pin_net_memberships_identical": true,
+  "converter_values_MPNs_footprints_identical_with_deliberate_library_alias": true,
+  "converter_components": 66,
+  "electrical_components": 258,
+  "nets": 177,
+  "candidate26cap_COMP_checks_preserved_by_exact_graph": true
+}

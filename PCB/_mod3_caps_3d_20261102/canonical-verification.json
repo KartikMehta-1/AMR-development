@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "board": "PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+  "saved_sha256": "15199ec1312b38078bfcd3aaf0b036889a048f5485b56691f9b61acdaa30ce55",
+  "footprints": 221,
+  "removed_refs": [
+    "C61",
+    "C62"
+  ],
+  "retained_poses_preserved": true,
+  "logical_pad_nets_checked": 605,
+  "modeled_populated_refs": 197,
+  "bodyless_intentional": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "TP1",
+    "TP10",
+    "TP11",
+    "TP12",
+    "TP13",
+    "TP14",
+    "TP15",
+    "TP16",
+    "TP17",
+    "TP18",
+    "TP19",
+    "TP2",
+    "TP20",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "TP7",
+    "TP8",
+    "TP9"
+  ],
+  "broken_models": [],
+  "issues": [],
+  "limits": "Provisional models are visualization only. Native refill may change cached fill, not zone definitions. Existing placement/routing/physical qualification remains."
+}

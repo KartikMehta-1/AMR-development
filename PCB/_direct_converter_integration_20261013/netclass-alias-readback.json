@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"count\":1,\"file\":\"D:/Kartik/Projects/AMR/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pro\",\"netclasses\":[{\"clearance\":0.2,\"inherits\":[],\"is_default\":true,\"matched_nets\":[],\"missing_fields\":[\"tuning_profile\"],\"name\":\"Default\",\"note\":\"Incomplete Default: KiCad resolves these from nothing. Repair with create_netclass(name=\\\"Default\\\").\",\"patterns\":[],\"priority\":2147483647,\"trace_width\":0.2,\"via_diameter\":0.6,\"via_drill\":0.3}],\"nets_on_board\":135,\"nets_source\":\"board file as last saved. board_source='saved' was requested, so KiCad was not consulted and any unsaved editor changes are excluded.\",\"note\":\"A net can match several classes; KiCad then takes each property from the highest-priority class that sets it and falls back to Default. Lower priority numbers rank higher.\",\"orphan_patterns\":[],\"source_evidence\":{\"board_state\":\"saved_board\",\"detail\":\"board_source='saved' was requested, so KiCad was not consulted and any unsaved editor changes are excluded.\",\"excludes_unsaved_editor_state\":true,\"reason\":\"explicitly_requested\"},\"sources\":{\"board_nets\":\"saved_board\",\"definitions\":\"project_file\",\"matched_nets\":\"derived\",\"patterns\":\"project_file\",\"unmatched_patterns\":\"derived\"},\"unmatched_patterns\":[]}"
+    }
+  ],
+  "isError": false
+}

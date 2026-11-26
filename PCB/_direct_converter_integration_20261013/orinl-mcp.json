@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"count\":3,\"labels\":[{\"net\":\"VIN_FUSED\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":60.96,\"y\":93.98},{\"net\":\"VOUT_12V\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":337.82,\"y\":93.98},{\"net\":\"COMMON_RETURN\",\"rotation\":0.0,\"type\":\"NetLabel\",\"x\":78.74,\"y\":139.7}]}"
+    }
+  ],
+  "isError": false
+}

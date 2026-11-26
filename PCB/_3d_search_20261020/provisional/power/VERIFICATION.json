@@ -1,0 +1,74 @@
+[
+  {
+    "file": "PROVISIONAL_L4_Bourns_SRP1265A-330M_LEADFRAME.wrl",
+    "sha256": "6f18a0fa20c3dde1d4b4be0fd9c067c222b4017cb409644246bf4e96b219056e",
+    "parsed_parts": 3,
+    "bounds_mm": [
+      [
+        -6.7499999874,
+        6.7499999874
+      ],
+      [
+        -6.249999996800001,
+        6.249999996800001
+      ],
+      [
+        0.0,
+        6.1999999952
+      ]
+    ],
+    "syntax_subset": "PASS",
+    "closed_part_meshes_positive_volume": "PASS",
+    "manufacturer_envelope_and_selected_dimensions": "PASS",
+    "baked_vertex_unit_compensation": "PASS",
+    "transform_nodes": 0
+  },
+  {
+    "file": "PROVISIONAL_MOD2_TDK_i1C2W010A120V-001-R_STANDARD3p68.wrl",
+    "sha256": "27f44c71ab5373ca472ec0c7159b2b5fd78d87be19f5ca0d18fcbbdfbe6a5912",
+    "parsed_parts": 7,
+    "bounds_mm": [
+      [
+        -2.9999999944,
+        23.4199999976
+      ],
+      [
+        -23.4199999976,
+        2.9999999944
+      ],
+      [
+        -3.680000006,
+        10.1999999962
+      ]
+    ],
+    "syntax_subset": "PASS",
+    "closed_part_meshes_positive_volume": "PASS",
+    "manufacturer_envelope_and_selected_dimensions": "PASS",
+    "baked_vertex_unit_compensation": "PASS",
+    "transform_nodes": 0
+  },
+  {
+    "file": "PROVISIONAL_RSH1_Bourns_CSS4J-4026R-1L00F_HMAX2p70.wrl",
+    "sha256": "74ddaaf64c9b6155d2f41ceec1581f97a772a1b9a94e01e93c04a06ad4647916",
+    "parsed_parts": 5,
+    "bounds_mm": [
+      [
+        -5.0299999984,
+        5.0299999984
+      ],
+      [
+        -2.7999999879999997,
+        3.7999999946
+      ],
+      [
+        0.0,
+        2.7000000102
+      ]
+    ],
+    "syntax_subset": "PASS",
+    "closed_part_meshes_positive_volume": "PASS",
+    "manufacturer_envelope_and_selected_dimensions": "PASS",
+    "baked_vertex_unit_compensation": "PASS",
+    "transform_nodes": 0
+  }
+]

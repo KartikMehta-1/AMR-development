@@ -1,0 +1,28 @@
+{
+  "Panasonic_CP1a_ACP331_REVIEW_ONLY": {
+    "parser": "PASS",
+    "coordinate_and_drill_match": "PASS",
+    "physical_pad_count": 4,
+    "electrical_pad_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "fabrication": "HOLD",
+    "live_assignment": "NOT DONE"
+  },
+  "Panasonic_CP1aH_ACPP341_REVIEW_ONLY": {
+    "parser": "PASS",
+    "coordinate_and_drill_match": "PASS",
+    "physical_pad_count": 5,
+    "electrical_pad_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "fabrication": "HOLD",
+    "live_assignment": "NOT DONE"
+  }
+}

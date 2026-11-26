@@ -1,0 +1,608 @@
+{
+  "sources_sha256": {
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb": "29735fe7f8632d0de68cee116b1b83f11bee6d47e4222d99fa978bd56179e6c3",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\after.xml": "ee23ecaffde76458072042212690cb6589f99011dfbb1098b5e2c8346b341b6a",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\pcb-native.net": "422f60e08b2770bf58537c40e4061b080c8440028e35795a8e2d8c351f6dc684",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\build_initial_board.py": "6556d9346f9b3536ed849701630aeabf695cc3aed573d75a68827a4a6a5ed7e0",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\fix_initial_board_parity.py": "706b3d11fb707ba85d24a8a3b1b4ce781759e3545550697fcf07c3c580a6874d",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_readability_cleanup_20261008\\layout_tools.py": "12e98a896fbbfe4ff66cef9ed5da791c641f2fc12ecf7a967b4014bbcbf62f85",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_review_ui_controls\\inspect_schematic.py": "419c92b088de687dce0c6396e5736809033f1629cd27c0cf203ed669576dd6b6",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch": "2a5cf602f9cec647e2881c252e46d8c33907c89e9c59bb40a79f4757a9e04eec",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\02_branch_fuses.kicad_sch": "2b8dd45aeb6032be900bbc288e4da03eb50a195698ae01ac58bf3aeb813d84cc",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\03_drive_safety.kicad_sch": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\04_arm_safety.kicad_sch": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch": "a98b31e00a1cdf5a9d8a4c38e3e2fdf358dc7ecc06b508293c22d49fca7b4f81",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch": "3d4ff472a1391a548a946758182ef6460f98a0bb763ab394acde5fdb9915de64",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6"
+  },
+  "original_board_sha256": "29735fe7f8632d0de68cee116b1b83f11bee6d47e4222d99fa978bd56179e6c3",
+  "final_board_sha256": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44",
+  "exact_endpoint_signatures_matched": 137,
+  "canonical_net_name_changes": {
+    "1": {
+      "before": "/Arm Safety/ARM_7V5_UNSW_POS",
+      "after": "/Arm Safety{slash}ARM_7V5_UNSW_POS"
+    },
+    "2": {
+      "before": "/Arm Safety/ARM_ESTOP_OK_POS",
+      "after": "/Arm Safety{slash}ARM_ESTOP_OK_POS"
+    },
+    "4": {
+      "before": "/Arm Safety/ARM_INHIBIT_HI",
+      "after": "/Arm Safety{slash}ARM_INHIBIT_HI"
+    },
+    "6": {
+      "before": "/Arm Safety/ARM_PWR_OUT_POS",
+      "after": "/Arm Safety{slash}ARM_PWR_OUT_POS"
+    },
+    "8": {
+      "before": "/Arm Safety/ARM_SHUNT_KELVIN_N",
+      "after": "/Arm Safety{slash}ARM_SHUNT_KELVIN_N"
+    },
+    "9": {
+      "before": "/Arm Safety/ARM_SHUNT_KELVIN_P",
+      "after": "/Arm Safety{slash}ARM_SHUNT_KELVIN_P"
+    },
+    "12": {
+      "before": "/Arm Safety/PACK_NEG",
+      "after": "/Arm Safety{slash}PACK_NEG"
+    },
+    "14": {
+      "before": "/Branch Fuses/ARM_CONV_FUSED_POS",
+      "after": "/Branch Fuses{slash}ARM_CONV_FUSED_POS"
+    },
+    "15": {
+      "before": "/Branch Fuses/DRIVE_FUSED_POS",
+      "after": "/Branch Fuses{slash}DRIVE_FUSED_POS"
+    },
+    "16": {
+      "before": "/Branch Fuses/LOGIC_CONV_FUSED_POS",
+      "after": "/Branch Fuses{slash}LOGIC_CONV_FUSED_POS"
+    },
+    "17": {
+      "before": "/Branch Fuses/ORIN_CONV_FUSED_POS",
+      "after": "/Branch Fuses{slash}ORIN_CONV_FUSED_POS"
+    },
+    "18": {
+      "before": "/Branch Fuses/USB_AUX_FUSED_POS",
+      "after": "/Branch Fuses{slash}USB_AUX_FUSED_POS"
+    },
+    "20": {
+      "before": "/Connectors/ARM_MON_ALERT_N",
+      "after": "/Connectors{slash}ARM_MON_ALERT_N"
+    },
+    "27": {
+      "before": "/Connectors/DRIVE_INHIBIT_HI",
+      "after": "/Connectors{slash}DRIVE_INHIBIT_HI"
+    },
+    "29": {
+      "before": "/Connectors/DRIVE_SW_POS",
+      "after": "/Connectors{slash}DRIVE_SW_POS"
+    },
+    "37": {
+      "before": "/Connectors/HUB_5V_PROT",
+      "after": "/Connectors{slash}HUB_5V_PROT"
+    },
+    "38": {
+      "before": "/Connectors/I2C_SCL",
+      "after": "/Connectors{slash}I2C_SCL"
+    },
+    "39": {
+      "before": "/Connectors/I2C_SDA",
+      "after": "/Connectors{slash}I2C_SDA"
+    },
+    "41": {
+      "before": "/Connectors/LOGIC_5V_SENSE_DIV",
+      "after": "/Connectors{slash}LOGIC_5V_SENSE_DIV"
+    },
+    "43": {
+      "before": "/Connectors/MAIN_SW_CMD_POS",
+      "after": "/Connectors{slash}MAIN_SW_CMD_POS"
+    },
+    "44": {
+      "before": "/Connectors/MON_3V3_SENSE_DIV",
+      "after": "/Connectors{slash}MON_3V3_SENSE_DIV"
+    },
+    "50": {
+      "before": "/Connectors/ORIN_PWR_POS",
+      "after": "/Connectors{slash}ORIN_PWR_POS"
+    },
+    "51": {
+      "before": "/Connectors/PACK_MON_ALERT_N",
+      "after": "/Connectors{slash}PACK_MON_ALERT_N"
+    },
+    "52": {
+      "before": "/Connectors/PANEL_5V_PROT",
+      "after": "/Connectors{slash}PANEL_5V_PROT"
+    },
+    "55": {
+      "before": "/Connectors/PCB_B_5V_PROT",
+      "after": "/Connectors{slash}PCB_B_5V_PROT"
+    },
+    "60": {
+      "before": "/Connectors/SAFETY_MON_FUSED_POS",
+      "after": "/Connectors{slash}SAFETY_MON_FUSED_POS"
+    },
+    "63": {
+      "before": "/Connectors/SYS_BUS_SENSE_DIV",
+      "after": "/Connectors{slash}SYS_BUS_SENSE_DIV"
+    },
+    "64": {
+      "before": "/Connectors/USB_HUB_FAULT_N",
+      "after": "/Connectors{slash}USB_HUB_FAULT_N"
+    },
+    "65": {
+      "before": "/Connectors/USB_HUB_OFF_REQ",
+      "after": "/Connectors{slash}USB_HUB_OFF_REQ"
+    },
+    "66": {
+      "before": "/Current Monitoring/ORIN_SHUNT_KELVIN_N",
+      "after": "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_N"
+    },
+    "67": {
+      "before": "/Current Monitoring/ORIN_SHUNT_KELVIN_P",
+      "after": "/Current Monitoring{slash}ORIN_SHUNT_KELVIN_P"
+    },
+    "68": {
+      "before": "/Current Monitoring/PACK_SHUNT_KELVIN_N",
+      "after": "/Current Monitoring{slash}PACK_SHUNT_KELVIN_N"
+    },
+    "69": {
+      "before": "/Current Monitoring/PACK_SHUNT_KELVIN_P",
+      "after": "/Current Monitoring{slash}PACK_SHUNT_KELVIN_P"
+    },
+    "70": {
+      "before": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_N",
+      "after": "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_N"
+    },
+    "71": {
+      "before": "/Current Monitoring/USB_HUB_SHUNT_KELVIN_P",
+      "after": "/Current Monitoring{slash}USB_HUB_SHUNT_KELVIN_P"
+    },
+    "72": {
+      "before": "/Drive Safety/DRIVE_BUS_SENSE_DIV",
+      "after": "/Drive Safety{slash}DRIVE_BUS_SENSE_DIV"
+    },
+    "73": {
+      "before": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+      "after": "/Drive Safety{slash}DRIVE_ESTOP_OK_POS"
+    },
+    "81": {
+      "before": "/Pack Entry/MAIN_CTRL_FUSED_POS",
+      "after": "/Pack Entry{slash}MAIN_CTRL_FUSED_POS"
+    }
+  },
+  "net_name_token_replacements": 322,
+  "tp_bom_attribute_removals": [
+    "TP15",
+    "TP16",
+    "TP17",
+    "TP18",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "TP10",
+    "TP11",
+    "TP12",
+    "TP13",
+    "TP14",
+    "TP19",
+    "TP20",
+    "TP7",
+    "TP8",
+    "TP9"
+  ],
+  "patch_chunks": [
+    {
+      "index": 0,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-000.txt",
+      "characters": 65000,
+      "changed_line_numbers_1based": [
+        10,
+        11,
+        13,
+        15,
+        17,
+        18,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        36,
+        38,
+        46,
+        47,
+        48,
+        50,
+        52,
+        53,
+        59,
+        60,
+        61,
+        64,
+        69,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        90,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "patch_sha256": "7db2e80274171e2bf32ffb98ad4976579b470d2413b83753064a9e0d327a22fb",
+      "before_sha256": "29735fe7f8632d0de68cee116b1b83f11bee6d47e4222d99fa978bd56179e6c3",
+      "after_sha256": "098fab7c035f5db84170e75b1325cf4035a7f4f76bd3b77d44e561417cc408c3"
+    },
+    {
+      "index": 1,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-001.txt",
+      "characters": 61087,
+      "changed_line_numbers_1based": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163
+      ],
+      "patch_sha256": "bec6da9450314c1710ea6b66991aef3634912fd9e1f7062e37e365be8605ebe7",
+      "before_sha256": "098fab7c035f5db84170e75b1325cf4035a7f4f76bd3b77d44e561417cc408c3",
+      "after_sha256": "691a3faab92016471bb477b2fe0b46914f982125c02f594323b1883ff57788f7"
+    },
+    {
+      "index": 2,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-002.txt",
+      "characters": 62209,
+      "changed_line_numbers_1based": [
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171
+      ],
+      "patch_sha256": "bd4f8ee555ce02abd2bec00e26e20657a9477293466d1e19def4dfcd088eb1fe",
+      "before_sha256": "691a3faab92016471bb477b2fe0b46914f982125c02f594323b1883ff57788f7",
+      "after_sha256": "c11d04415047fbab9e49475b960339ee677f0d3faef3aaf171119100d118e97a"
+    },
+    {
+      "index": 3,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-003.txt",
+      "characters": 57634,
+      "changed_line_numbers_1based": [
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "patch_sha256": "ac5fe1af354e0cefb3367aa6a2dae17bd607cd1e6de0fdf059ab28cdb631fc7a",
+      "before_sha256": "c11d04415047fbab9e49475b960339ee677f0d3faef3aaf171119100d118e97a",
+      "after_sha256": "239cebdee5663ac7f1c432980d2f7eb32c5c7e20174e112df7b37c4ecffa1e75"
+    },
+    {
+      "index": 4,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-004.txt",
+      "characters": 62131,
+      "changed_line_numbers_1based": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186
+      ],
+      "patch_sha256": "f9b0f6c5a511f549cd50ff5285e180430e9893f3a21b9f6e1de8b821eba19985",
+      "before_sha256": "239cebdee5663ac7f1c432980d2f7eb32c5c7e20174e112df7b37c4ecffa1e75",
+      "after_sha256": "c1b2a3a7764d565c2cf8c5885f408e18ce2c34fb483f6298b6a079a8c1917ef9"
+    },
+    {
+      "index": 5,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-005.txt",
+      "characters": 59350,
+      "changed_line_numbers_1based": [
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "patch_sha256": "ed5f34ff80262d2fe859aca659f142d951b520770854aeb52f3eb2b7628fbbf1",
+      "before_sha256": "c1b2a3a7764d565c2cf8c5885f408e18ce2c34fb483f6298b6a079a8c1917ef9",
+      "after_sha256": "cd50cf3d11f9f31818d395a99b7212ecd7096e09a8ae215de57dd7748c3fc8de"
+    },
+    {
+      "index": 6,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-006.txt",
+      "characters": 63506,
+      "changed_line_numbers_1based": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ],
+      "patch_sha256": "69e624fc72049d666943d5466a81028e4ee3924c2d05221b219255ff15ee127a",
+      "before_sha256": "cd50cf3d11f9f31818d395a99b7212ecd7096e09a8ae215de57dd7748c3fc8de",
+      "after_sha256": "9e935800d1fa1cdd420bbc9bdc60a1771776cf1805882ac81bb579019fbbb339"
+    },
+    {
+      "index": 7,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-007.txt",
+      "characters": 59182,
+      "changed_line_numbers_1based": [
+        207,
+        208,
+        209,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216
+      ],
+      "patch_sha256": "dd9b113629fd6f6430722e1be29ad7b59bf80a6b553089da42de6a58981a7a98",
+      "before_sha256": "9e935800d1fa1cdd420bbc9bdc60a1771776cf1805882ac81bb579019fbbb339",
+      "after_sha256": "21a6ff0e1ff98f7d13d5fd7a9fec50bda46ea4a116c8289a4e366fa6c7991846"
+    },
+    {
+      "index": 8,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-008.txt",
+      "characters": 61687,
+      "changed_line_numbers_1based": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "patch_sha256": "eaa592d0936dba148d4610a6d6da075a34b5d67816df28cd1a185b185805dbdb",
+      "before_sha256": "21a6ff0e1ff98f7d13d5fd7a9fec50bda46ea4a116c8289a4e366fa6c7991846",
+      "after_sha256": "52c101d56bf135903877fa78afd24b96058a7b9aa28e782f7c792ddc7037cc12"
+    },
+    {
+      "index": 9,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-009.txt",
+      "characters": 63213,
+      "changed_line_numbers_1based": [
+        231,
+        234,
+        235,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246
+      ],
+      "patch_sha256": "ea53632705eeed410cddac1a2a7a32c8f66f6a3c62e6e35bda4feaa50b907efd",
+      "before_sha256": "52c101d56bf135903877fa78afd24b96058a7b9aa28e782f7c792ddc7037cc12",
+      "after_sha256": "26d2191c79fdf009dcfc69296627752a2e3043cbd58611ce0117b714108ec527"
+    },
+    {
+      "index": 10,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-010.txt",
+      "characters": 41358,
+      "changed_line_numbers_1based": [
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        254
+      ],
+      "patch_sha256": "935d36d8812aaf37ba049d71409bc4bd50d3f591c8f4277a2fb6fdd69a37e8ae",
+      "before_sha256": "26d2191c79fdf009dcfc69296627752a2e3043cbd58611ce0117b714108ec527",
+      "after_sha256": "b5fd38dca998088aacca95d7806f475f632923992c683e1735f50e82627e6a2e"
+    },
+    {
+      "index": 11,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-011.txt",
+      "characters": 56833,
+      "changed_line_numbers_1based": [
+        255,
+        256
+      ],
+      "patch_sha256": "b555dbf4b7d82da876d625121137a84cac33ec406e987d65178ce3265ceaa00b",
+      "before_sha256": "b5fd38dca998088aacca95d7806f475f632923992c683e1735f50e82627e6a2e",
+      "after_sha256": "d9805a736ada1778199c680ecb52bce781042d272ada48fa1267a65e5613a5ad"
+    },
+    {
+      "index": 12,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-012.txt",
+      "characters": 64137,
+      "changed_line_numbers_1based": [
+        257,
+        258,
+        259,
+        260
+      ],
+      "patch_sha256": "03df3b5bba5f2cb298de71ede180a300e16459386c6d24b405de8a4080c6c7e5",
+      "before_sha256": "d9805a736ada1778199c680ecb52bce781042d272ada48fa1267a65e5613a5ad",
+      "after_sha256": "07eb5360a23147ada157d43ed637500a8d273edce82be97b2dbb8c93c082fd7c"
+    },
+    {
+      "index": 13,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-013.txt",
+      "characters": 62822,
+      "changed_line_numbers_1based": [
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272
+      ],
+      "patch_sha256": "390491bea9046ecd1c49e38ece214f680e2e8fdadef239ebff86324981d47287",
+      "before_sha256": "07eb5360a23147ada157d43ed637500a8d273edce82be97b2dbb8c93c082fd7c",
+      "after_sha256": "3eb70177ac0fa3abb3784001d903cc02305f2b14c96c99ec1a8d8dcee53c890f"
+    },
+    {
+      "index": 14,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-014.txt",
+      "characters": 60729,
+      "changed_line_numbers_1based": [
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "patch_sha256": "b15bf6d6397d9723a33002dd07527ac4b15068afaa6b9d671089b7f6d354e0ec",
+      "before_sha256": "3eb70177ac0fa3abb3784001d903cc02305f2b14c96c99ec1a8d8dcee53c890f",
+      "after_sha256": "70a978732494b73ac328bf302971d9a7ce0b5ecd74342212d9ea8d325b3be389"
+    },
+    {
+      "index": 15,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-015.txt",
+      "characters": 60921,
+      "changed_line_numbers_1based": [
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        294,
+        295,
+        296
+      ],
+      "patch_sha256": "6cdaef35b4e65ffc28e71d469665926d224e19ce39ee9a308f7ea182ae1dc077",
+      "before_sha256": "70a978732494b73ac328bf302971d9a7ce0b5ecd74342212d9ea8d325b3be389",
+      "after_sha256": "8f599f42dc1fed4c5de6c71c42410c2fbf4db25cb28006ece05308c99ca87ec8"
+    },
+    {
+      "index": 16,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-016.txt",
+      "characters": 63432,
+      "changed_line_numbers_1based": [
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "patch_sha256": "253423930cfa8c12c9b19f8252a4503659310ff1de69af470d2cfa5e5eb27904",
+      "before_sha256": "8f599f42dc1fed4c5de6c71c42410c2fbf4db25cb28006ece05308c99ca87ec8",
+      "after_sha256": "38ca0784facbad3ea00a0e43d44d8f6b645e32cbe0ec338a18a2cb461a95d4aa"
+    },
+    {
+      "index": 17,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-017.txt",
+      "characters": 60118,
+      "changed_line_numbers_1based": [
+        306,
+        307,
+        308,
+        309,
+        310,
+        312,
+        314,
+        315,
+        316,
+        318,
+        319
+      ],
+      "patch_sha256": "cca6aff277901bd347d86d1a91332db5b95234716f49105cb71c0927e6bdbc23",
+      "before_sha256": "38ca0784facbad3ea00a0e43d44d8f6b645e32cbe0ec338a18a2cb461a95d4aa",
+      "after_sha256": "91a73d961f6965e872757dea806c39fb7b6605c394d4a65d83a3b7c10972307d"
+    },
+    {
+      "index": 18,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\initial-board-parity-patch-018.txt",
+      "characters": 51429,
+      "changed_line_numbers_1based": [
+        320,
+        321,
+        322,
+        324,
+        326,
+        332,
+        335,
+        337,
+        338,
+        339
+      ],
+      "patch_sha256": "f8551d3bf44c146c1b4a2d68573fa23d2879883d634e72bbfafa98a49c385a3e",
+      "before_sha256": "91a73d961f6965e872757dea806c39fb7b6605c394d4a65d83a3b7c10972307d",
+      "after_sha256": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44"
+    }
+  ],
+  "max_chunk_characters": 65000,
+  "checks": {
+    "only_net_name_tokens_and_tp_bom_attrs_changed": true,
+    "placements_and_uuids_unchanged": true,
+    "net_codes_and_pad_endpoint_assignments_unchanged": true,
+    "source_bom_flags_preserved": true,
+    "parse_roundtrip_pass": true,
+    "native_board_written": false,
+    "saved_board_parser_and_drc": "PRIMARY integration check; not run on unapplied patch"
+  }
+}

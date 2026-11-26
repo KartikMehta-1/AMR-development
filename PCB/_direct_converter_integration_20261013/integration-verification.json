@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "electrical_components": 215,
+  "nets": 146,
+  "legacy_components_preserved": 192,
+  "legacy_pin_graph_preserved": true,
+  "unchanged_legacy_net_names": 133,
+  "intentional_root_output_aliases": {
+    "/Regulators Logic/ORIN_CONV_OUT_POS": "/Regulators Logic{slash}ORIN_CONV_OUT_POS",
+    "/Regulators Logic/USB_5V": "/Regulators Logic{slash}USB_5V"
+  },
+  "converter_graphs_preserved": true,
+  "references": {
+    "orin": {
+      "U1": "MOD2",
+      "C1": "C50",
+      "C2": "C51",
+      "C3": "C52",
+      "C4": "C53",
+      "C5": "C54",
+      "C6": "C55",
+      "R1": "R90"
+    },
+    "usb": {
+      "U1": "MOD3",
+      "C1": "C56",
+      "C2": "C57",
+      "C3": "C58",
+      "C4": "C59",
+      "C5": "C60",
+      "C6": "C61",
+      "C7": "C62",
+      "C8": "C63",
+      "C9": "C64",
+      "R1": "R91",
+      "R2": "R92",
+      "R3": "R93",
+      "R4": "R94",
+      "R5": "R95"
+    }
+  },
+  "verified_backup_files": 53,
+  "unchanged_original_files": 49,
+  "board_unchanged": true,
+  "physical_board_delta": "NOT APPLIED",
+  "native_hashes": {
+    "01_pack_entry.kicad_sch": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+    "02_branch_fuses.kicad_sch": "2b8dd45aeb6032be900bbc288e4da03eb50a195698ae01ac58bf3aeb813d84cc",
+    "03_drive_safety.kicad_sch": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72",
+    "04_arm_safety.kicad_sch": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce",
+    "05_current_monitoring.kicad_sch": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442",
+    "06_regulators_logic.kicad_sch": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2",
+    "07_connectors.kicad_sch": "3d4ff472a1391a548a946758182ef6460f98a0bb763ab394acde5fdb9915de64",
+    "08_orin_converter.kicad_sch": "9897a57ff5164046ad41cb62ef5252bee41f30732e937bc5d5393d00bb14bcaf",
+    "09_usb_converter.kicad_sch": "b49f15275866074b73e5f397db8ab4f6a9bdfd3806a6798b0ac73c7cfcb4bd74",
+    "AMR_Power_Safety_A.kicad_pcb": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4",
+    "AMR_Power_Safety_A.kicad_pro": "344fb7c470af7d4f5a4acb9fff53d0e401183ec19b34438289a35d613c8f7f68",
+    "AMR_Power_Safety_A.kicad_sch": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3"
+  },
+  "netlist_hashes": {
+    "after.net": "6647e667dbc3525ff4a992eae0f876faddf8d7215d38649368e847cafcc7ccc2",
+    "before.net": "714d69a63d17c32d135237c078b9cd987766fc5beeb028f3c826c2d55dfd57fb",
+    "orin-source.net": "cb990d04112fe85e7e099bd1c116e3f7e5abd1d427989a623b1255e35d24fb53",
+    "reviewer-orin-baseline.net": "8a00b0a2a26f76c481dc0f44225ef24f918323cadc4ac7df449f161fcd4e284e",
+    "reviewer-usb-baseline.net": "fc9878ecdfc572c1d28671e8f146c70d6d63d133bf919e7d7b4788f45fdb084f",
+    "usb-source.net": "1e98bb8c04309222f7e8eefcfde73fdd7aab46295c36873cdb1ec33471f9065f"
+  },
+  "hardware_fabrication_simulation": "NOT RUN / NOT AUTHORIZED"
+}

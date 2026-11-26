@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "footprints": 221,
+  "all_poses_uuids_paths_preserved": true,
+  "unchanged_original_tracks": 417,
+  "removed_obsolete_coil_segments": [
+    "00296d69-8d26-473e-a031-b1f7c9e9c392",
+    "17c31813-541e-4835-b2b7-a200793b0bf9",
+    "645e6024-53e8-4856-abfd-601d8293c293",
+    "82e943fd-f951-42cb-8457-5bc613780a1c",
+    "aa90d5ca-053d-4c6b-9eb1-f0d0837242b0",
+    "ac25139b-e5a1-44d5-a74a-5bcd5d34e80b",
+    "bbc5d17f-198c-40ee-b328-3b3556617d04",
+    "c188d51e-7c18-46f6-a237-ac37867508f4"
+  ],
+  "new_trace_width_counts": {
+    "0.5": 11,
+    "5.0": 2,
+    "6.0": 2
+  },
+  "original_vias_preserved": 14,
+  "new_coil_vias": 2,
+  "errors": []
+}

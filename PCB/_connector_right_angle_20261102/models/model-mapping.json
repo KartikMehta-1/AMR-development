@@ -1,0 +1,326 @@
+{
+  "date": "2026-11-02",
+  "status": "PHOTO_SUPPORTED_KEYTOP_PROVISIONAL_PHYSICAL_HARNESS_HOLD",
+  "preferred_visual_variant": "KEYTOP",
+  "orientation_evidence": {
+    "listing": "https://www.rapidonline.com/connfly-ds1013-20rsib-b-0-pin-strip-2-rows-10-pins-row-1-piece-tray-08-7919",
+    "photo": "rapid-08-7919-exact-20rsib.jpg",
+    "observation": "Exact20RSIBlisting photograph shows central key gap on long wall opposite PCB-tail/seating side; supports KEYTOP visual choice.",
+    "limits": "Distributor photograph, not controlled maker datum;40contactpart inferred samefamily; factorypinmap,seating,cablemirror,continuity andphysicalharness remain HOLD."
+  },
+  "coordinate_policy": "MODEL X=footprintX,MODEL Y=-footprintY,Zup; vertices mm/2.54; scale1rotation0offset0",
+  "models": [
+    {
+      "ref": "J8",
+      "mpn": "DS1013-20RSIB-B-0",
+      "status": "PROVISIONAL_KEY_SIDE_UNQUALIFIED",
+      "key_variant": "TOP",
+      "body_bbox_LOCAL_footprint_mm": [
+        [
+          -5.07,
+          27.93
+        ],
+        [
+          -10.94,
+          -2.14
+        ],
+        [
+          0,
+          9.1
+        ]
+      ],
+      "mating_axis_LOCAL": [
+        0,
+        -1,
+        0
+      ],
+      "mating_axis_MODEL": [
+        0,
+        1,
+        0
+      ],
+      "nominal_shell_mm": [
+        33.0,
+        8.8,
+        9.1
+      ],
+      "pad_grid": "pin1(0,0);pin2(0,2.54);odd/even pairs continue +X2.54",
+      "contact_grid": "PROJECT near rowY0 -> lowerZ3.28; far rowY2.54 -> upperZ5.82; manufacturer numbering unclaimed",
+      "source": "https://en.connfly.com/static/upload/file/pdf/DS1013.pdf",
+      "source_revision": "C-DS1013-XXXX-X-X-G RevG 2018-08-24, page1 R/A view",
+      "derivation": "13.8 overall from far-tail OUTER rear edge to matingface; far centerY2.54 + halfpin0.32 -> matingfrontY-10.94; axialbody8.8 -> rearY-2.14; 9.1 crosssection becomes Zheight; 2.9 is solder tail, not contact height",
+      "assumptions": [
+        "Key TOP versus BOTTOM is not qualified by available family drawing; choose neither silently.",
+        "Contact Z centered in9.1 crosssection: (9.1-2.54)/2=3.28 and5.82, inferred not explicitly dimensioned.",
+        "Wall1.1mm,keygap4.5mm,pintip setback1.5mm,bend square corners are illustrative.",
+        "No mating socket,cable,strain relief or insertion/removal envelope modeled."
+      ],
+      "license": "Original generated geometry for project; source drawing remains maker property. No supplier CAD or logo copied.",
+      "file": "Connfly_DS1013_20RSIB_B_0_RA_KEYTOP_PROVISIONAL.wrl",
+      "sha256": "1ce2fdfbdf49eb6030b7ad35ac4c18427d201795b6c458d047ea25f56ce47a55",
+      "bounds_mm": [
+        [
+          -5.07,
+          27.93
+        ],
+        [
+          -2.86,
+          10.94
+        ],
+        [
+          -2.9,
+          9.1
+        ]
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ref": "J8",
+      "mpn": "DS1013-20RSIB-B-0",
+      "status": "PROVISIONAL_KEY_SIDE_UNQUALIFIED",
+      "key_variant": "BOTTOM",
+      "body_bbox_LOCAL_footprint_mm": [
+        [
+          -5.07,
+          27.93
+        ],
+        [
+          -10.94,
+          -2.14
+        ],
+        [
+          0,
+          9.1
+        ]
+      ],
+      "mating_axis_LOCAL": [
+        0,
+        -1,
+        0
+      ],
+      "mating_axis_MODEL": [
+        0,
+        1,
+        0
+      ],
+      "nominal_shell_mm": [
+        33.0,
+        8.8,
+        9.1
+      ],
+      "pad_grid": "pin1(0,0);pin2(0,2.54);odd/even pairs continue +X2.54",
+      "contact_grid": "PROJECT near rowY0 -> lowerZ3.28; far rowY2.54 -> upperZ5.82; manufacturer numbering unclaimed",
+      "source": "https://en.connfly.com/static/upload/file/pdf/DS1013.pdf",
+      "source_revision": "C-DS1013-XXXX-X-X-G RevG 2018-08-24, page1 R/A view",
+      "derivation": "13.8 overall from far-tail OUTER rear edge to matingface; far centerY2.54 + halfpin0.32 -> matingfrontY-10.94; axialbody8.8 -> rearY-2.14; 9.1 crosssection becomes Zheight; 2.9 is solder tail, not contact height",
+      "assumptions": [
+        "Key TOP versus BOTTOM is not qualified by available family drawing; choose neither silently.",
+        "Contact Z centered in9.1 crosssection: (9.1-2.54)/2=3.28 and5.82, inferred not explicitly dimensioned.",
+        "Wall1.1mm,keygap4.5mm,pintip setback1.5mm,bend square corners are illustrative.",
+        "No mating socket,cable,strain relief or insertion/removal envelope modeled."
+      ],
+      "license": "Original generated geometry for project; source drawing remains maker property. No supplier CAD or logo copied.",
+      "file": "Connfly_DS1013_20RSIB_B_0_RA_KEYBOTTOM_PROVISIONAL.wrl",
+      "sha256": "c961645e80f94b35fd4468b4477f618877b8c23abbd19cede89d27fe7a28f861",
+      "bounds_mm": [
+        [
+          -5.07,
+          27.93
+        ],
+        [
+          -2.86,
+          10.94
+        ],
+        [
+          -2.9,
+          9.1
+        ]
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ref": "J10",
+      "mpn": "DS1013-40RSIB-B-0",
+      "status": "PROVISIONAL_KEY_SIDE_UNQUALIFIED",
+      "key_variant": "TOP",
+      "body_bbox_LOCAL_footprint_mm": [
+        [
+          -5.07,
+          53.33
+        ],
+        [
+          -10.94,
+          -2.14
+        ],
+        [
+          0,
+          9.1
+        ]
+      ],
+      "mating_axis_LOCAL": [
+        0,
+        -1,
+        0
+      ],
+      "mating_axis_MODEL": [
+        0,
+        1,
+        0
+      ],
+      "nominal_shell_mm": [
+        58.4,
+        8.8,
+        9.1
+      ],
+      "pad_grid": "pin1(0,0);pin2(0,2.54);odd/even pairs continue +X2.54",
+      "contact_grid": "PROJECT near rowY0 -> lowerZ3.28; far rowY2.54 -> upperZ5.82; manufacturer numbering unclaimed",
+      "source": "https://en.connfly.com/static/upload/file/pdf/DS1013.pdf",
+      "source_revision": "C-DS1013-XXXX-X-X-G RevG 2018-08-24, page1 R/A view",
+      "derivation": "13.8 overall from far-tail OUTER rear edge to matingface; far centerY2.54 + halfpin0.32 -> matingfrontY-10.94; axialbody8.8 -> rearY-2.14; 9.1 crosssection becomes Zheight; 2.9 is solder tail, not contact height",
+      "assumptions": [
+        "Key TOP versus BOTTOM is not qualified by available family drawing; choose neither silently.",
+        "Contact Z centered in9.1 crosssection: (9.1-2.54)/2=3.28 and5.82, inferred not explicitly dimensioned.",
+        "Wall1.1mm,keygap4.5mm,pintip setback1.5mm,bend square corners are illustrative.",
+        "No mating socket,cable,strain relief or insertion/removal envelope modeled."
+      ],
+      "license": "Original generated geometry for project; source drawing remains maker property. No supplier CAD or logo copied.",
+      "file": "Connfly_DS1013_40RSIB_B_0_RA_KEYTOP_PROVISIONAL.wrl",
+      "sha256": "017fb44ab457b1767be2ac405e5aed2fd0063147bc9e1a63102f97cfa213eccb",
+      "bounds_mm": [
+        [
+          -5.07,
+          53.33
+        ],
+        [
+          -2.86,
+          10.94
+        ],
+        [
+          -2.9,
+          9.1
+        ]
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ref": "J10",
+      "mpn": "DS1013-40RSIB-B-0",
+      "status": "PROVISIONAL_KEY_SIDE_UNQUALIFIED",
+      "key_variant": "BOTTOM",
+      "body_bbox_LOCAL_footprint_mm": [
+        [
+          -5.07,
+          53.33
+        ],
+        [
+          -10.94,
+          -2.14
+        ],
+        [
+          0,
+          9.1
+        ]
+      ],
+      "mating_axis_LOCAL": [
+        0,
+        -1,
+        0
+      ],
+      "mating_axis_MODEL": [
+        0,
+        1,
+        0
+      ],
+      "nominal_shell_mm": [
+        58.4,
+        8.8,
+        9.1
+      ],
+      "pad_grid": "pin1(0,0);pin2(0,2.54);odd/even pairs continue +X2.54",
+      "contact_grid": "PROJECT near rowY0 -> lowerZ3.28; far rowY2.54 -> upperZ5.82; manufacturer numbering unclaimed",
+      "source": "https://en.connfly.com/static/upload/file/pdf/DS1013.pdf",
+      "source_revision": "C-DS1013-XXXX-X-X-G RevG 2018-08-24, page1 R/A view",
+      "derivation": "13.8 overall from far-tail OUTER rear edge to matingface; far centerY2.54 + halfpin0.32 -> matingfrontY-10.94; axialbody8.8 -> rearY-2.14; 9.1 crosssection becomes Zheight; 2.9 is solder tail, not contact height",
+      "assumptions": [
+        "Key TOP versus BOTTOM is not qualified by available family drawing; choose neither silently.",
+        "Contact Z centered in9.1 crosssection: (9.1-2.54)/2=3.28 and5.82, inferred not explicitly dimensioned.",
+        "Wall1.1mm,keygap4.5mm,pintip setback1.5mm,bend square corners are illustrative.",
+        "No mating socket,cable,strain relief or insertion/removal envelope modeled."
+      ],
+      "license": "Original generated geometry for project; source drawing remains maker property. No supplier CAD or logo copied.",
+      "file": "Connfly_DS1013_40RSIB_B_0_RA_KEYBOTTOM_PROVISIONAL.wrl",
+      "sha256": "d756149db40a455a127490a0726bedf39aa8395ef683cf95f9f1ae8a08e1065c",
+      "bounds_mm": [
+        [
+          -5.07,
+          53.33
+        ],
+        [
+          -2.86,
+          10.94
+        ],
+        [
+          -2.9,
+          9.1
+        ]
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "offset_mm": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

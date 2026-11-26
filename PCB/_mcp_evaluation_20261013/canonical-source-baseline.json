@@ -1,0 +1,42 @@
+[
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch",
+    "hash": "B4919E8CBD33A61267A42AD0445C9AD6315CFBFD45D2DEE9B2E5DB1C2EE898F0"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\02_branch_fuses.kicad_sch",
+    "hash": "2B8DD45AEB6032BE900BBC288E4DA03EB50A195698AE01AC58BF3AEB813D84CC"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\03_drive_safety.kicad_sch",
+    "hash": "5B96885998D579F3F428CC03D0FB5AE584C031575AF2891B1013326DAA8D8C72"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\04_arm_safety.kicad_sch",
+    "hash": "D2A54911057E1516F2E6C6F9D65F8DE9292DEFEF60F69E8BDB986A6C7CFED1CE"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\05_current_monitoring.kicad_sch",
+    "hash": "476976FEB77E23EC80F31DC6E8FBB5FA426C9CD1F8BDCD10695F424D9E02F442"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch",
+    "hash": "87F87D92154F9E61239A35CBC72A7D8CC2C73B80F0309B2D4A34A69C4012A3AB"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch",
+    "hash": "3D4FF472A1391A548A946758182EF6460F98A0BB763AB394ACDE5FDB9915DE64"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+    "hash": "910F61273194A41FF3C50AA7774237441131C3B74C5BE3B3C3CF2036776E2AA4"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pro",
+    "hash": "344FB7C470AF7D4F5A4ACB9FFF53D0E401183EC19B34438289A35D613C8F7F68"
+  },
+  {
+    "path": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch",
+    "hash": "99CDEDD41A4A0BB4D141EC72BFD0C8C97BF0DF2E4474196C8F748A2A898DD7A6"
+  }
+]

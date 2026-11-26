@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "board_sha256": "25d646f55f4b71f16806ff22eef35b88dc5eaa386084111568bde67e121cbeb9",
+  "electrical_components": 10,
+  "mechanical_board_only_holes": 4,
+  "footprints": 14,
+  "physical_pads": 40,
+  "electrical_pads": 32,
+  "named_nets": 5,
+  "layers": 2,
+  "nominal_board_mm": [
+    70,
+    95
+  ],
+  "tracks_vias_zones": 0,
+  "drc_violations": 0,
+  "schematic_parity": 0,
+  "unconnected": 27,
+  "raw_pad_map": "PASS nominal maker rev6 recommended TOP view",
+  "before_after": "Only net-name encoding, 2 reference positions, 4 mechanical board-only flags and 1 drawing-note position changed",
+  "qualification": "Fit/drill/joint, electrical current/thermal, carrier and fabrication HOLD"
+}

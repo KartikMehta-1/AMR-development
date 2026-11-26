@@ -1,0 +1,18 @@
+{
+  "RSH2.4": [
+    "/Arm Safety/ARM_SHUNT_OUT_POS",
+    "/Arm Safety{slash}ARM_PWR_OUT_POS"
+  ],
+  "F5.2": [
+    "/Arm Safety{slash}ARM_PWR_OUT_POS",
+    "/Arm Safety/ARM_7V5_FUSED_POS"
+  ],
+  "K5.3": [
+    "/Arm Safety{slash}ARM_7V5_UNSW_POS",
+    "/Arm Safety/ARM_7V5_FUSED_POS"
+  ],
+  "F5.1": [
+    "/Arm Safety/ARM_SHUNT_OUT_POS",
+    "/Arm Safety{slash}ARM_7V5_UNSW_POS"
+  ]
+}

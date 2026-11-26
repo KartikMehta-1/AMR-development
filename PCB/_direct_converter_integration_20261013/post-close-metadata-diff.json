@@ -1,0 +1,332 @@
+{
+  "status": "RECORDED_CONFIG_DIFF_NOT_SEMANTIC_EQUALITY",
+  "files": {
+    "AMR_Power_Safety_A.kicad_pro": {
+      "old_sha256": "344fb7c470af7d4f5a4acb9fff53d0e401183ec19b34438289a35d613c8f7f68",
+      "new_sha256": "c738c9bc640cc6d85e2e9aa3fc19824d9cd155d71422a6e45927867e8c6b7642",
+      "semantic_equal": false,
+      "differences": [
+        {
+          "path": "/board/design_settings/defaults/apply_defaults_to_fp_barcodes",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": false
+        },
+        {
+          "path": "/board/design_settings/defaults/apply_defaults_to_fp_dimensions",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": false
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/border_display_style",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 2
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/border_hatch_pitch",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0.5
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/corner_radius",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/corner_smoothing",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/fill_mode",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/hatch_gap",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 1.5
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/hatch_orientation",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/hatch_smoothing_level",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/hatch_smoothing_value",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0.1
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/hatch_thickness",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 1
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/min_island_area",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 10
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/min_thickness",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0.25
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/pad_connection",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 1
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/remove_islands",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/thermal_relief_gap",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0.5
+        },
+        {
+          "path": "/board/design_settings/defaults/zones/thermal_relief_spoke_width",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": 0.5
+        },
+        {
+          "path": "/board/design_settings/rule_severities/footprint_symbol_field_mismatch",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": "warning"
+        },
+        {
+          "path": "/board/design_settings/rule_severities/missing_tuning_profile",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": "warning"
+        },
+        {
+          "path": "/board/design_settings/rule_severities/track_not_centered_on_via",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": "ignore"
+        },
+        {
+          "path": "/board/design_settings/rule_severities/track_on_post_machined_layer",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": "error"
+        },
+        {
+          "path": "/board/design_settings/rule_severities/tuning_profile_track_geometries",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": "ignore"
+        },
+        {
+          "path": "/board/ipc2581/bom_rev",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": ""
+        },
+        {
+          "path": "/board/ipc2581/sch_revision",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": ""
+        },
+        {
+          "path": "/component_class_settings",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": {
+            "assignments": [],
+            "meta": {
+              "version": 0
+            },
+            "sheet_component_classes": {
+              "enabled": false
+            }
+          }
+        },
+        {
+          "path": "/net_settings/classes",
+          "old": [
+            {
+              "bus_width": 12,
+              "clearance": 0.2,
+              "diff_pair_gap": 0.25,
+              "diff_pair_via_gap": 0.25,
+              "diff_pair_width": 0.2,
+              "line_style": 0,
+              "microvia_diameter": 0.3,
+              "microvia_drill": 0.1,
+              "name": "Default",
+              "pcb_color": "rgba(0, 0, 0, 0.000)",
+              "priority": 2147483647,
+              "schematic_color": "rgba(0, 0, 0, 0.000)",
+              "track_width": 0.2,
+              "via_diameter": 0.6,
+              "via_drill": 0.3,
+              "wire_width": 6
+            }
+          ],
+          "new": [
+            {
+              "bus_width": 12,
+              "clearance": 0.2,
+              "diff_pair_gap": 0.25,
+              "diff_pair_via_gap": 0.25,
+              "diff_pair_width": 0.2,
+              "line_style": 0,
+              "microvia_diameter": 0.3,
+              "microvia_drill": 0.1,
+              "name": "Default",
+              "pcb_color": "rgba(0, 0, 0, 0.000)",
+              "priority": 2147483647,
+              "schematic_color": "rgba(0, 0, 0, 0.000)",
+              "track_width": 0.2,
+              "tuning_profile": "",
+              "via_diameter": 0.6,
+              "via_drill": 0.3,
+              "wire_width": 6
+            }
+          ]
+        },
+        {
+          "path": "/net_settings/meta/version",
+          "old": 4,
+          "new": 5
+        },
+        {
+          "path": "/schematic/bus_aliases",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": {}
+        },
+        {
+          "path": "/schematic/top_level_sheets",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": [
+            {
+              "filename": "AMR_Power_Safety_A.kicad_sch",
+              "name": "AMR_Power_Safety_A",
+              "uuid": "00000000-0000-0000-0000-000000000000"
+            }
+          ]
+        },
+        {
+          "path": "/tuning_profiles",
+          "old_present": false,
+          "new_present": true,
+          "old": null,
+          "new": {
+            "meta": {
+              "version": 0
+            },
+            "tuning_profiles_impedance_geometric": []
+          }
+        }
+      ]
+    },
+    "AMR_Power_Safety_A.kicad_prl": {
+      "old_sha256": "3c34f1b4fa9e81c2fee1fbc3b71c0ac3c89a5e884577c36f87a63cb9f61e435f",
+      "new_sha256": "9b1ed46eb0270704761d6fa2be2b2633f426f85dadb1deb9ede4229e42402c58",
+      "semantic_equal": false,
+      "differences": [
+        {
+          "path": "/net_inspector_panel/col_widths",
+          "old": [
+            66,
+            61,
+            41,
+            27,
+            41,
+            41,
+            41,
+            29,
+            41,
+            41,
+            41,
+            41
+          ],
+          "new": [
+            77,
+            80,
+            113,
+            92,
+            98,
+            115,
+            100,
+            98,
+            49,
+            50,
+            65,
+            65
+          ]
+        }
+      ]
+    }
+  },
+  "existing_global_constraints_and_severities_unchanged": true,
+  "added_drc_severities": {
+    "footprint_symbol_field_mismatch": "warning",
+    "missing_tuning_profile": "warning",
+    "track_not_centered_on_via": "ignore",
+    "track_on_post_machined_layer": "error",
+    "tuning_profile_track_geometries": "ignore"
+  },
+  "configuration_review": "COMPATIBILITY_HOLD: added schema/defaults/severities not a format-only diff",
+  "personal_view_state": "EXACT_COLUMN_WIDTH_ONLY_DELTA",
+  "board_sha256": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4"
+}

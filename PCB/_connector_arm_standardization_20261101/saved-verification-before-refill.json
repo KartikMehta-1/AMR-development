@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "footprints": 223,
+  "logical_board_pins_checked": 609,
+  "all_poses_preserved": true,
+  "issues": [],
+  "saved_sha256": "99addc6d0dda4622a2199c34e7912a3a12fa8970b07e0ce573889997a7b158f5",
+  "limits": "Source/PCB preservation only. Placement, routing, thermal/current and manufacturing qualification remain unfinished."
+}

@@ -1,0 +1,541 @@
+{
+  "J8": {
+    "footprint": "AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4",
+    "pose": [
+      145.565,
+      31.88
+    ],
+    "pads": [
+      {
+        "number": "1",
+        "type": "thru_hole",
+        "xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "number": "2",
+        "type": "thru_hole",
+        "xy": [
+          0,
+          2.54
+        ]
+      },
+      {
+        "number": "3",
+        "type": "thru_hole",
+        "xy": [
+          2.54,
+          0
+        ]
+      },
+      {
+        "number": "4",
+        "type": "thru_hole",
+        "xy": [
+          2.54,
+          2.54
+        ]
+      },
+      {
+        "number": "5",
+        "type": "thru_hole",
+        "xy": [
+          5.08,
+          0
+        ]
+      },
+      {
+        "number": "6",
+        "type": "thru_hole",
+        "xy": [
+          5.08,
+          2.54
+        ]
+      },
+      {
+        "number": "7",
+        "type": "thru_hole",
+        "xy": [
+          7.62,
+          0
+        ]
+      },
+      {
+        "number": "8",
+        "type": "thru_hole",
+        "xy": [
+          7.62,
+          2.54
+        ]
+      },
+      {
+        "number": "9",
+        "type": "thru_hole",
+        "xy": [
+          10.16,
+          0
+        ]
+      },
+      {
+        "number": "10",
+        "type": "thru_hole",
+        "xy": [
+          10.16,
+          2.54
+        ]
+      },
+      {
+        "number": "11",
+        "type": "thru_hole",
+        "xy": [
+          12.7,
+          0
+        ]
+      },
+      {
+        "number": "12",
+        "type": "thru_hole",
+        "xy": [
+          12.7,
+          2.54
+        ]
+      },
+      {
+        "number": "13",
+        "type": "thru_hole",
+        "xy": [
+          15.24,
+          0
+        ]
+      },
+      {
+        "number": "14",
+        "type": "thru_hole",
+        "xy": [
+          15.24,
+          2.54
+        ]
+      },
+      {
+        "number": "15",
+        "type": "thru_hole",
+        "xy": [
+          17.78,
+          0
+        ]
+      },
+      {
+        "number": "16",
+        "type": "thru_hole",
+        "xy": [
+          17.78,
+          2.54
+        ]
+      },
+      {
+        "number": "17",
+        "type": "thru_hole",
+        "xy": [
+          20.32,
+          0
+        ]
+      },
+      {
+        "number": "18",
+        "type": "thru_hole",
+        "xy": [
+          20.32,
+          2.54
+        ]
+      },
+      {
+        "number": "19",
+        "type": "thru_hole",
+        "xy": [
+          22.86,
+          0
+        ]
+      },
+      {
+        "number": "20",
+        "type": "thru_hole",
+        "xy": [
+          22.86,
+          2.54
+        ]
+      }
+    ]
+  },
+  "J10": {
+    "footprint": "AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4",
+    "pose": [
+      65.565,
+      31.88
+    ],
+    "pads": [
+      {
+        "number": "1",
+        "type": "thru_hole",
+        "xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "number": "2",
+        "type": "thru_hole",
+        "xy": [
+          0,
+          2.54
+        ]
+      },
+      {
+        "number": "3",
+        "type": "thru_hole",
+        "xy": [
+          2.54,
+          0
+        ]
+      },
+      {
+        "number": "4",
+        "type": "thru_hole",
+        "xy": [
+          2.54,
+          2.54
+        ]
+      },
+      {
+        "number": "5",
+        "type": "thru_hole",
+        "xy": [
+          5.08,
+          0
+        ]
+      },
+      {
+        "number": "6",
+        "type": "thru_hole",
+        "xy": [
+          5.08,
+          2.54
+        ]
+      },
+      {
+        "number": "7",
+        "type": "thru_hole",
+        "xy": [
+          7.62,
+          0
+        ]
+      },
+      {
+        "number": "8",
+        "type": "thru_hole",
+        "xy": [
+          7.62,
+          2.54
+        ]
+      },
+      {
+        "number": "9",
+        "type": "thru_hole",
+        "xy": [
+          10.16,
+          0
+        ]
+      },
+      {
+        "number": "10",
+        "type": "thru_hole",
+        "xy": [
+          10.16,
+          2.54
+        ]
+      },
+      {
+        "number": "11",
+        "type": "thru_hole",
+        "xy": [
+          12.7,
+          0
+        ]
+      },
+      {
+        "number": "12",
+        "type": "thru_hole",
+        "xy": [
+          12.7,
+          2.54
+        ]
+      },
+      {
+        "number": "13",
+        "type": "thru_hole",
+        "xy": [
+          15.24,
+          0
+        ]
+      },
+      {
+        "number": "14",
+        "type": "thru_hole",
+        "xy": [
+          15.24,
+          2.54
+        ]
+      },
+      {
+        "number": "15",
+        "type": "thru_hole",
+        "xy": [
+          17.78,
+          0
+        ]
+      },
+      {
+        "number": "16",
+        "type": "thru_hole",
+        "xy": [
+          17.78,
+          2.54
+        ]
+      },
+      {
+        "number": "17",
+        "type": "thru_hole",
+        "xy": [
+          20.32,
+          0
+        ]
+      },
+      {
+        "number": "18",
+        "type": "thru_hole",
+        "xy": [
+          20.32,
+          2.54
+        ]
+      },
+      {
+        "number": "19",
+        "type": "thru_hole",
+        "xy": [
+          22.86,
+          0
+        ]
+      },
+      {
+        "number": "20",
+        "type": "thru_hole",
+        "xy": [
+          22.86,
+          2.54
+        ]
+      },
+      {
+        "number": "21",
+        "type": "thru_hole",
+        "xy": [
+          25.4,
+          0
+        ]
+      },
+      {
+        "number": "22",
+        "type": "thru_hole",
+        "xy": [
+          25.4,
+          2.54
+        ]
+      },
+      {
+        "number": "23",
+        "type": "thru_hole",
+        "xy": [
+          27.94,
+          0
+        ]
+      },
+      {
+        "number": "24",
+        "type": "thru_hole",
+        "xy": [
+          27.94,
+          2.54
+        ]
+      },
+      {
+        "number": "25",
+        "type": "thru_hole",
+        "xy": [
+          30.48,
+          0
+        ]
+      },
+      {
+        "number": "26",
+        "type": "thru_hole",
+        "xy": [
+          30.48,
+          2.54
+        ]
+      },
+      {
+        "number": "27",
+        "type": "thru_hole",
+        "xy": [
+          33.02,
+          0
+        ]
+      },
+      {
+        "number": "28",
+        "type": "thru_hole",
+        "xy": [
+          33.02,
+          2.54
+        ]
+      },
+      {
+        "number": "29",
+        "type": "thru_hole",
+        "xy": [
+          35.56,
+          0
+        ]
+      },
+      {
+        "number": "30",
+        "type": "thru_hole",
+        "xy": [
+          35.56,
+          2.54
+        ]
+      },
+      {
+        "number": "31",
+        "type": "thru_hole",
+        "xy": [
+          38.1,
+          0
+        ]
+      },
+      {
+        "number": "32",
+        "type": "thru_hole",
+        "xy": [
+          38.1,
+          2.54
+        ]
+      },
+      {
+        "number": "33",
+        "type": "thru_hole",
+        "xy": [
+          40.64,
+          0
+        ]
+      },
+      {
+        "number": "34",
+        "type": "thru_hole",
+        "xy": [
+          40.64,
+          2.54
+        ]
+      },
+      {
+        "number": "35",
+        "type": "thru_hole",
+        "xy": [
+          43.18,
+          0
+        ]
+      },
+      {
+        "number": "36",
+        "type": "thru_hole",
+        "xy": [
+          43.18,
+          2.54
+        ]
+      },
+      {
+        "number": "37",
+        "type": "thru_hole",
+        "xy": [
+          45.72,
+          0
+        ]
+      },
+      {
+        "number": "38",
+        "type": "thru_hole",
+        "xy": [
+          45.72,
+          2.54
+        ]
+      },
+      {
+        "number": "39",
+        "type": "thru_hole",
+        "xy": [
+          48.26,
+          0
+        ]
+      },
+      {
+        "number": "40",
+        "type": "thru_hole",
+        "xy": [
+          48.26,
+          2.54
+        ]
+      }
+    ]
+  },
+  "J3": {
+    "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical",
+    "pose": [
+      225.355,
+      30.595
+    ],
+    "pads": [
+      {
+        "number": "",
+        "type": "np_thru_hole",
+        "xy": [
+          -3,
+          -1.96
+        ]
+      },
+      {
+        "number": "",
+        "type": "np_thru_hole",
+        "xy": [
+          6,
+          -1.96
+        ]
+      },
+      {
+        "number": "1",
+        "type": "thru_hole",
+        "xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "number": "2",
+        "type": "thru_hole",
+        "xy": [
+          3,
+          0
+        ]
+      }
+    ]
+  }
+}

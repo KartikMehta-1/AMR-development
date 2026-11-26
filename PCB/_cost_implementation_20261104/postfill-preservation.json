@@ -1,0 +1,31 @@
+{
+  "status": "FINDINGS",
+  "before_sha256": "cfb95cf67caf39bb1d0cb4954a9ffb171036170270aad00e7b671e0fdd344575",
+  "after_sha256": "e098daea068cd756fe94783b541ae990d39ad4d896c26a0fac4a85f69ee6cbdb",
+  "old_count": 221,
+  "new_count": 221,
+  "removed_refs": [],
+  "added_refs": [],
+  "allowed_modified_refs": [
+    "F1",
+    "K1",
+    "K3",
+    "K5",
+    "L5",
+    "MOD3",
+    "R43",
+    "R44",
+    "R45",
+    "R46",
+    "R47",
+    "R48",
+    "R49"
+  ],
+  "unexpected_retained_changes": [],
+  "retained_pose_changes": [],
+  "board_only_root_content_identical_excluding_net_table_headers": false,
+  "findings": [
+    "Board-only/root content changed; explicit classification required"
+  ],
+  "limits": "Changed footprints need separate physical pad/net/model/UUID review. Project settings and netclass deltas require separate check."
+}

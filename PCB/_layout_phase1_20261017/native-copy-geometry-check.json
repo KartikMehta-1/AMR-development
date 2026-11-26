@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "baseline": "PCB/_library_partnumber_cleanup_20261014/native-main-reopened-20261017.json",
+  "actual": "PCB/_layout_phase1_20261017/native-copy-reopened.json",
+  "expected": "analysis/electrical-pilot-proposal.json",
+  "saved_board_sha256": "7e632e0e1033b88c4aeed3ee967e691d7f6b04edd95f1c6fb5c7c8bca8107d64",
+  "footprints": 211,
+  "pads": 638,
+  "held_footprints": 204,
+  "expected_moves": 7,
+  "maximum_pad_transform_error_mm": 2.842170943040401e-14,
+  "tolerance_mm": 0.000002,
+  "pad_uuid_net_number_drill_layers_local_copper": "preserved",
+  "all_local_graphics_keyed_by_uuid": "preserved",
+  "position_output_rows": 191,
+  "testpoints_in_position_output": 0,
+  "limitation": "Exported geometry check, not a substitute for native units/models/attributes structural review or electrical/fabrication qualification."
+}

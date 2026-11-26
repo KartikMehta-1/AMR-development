@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "before": {
+    "errors": 475,
+    "warnings": 154,
+    "unconnected": 460,
+    "geometry_library": 165,
+    "parity": 4,
+    "rules": {
+      "clearance": 5,
+      "hole_clearance": 5,
+      "starved_thermal": 5,
+      "silk_edge_clearance": 3,
+      "lib_footprint_mismatch": 137,
+      "text_height": 3,
+      "silk_overlap": 3,
+      "silk_over_copper": 4
+    }
+  },
+  "after": {
+    "errors": 456,
+    "warnings": 152,
+    "unconnected": 456,
+    "geometry_library": 148,
+    "parity": 4,
+    "rules": {
+      "silk_edge_clearance": 3,
+      "lib_footprint_mismatch": 135,
+      "text_height": 3,
+      "silk_overlap": 3,
+      "silk_over_copper": 4
+    }
+  },
+  "new_geometry_library_findings": [],
+  "removed_geometry_library_findings": [
+    [
+      "clearance",
+      "error",
+      "Clearance violation (netclass 'RETURN_UNSIZED' clearance 0.2000 mm; actual 0.0000 mm)",
+      [
+        "9e7b6b71-6161-466e-b745-0901227d47db",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "hole_clearance",
+      "error",
+      "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+      [
+        "9e7b6b71-6161-466e-b745-0901227d47db",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "clearance",
+      "error",
+      "Clearance violation (netclass 'RETURN_UNSIZED' clearance 0.2000 mm; actual 0.0000 mm)",
+      [
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d",
+        "e9ad0b31-4362-5e40-9e43-a97e5ecc3a34"
+      ]
+    ],
+    [
+      "hole_clearance",
+      "error",
+      "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+      [
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d",
+        "e9ad0b31-4362-5e40-9e43-a97e5ecc3a34"
+      ]
+    ],
+    [
+      "clearance",
+      "error",
+      "Clearance violation (netclass 'RETURN_UNSIZED' clearance 0.2000 mm; actual 0.0000 mm)",
+      [
+        "1e4a1e0c-67cb-40b1-aac9-991596c5627b",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "hole_clearance",
+      "error",
+      "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+      [
+        "1e4a1e0c-67cb-40b1-aac9-991596c5627b",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "clearance",
+      "error",
+      "Clearance violation (netclass 'RETURN_UNSIZED' clearance 0.2000 mm; actual 0.0000 mm)",
+      [
+        "40076f83-ef34-4d60-84c6-c76fbb51ab41",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "hole_clearance",
+      "error",
+      "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+      [
+        "40076f83-ef34-4d60-84c6-c76fbb51ab41",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "clearance",
+      "error",
+      "Clearance violation (netclass 'RETURN_UNSIZED' clearance 0.2000 mm; actual 0.0000 mm)",
+      [
+        "469082c7-09c2-4e94-9214-455023ddfa87",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "hole_clearance",
+      "error",
+      "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+      [
+        "469082c7-09c2-4e94-9214-455023ddfa87",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "starved_thermal",
+      "error",
+      "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+      [
+        "afd249ff-abb2-46a2-8cf4-eb0b1ff01973",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "starved_thermal",
+      "error",
+      "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+      [
+        "a345bc83-2bea-41a8-bb2d-4aceb2cdb6e4",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "starved_thermal",
+      "error",
+      "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+      [
+        "30a86396-a945-48c0-bec2-5abe598f8113",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "starved_thermal",
+      "error",
+      "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+      [
+        "4bf9809f-5859-511f-862e-c1137a542152",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "starved_thermal",
+      "error",
+      "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+      [
+        "28c5a451-9e9b-4e50-bc74-802d8f4b7a6a",
+        "e8b7e1ac-02f3-49c1-8442-4e2ac4137f8d"
+      ]
+    ],
+    [
+      "lib_footprint_mismatch",
+      "warning",
+      "Footprint 'C_1210_3225Metric' does not match copy in library 'Capacitor_SMD'",
+      [
+        "338b71eb-127a-40e8-9deb-2baecc77692e"
+      ]
+    ],
+    [
+      "lib_footprint_mismatch",
+      "warning",
+      "Footprint 'C_1210_3225Metric' does not match copy in library 'Capacitor_SMD'",
+      [
+        "42b53fa9-b008-47cb-9df7-0d7ec8cfd5ab"
+      ]
+    ]
+  ],
+  "parity_unchanged": true,
+  "limits": "Unconnected pair endpoints can change after capacitor deletion/refill. Full source pin-net and native geometry preservation are verified separately. Not a clean DRC or routing completion."
+}

@@ -1,0 +1,24 @@
+{
+  "entity_counts": {
+    "LINE": 189,
+    "ARC": 33,
+    "CIRCLE": 3,
+    "TEXT": 12,
+    "INSERT": 1
+  },
+  "unsupported_entities": [],
+  "text": [
+    "CP RELAY POWER TYPE",
+    "2012. 7. 2",
+    "ＡＣＰＰ３□１　／　ＣＰ１ａＨ−□−１２Ｖ",
+    "1:1",
+    "Panasonic Industrial Devices Obihiro Co., Ltd.",
+    "All Rights Reserved Copyright, (C) Panasonic Industrial Devices Obihiro Co., Ltd.",
+    "Parts No.",
+    "Name",
+    "Date",
+    "Scale",
+    "Tolerance",
+    "Unit     mm"
+  ]
+}

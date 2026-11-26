@@ -1,0 +1,189 @@
+{
+  "root": {
+    "source_png_sha256": "c5a7e42bb6d8c95d4d16e6a297b053475a453756465ab75aec1e5aaefbac0ae1",
+    "sheet_size_mm": [
+      594,
+      420
+    ],
+    "regions": {
+      "converter-row": {
+        "box_mm": [
+          10,
+          135,
+          575,
+          215
+        ],
+        "pixel_box": [
+          69,
+          931,
+          3965,
+          1483
+        ],
+        "png_sha256": "f237daefe8fa9c67589a14c32991e02556495d1647cceda313ef4d69e869f2e3"
+      }
+    }
+  },
+  "regulators": {
+    "source_png_sha256": "d355367eda849a51ee2f7e30d6de5de45adc644edda1c37c4c9aca9fd15793e0",
+    "sheet_size_mm": [
+      420,
+      297
+    ],
+    "regions": {
+      "usb-protection": {
+        "box_mm": [
+          145,
+          65,
+          280,
+          180
+        ],
+        "pixel_box": [
+          1414,
+          634,
+          2731,
+          1755
+        ],
+        "png_sha256": "fa9eb9b2b129eb6495cbdc3318c37f108dbfe6c648c0d5369796b4667114a7cf"
+      },
+      "orin-shunt": {
+        "box_mm": [
+          125,
+          230,
+          275,
+          275
+        ],
+        "pixel_box": [
+          1219,
+          2243,
+          2682,
+          2682
+        ],
+        "png_sha256": "576c4d55a3e8efb2f41fbc3cf528992a79f1e7f518ee6fa31c58d88bb0dbf5a3"
+      },
+      "integration-notes": {
+        "box_mm": [
+          295,
+          108,
+          399,
+          179
+        ],
+        "pixel_box": [
+          2877,
+          1053,
+          3891,
+          1746
+        ],
+        "png_sha256": "e5fafb27dfc215751f6ad461796a9af7867f7bfebd3d5e96cbd93757d84892e2"
+      }
+    }
+  },
+  "orin": {
+    "source_png_sha256": "c1858fe1acf207db68dd51190a87cdcd3ed5e72c5635ddc8e6d436c1491c507e",
+    "sheet_size_mm": [
+      420,
+      297
+    ],
+    "regions": {
+      "module-enable": {
+        "box_mm": [
+          142,
+          78,
+          235,
+          149
+        ],
+        "pixel_box": [
+          1385,
+          761,
+          2292,
+          1453
+        ],
+        "png_sha256": "8352278190d3e217182dd6ca380743ba06b59c87007bc8f0ea4d441d5168ed7d"
+      },
+      "input-caps": {
+        "box_mm": [
+          12,
+          83,
+          180,
+          149
+        ],
+        "pixel_box": [
+          117,
+          809,
+          1755,
+          1453
+        ],
+        "png_sha256": "2e49109fa0bd375fcfe4062adb07933792ded55bd214579e64857ad8d9bcb3b7"
+      },
+      "notes": {
+        "box_mm": [
+          28,
+          158,
+          390,
+          205
+        ],
+        "pixel_box": [
+          273,
+          1541,
+          3803,
+          1999
+        ],
+        "png_sha256": "995d04a760566dedb72e2eed165dd8f2adbb05d3cb301327655c90a4e26989fa"
+      }
+    }
+  },
+  "usb": {
+    "source_png_sha256": "af0a6f2218a2c20f809d617b05ea0fe1aa87edc83766ab004d631af1ba8dc36c",
+    "sheet_size_mm": [
+      420,
+      297
+    ],
+    "regions": {
+      "module-setting": {
+        "box_mm": [
+          2.54,
+          43,
+          233,
+          127
+        ],
+        "pixel_box": [
+          25,
+          419,
+          2272,
+          1239
+        ],
+        "png_sha256": "a006c027e3336feac1968a6ce66833339d2aa86855e6f186eed165a631f4c1b7"
+      },
+      "feedback": {
+        "box_mm": [
+          230,
+          125,
+          335,
+          200
+        ],
+        "pixel_box": [
+          2243,
+          1219,
+          3267,
+          1950
+        ],
+        "png_sha256": "b39d3a79fc675d25cd88d71e2d55a218f9aa8c8921c7849e807602a6b776c145"
+      },
+      "notes": {
+        "box_mm": [
+          28,
+          130,
+          225,
+          211
+        ],
+        "pixel_box": [
+          273,
+          1268,
+          2194,
+          2058
+        ],
+        "png_sha256": "78c24f36f6c09eff376edaa3b4495f1ffd88b39c0093cacdbc7445817489f915"
+      }
+    }
+  },
+  "close_png_count": 10
+}

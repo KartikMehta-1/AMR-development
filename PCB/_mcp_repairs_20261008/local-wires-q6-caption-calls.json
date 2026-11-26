@@ -1,0 +1,24 @@
+[
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "Q6",
+      "fieldPositions": {
+        "Value": {
+          "x": 232.41,
+          "y": 152.4,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated Q6: fieldPositions=Value"
+      }
+    ],
+    "isError": false
+  }
+]

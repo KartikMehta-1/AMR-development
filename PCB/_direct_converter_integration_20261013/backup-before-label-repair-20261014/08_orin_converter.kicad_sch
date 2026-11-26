@@ -1,0 +1,1950 @@
+(kicad_sch
+	(version 20250610)
+	(generator "konnect")
+	(generator_version "10.0")
+	(uuid "18557a53-6cc2-4e49-8375-2819580f94bc")
+	(paper "A3")
+	(lib_symbols
+		(symbol "Orin_Candidates:I1C2W010A120V-001-R_RAW"
+			(pin_names
+				(offset 1.016)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "I1C2W010A120V-001-R_RAW"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Orin_Candidates:TDK_i1C_6Pin_TOP_rev6_DRAFT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/power/switching-power/dc-dc-converter/specification/i1c_spec.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide
+				)
+			)
+			(symbol "I1C2W010A120V-001-R_RAW_0_1"
+				(rectangle
+					(start -10.16 10.16)
+					(end 10.16 -10.16)
+					(stroke
+						(width .254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "I1C2W010A120V-001-R_RAW_1_1"
+				(pin power_in line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "VIN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -7.62 0)
+					(length 5.08)
+					(name "VIN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "ON/OFF_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "VOUT-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "TRIM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "VOUT+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286)
+						(xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794)
+						(xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 86.36 93.98)
+		(diameter 0)
+		(uuid "fe797c92-4794-4e54-ac95-74eadd81ca04")
+	)
+	(junction
+		(at 116.84 93.98)
+		(diameter 0)
+		(uuid "f034c19d-ec12-44f4-9acc-583338816a7e")
+	)
+	(junction
+		(at 147.32 93.98)
+		(diameter 0)
+		(uuid "fb0998c6-aeeb-489a-87f9-fb5f623b5b3a")
+	)
+	(junction
+		(at 241.3 93.98)
+		(diameter 0)
+		(uuid "c40b3c98-cf2d-44a3-9d17-6d80d307290e")
+	)
+	(junction
+		(at 276.86 93.98)
+		(diameter 0)
+		(uuid "77fe5869-e4a2-44fb-b2c9-3b13f69380a3")
+	)
+	(junction
+		(at 312.42 93.98)
+		(diameter 0)
+		(uuid "9aba46f2-41a0-4fe9-8533-2fdf3a7a6b6b")
+	)
+	(junction
+		(at 86.36 139.7)
+		(diameter 0)
+		(uuid "5ba4654c-7a52-4898-8c43-ed62e5042c44")
+	)
+	(junction
+		(at 116.84 139.7)
+		(diameter 0)
+		(uuid "edb541ac-c101-4c8c-8b5d-4d3c353f907c")
+	)
+	(junction
+		(at 147.32 139.7)
+		(diameter 0)
+		(uuid "78af02b9-5a44-4fe0-a359-a50486eecd11")
+	)
+	(junction
+		(at 167.64 139.7)
+		(diameter 0)
+		(uuid "7154708f-21cc-4348-bf24-6301080e26b0")
+	)
+	(junction
+		(at 182.88 139.7)
+		(diameter 0)
+		(uuid "1200da84-77bf-4ea2-a3e6-e9706ae954d8")
+	)
+	(junction
+		(at 213.36 139.7)
+		(diameter 0)
+		(uuid "522e4863-0f31-4934-a592-f34a59cf5650")
+	)
+	(junction
+		(at 241.3 139.7)
+		(diameter 0)
+		(uuid "e5199c0f-2dff-44f6-92b5-3a618ce7f929")
+	)
+	(junction
+		(at 276.86 139.7)
+		(diameter 0)
+		(uuid "34771076-4a86-4dce-b982-60185792bbf6")
+	)
+	(junction
+		(at 312.42 139.7)
+		(diameter 0)
+		(uuid "44c133b0-d2c2-452b-82f1-f2000086ec98")
+	)
+	(no_connect
+		(at 213.36 101.6)
+		(uuid "db38fae4-72d9-4469-9c50-5dc7c7562dc6")
+	)
+	(wire
+		(pts
+			(xy 45.72 99.06)
+			(xy 60.96 99.06)
+		)
+		(uuid "67498fb3-b5b3-4c4f-ae3f-591a3cd71fdb")
+	)
+	(wire
+		(pts
+			(xy 60.96 99.06)
+			(xy 60.96 93.98)
+		)
+		(uuid "e4e5f530-97fb-4799-9140-02667db3098e")
+	)
+	(wire
+		(pts
+			(xy 60.96 93.98)
+			(xy 86.36 93.98)
+		)
+		(uuid "291c5d25-7a7f-40ca-bfad-6ae11b2e3daa")
+	)
+	(wire
+		(pts
+			(xy 86.36 93.98)
+			(xy 116.84 93.98)
+		)
+		(uuid "ddf42c70-416e-4145-a15d-8c54ec330ec8")
+	)
+	(wire
+		(pts
+			(xy 116.84 93.98)
+			(xy 147.32 93.98)
+		)
+		(uuid "728856c2-ff59-471a-b0a3-5590f1714d51")
+	)
+	(wire
+		(pts
+			(xy 147.32 93.98)
+			(xy 182.88 93.98)
+		)
+		(uuid "29330eac-5ccb-44a4-afbb-2f2f5c66c4b0")
+	)
+	(wire
+		(pts
+			(xy 213.36 93.98)
+			(xy 241.3 93.98)
+		)
+		(uuid "bf83e232-75e1-4d1c-938a-c59c47a02770")
+	)
+	(wire
+		(pts
+			(xy 241.3 93.98)
+			(xy 276.86 93.98)
+		)
+		(uuid "35f39708-0df0-4994-ac94-9bf9976871a4")
+	)
+	(wire
+		(pts
+			(xy 276.86 93.98)
+			(xy 312.42 93.98)
+		)
+		(uuid "959c1252-e858-4ff4-9918-0a4639ced0ca")
+	)
+	(wire
+		(pts
+			(xy 312.42 93.98)
+			(xy 353.06 93.98)
+		)
+		(uuid "2ab290ca-dbd0-4f8c-9d2a-bf8f1c96580f")
+	)
+	(wire
+		(pts
+			(xy 353.06 93.98)
+			(xy 353.06 99.06)
+		)
+		(uuid "06962d30-c6f0-49f5-94a8-4f6f2907e289")
+	)
+	(wire
+		(pts
+			(xy 353.06 99.06)
+			(xy 368.3 99.06)
+		)
+		(uuid "440fdc1d-1970-468f-9527-249a3583599c")
+	)
+	(wire
+		(pts
+			(xy 45.72 104.14)
+			(xy 60.96 104.14)
+		)
+		(uuid "3755be57-ea33-4ba7-b7c1-3a547988f5c6")
+	)
+	(wire
+		(pts
+			(xy 60.96 104.14)
+			(xy 60.96 139.7)
+		)
+		(uuid "280edb35-5e4b-4f5c-8581-c9714880cb10")
+	)
+	(wire
+		(pts
+			(xy 353.06 139.7)
+			(xy 353.06 104.14)
+		)
+		(uuid "9cabe376-4a76-44e8-9f7a-cba470b63f03")
+	)
+	(wire
+		(pts
+			(xy 353.06 104.14)
+			(xy 368.3 104.14)
+		)
+		(uuid "a2aaa1ac-ff06-4728-9352-265566dcd758")
+	)
+	(wire
+		(pts
+			(xy 60.96 139.7)
+			(xy 86.36 139.7)
+		)
+		(uuid "acdaa3a9-e59c-40c0-8cb4-8fbf11a79552")
+	)
+	(wire
+		(pts
+			(xy 86.36 139.7)
+			(xy 116.84 139.7)
+		)
+		(uuid "16e847c5-813f-444e-8604-9c5236ae19ef")
+	)
+	(wire
+		(pts
+			(xy 116.84 139.7)
+			(xy 147.32 139.7)
+		)
+		(uuid "fdd6d548-b842-4bb4-b54e-3f14999a6e94")
+	)
+	(wire
+		(pts
+			(xy 147.32 139.7)
+			(xy 167.64 139.7)
+		)
+		(uuid "e98749fa-657a-4b5d-9669-1e2a004b621d")
+	)
+	(wire
+		(pts
+			(xy 167.64 139.7)
+			(xy 182.88 139.7)
+		)
+		(uuid "50a7179c-afc9-4eab-bac0-e4c31112e632")
+	)
+	(wire
+		(pts
+			(xy 182.88 139.7)
+			(xy 213.36 139.7)
+		)
+		(uuid "8144219e-aaeb-430e-8b0a-13073b826616")
+	)
+	(wire
+		(pts
+			(xy 213.36 139.7)
+			(xy 241.3 139.7)
+		)
+		(uuid "97b1bb05-f6ed-4569-83f7-ac3555060758")
+	)
+	(wire
+		(pts
+			(xy 241.3 139.7)
+			(xy 276.86 139.7)
+		)
+		(uuid "66a209af-248c-4af1-9ca1-a5b203b141d0")
+	)
+	(wire
+		(pts
+			(xy 276.86 139.7)
+			(xy 312.42 139.7)
+		)
+		(uuid "6255b1dc-b296-4c09-8ff4-5988898260ed")
+	)
+	(wire
+		(pts
+			(xy 312.42 139.7)
+			(xy 353.06 139.7)
+		)
+		(uuid "8a14afa9-91b2-47a8-ac1e-d1dcee122422")
+	)
+	(wire
+		(pts
+			(xy 86.36 93.98)
+			(xy 86.36 118.11)
+		)
+		(uuid "cf744ca0-8a2d-48c8-90db-ef9d8cc2c79c")
+	)
+	(wire
+		(pts
+			(xy 86.36 125.73)
+			(xy 86.36 139.7)
+		)
+		(uuid "d6a57af4-0225-44ca-9de8-50ee7aa81222")
+	)
+	(wire
+		(pts
+			(xy 116.84 93.98)
+			(xy 116.84 118.11)
+		)
+		(uuid "c545c4d5-b965-4686-bf6e-8b1a1fa5c205")
+	)
+	(wire
+		(pts
+			(xy 116.84 125.73)
+			(xy 116.84 139.7)
+		)
+		(uuid "4ca3a0cd-2178-4aa0-85da-0ee79caecb08")
+	)
+	(wire
+		(pts
+			(xy 147.32 93.98)
+			(xy 147.32 118.11)
+		)
+		(uuid "220b46dc-7a03-4fff-a23a-d0ce6a7d87d7")
+	)
+	(wire
+		(pts
+			(xy 147.32 125.73)
+			(xy 147.32 139.7)
+		)
+		(uuid "26dae7c3-738f-4062-bb3a-c63db142a19b")
+	)
+	(wire
+		(pts
+			(xy 241.3 93.98)
+			(xy 241.3 118.11)
+		)
+		(uuid "d1fd4898-4191-4fd1-a6e7-dd5b9b4fe556")
+	)
+	(wire
+		(pts
+			(xy 241.3 125.73)
+			(xy 241.3 139.7)
+		)
+		(uuid "96df8c15-84db-42fc-9b32-84de07426eaa")
+	)
+	(wire
+		(pts
+			(xy 276.86 93.98)
+			(xy 276.86 118.11)
+		)
+		(uuid "cc438916-2d84-4265-aa49-0ee7e0c288c5")
+	)
+	(wire
+		(pts
+			(xy 276.86 125.73)
+			(xy 276.86 139.7)
+		)
+		(uuid "8fb4a95a-1d81-482b-9019-4123c9e73e11")
+	)
+	(wire
+		(pts
+			(xy 312.42 93.98)
+			(xy 312.42 118.11)
+		)
+		(uuid "904b22a4-baff-4713-9be2-e81bc8124e56")
+	)
+	(wire
+		(pts
+			(xy 312.42 125.73)
+			(xy 312.42 139.7)
+		)
+		(uuid "6de66490-9de7-4eea-9817-7525d7d42772")
+	)
+	(wire
+		(pts
+			(xy 182.88 109.22)
+			(xy 182.88 139.7)
+		)
+		(uuid "c4423d23-7d89-4bac-808a-b9b2e4fc4d3d")
+	)
+	(wire
+		(pts
+			(xy 213.36 109.22)
+			(xy 213.36 139.7)
+		)
+		(uuid "82c56d50-9c4d-4b71-a4d2-a993eb7891e2")
+	)
+	(wire
+		(pts
+			(xy 182.88 101.6)
+			(xy 167.64 101.6)
+		)
+		(uuid "6aabb6d8-089f-48a8-9990-dafe01c553b3")
+	)
+	(wire
+		(pts
+			(xy 167.64 101.6)
+			(xy 167.64 118.11)
+		)
+		(uuid "f517300d-2cef-4c2a-9e70-56dc89a5da07")
+	)
+	(wire
+		(pts
+			(xy 167.64 125.73)
+			(xy 167.64 139.7)
+		)
+		(uuid "02fc5dcb-f893-4b73-87f5-f204d9447917")
+	)
+	(label "ORIN_CONV_FUSED_POS"
+		(at 60.96 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e0b3670-f081-482f-a710-4c36c3409f40")
+	)
+	(label "ORIN_CONV_OUT_POS"
+		(at 337.82 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fcd4d9e5-04e8-437d-ae6c-cb9e4b3344ae")
+	)
+	(label "PACK_NEG"
+		(at 78.74 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06e5eeeb-9ef9-4cc3-865d-b4abed8339e5")
+	)
+	(label "PACK_NEG"
+		(at 368.3 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20c5b3c1-f01c-47cd-9e20-a00daafb079d")
+	)
+	(hierarchical_label "ORIN_CONV_FUSED_POS"
+		(shape input)
+		(at 45.72 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "31686f29-04e3-4a47-872b-54fea9353b44")
+	)
+	(hierarchical_label "PACK_NEG"
+		(shape passive)
+		(at 45.72 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "de9506f4-c61c-4795-8b56-a2368f0c8164")
+	)
+	(hierarchical_label "ORIN_CONV_OUT_POS"
+		(shape output)
+		(at 368.3 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17abeff7-1c05-4021-bed6-1dbb9e31a168")
+	)
+  (text "PCB-A INTEGRATED ORIN CONVERTER - ENGINEERING DRAFT\n\nMOD2 and C50-C55/R90 are fitted on the same physical PCB-A.\nF6 fused input -> MOD2 -> RSH3 -> Orin output; no adapter headers or converter harness."
+    (at 35.56 35.56 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "b7e1a917-4983-4dfa-8feb-ffcf0c3398ba")
+  )
+  (text "LOCAL ENABLE / TRIM\n\nR90 is fitted 0 ohm to local common return: negative enable ON.\nTRIM pin 5 is intentionally open for nominal 12 V.\nNo GPIO control, remote compensation or 19 V trim is introduced.\nBoth module returns and capacitor returns join PACK_NEG."
+    (at 35.56 167.64 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "c3cc90aa-4919-4865-87b7-2f7e35315fdf")
+  )
+  (text "QUALIFICATION HOLDS\n\nExact installed carrier voltage/polarity, capacitance/inrush,\nhot-current copper/shunt, cooling, finished holes and solder\nprocess remain unqualified. Catalog module capability does\nnot close the existing 5 A planning screen or 63 W allocation.\nStandalone converter project is retained for test/reference only.\nNo fabrication or energizing approval."
+    (at 220.98 167.64 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "05254b3e-d3b7-475d-8028-4e13c3e4dfe1")
+  )
+	(symbol
+		(lib_id "Orin_Candidates:I1C2W010A120V-001-R_RAW")
+		(at 198.12 101.6 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fbbf4acf-853b-46d9-9a4a-6a59b789dfa3")
+		(property "Reference" "MOD2"
+			(at 198.12 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "i1C2W010A120V-001-R"
+			(at 198.12 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Orin_Candidates:TDK_i1C_6Pin_TOP_rev6_DRAFT"
+			(at 198.12 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/power/switching-power/dc-dc-converter/specification/i1c_spec.pdf"
+			(at 198.12 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "I1C2W010A120V-001-R"
+			(at 198.12 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK-Lambda"
+			(at 198.12 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "MOD2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 86.36 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3a0df56b-b8f4-4245-bd79-ce9b9b46d8be")
+		(property "Reference" "C50"
+			(at 86.995 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220uF 50V"
+			(at 86.995 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 86.36 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 86.36 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 86.36 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "UPW1H221MPD6"
+			(at 86.36 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nichicon"
+			(at 86.36 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 116.84 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a16e1d86-4e36-4668-a86c-afcdebb7544e")
+		(property "Reference" "C51"
+			(at 117.475 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 100V"
+			(at 117.475 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 116.84 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 116.84 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R2A106K250AC"
+			(at 116.84 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 116.84 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 147.32 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "edf45200-6e71-4c92-b9b1-bb88fec6e38b")
+		(property "Reference" "C52"
+			(at 147.955 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 100V"
+			(at 147.955 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 147.32 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 147.32 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 147.32 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R2A106K250AC"
+			(at 147.32 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 147.32 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 241.3 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86191158-483a-48c1-916c-9b9e8e94002b")
+		(property "Reference" "C53"
+			(at 241.935 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330uF 50V"
+			(at 241.935 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 241.3 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 241.3 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 241.3 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "UPW1H331MPD"
+			(at 241.3 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nichicon"
+			(at 241.3 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 276.86 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "309ae6b5-bbf7-41ac-bad3-68e199b937d1")
+		(property "Reference" "C54"
+			(at 277.495 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 100V"
+			(at 277.495 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 276.86 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 276.86 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 276.86 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R2A106K250AC"
+			(at 276.86 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 276.86 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 312.42 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "87e67c34-7cfa-488a-9ce0-8eb32db250f3")
+		(property "Reference" "C55"
+			(at 313.055 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 100V"
+			(at 313.055 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 312.42 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 312.42 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 312.42 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R2A106K250AC"
+			(at 312.42 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 312.42 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 167.64 121.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3f840c54-6cac-4d16-907f-2cea0ef14254")
+		(property "Reference" "R90"
+			(at 175.26 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R FIT = ON"
+			(at 175.26 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 167.64 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 167.64 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 167.64 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 167.64 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "R90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 60.96 93.98 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c086a058-3731-4c47-a177-2a4f4b769028")
+		(property "Reference" "#FLG0901"
+			(at 60.96 92.075 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 60.96 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 60.96 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 60.96 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 60.96 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AMR_Power_Safety_A"
+				(path "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/d72efa89-0a3d-489b-ab95-a7285390ef71"
+					(reference "#FLG0901")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

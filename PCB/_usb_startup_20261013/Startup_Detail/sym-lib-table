@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "USB_Startup") (type "KiCad") (uri "${KIPRJMOD}/USB_Startup.kicad_sym") (options "") (descr "Startup proposal only; source qualification HOLD")))

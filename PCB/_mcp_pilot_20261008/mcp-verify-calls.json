@@ -1,0 +1,29 @@
+[
+  {
+    "name": "run_erc",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\AMR_Power_Safety_A.kicad_sch"
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "ERC result: 0 violation(s)\n  Errors: 0  Warnings: 0  Info: 0"
+      }
+    ]
+  },
+  {
+    "name": "export_schematic_pdf",
+    "arguments": {
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\project\\AMR_Power_Safety_A.kicad_sch",
+      "outputPath": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\after.pdf"
+    },
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "Exported schematic PDF to D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_pilot_20261008\\after.pdf"
+      }
+    ]
+  }
+]

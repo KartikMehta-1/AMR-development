@@ -1,0 +1,2 @@
+(sym_lib_table (version 7) (lib (name "Orin_Candidates") (type "KiCad") (uri "${KIPRJMOD}/Orin_Candidates.kicad_sym") (options "") (descr "Audit-only raw i1C / logical headers"))
+  (lib (name "Device") (type "KiCad") (uri "${KIPRJMOD}/Frozen_KiCad9/Device.kicad_sym") (options "") (descr "")))

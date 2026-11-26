@@ -1,0 +1,73 @@
+[
+  {
+    "name": "move_schematic_net_label",
+    "args": {
+      "netName": "OPTO_DRIVER_GATE",
+      "currentPosition": {
+        "x": 269.24,
+        "y": 229.87
+      },
+      "newPosition": {
+        "x": 264.16,
+        "y": 229.87
+      },
+      "labelType": "label",
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Moved net label 'OPTO_DRIVER_GATE' from (269.24, 229.87) to (264.16, 229.87)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view_region",
+    "args": {
+      "x1": 230,
+      "y1": 212,
+      "x2": 355,
+      "y2": 263,
+      "width": 2100,
+      "height": 850,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-opto-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "get_schematic_view",
+    "args": {
+      "width": 5000,
+      "height": 3500,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\07_connectors.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "image",
+        "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_mcp_repairs_20261008\\pulldowns-sheet07-final.png"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "export_schematic_pdf",
+    "args": {
+      "outputPath": "D:/Kartik/Projects/AMR/PCB/_mcp_repairs_20261008/pulldowns-final.pdf",
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Exported schematic PDF to D:/Kartik/Projects/AMR/PCB/_mcp_repairs_20261008/pulldowns-final.pdf"
+      }
+    ],
+    "isError": false
+  }
+]

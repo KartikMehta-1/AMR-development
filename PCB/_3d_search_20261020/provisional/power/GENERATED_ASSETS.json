@@ -1,0 +1,113 @@
+{
+  "convention": "modelX=KiCad_localX; modelY=-KiCad_localY; Zup; zero association transform",
+  "construction_units": "mm",
+  "emitted_vertex_units": "0.1-inch (mm / 2.54)",
+  "mm_per_wrl_unit": 2.54,
+  "transform_nodes": 0,
+  "mod2_footprint_pin_centers_mm": {
+    "1": [
+      0,
+      12.7
+    ],
+    "2": [
+      0,
+      7.62
+    ],
+    "3": [
+      0,
+      0
+    ],
+    "4": [
+      20.32,
+      0
+    ],
+    "5": [
+      20.32,
+      10.16
+    ],
+    "6": [
+      20.32,
+      20.32
+    ]
+  },
+  "models": [
+    {
+      "file": "PROVISIONAL_MOD2_TDK_i1C2W010A120V-001-R_STANDARD3p68.wrl",
+      "bytes": 27908,
+      "sha256": "27f44c71ab5373ca472ec0c7159b2b5fd78d87be19f5ca0d18fcbbdfbe6a5912",
+      "bounds_mm": [
+        [
+          -3,
+          23.42
+        ],
+        [
+          -23.42,
+          3
+        ],
+        [
+          -3.68,
+          10.2
+        ]
+      ],
+      "part_names": [
+        "AMBER_CASE_26p42_SQUARE_H10p2",
+        "PIN_1",
+        "PIN_2",
+        "PIN_3",
+        "PIN_4",
+        "PIN_5",
+        "PIN_6"
+      ]
+    },
+    {
+      "file": "PROVISIONAL_RSH1_Bourns_CSS4J-4026R-1L00F_HMAX2p70.wrl",
+      "bytes": 4677,
+      "sha256": "74ddaaf64c9b6155d2f41ceec1581f97a772a1b9a94e01e93c04a06ad4647916",
+      "bounds_mm": [
+        [
+          -5.03,
+          5.03
+        ],
+        [
+          -2.8,
+          3.8
+        ],
+        [
+          0,
+          2.7
+        ]
+      ],
+      "part_names": [
+        "AMBER_BODY_ENVELOPE_BRIDGE",
+        "FORCE_ENVELOPE_LEFT",
+        "BODY_ENVELOPE_RISER_LEFT",
+        "FORCE_ENVELOPE_RIGHT",
+        "BODY_ENVELOPE_RISER_RIGHT"
+      ]
+    },
+    {
+      "file": "PROVISIONAL_L4_Bourns_SRP1265A-330M_LEADFRAME.wrl",
+      "bytes": 3412,
+      "sha256": "6f18a0fa20c3dde1d4b4be0fd9c067c222b4017cb409644246bf4e96b219056e",
+      "bounds_mm": [
+        [
+          -6.75,
+          6.75
+        ],
+        [
+          -6.25,
+          6.25
+        ],
+        [
+          0,
+          6.2
+        ]
+      ],
+      "part_names": [
+        "AMBER_CORE_13p5_12p5_H6p2",
+        "LEAD_FRAME_1",
+        "LEAD_FRAME_2"
+      ]
+    }
+  ]
+}

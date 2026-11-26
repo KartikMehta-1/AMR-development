@@ -1,0 +1,45 @@
+{
+  "coordinates": {
+    "kicad_version": "10.0.6",
+    "reason": "KiCad 10.0.6 writes every ERC JSON coordinate at 1/100 of its true value (kicad#25582, fixed in 10.0.7); Konnect multiplied it back. A length quoted inside KiCad's own violation text is scaled the same way and is left as KiCad wrote it.",
+    "scale_applied": 100.0,
+    "status": "corrected"
+  },
+  "errors": 1,
+  "total": 2,
+  "violations": [
+    {
+      "description": "Unconnected wire endpoint: Horizontal Wire, length 3.1750 mm",
+      "items": [
+        {
+          "description": "Horizontal Wire, length 3.1750 mm",
+          "uuid": "27fe8ea4-d46a-40b4-ab07-96925bc6fcb5",
+          "x": 48.26,
+          "y": 121.92
+        }
+      ],
+      "rule": "unconnected_wire_endpoint",
+      "severity": "warning",
+      "sheet": "/",
+      "x": 48.26,
+      "y": 121.92
+    },
+    {
+      "description": "Input Power pin not driven by any Output Power pins: Symbol U9 Pin 5 [IN, Power input, Line]",
+      "items": [
+        {
+          "description": "Symbol U9 Pin 5 [IN, Power input, Line]",
+          "uuid": "65626e5a-cfd4-47e7-814f-ba008b9864cc",
+          "x": 207.01,
+          "y": 114.3
+        }
+      ],
+      "rule": "power_pin_not_driven",
+      "severity": "error",
+      "sheet": "/Regulators Logic/",
+      "x": 207.01,
+      "y": 114.3
+    }
+  ],
+  "warnings": 1
+}

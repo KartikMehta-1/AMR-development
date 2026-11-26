@@ -1,0 +1,466 @@
+{
+  "id": "targeted-second",
+  "operations": [
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 200.66,
+          "y": 92.71
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          200.66,
+          92.71
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 44.45,
+          "y": 160.02
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          44.45,
+          160.02
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 113.03,
+          "y": 167.64
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          113.03,
+          167.64
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 113.03,
+          "y": 173.99
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          113.03,
+          173.99
+        ],
+        "orientation": 270
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 156.21,
+          "y": 172.72
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          156.21,
+          172.72
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            140.97,
+            172.72
+          ],
+          [
+            142.24,
+            172.72
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "USB_5V",
+        "position": {
+          "x": 142.24,
+          "y": 172.72
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "USB_5V",
+        "position": [
+          140.97,
+          172.72
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": {
+          "x": 127,
+          "y": 135.89
+        }
+      }
+    },
+    {
+      "name": "add_schematic_net_label",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "netName": "PACK_NEG",
+        "position": [
+          127,
+          135.89
+        ],
+        "orientation": 180
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "reference": "MOD1",
+        "fieldPositions": {
+          "Reference": {
+            "x": 58.42,
+            "y": 157.48,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 58.42,
+            "y": 160.02,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "reference": "MOD2",
+        "fieldPositions": {
+          "Reference": {
+            "x": 124.46,
+            "y": 165.1,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 124.46,
+            "y": 167.64,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "reference": "MOD3",
+        "fieldPositions": {
+          "Reference": {
+            "x": 170.18,
+            "y": 170.18,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 170.18,
+            "y": 172.72,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "edit_schematic_component",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "reference": "RSH3",
+        "fieldPositions": {
+          "Reference": {
+            "x": 93.98,
+            "y": 160.02,
+            "angle": 0,
+            "justify": "left"
+          },
+          "Value": {
+            "x": 93.98,
+            "y": 162.56,
+            "angle": 0,
+            "justify": "left"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "06_regulators_logic.kicad_sch",
+      "args": {
+        "x1": 15,
+        "y1": 145,
+        "x2": 230,
+        "y2": 211,
+        "width": 2000,
+        "height": 750
+      },
+      "image": "after-06-modules.png"
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            279.4,
+            30.48
+          ],
+          [
+            297.18,
+            30.48
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q7_BASE",
+        "position": {
+          "x": 297.18,
+          "y": 30.48
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            279.4,
+            59.69
+          ],
+          [
+            297.18,
+            59.69
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q8_BASE",
+        "position": {
+          "x": 297.18,
+          "y": 59.69
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            279.4,
+            90.17
+          ],
+          [
+            297.18,
+            90.17
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q9_BASE",
+        "position": {
+          "x": 297.18,
+          "y": 90.17
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            279.4,
+            119.38
+          ],
+          [
+            297.18,
+            119.38
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "Q10_BASE",
+        "position": {
+          "x": 297.18,
+          "y": 119.38
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            279.4,
+            154.94
+          ],
+          [
+            297.18,
+            154.94
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "ESTOP_LED_BASE",
+        "position": {
+          "x": 297.18,
+          "y": 154.94
+        }
+      }
+    },
+    {
+      "name": "add_schematic_wire",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "waypoints": [
+          [
+            269.24,
+            229.87
+          ],
+          [
+            276.86,
+            229.87
+          ]
+        ],
+        "snapToPins": false
+      }
+    },
+    {
+      "name": "delete_schematic_net_label",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "netName": "OPTO_DRIVER_GATE",
+        "position": {
+          "x": 276.86,
+          "y": 229.87
+        }
+      }
+    },
+    {
+      "name": "run_erc",
+      "sheet": "AMR_Power_Safety_A.kicad_sch",
+      "args": {}
+    },
+    {
+      "name": "get_schematic_view_region",
+      "sheet": "07_connectors.kicad_sch",
+      "args": {
+        "x1": 254,
+        "y1": 15,
+        "x2": 402,
+        "y2": 175,
+        "width": 1500,
+        "height": 1700
+      },
+      "image": "after-07-drivers.png"
+    }
+  ]
+}

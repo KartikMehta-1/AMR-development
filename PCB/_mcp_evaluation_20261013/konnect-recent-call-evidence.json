@@ -1,0 +1,168 @@
+{
+  "calls": [
+    {
+      "args_bytes": 166,
+      "call_id": "2e547fe400000043",
+      "dur_ms": 688,
+      "result_bytes": 124,
+      "status": "ok",
+      "tool": "export_schematic_svg",
+      "toolset": "sch_export",
+      "ts": 1791876078777
+    },
+    {
+      "args_bytes": 179,
+      "call_id": "2778594800000042",
+      "dur_ms": 612,
+      "result_bytes": 112,
+      "status": "ok",
+      "tool": "export_netlist",
+      "toolset": "pcb_export",
+      "ts": 1791876075662
+    },
+    {
+      "args_bytes": 189,
+      "call_id": "2aebbc2800000041",
+      "dur_ms": 4555,
+      "result_bytes": 383,
+      "status": "ok",
+      "tool": "run_erc",
+      "toolset": "sch_export",
+      "ts": 1791876068720
+    },
+    {
+      "args_bytes": 140,
+      "call_id": "07590f2c00000040",
+      "dur_ms": 2,
+      "error_kind": "stale_target",
+      "result_bytes": 312,
+      "status": "error",
+      "tool": "edit_schematic_component",
+      "toolset": "sch_components",
+      "ts": 1791876065123
+    },
+    {
+      "args_bytes": 83,
+      "call_id": "204cc1900000003f",
+      "dur_ms": 3,
+      "result_bytes": 233,
+      "status": "ok",
+      "tool": "get_board_info",
+      "toolset": "pcb_board",
+      "ts": 1791875979541
+    },
+    {
+      "args_bytes": 83,
+      "call_id": "0e3a619c0000003e",
+      "dur_ms": 5,
+      "result_bytes": 568,
+      "status": "ok",
+      "tool": "get_component_list",
+      "toolset": "pcb_components",
+      "ts": 1791875976238
+    },
+    {
+      "args_bytes": 216,
+      "call_id": "387450300000003d",
+      "dur_ms": 4180,
+      "result_bytes": 6171,
+      "status": "ok",
+      "tool": "run_drc",
+      "toolset": "verification",
+      "ts": 1791875969947
+    },
+    {
+      "args_bytes": 83,
+      "call_id": "0c0ca45c0000003c",
+      "dur_ms": 3,
+      "result_bytes": 484,
+      "status": "ok",
+      "tool": "score_placement",
+      "toolset": "placement",
+      "ts": 1791875967202
+    },
+    {
+      "args_bytes": 107,
+      "call_id": "208580200000003b",
+      "dur_ms": 3,
+      "result_bytes": 165,
+      "status": "ok",
+      "tool": "query_traces",
+      "toolset": "pcb_routing",
+      "ts": 1791875964545
+    },
+    {
+      "args_bytes": 181,
+      "call_id": "1b8d06380000003a",
+      "dur_ms": 9,
+      "result_bytes": 179,
+      "status": "ok",
+      "tool": "route_pad_to_pad",
+      "toolset": "pcb_routing",
+      "ts": 1791875962462
+    },
+    {
+      "args_bytes": 100,
+      "call_id": "0e184a4400000039",
+      "dur_ms": 3,
+      "result_bytes": 1008,
+      "status": "ok",
+      "tool": "get_component_pads",
+      "toolset": "pcb_components",
+      "ts": 1791875959236
+    },
+    {
+      "args_bytes": 115,
+      "call_id": "34149f2c00000038",
+      "dur_ms": 14,
+      "result_bytes": 48,
+      "status": "ok",
+      "tool": "rotate_component",
+      "toolset": "pcb_components",
+      "ts": 1791875956873
+    },
+    {
+      "args_bytes": 100,
+      "call_id": "155dc81000000037",
+      "dur_ms": 3,
+      "result_bytes": 1004,
+      "status": "ok",
+      "tool": "get_component_pads",
+      "toolset": "pcb_components",
+      "ts": 1791875921358
+    },
+    {
+      "args_bytes": 100,
+      "call_id": "09e9f53000000036",
+      "dur_ms": 2,
+      "result_bytes": 1030,
+      "status": "ok",
+      "tool": "get_component_pads",
+      "toolset": "pcb_components",
+      "ts": 1791875918166
+    },
+    {
+      "args_bytes": 83,
+      "call_id": "34abbf1000000035",
+      "dur_ms": 3,
+      "result_bytes": 233,
+      "status": "ok",
+      "tool": "get_board_info",
+      "toolset": "pcb_board",
+      "ts": 1791875915883
+    },
+    {
+      "args_bytes": 83,
+      "call_id": "1315008c00000034",
+      "dur_ms": 4,
+      "result_bytes": 566,
+      "status": "ok",
+      "tool": "get_component_list",
+      "toolset": "pcb_components",
+      "ts": 1791875913320
+    }
+  ],
+  "count": 16,
+  "hint": "Calls are ordered newest-first. Use server_stats for aggregates.",
+  "limit_applied": 16
+}

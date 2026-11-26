@@ -1,0 +1,58 @@
+{
+  "request": {
+    "board": "D:/Kartik/Projects/AMR/PCB/_layout_phase1_20261017/copy/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pcb",
+    "placements": [
+      {
+        "reference": "U3",
+        "x": 145,
+        "y": 177,
+        "rotation": 0
+      },
+      {
+        "reference": "D10",
+        "x": 131.5,
+        "y": 175.3,
+        "rotation": 90
+      },
+      {
+        "reference": "L4",
+        "x": 126.5,
+        "y": 184.75,
+        "rotation": 180
+      },
+      {
+        "reference": "C12",
+        "x": 144,
+        "y": 161.5,
+        "rotation": 180
+      },
+      {
+        "reference": "C13",
+        "x": 137.4,
+        "y": 169.8,
+        "rotation": 180
+      },
+      {
+        "reference": "C14",
+        "x": 113.4,
+        "y": 184.75,
+        "rotation": 180
+      },
+      {
+        "reference": "C15",
+        "x": 117.4,
+        "y": 184.75,
+        "rotation": 270
+      }
+    ]
+  },
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"count\":7,\"placements\":[{\"reference\":\"U3\",\"rotation\":0.0,\"x\":145.0,\"y\":177.0},{\"reference\":\"D10\",\"rotation\":90.0,\"x\":131.5,\"y\":175.3},{\"reference\":\"L4\",\"rotation\":180.0,\"x\":126.5,\"y\":184.75},{\"reference\":\"C12\",\"rotation\":180.0,\"x\":144.0,\"y\":161.5},{\"reference\":\"C13\",\"rotation\":180.0,\"x\":137.4,\"y\":169.8},{\"reference\":\"C14\",\"rotation\":180.0,\"x\":113.4,\"y\":184.75},{\"reference\":\"C15\",\"rotation\":-90.0,\"x\":117.4,\"y\":184.75}],\"source\":\"ipc\",\"undo\":\"One KiCad undo step reverses the whole placement batch.\"}"
+      }
+    ],
+    "isError": false
+  }
+}

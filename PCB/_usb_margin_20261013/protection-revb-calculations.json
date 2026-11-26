@@ -1,0 +1,108 @@
+{
+  "status": "isolated source proposal; static specified-envelope screen, NOT full-error closure",
+  "parts": [
+    "REF5025EIDR",
+    "TLV1812DR",
+    "SN74LVC1G97DBVR"
+  ],
+  "normal_raw_with15mV_AC_allocation_V": [
+    4.967006161892897,
+    5.183737520714439
+  ],
+  "previous_dated_conditional_reset_margin_V": 0.007321011044733261,
+  "previous_dated_conditional_enable_margin_V": 0.021463375812667218,
+  "revised_threshold_screen": {
+    "rising_V": [
+      5.202741763450268,
+      5.245108834267875
+    ],
+    "falling_V": [
+      5.200229106843805,
+      5.242618884448755
+    ],
+    "minimum_same_corner_hysteresis_V": 0.0023744990206839844,
+    "reset_margin_V": 0.016491586129365743,
+    "normal_peak_to_rise_V": 0.01900424273582857,
+    "static_upper_trip_margin_to5p25_V": 0.004891165732124669,
+    "additional_input_offset_abs_V": 0.0
+  },
+  "revised_EN_guaranteed_drive_screen": {
+    "high_EN_V": [
+      2.3904503462178655,
+      2.494746426565555
+    ],
+    "low_EN_V": [
+      -1.0169184290030212e-05,
+      0.09971946999229815
+    ],
+    "enable_margin_V": 1.1604503462178655,
+    "shutdown_margin_V": 0.4402805300077019,
+    "maximum_gate_source_A": 7.724400501672757e-05,
+    "maximum_gate_sink_A": 2.596878019341387e-06
+  },
+  "R16_EN_pulldown_ohm": 33000,
+  "zero_logic_VCC_EN_screen": {
+    "logic_output_IOFF_abs_A": 1e-05,
+    "U9_EN_leak_abs_A": 1e-07,
+    "total_worst_positive_injection_A": 1.0100000000000002e-05,
+    "R16_upper_ohm": 33660.0,
+    "EN_upper_V_ignoring_parallel_feedback_return": 0.33996600000000005,
+    "complete_shutdown_margin_V": 0.200034,
+    "old100k_EN_upper_V": 1.0302000000000002,
+    "requires_VCC_held_exactly_zero_not_open_or_partial_brownout": true
+  },
+  "level_translation_screen": {
+    "HIGH_at_PACK10_V": [
+      2.0710591663723066,
+      2.2839767063921994
+    ],
+    "LOW_max_V": 0.09681527627302275,
+    "input_max_at_PACK23_V": 5.3344913326110515,
+    "max_comparator_source_A": 0.0005288702623906706,
+    "adjacent3V_VTplus1p87_screen_margin_V": 0.20105916637230647,
+    "adjacent2p3V_VTminus0p58_screen_margin_V": 0.4831847237269772,
+    "threshold_at_exact2p5V_is_not_interpolated_guarantee": true
+  },
+  "service_input_screen": {
+    "OFF_SENSE_trip_V": [
+      1.2405525000734996,
+      1.2594544999264998
+    ],
+    "minimum_OFF_SENSE_with_STM_VOH2p735_V": 1.8365728122899823,
+    "HiZ10uA_gpio_injection_max_V": 0.10201224,
+    "release_margin_under10uA_allocation_V": 1.1385402600734995,
+    "OFF_margin_V": 0.5771183123634824,
+    "unpowered_A_GPIO_clamp_current_upper_A": 0.0007522796352583586,
+    "GPIO10uA_not_yet_actual_pin_grade_bound": true
+  },
+  "unallocated_input_error1mV_sensitivity_NOT_catalog_max": {
+    "rising_V": [
+      5.200645058507682,
+      5.2472121392253115
+    ],
+    "falling_V": [
+      5.198132401901219,
+      5.2447221894061915
+    ],
+    "minimum_same_corner_hysteresis_V": 0.0023744990206839844,
+    "reset_margin_V": 0.014394881186779784,
+    "normal_peak_to_rise_V": 0.01690753779324261,
+    "static_upper_trip_margin_to5p25_V": 0.002787860774688511,
+    "additional_input_offset_abs_V": 0.001
+  },
+  "reference_load_allocation_A_NOT_logic_current_guarantee": 0.0012,
+  "reference_known_external_load_upper_A_excluding_logic_ICC": 0.00022789127044572905,
+  "remaining_logic_ICC_allowance_A_NOT_guarantee": 0.0009721087295542709,
+  "reference_accuracy_budget_normal14p7V_ppm": 764.25,
+  "reference_accuracy_budget23V_ppm": 805.75,
+  "holds": [
+    "VOS full-temperature table is at VCM=VS/2; supply/CM translation not fully bounded by typical PSRR/no CMRR maximum",
+    "Schmitt thresholds tabulated at2.3/3V: exact2.5V threshold screen needs supplier/physical confirmation",
+    "logic ICC at intermediate2.5V-domain input levels is not closed by rail-input10uA max;1.2mA load is allocation",
+    "reference ramp1.23..1.65V overlaps possible U9 enable while logic undefined; no ramp/POR-safe claim",
+    "A unpowered with B input high may backfeed TLV1812 through upper diode; current limiting is not isolation",
+    "raw-fault sense above comparator PACK supply violates input commonmode/clamp requirements; higher sense impedance limits damage, not functional phase inversion",
+    "aging/solder/thermal hysteresis, ground offsets, dynamic delay/overshoot and reference load transient unqualified",
+    "no5.25V clamp/no6A continuous/no native integration/no fabrication readiness"
+  ]
+}

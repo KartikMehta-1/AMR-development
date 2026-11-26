@@ -1,0 +1,62 @@
+{
+  "sources_sha256": {
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb": "1a7b9c3d72406ab8f17b513df8ac26d14f45b5068ddfcc7283b51e1f1d0cfdd6",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod": "2a6af666ac12e985c84e23f1c10a6d4af75eac52d707b55f9888873e44ede3f9",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\pcb-native.net": "9893487607ea7739b37c1f552e3aebd7137858e2b8b95402416856d4be284781",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\after.xml": "6b56adae3676fa36318fccba599570870f8d6aff0a39cd08648b2f5ac15ee77b",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-interface-proposal.json": "36f8b1729a56634def894e4cd540dcd77f48f5a6a5a1814b1b84260883e3c3c6",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\repair_f1_root_tail.py": "4068eb1cf91d8b6d974d6622bc5d79a36b252a8bbd172d08da65681e399d2ef4",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\propose_f1_interface.py": "d2f1744d03f02323fadd25969bbd1c2bdadb9bc19bcae7d2d6ae945e2bc7b72c",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\build_initial_board.py": "6556d9346f9b3536ed849701630aeabf695cc3aed573d75a68827a4a6a5ed7e0",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\backup-before-f1-interface-20261010\\AMR_Power_Safety_A.kicad_pcb": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44"
+  },
+  "patch_sha256": "89458d8bc333eac29fd5103ee2cac349c76aaf409f6839bb6b26a34a6e4301cb",
+  "patch_characters": 6819,
+  "before_sha256": "1a7b9c3d72406ab8f17b513df8ac26d14f45b5068ddfcc7283b51e1f1d0cfdd6",
+  "after_sha256": "06a7bba6793f7fbaa2f3f57cb0d112eabd5f4ebd17d754d0963837fc5b8e53b6",
+  "F1_pad_map": [
+    {
+      "number": "1",
+      "net_code": 84,
+      "net_name": "/Pack Entry/PACK_RAW_POS"
+    },
+    {
+      "number": "1",
+      "net_code": 84,
+      "net_name": "/Pack Entry/PACK_RAW_POS"
+    },
+    {
+      "number": "1",
+      "net_code": 84,
+      "net_name": "/Pack Entry/PACK_RAW_POS"
+    },
+    {
+      "number": "2",
+      "net_code": 83,
+      "net_name": "/Pack Entry/PACK_FUSED_POS"
+    },
+    {
+      "number": "2",
+      "net_code": 83,
+      "net_name": "/Pack Entry/PACK_FUSED_POS"
+    },
+    {
+      "number": "2",
+      "net_code": 83,
+      "net_name": "/Pack Entry/PACK_FUSED_POS"
+    }
+  ],
+  "checks": {
+    "input_two_roots_detected": true,
+    "existing189_root_byte_exact_to_verified_backup": true,
+    "candidate_single_root_kicad_pcb": true,
+    "candidate190_footprint_children": true,
+    "candidate_equals_original_intended_byte_sha256": true,
+    "F1_node_byte_exact_reordered_only": true,
+    "F1_pad_codes_names_match_current_board_and_new_native_netlist": true,
+    "no_existing_nodes_placement_uuid_nets_changed": true,
+    "explicit_unique_marker_context": true,
+    "native_writes": false
+  }
+}

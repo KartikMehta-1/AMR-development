@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A",
+  "backup": "D:\\Kartik\\Projects\\AMR\\PCB\\_direct_converter_integration_20261013\\backup-before-label-repair-20261014",
+  "files": 57,
+  "entries": [
+    {
+      "relative": "~AMR_Power_Safety_A.kicad_pcb.lck",
+      "sha256": "e696b754bf03e93629144ec07c257c9dc7c699c497a8d55aad89cee84ed7c753",
+      "bytes": 46
+    },
+    {
+      "relative": "~AMR_Power_Safety_A.kicad_pro.lck",
+      "sha256": "e696b754bf03e93629144ec07c257c9dc7c699c497a8d55aad89cee84ed7c753",
+      "bytes": 46
+    },
+    {
+      "relative": "01_pack_entry.kicad_sch",
+      "sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+      "bytes": 88645
+    },
+    {
+      "relative": "02_branch_fuses.kicad_sch",
+      "sha256": "2b8dd45aeb6032be900bbc288e4da03eb50a195698ae01ac58bf3aeb813d84cc",
+      "bytes": 22342
+    },
+    {
+      "relative": "03_drive_safety.kicad_sch",
+      "sha256": "5b96885998d579f3f428cc03d0fb5ae584c031575af2891b1013326daa8d8c72",
+      "bytes": 62045
+    },
+    {
+      "relative": "04_arm_safety.kicad_sch",
+      "sha256": "d2a54911057e1516f2e6c6f9d65f8de9292defef60f69e8bdb986a6c7cfed1ce",
+      "bytes": 66928
+    },
+    {
+      "relative": "05_current_monitoring.kicad_sch",
+      "sha256": "476976feb77e23ec80f31dc6e8fbb5fa426c9cd1f8bdcd10695f424d9e02f442",
+      "bytes": 100886
+    },
+    {
+      "relative": "06_regulators_logic.kicad_sch",
+      "sha256": "b350edb78c570b57149cd3a61b559052917b0358573c3f9f151e03293e278ed2",
+      "bytes": 163768
+    },
+    {
+      "relative": "07_connectors.kicad_sch",
+      "sha256": "3d4ff472a1391a548a946758182ef6460f98a0bb763ab394acde5fdb9915de64",
+      "bytes": 162192
+    },
+    {
+      "relative": "08_orin_converter.kicad_sch",
+      "sha256": "9897a57ff5164046ad41cb62ef5252bee41f30732e937bc5d5393d00bb14bcaf",
+      "bytes": 32642
+    },
+    {
+      "relative": "09_usb_converter.kicad_sch",
+      "sha256": "b49f15275866074b73e5f397db8ab4f6a9bdfd3806a6798b0ac73c7cfcb4bd74",
+      "bytes": 54893
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_dru",
+      "sha256": "832fa074d221a3226f12a5b8025a92d30ce9fe1b9104defe6507ea13c6d7a0b0",
+      "bytes": 542
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_pcb",
+      "sha256": "910f61273194a41ff3c50aa7774237441131c3b74c5be3b3c3cf2036776e2aa4",
+      "bytes": 628292
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_prl",
+      "sha256": "3c34f1b4fa9e81c2fee1fbc3b71c0ac3c89a5e884577c36f87a63cb9f61e435f",
+      "bytes": 2656
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_pro",
+      "sha256": "344fb7c470af7d4f5a4acb9fff53d0e401183ec19b34438289a35d613c8f7f68",
+      "bytes": 15547
+    },
+    {
+      "relative": "AMR_Power_Safety_A.kicad_sch",
+      "sha256": "d47777f1a1b1fad09e6cc51adaa00f051f6fbe02cf03bf6a994973ea06686ac3",
+      "bytes": 57798
+    },
+    {
+      "relative": "AMR_Power.bak",
+      "sha256": "47be67f68803a51bdc3b42702708113882639847026405cee53c1b29601bcb0f",
+      "bytes": 6722
+    },
+    {
+      "relative": "AMR_Power.kicad_sym",
+      "sha256": "675673e26866fa0acbe30d97d0ba6e82f44c7c2113137422416a74a38d36e9f9",
+      "bytes": 22168
+    },
+    {
+      "relative": "fp-info-cache",
+      "sha256": "922fc31d1238e326cfc33a3f2581fa0e18d35afa21ce1dac24a0cdf9c8c7446a",
+      "bytes": 4056706
+    },
+    {
+      "relative": "fp-lib-table",
+      "sha256": "c4d1865a38a77ad07a571d838ea1018991c0a7912a3fd8d2c714eb4624946f02",
+      "bytes": 627
+    },
+    {
+      "relative": "sym-lib-table",
+      "sha256": "3f2aad2c7d7a9ad8f23325cc10a35702a347c7a1e125d344142015b6123b7016",
+      "bytes": 569
+    },
+    {
+      "relative": "AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod",
+      "sha256": "4f68e2f3305c59e631ea13c3a00cb6bc8a15f1b78b8bf34310590cb57fb5ef2c",
+      "bytes": 7381
+    },
+    {
+      "relative": "AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod",
+      "sha256": "344431826f087eba13efc0e5699362b0487fc79728548cb9ca879fb834eff376",
+      "bytes": 3120
+    },
+    {
+      "relative": "AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+      "sha256": "f09afdacc6ff580ff359c957f3a41e5d08ebd53bdc853c98f1c94d9532415434",
+      "bytes": 2130
+    },
+    {
+      "relative": "AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod",
+      "sha256": "d21a34646979a635764f4b8f703186a1eef84c52f83e46ebd5f9a5a74ff4cfd7",
+      "bytes": 1091
+    },
+    {
+      "relative": "AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod",
+      "sha256": "0a1bb46168da2d2f837e36f362e0dd7ab216fb93d1264852ec04079b337cd3c8",
+      "bytes": 2796
+    },
+    {
+      "relative": "AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod",
+      "sha256": "a0609a30e0b291bb1fb8288f1317120c51a4d5364a4063a7c3643c9b2dccb621",
+      "bytes": 4710
+    },
+    {
+      "relative": "AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod",
+      "sha256": "3c91a34c849d27a6c8843abb0101fc0381005fb43709b444f9323cc15a34e3a2",
+      "bytes": 1308
+    },
+    {
+      "relative": "AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod",
+      "sha256": "186f49b1561d4578900ea30a1d9ea61c8ca90587ae24f6bd170beddf9a29bcf1",
+      "bytes": 1167
+    },
+    {
+      "relative": "AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod",
+      "sha256": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050",
+      "bytes": 1713
+    },
+    {
+      "relative": "AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod",
+      "sha256": "60a8c9f56ec27db289305e9ed977b7740180dfd5c8d2f419eb6f7deffebbf45e",
+      "bytes": 1368
+    },
+    {
+      "relative": "AMR_Power.pretty\\TI_YWP0012A.kicad_mod",
+      "sha256": "b784bf65cbab4525c014357a1cf13967a5158c618a03ef0bbc0c02b08881294d",
+      "bytes": 3188
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-25_022223.zip",
+      "sha256": "080fb7852a3563d3c7ba5b0f2dfcf7c96a2588b887bff1ce760abdbb326c47ed",
+      "bytes": 78703
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-25_033209.zip",
+      "sha256": "b9e45a077e78e5a2c69a81651572b7cbcd6b3b511455c0b73c6a31627153e5f9",
+      "bytes": 84490
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-25_040932.zip",
+      "sha256": "6491677b8c956d816b174609fe7baf6c9b38d96297a43dd52b03b0bf050b4aec",
+      "bytes": 92575
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_025754.zip",
+      "sha256": "4c00445b74d99cd97dbd50fe5813c505fea2cada23d5923787167f945ed070cb",
+      "bytes": 97174
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_032712.zip",
+      "sha256": "534a4892cd7aaf3c61f20ff831225cfc68d32e7b6a820a37c402ffac7918395c",
+      "bytes": 98699
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_033817.zip",
+      "sha256": "673256fa79c33165f102a6dd9cdfbb398e344c363c52171ad294e1b51fff8607",
+      "bytes": 98699
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_040320.zip",
+      "sha256": "1d8d7921b78a06339ec63e3ac47702b05856fe7339524940864267b4f4e02da1",
+      "bytes": 102753
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_042012.zip",
+      "sha256": "6d0553f8a7e631e507be64357c79fe417a27616c6b2bfef2213727e42599da43",
+      "bytes": 103943
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-27_114927.zip",
+      "sha256": "f7add71374fc9c154c62b27921524243c5a896bbc000d3aacf6bb0c0e3e217c7",
+      "bytes": 104794
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_065051.zip",
+      "sha256": "21df75ea46677073dc7105b2333972b3819f03b56028a65e43391c85517ed29e",
+      "bytes": 109699
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_065624.zip",
+      "sha256": "b17fd8624527de6ba8678244f102c8f3baac43e60c9daa3b55f0626b97e9d439",
+      "bytes": 109619
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_070144.zip",
+      "sha256": "5475b5dd313a060a87bf75019bbd1a3b0717dd9d8edfd2eb0e8b780213e18b4f",
+      "bytes": 109686
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_070813.zip",
+      "sha256": "639ef71c8d83e4eb70317e66fecea5502e5efbaa1d1286aa3ef8fc8e4d79d44f",
+      "bytes": 109491
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_073509.zip",
+      "sha256": "2fff588fcbeb24c495eba220873378d99f510a9e38c2cd556b1cdf2022195f2b",
+      "bytes": 109492
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_062721.zip",
+      "sha256": "0625c5826bb25b7b0d375d24cddab6e95c3d293fe1f77ea7dd38a1fecfd0b4d6",
+      "bytes": 109864
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_063503.zip",
+      "sha256": "efcc5ffd5f365854ace4d1bf58028f1fc1d4c8e356866effbe11fcd4df1fbe4f",
+      "bytes": 110605
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_072747.zip",
+      "sha256": "5b6c15c0b54bd1ce7e81f02155e10697e88a3a4302bd22d4d59a2808bf3ac49b",
+      "bytes": 111040
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_173617.zip",
+      "sha256": "88e3381bbe4eb0e67568707e776477c9b6d35b37c9830a86537f908e662cb27e",
+      "bytes": 118442
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-09_063359.zip",
+      "sha256": "8df6e318da36663e2a101ccac587adf1514023bf5d21ebd7b4b7f647b54d5d82",
+      "bytes": 123101
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-09_070556.zip",
+      "sha256": "795bc949110b7494bc049e5375ac316d6bf6db3f277b3af825b392a699dc6191",
+      "bytes": 122754
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-09_082034.zip",
+      "sha256": "1dff1c882a1ae5322ed21c9e2454a6a496da0db2d5c7c6ae50e05cb9554f65b5",
+      "bytes": 122830
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-10_115128.zip",
+      "sha256": "1c233a8f9072ac38043298b912056db3dc0d5060b1034a15effed9ede223b3d8",
+      "bytes": 125438
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-10_191618.zip",
+      "sha256": "27d92afddc2d70c47a1c423cdd660b8286645347bd3cfb9bdc31d102473b35a6",
+      "bytes": 206195
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-11_000459.zip",
+      "sha256": "9f31cf1fb6f8ddb76a706edbe3ea0663fce7d1688cb46cbbe294a829de9ecac8",
+      "bytes": 208407
+    },
+    {
+      "relative": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-12_203926.zip",
+      "sha256": "d437e0787b37330b1b61659a45ad889f61909864ee1f120000351d409dc1940c",
+      "bytes": 208364
+    }
+  ]
+}

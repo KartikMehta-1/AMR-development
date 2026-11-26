@@ -1,6 +1,34 @@
 id: amr_software_test_plan_v1
 description: "Software-only test plan. These checks must not start robot hardware or ROS runtime unless explicitly reclassified."
 checks:
+  - id: context_memory_validation
+    skill: amr-test-runner
+    command: "python3 agent_harness/software/validate_context_memory.py"
+    hardware_required: false
+    motion_allowed: false
+    requires: "Python 3.11+ and PyYAML; listed source snapshot must be reviewed when changed"
+
+  - id: context_memory_validator_tests
+    skill: amr-test-runner
+    command: "python3 -m unittest discover -s agent_harness/software -p test_validate_context_memory.py"
+    hardware_required: false
+    motion_allowed: false
+    requires: "Python 3.11+ and PyYAML"
+
+  - id: engineering_team_validation
+    skill: amr-test-runner
+    command: "python3 agent_harness/software/validate_engineering_team.py"
+    hardware_required: false
+    motion_allowed: false
+    requires: "Python 3.11+ and PyYAML"
+
+  - id: engineering_team_validator_tests
+    skill: amr-test-runner
+    command: "python3 -m unittest discover -s agent_harness/software -p test_validate_engineering_team.py"
+    hardware_required: false
+    motion_allowed: false
+    requires: "Python 3.11+ and PyYAML"
+
   - id: harness_definition_validation
     skill: amr-test-runner
     command: "python3 agent_harness/software/validate_harness.py"

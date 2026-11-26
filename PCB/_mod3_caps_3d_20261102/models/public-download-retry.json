@@ -1,0 +1,37 @@
+[
+  {
+    "file": "WE-HCI_1050_744325_rev1.stp",
+    "url": "https://www.we-online.com/components/products/download/WE-HCI_1050_744325%20%28rev1%29.stp",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 1916,
+    "accepted": false,
+    "rejected_response_prefix": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Challenge Validation</title><link rel=\"stylesheet\" type=\"text/css\" href=\"/tB-sliUmQbxd_AN58dGk1L59"
+  },
+  {
+    "file": "Wurth_691218410002_rev1.stp",
+    "url": "https://www.we-online.com/components/products/download/Download_STP_691218410002%20%28rev1%29.stp",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 1916,
+    "accepted": false,
+    "rejected_response_prefix": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Challenge Validation</title><link rel=\"stylesheet\" type=\"text/css\" href=\"/tB-sliUmQbxd_AN58dGk1L59"
+  },
+  {
+    "file": "Wurth_691137710002_rev1.stp",
+    "url": "https://www.we-online.com/components/products/download/691137710002%20%28rev1%29.stp",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 1916,
+    "accepted": false,
+    "rejected_response_prefix": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Challenge Validation</title><link rel=\"stylesheet\" type=\"text/css\" href=\"/tB-sliUmQbxd_AN58dGk1L59"
+  },
+  {
+    "file": "littelfuse-0287-atof.pdf",
+    "url": "https://www.littelfuse.com/assetdocs/littelfuse-datasheet-287-atof?assetguid=43dcdce8-8ca2-426f-8998-7e566f048d40",
+    "status": 403,
+    "content_type": "text/html",
+    "accepted": false,
+    "error_body_prefix": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;littelfuse&#46;com&#47;assetdocs&#47;littelfuse&#45;datasheet&#45;287&#45;atof&#63;\" on this server.<P>\nR"
+  }
+]

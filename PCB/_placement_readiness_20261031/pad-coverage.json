@@ -1,0 +1,2978 @@
+{
+  "scope": "Symbol pin numbers versus footprint pad numbers, using fresh exported netlist and MCP library readback. Does not prove package dimensions/function/polarity match manufacturer.",
+  "checked_references": 219,
+  "missing_pad_findings": [],
+  "extra_pad_findings": [],
+  "components": [
+    {
+      "reference": "C1",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C2",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C3",
+      "footprint": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D1",
+      "footprint": "Diode_SMD:D_SMA",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D2",
+      "footprint": "Diode_SMD:D_SMC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D3",
+      "footprint": "Diode_SMD:D_SOD-123F",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F1",
+      "footprint": "AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F2",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J1",
+      "footprint": "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "K1",
+      "footprint": "AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT",
+      "symbol_pins": [
+        "30",
+        "85",
+        "86",
+        "87"
+      ],
+      "numbered_pads": [
+        "30",
+        "85",
+        "86",
+        "87"
+      ]
+    },
+    {
+      "reference": "Q1",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "R1",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R2",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R3",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R4",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "RSH1",
+      "footprint": "AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "F3",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F4",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F6",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F7",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F8",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F9",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C4",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D4",
+      "footprint": "Diode_SMD:D_SMA",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D5",
+      "footprint": "Diode_SMD:D_SOD-123F",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D6",
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "K3",
+      "footprint": "AMR_Power:Panasonic_CP1a_ACP331_DRAFT",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "Q2",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q3",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "R5",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R6",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R7",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R8",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R9",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R10",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R11",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D7",
+      "footprint": "Diode_SMD:D_SMA",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D8",
+      "footprint": "Diode_SMD:D_SOD-123F",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D9",
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "F5",
+      "footprint": "AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "K5",
+      "footprint": "AMR_Power:Panasonic_CP1a_ACP331_DRAFT",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "Q4",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q5",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "R12",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R13",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R14",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R15",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R16",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R17",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "RSH2",
+      "footprint": "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "C5",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C6",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C7",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C8",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C9",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C10",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C11",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C24",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C25",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C26",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C27",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C28",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C29",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R18",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R19",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R20",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R21",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R22",
+      "footprint": "Resistor_SMD:R_2512_6332Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R23",
+      "footprint": "Resistor_SMD:R_2512_6332Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R24",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R25",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R26",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R27",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R36",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R37",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R38",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R39",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R40",
+      "footprint": "Resistor_SMD:R_2512_6332Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R41",
+      "footprint": "Resistor_SMD:R_2512_6332Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "TP1",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP2",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP3",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP4",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP5",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP6",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP15",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP16",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP17",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP18",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "U1",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "symbol_pins": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "U2",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "symbol_pins": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "U7",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "symbol_pins": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "U8",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "symbol_pins": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "C12",
+      "footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C13",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C14",
+      "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C15",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C16",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C17",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C18",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C19",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C20",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C21",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C22",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C23",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C30",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C31",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C32",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D10",
+      "footprint": "Diode_THT:D_DO-201AD_P15.24mm_Horizontal",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "L4",
+      "footprint": "AMR_Power:L_Bourns_SRP1265A",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "MOD1",
+      "footprint": "AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "Q6",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "R28",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R29",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R30",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R31",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R32",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R34",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R42",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R43",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R44",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R45",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R46",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R47",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R48",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R49",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "RSH3",
+      "footprint": "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "RSH4",
+      "footprint": "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "TP7",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP8",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP9",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP10",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP11",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP12",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP13",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP14",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP19",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "TP20",
+      "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+      "symbol_pins": [
+        "1"
+      ],
+      "numbered_pads": [
+        "1"
+      ]
+    },
+    {
+      "reference": "U3",
+      "footprint": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "reference": "U4",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "reference": "U5",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "reference": "U6",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "reference": "U9",
+      "footprint": "AMR_Power:TI_YWP0012A",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "C33",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C34",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C35",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C36",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J2",
+      "footprint": "AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J3",
+      "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J4",
+      "footprint": "AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J6",
+      "footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J8",
+      "footprint": "AMR_CostMigration:Connfly_DS1013_20SSIB1_B_0_ProjectGrid",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "J9",
+      "footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "reference": "J10",
+      "footprint": "AMR_CostMigration:Connfly_DS1013_40SSIB1_B_0_ProjectGrid",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "Q7",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q8",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q9",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q10",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q11",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q12",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "Q13",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "R50",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R51",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R52",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R53",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R54",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R55",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R56",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R57",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R58",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R59",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R60",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R63",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R64",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R65",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R66",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R67",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R68",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R69",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R70",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R71",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R72",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R73",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R74",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "U10",
+      "footprint": "Package_SO:VSSOP-8_3x3mm_P0.65mm",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "reference": "U11",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "reference": "U12",
+      "footprint": "Package_SO:SSOP-4_4.4x2.6mm_P1.27mm",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "reference": "U13",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "numbered_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "reference": "C51",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C70",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C83",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C84",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C85",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D15",
+      "footprint": "Diode_SMD:D_SMB",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D16",
+      "footprint": "Diode_SMD:D_SMC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R112",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R113",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R114",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R115",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "U14",
+      "footprint": "AMR_Orin_Input:TI_RGE0024M_QFN24_4x4mm_2EP",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "C56",
+      "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C57",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C58",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C59",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C60",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C61",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C62",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C63",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C64",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C65",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C66",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "L5",
+      "footprint": "AMR_CostMigration:Wurth_744325330_WE-HCI1050",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "MOD3",
+      "footprint": "AMR_CostMigration:TI_RPA0010A_VQFN-HR_3x3mm",
+      "symbol_pins": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "numbered_pads": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "reference": "R91",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R93",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R94",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R95",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R96",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R97",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "numbered_pads": [
+        "1",
+        "2"
+      ]
+    }
+  ]
+}

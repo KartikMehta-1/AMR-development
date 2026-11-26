@@ -1,0 +1,308 @@
+[
+  {
+    "files": [
+      {
+        "sha256": "B4919E8CBD33A61267A42AD0445C9AD6315CFBFD45D2DEE9B2E5DB1C2EE898F0",
+        "relative_path": "01_pack_entry.kicad_sch"
+      },
+      {
+        "sha256": "2B8DD45AEB6032BE900BBC288E4DA03EB50A195698AE01AC58BF3AEB813D84CC",
+        "relative_path": "02_branch_fuses.kicad_sch"
+      },
+      {
+        "sha256": "5B96885998D579F3F428CC03D0FB5AE584C031575AF2891B1013326DAA8D8C72",
+        "relative_path": "03_drive_safety.kicad_sch"
+      },
+      {
+        "sha256": "D2A54911057E1516F2E6C6F9D65F8DE9292DEFEF60F69E8BDB986A6C7CFED1CE",
+        "relative_path": "04_arm_safety.kicad_sch"
+      },
+      {
+        "sha256": "476976FEB77E23EC80F31DC6E8FBB5FA426C9CD1F8BDCD10695F424D9E02F442",
+        "relative_path": "05_current_monitoring.kicad_sch"
+      },
+      {
+        "sha256": "87F87D92154F9E61239A35CBC72A7D8CC2C73B80F0309B2D4A34A69C4012A3AB",
+        "relative_path": "06_regulators_logic.kicad_sch"
+      },
+      {
+        "sha256": "3D4FF472A1391A548A946758182EF6460F98A0BB763AB394ACDE5FDB9915DE64",
+        "relative_path": "07_connectors.kicad_sch"
+      },
+      {
+        "sha256": "832FA074D221A3226F12A5B8025A92D30CE9FE1B9104DEFE6507EA13C6D7A0B0",
+        "relative_path": "AMR_Power_Safety_A.kicad_dru"
+      },
+      {
+        "sha256": "910F61273194A41FF3C50AA7774237441131C3B74C5BE3B3C3CF2036776E2AA4",
+        "relative_path": "AMR_Power_Safety_A.kicad_pcb"
+      },
+      {
+        "sha256": "3C34F1B4FA9E81C2FEE1FBC3B71C0AC3C89A5E884577C36F87A63CB9F61E435F",
+        "relative_path": "AMR_Power_Safety_A.kicad_prl"
+      },
+      {
+        "sha256": "344FB7C470AF7D4F5A4ACB9FFF53D0E401183EC19B34438289A35D613C8F7F68",
+        "relative_path": "AMR_Power_Safety_A.kicad_pro"
+      },
+      {
+        "sha256": "99CDEDD41A4A0BB4D141EC72BFD0C8C97BF0DF2E4474196C8F748A2A898DD7A6",
+        "relative_path": "AMR_Power_Safety_A.kicad_sch"
+      },
+      {
+        "sha256": "47BE67F68803A51BDC3B42702708113882639847026405CEE53C1B29601BCB0F",
+        "relative_path": "AMR_Power.bak"
+      },
+      {
+        "sha256": "675673E26866FA0ACBE30D97D0BA6E82F44C7C2113137422416A74A38D36E9F9",
+        "relative_path": "AMR_Power.kicad_sym"
+      },
+      {
+        "sha256": "922FC31D1238E326CFC33A3F2581FA0E18D35AFA21CE1DAC24A0CDF9C8C7446A",
+        "relative_path": "fp-info-cache"
+      },
+      {
+        "sha256": "3B8F3FF8486DCDCC4220ED2243B17B3291E5B93929E0362A9B79515719CCF0F7",
+        "relative_path": "fp-lib-table"
+      },
+      {
+        "sha256": "0CB8353038AF417BE6CDC390A372D3C5F1B9ABBB505AAFD4E664864348A23987",
+        "relative_path": "sym-lib-table"
+      },
+      {
+        "sha256": "4F68E2F3305C59E631EA13C3A00CB6BC8A15F1B78B8BF34310590CB57FB5EF2C",
+        "relative_path": "AMR_Power.pretty\\AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD.kicad_mod"
+      },
+      {
+        "sha256": "344431826F087EBA13EFC0E5699362B0487FC79728548CB9CA879FB834EFF376",
+        "relative_path": "AMR_Power.pretty\\Converter_Adapter_2xPhoenix1720796_4Node_DRAFT.kicad_mod"
+      },
+      {
+        "sha256": "F09AFDACC6FF580FF359C957F3A41E5D08EBD53BDC853C98F1C94D9532415434",
+        "relative_path": "AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod"
+      },
+      {
+        "sha256": "D21A34646979A635764F4B8F703186A1EEF84C52F83E46EBD5F9A5A74FF4CFD7",
+        "relative_path": "AMR_Power.pretty\\L_Bourns_SRP1265A.kicad_mod"
+      },
+      {
+        "sha256": "0A1BB46168DA2D2F837E36F362E0DD7AB216FB93D1264852EC04079B337CD3C8",
+        "relative_path": "AMR_Power.pretty\\Molex_90130-1120_2x10_P2.54mm_Vertical_CA4.kicad_mod"
+      },
+      {
+        "sha256": "A0609A30E0B291BB1FB8288F1317120C51A4D5364A4063A7C3643C9B2DCCB621",
+        "relative_path": "AMR_Power.pretty\\Molex_90130-1140_2x20_P2.54mm_Vertical_CA4.kicad_mod"
+      },
+      {
+        "sha256": "3C91A34C849D27A6C8843ABB0101FC0381005FB43709B444F9323CC15A34E3A2",
+        "relative_path": "AMR_Power.pretty\\Panasonic_CB1a_ACB36101_ROUND_DRAFT.kicad_mod"
+      },
+      {
+        "sha256": "186F49B1561D4578900EA30A1D9EA61C8CA90587AE24F6BD170BEDDF9A29BCF1",
+        "relative_path": "AMR_Power.pretty\\Panasonic_CP1a_ACP331_DRAFT.kicad_mod"
+      },
+      {
+        "sha256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050",
+        "relative_path": "AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod"
+      },
+      {
+        "sha256": "60A8C9F56EC27DB289305E9ED977B7740180DFD5C8D2F419EB6F7DEFFEBBF45E",
+        "relative_path": "AMR_Power.pretty\\R_Shunt_Bourns_CSS4J_4026_DRAFT.kicad_mod"
+      },
+      {
+        "sha256": "B784BF65CBAB4525C014357A1CF13967A5158C618A03EF0BBC0C02B08881294D",
+        "relative_path": "AMR_Power.pretty\\TI_YWP0012A.kicad_mod"
+      },
+      {
+        "sha256": "080FB7852A3563D3C7BA5B0F2DFCF7C96A2588B887BFF1CE760ABDBB326C47ED",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-25_022223.zip"
+      },
+      {
+        "sha256": "B9E45A077E78E5A2C69A81651572B7CBCD6B3B511455C0B73C6A31627153E5F9",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-25_033209.zip"
+      },
+      {
+        "sha256": "6491677B8C956D816B174609FE7BAF6C9B38D96297A43DD52B03B0BF050B4AEC",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-25_040932.zip"
+      },
+      {
+        "sha256": "4C00445B74D99CD97DBD50FE5813C505FEA2CADA23D5923787167F945ED070CB",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_025754.zip"
+      },
+      {
+        "sha256": "534A4892CD7AAF3C61F20FF831225CFC68D32E7B6A820A37C402FFAC7918395C",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_032712.zip"
+      },
+      {
+        "sha256": "673256FA79C33165F102A6DD9CDFBB398E344C363C52171AD294E1B51FFF8607",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_033817.zip"
+      },
+      {
+        "sha256": "1D8D7921B78A06339EC63E3AC47702B05856FE7339524940864267B4F4E02DA1",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_040320.zip"
+      },
+      {
+        "sha256": "6D0553F8A7E631E507BE64357C79FE417A27616C6B2BFEF2213727E42599DA43",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-26_042012.zip"
+      },
+      {
+        "sha256": "F7ADD71374FC9C154C62B27921524243C5A896BBC000D3AACF6BB0C0E3E217C7",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-27_114927.zip"
+      },
+      {
+        "sha256": "21DF75EA46677073DC7105B2333972B3819F03B56028A65E43391C85517ED29E",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_065051.zip"
+      },
+      {
+        "sha256": "B17FD8624527DE6BA8678244F102C8F3BAAC43E60C9DAA3B55F0626B97E9D439",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_065624.zip"
+      },
+      {
+        "sha256": "5475B5DD313A060A87BF75019BBD1A3B0717DD9D8EDFD2EB0E8B780213E18B4F",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_070144.zip"
+      },
+      {
+        "sha256": "639EF71C8D83E4EB70317E66FECEA5502E5EFBAA1D1286AA3EF8FC8E4D79D44F",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_070813.zip"
+      },
+      {
+        "sha256": "2FFF588FCBEB24C495EBA220873378D99F510A9E38C2CD556B1CDF2022195F2B",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-09-29_073509.zip"
+      },
+      {
+        "sha256": "0625C5826BB25B7B0D375D24CDDAB6E95C3D293FE1F77EA7DD38A1FECFD0B4D6",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_062721.zip"
+      },
+      {
+        "sha256": "EFCC5FFD5F365854ACE4D1BF58028F1FC1D4C8E356866EFFBE11FCD4DF1FBE4F",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_063503.zip"
+      },
+      {
+        "sha256": "5B6C15C0B54BD1CE7E81F02155E10697E88A3A4302BD22D4D59A2808BF3AC49B",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_072747.zip"
+      },
+      {
+        "sha256": "88E3381BBE4EB0E67568707E776477C9B6D35B37C9830A86537F908E662CB27E",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-08_173617.zip"
+      },
+      {
+        "sha256": "8DF6E318DA36663E2A101CCAC587ADF1514023BF5D21EBD7B4B7F647B54D5D82",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-09_063359.zip"
+      },
+      {
+        "sha256": "795BC949110B7494BC049E5375AC316D6BF6DB3F277B3AF825B392A699DC6191",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-09_070556.zip"
+      },
+      {
+        "sha256": "1DFF1C882A1AE5322ED21C9E2454A6A496DA0DB2D5C7C6AE50E05CB9554F65B5",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-09_082034.zip"
+      },
+      {
+        "sha256": "1C233A8F9072AC38043298B912056DB3DC0D5060B1034A15EFFED9EDE223B3D8",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-10_115128.zip"
+      },
+      {
+        "sha256": "27D92AFDDC2D70C47A1C423CDD660B8286645347BD3CFB9BDC31D102473B35A6",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-10_191618.zip"
+      },
+      {
+        "sha256": "9F31CF1FB6F8DDB76A706EDBE3EA0663FCE7D1688CB46CBBE294A829DE9ECAC8",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-11_000459.zip"
+      },
+      {
+        "sha256": "D437E0787B37330B1B61659A45AD889F61909864EE1F120000351D409DC1940C",
+        "relative_path": "AMR_Power_Safety_A-backups\\AMR_Power_Safety_A-2026-10-12_203926.zip"
+      }
+    ],
+    "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A",
+    "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A"
+  },
+  {
+    "files": [
+      {
+        "sha256": "1186A55D7A185382BA59E7E0E908147AB275310C4E8AA75294FEE9BA492BAF58",
+        "relative_path": "fp-lib-table"
+      },
+      {
+        "sha256": "25D646F55F4B71F16806FF22EEF35B88DC5EAA386084111568BDE67E121CBEB9",
+        "relative_path": "Orin_12V_Daughtercard_DRAFT.kicad_pcb"
+      },
+      {
+        "sha256": "2271F9E6FFF215108F706DC0FACACB6332861DF9B815201C98E6C13F933A2470",
+        "relative_path": "Orin_12V_Daughtercard_DRAFT.kicad_pro"
+      },
+      {
+        "sha256": "F8FBB5D6B3CFD289CED3C0082A02E3B548ED43CF7D193BDD8D712FC2751F1C65",
+        "relative_path": "Orin_12V_Daughtercard_DRAFT.kicad_sch"
+      },
+      {
+        "sha256": "250151020B444CFD1CE1759EA657FA461CF36B063EF6F936E37E49BFE37AD12E",
+        "relative_path": "Orin_Candidates.kicad_sym"
+      },
+      {
+        "sha256": "10975114AE701F6103D68A131AD1C44FC454A647313B8693561E99DAB27C61D7",
+        "relative_path": "README.md"
+      },
+      {
+        "sha256": "0BA8665985EB72300F889AE0F6280B3CD314422303004D655D127A544ACA459A",
+        "relative_path": "sym-lib-table"
+      },
+      {
+        "sha256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050",
+        "relative_path": "Orin_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod"
+      },
+      {
+        "sha256": "CDEA7282391D19EA158D6AE2C9EDD6460076119285E745F8187BA72837D0FB5A",
+        "relative_path": "Orin_Candidates.pretty\\TDK_i1C_6Pin_TOP_rev6_DRAFT.kicad_mod"
+      }
+    ],
+    "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Orin_Converter",
+    "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin"
+  },
+  {
+    "files": [
+      {
+        "sha256": "1EC0E9BECA64453A48E2729776A1E7408981D286F46AEEF2275C87485CF01F0A",
+        "relative_path": "fp-lib-table"
+      },
+      {
+        "sha256": "C3A9B5A27B3DD48AF32D586AFDB652C63C0E538FA66DF287FDB3FD76BF6B2CF9",
+        "relative_path": "README.md"
+      },
+      {
+        "sha256": "77701A7D73CDC6C97E5F42DB7B0C14FB2AF2721E4CF989BDE001481748376DF2",
+        "relative_path": "sym-lib-table"
+      },
+      {
+        "sha256": "76E33CEA48DFCD2C92A463D55CCA3D52B4F22E22C3186941928717BF26DFF820",
+        "relative_path": "USB_5V_Daughtercard_DRAFT.kicad_pcb"
+      },
+      {
+        "sha256": "39D9DF5B8047C966DB64C5E18C6319EE0F65D8067EB808808425AA5DC4737A38",
+        "relative_path": "USB_5V_Daughtercard_DRAFT.kicad_pro"
+      },
+      {
+        "sha256": "497FF5DF2F7D84FFB007317A6E938C0609674ACF5F916307CE071FC180AF798B",
+        "relative_path": "USB_5V_Daughtercard_DRAFT.kicad_sch"
+      },
+      {
+        "sha256": "A63601B8A3C075F4C5225B7E03E5DA33200E03CB3B47136F0C7DBBFD05470B93",
+        "relative_path": "USB_Candidates.kicad_sym"
+      },
+      {
+        "sha256": "F6B3EA3B1F0217F1F03A8C4BD54236FB140A6D096C8DCDE3A6CFC50819D14B23",
+        "relative_path": "USB_ROUTING_CONSTRAINTS.md"
+      },
+      {
+        "sha256": "5ACA5DFAD32994E2F7DB3F119E732EA590DFEEB120B105107D02AD8BB06F7050",
+        "relative_path": "USB_Candidates.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod"
+      },
+      {
+        "sha256": "2C05B003169D8F8267CABC898FC02C4CDCF39EB48403CB0D6865F0C11B5FE7BF",
+        "relative_path": "USB_Candidates.pretty\\TI_RDF0022A_MakerLand_DRAFT.kicad_mod"
+      }
+    ],
+    "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_USB_Converter",
+    "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB"
+  }
+]

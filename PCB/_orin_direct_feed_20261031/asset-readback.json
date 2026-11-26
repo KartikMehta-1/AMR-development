@@ -1,0 +1,1643 @@
+{
+  "symbol": {
+    "lib_id": "AMR_Orin_Input:TPS259824LNRGER",
+    "library": "AMR_Orin_Input",
+    "name": "TPS259824LNRGER",
+    "pin_count": 26,
+    "pins": [
+      {
+        "name": "IN",
+        "number": "1",
+        "type": "power_in",
+        "x": -15.24,
+        "y": 17.78
+      },
+      {
+        "name": "IN",
+        "number": "2",
+        "type": "passive",
+        "x": -15.24,
+        "y": 15.24
+      },
+      {
+        "name": "IN",
+        "number": "3",
+        "type": "passive",
+        "x": -15.24,
+        "y": 12.7
+      },
+      {
+        "name": "IN",
+        "number": "16",
+        "type": "passive",
+        "x": -15.24,
+        "y": 10.16
+      },
+      {
+        "name": "IN_EP",
+        "number": "25",
+        "type": "passive",
+        "x": -15.24,
+        "y": 7.62
+      },
+      {
+        "name": "OUT",
+        "number": "17",
+        "type": "power_out",
+        "x": 15.24,
+        "y": 17.78
+      },
+      {
+        "name": "OUT",
+        "number": "18",
+        "type": "passive",
+        "x": 15.24,
+        "y": 15.24
+      },
+      {
+        "name": "OUT",
+        "number": "19",
+        "type": "passive",
+        "x": 15.24,
+        "y": 12.7
+      },
+      {
+        "name": "OUT",
+        "number": "20",
+        "type": "passive",
+        "x": 15.24,
+        "y": 10.16
+      },
+      {
+        "name": "OUT",
+        "number": "21",
+        "type": "passive",
+        "x": 15.24,
+        "y": 7.62
+      },
+      {
+        "name": "OUT",
+        "number": "22",
+        "type": "passive",
+        "x": 15.24,
+        "y": 5.08
+      },
+      {
+        "name": "OUT",
+        "number": "23",
+        "type": "passive",
+        "x": 15.24,
+        "y": 2.54
+      },
+      {
+        "name": "OUT",
+        "number": "24",
+        "type": "passive",
+        "x": 15.24,
+        "y": 0
+      },
+      {
+        "name": "EN/UVLO",
+        "number": "6",
+        "type": "input",
+        "x": -15.24,
+        "y": 2.54
+      },
+      {
+        "name": "ILIM",
+        "number": "8",
+        "type": "passive",
+        "x": -15.24,
+        "y": 0
+      },
+      {
+        "name": "ITIMER",
+        "number": "7",
+        "type": "passive",
+        "x": -15.24,
+        "y": -2.54
+      },
+      {
+        "name": "dVdt",
+        "number": "15",
+        "type": "passive",
+        "x": -15.24,
+        "y": -5.08
+      },
+      {
+        "name": "IMON",
+        "number": "9",
+        "type": "output",
+        "x": 15.24,
+        "y": -5.08
+      },
+      {
+        "name": "RETRY_DLY",
+        "number": "10",
+        "type": "passive",
+        "x": 15.24,
+        "y": -7.62
+      },
+      {
+        "name": "NRETRY",
+        "number": "11",
+        "type": "passive",
+        "x": 15.24,
+        "y": -10.16
+      },
+      {
+        "name": "LDSTRT",
+        "number": "12",
+        "type": "input",
+        "x": -15.24,
+        "y": -7.62
+      },
+      {
+        "name": "PG",
+        "number": "13",
+        "type": "open_collector",
+        "x": 15.24,
+        "y": -2.54
+      },
+      {
+        "name": "GND",
+        "number": "4",
+        "type": "power_in",
+        "x": -15.24,
+        "y": -12.7
+      },
+      {
+        "name": "GND",
+        "number": "5",
+        "type": "passive",
+        "x": -15.24,
+        "y": -15.24
+      },
+      {
+        "name": "GND",
+        "number": "14",
+        "type": "passive",
+        "x": -15.24,
+        "y": -17.78
+      },
+      {
+        "name": "GND_EP",
+        "number": "26",
+        "type": "passive",
+        "x": -15.24,
+        "y": -20.32
+      }
+    ],
+    "properties": {
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/tps25982.pdf",
+      "Description": "",
+      "Footprint": "",
+      "Reference": "U",
+      "Value": "TPS259824LNRGER"
+    }
+  },
+  "footprint": {
+    "coordinate_space": "footprint_local",
+    "description": "TI RGE0024M4223975/B03/2018;24perimeter+25VIN+26GND; explicit0.07mmF.Mask expansion; maker4windowEPpaste; no vias; electricalsymbolpinmapverified; seeasset-qualification.md. 3Dmodelnotprovided.",
+    "graphic_count": 33,
+    "graphics": [
+      {
+        "end": {
+          "x": -1.555,
+          "y": -1.06
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -2.27,
+          "y": -1.44
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.555,
+          "y": -0.56
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -2.27,
+          "y": -0.94
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.555,
+          "y": -0.06
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -2.27,
+          "y": -0.44
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.555,
+          "y": 0.44
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -2.27,
+          "y": 0.06
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.555,
+          "y": 0.94
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -2.27,
+          "y": 0.56
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.555,
+          "y": 1.44
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -2.27,
+          "y": 1.06
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.06,
+          "y": 2.27
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -1.44,
+          "y": 1.555
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -0.56,
+          "y": 2.27
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -0.94,
+          "y": 1.555
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -0.06,
+          "y": 2.27
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -0.44,
+          "y": 1.555
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 0.44,
+          "y": 2.27
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 0.06,
+          "y": 1.555
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 0.94,
+          "y": 2.27
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 0.56,
+          "y": 1.555
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 1.44,
+          "y": 2.27
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.06,
+          "y": 1.555
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.27,
+          "y": 1.44
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.555,
+          "y": 1.06
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.27,
+          "y": 0.94
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.555,
+          "y": 0.56
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.27,
+          "y": 0.44
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.555,
+          "y": 0.06
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.27,
+          "y": -0.06
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.555,
+          "y": -0.44
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.27,
+          "y": -0.56
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.555,
+          "y": -0.94
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.27,
+          "y": -1.06
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.555,
+          "y": -1.44
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 1.44,
+          "y": -1.555
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 1.06,
+          "y": -2.27
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 0.94,
+          "y": -1.555
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 0.56,
+          "y": -2.27
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 0.44,
+          "y": -1.555
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": 0.06,
+          "y": -2.27
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -0.06,
+          "y": -1.555
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -0.44,
+          "y": -2.27
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -0.56,
+          "y": -1.555
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -0.94,
+          "y": -2.27
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -1.06,
+          "y": -1.555
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -1.44,
+          "y": -2.27
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 1.42,
+          "y": 0.17
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -1.42,
+          "y": -1.42
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 1.42,
+          "y": 1.42
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.Mask",
+        "start": {
+          "x": -1.42,
+          "y": 0.43
+        },
+        "stroke_width_mm": 0,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": 2.45,
+          "y": 2.45
+        },
+        "fill": "none",
+        "item_id": null,
+        "layer": "F.CrtYd",
+        "start": {
+          "x": -2.45,
+          "y": -2.45
+        },
+        "stroke_width_mm": 0.05,
+        "type": "rect"
+      },
+      {
+        "end": {
+          "x": -2.35,
+          "y": -2.35
+        },
+        "item_id": null,
+        "layer": "F.SilkS",
+        "start": {
+          "x": -2.35,
+          "y": -1.8
+        },
+        "stroke_width_mm": 0.12,
+        "type": "line"
+      },
+      {
+        "end": {
+          "x": -1.8,
+          "y": -2.35
+        },
+        "item_id": null,
+        "layer": "F.SilkS",
+        "start": {
+          "x": -2.35,
+          "y": -2.35
+        },
+        "stroke_width_mm": 0.12,
+        "type": "line"
+      },
+      {
+        "end": {
+          "x": 2.35,
+          "y": 2.35
+        },
+        "item_id": null,
+        "layer": "F.SilkS",
+        "start": {
+          "x": 2.35,
+          "y": 1.8
+        },
+        "stroke_width_mm": 0.12,
+        "type": "line"
+      },
+      {
+        "end": {
+          "x": 1.8,
+          "y": 2.35
+        },
+        "item_id": null,
+        "layer": "F.SilkS",
+        "start": {
+          "x": 2.35,
+          "y": 2.35
+        },
+        "stroke_width_mm": 0.12,
+        "type": "line"
+      },
+      {
+        "center": {
+          "x": -2.42,
+          "y": -1.25
+        },
+        "fill": "solid",
+        "item_id": null,
+        "layer": "F.SilkS",
+        "radius_mm": 0.10000000000000009,
+        "stroke_width_mm": 0.05,
+        "type": "circle"
+      },
+      {
+        "closed": true,
+        "fill": "none",
+        "item_id": null,
+        "layer": "F.Fab",
+        "point_count": 5,
+        "points": [
+          {
+            "x": -2,
+            "y": -1
+          },
+          {
+            "x": -1,
+            "y": -2
+          },
+          {
+            "x": 2,
+            "y": -2
+          },
+          {
+            "x": 2,
+            "y": 2
+          },
+          {
+            "x": -2,
+            "y": 2
+          }
+        ],
+        "stroke_width_mm": 0.1,
+        "type": "poly"
+      }
+    ],
+    "has_3d_model": false,
+    "has_courtyard": true,
+    "name": "TI_RGE0024M_QFN24_4x4mm_2EP",
+    "pad_count": 30,
+    "pads": [
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "1",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": -1.9125,
+        "y": -1.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "2",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": -1.9125,
+        "y": -0.75
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "3",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": -1.9125,
+        "y": -0.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "4",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": -1.9125,
+        "y": 0.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "5",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": -1.9125,
+        "y": 0.75
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "6",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": -1.9125,
+        "y": 1.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "7",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": -1.25,
+        "y": 1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "8",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": -0.75,
+        "y": 1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "9",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": -0.25,
+        "y": 1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "10",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": 0.25,
+        "y": 1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "11",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": 0.75,
+        "y": 1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "12",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": 1.25,
+        "y": 1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "13",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": 1.9125,
+        "y": 1.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "14",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": 1.9125,
+        "y": 0.75
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "15",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": 1.9125,
+        "y": 0.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "16",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": 1.9125,
+        "y": -0.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "17",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": 1.9125,
+        "y": -0.75
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.575,
+              "y": 0.24
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "18",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.575,
+          "y": 0.24
+        },
+        "uuid": null,
+        "x": 1.9125,
+        "y": -1.25
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "19",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": 1.25,
+        "y": -1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "20",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": 0.75,
+        "y": -1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "21",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": 0.25,
+        "y": -1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "22",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": -0.25,
+        "y": -1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "23",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": -0.75,
+        "y": -1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.20833333333333334,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 0.24,
+              "y": 0.575
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu",
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "24",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 0.24,
+          "y": 0.575
+        },
+        "uuid": null,
+        "x": -1.25,
+        "y": -1.9125
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.034482758620689655,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 2.7,
+              "y": 1.45
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu"
+        ],
+        "net": "",
+        "number": "25",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 2.7,
+          "y": 1.45
+        },
+        "uuid": null,
+        "x": 0,
+        "y": -0.625
+      },
+      {
+        "copper_layers": [
+          {
+            "chamfer_ratio": null,
+            "corner_rounding_ratio": 0.05882352941176471,
+            "layer": "F.Cu",
+            "offset": null,
+            "shape": "roundrect",
+            "size": {
+              "x": 2.7,
+              "y": 0.85
+            }
+          }
+        ],
+        "drill": null,
+        "layers": [
+          "F.Cu"
+        ],
+        "net": "",
+        "number": "26",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 2.7,
+          "y": 0.85
+        },
+        "uuid": null,
+        "x": 0,
+        "y": 0.925
+      },
+      {
+        "copper_layers": [],
+        "drill": null,
+        "layers": [
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 1.188,
+          "y": 1.3
+        },
+        "uuid": null,
+        "x": -0.694,
+        "y": -0.625
+      },
+      {
+        "copper_layers": [],
+        "drill": null,
+        "layers": [
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 1.188,
+          "y": 1.3
+        },
+        "uuid": null,
+        "x": 0.694,
+        "y": -0.625
+      },
+      {
+        "copper_layers": [],
+        "drill": null,
+        "layers": [
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 1.188,
+          "y": 0.76
+        },
+        "uuid": null,
+        "x": -0.694,
+        "y": 0.925
+      },
+      {
+        "copper_layers": [],
+        "drill": null,
+        "layers": [
+          "F.Paste"
+        ],
+        "net": "",
+        "number": "",
+        "pad_type": "smd",
+        "rotation_deg": 0,
+        "shape": "roundrect",
+        "size": {
+          "x": 1.188,
+          "y": 0.76
+        },
+        "uuid": null,
+        "x": 0.694,
+        "y": 0.925
+      }
+    ],
+    "path": "D:/Kartik/Projects/AMR/PCB/_orin_direct_feed_20261031/AMR_Orin_Input.pretty/TI_RGE0024M_QFN24_4x4mm_2EP.kicad_mod"
+  },
+  "source": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps25982.pdf",
+    "revision": "SLVSEI3D May2026",
+    "functional_pages": [
+      5,
+      6
+    ],
+    "package_pages": [
+      55,
+      56,
+      57
+    ],
+    "package_drawing": "RGE0024M4223975/B03/2018"
+  },
+  "limitations": [
+    "Library symbol Footprint default empty; assign manually on placedU14",
+    "MCP saved-board get_component_pads does not recognize legacy fp_text reference; independent read-only UUID/reference tree comparison completed",
+    "No3Dmodel",
+    "No thermal vias; assemblythermal/layoutDFMvalidationpending"
+  ]
+}

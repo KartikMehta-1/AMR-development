@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "changed_reference": "C8",
+  "new_MPN": "C0805C104K5RACTU",
+  "hidden_fields_changed": 3,
+  "components": 17,
+  "nets": 12,
+  "graph_values_footprints_UUIDs_preserved": true,
+  "USB_board_RevB_main_preserved": true,
+  "ERC": 0,
+  "DRC_geometry": 0,
+  "parity": 0,
+  "unconnected": 50,
+  "schematic_sha256": "497ff5df2f7d84ffb007317a6e938c0609674acf5f916307ce071fc180af798b",
+  "physical_qualification": "HOLD"
+}

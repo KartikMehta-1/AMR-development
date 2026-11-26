@@ -1,0 +1,185 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "file": "Wurth_691137710002_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 9,
+      "readback_bounds_mm": [
+        [
+          -2.50000008,
+          7.499999986000001
+        ],
+        [
+          -3.515000082,
+          3.9999998740000002
+        ],
+        [
+          -3.5000001120000004,
+          11.540000034
+        ]
+      ],
+      "sha256": "59b6fa03ee8d7e0b8efdd91ba8c7c4d32d59d9c6a5b84c276cc66f06f888bb59"
+    },
+    {
+      "file": "Wurth_691218410002_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 10,
+      "readback_bounds_mm": [
+        [
+          -4.41000007,
+          11.43
+        ],
+        [
+          -7.914999918,
+          4.599999944
+        ],
+        [
+          -3.5000001120000004,
+          21.540000099999997
+        ]
+      ],
+      "sha256": "8acca35573e557e5804e5275b21effb73004302692db6a4f0258b1a7e4e9073b"
+    },
+    {
+      "file": "Wurth_744325330_WE_HCI1050_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 5,
+      "readback_bounds_mm": [
+        [
+          -5.249999914,
+          5.249999914
+        ],
+        [
+          -5.099999960000001,
+          5.099999960000001
+        ],
+        [
+          0.0,
+          4.699999998
+        ]
+      ],
+      "sha256": "e2a0aabfec3af19beaa619e310520321eca324d1e94b029aae6d6c7b1a0f08ae"
+    },
+    {
+      "file": "Keystone_3557_2_HOLDER_ONLY_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 14,
+      "readback_bounds_mm": [
+        [
+          -9.905000002,
+          9.905000002
+        ],
+        [
+          -3.364999874,
+          3.364999874
+        ],
+        [
+          -2.7900000080000003,
+          7.369999992
+        ]
+      ],
+      "sha256": "30e912d9abed212fea4ebfd74572c9e1a389bbd54b3c1563987ef29a352f305b"
+    },
+    {
+      "file": "Connfly_DS1013_20_ProjectGrid_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 27,
+      "readback_bounds_mm": [
+        [
+          -5.07000002,
+          27.930000019999998
+        ],
+        [
+          -5.820000044,
+          3.280000044
+        ],
+        [
+          -3.099999896,
+          8.819999886
+        ]
+      ],
+      "sha256": "db8e74331769f1d47d6ffb86e21e11f8fff48bcc12dfd0b45442bd2f937e7611"
+    },
+    {
+      "file": "Connfly_DS1013_40_ProjectGrid_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 47,
+      "readback_bounds_mm": [
+        [
+          -5.07000002,
+          53.33000002
+        ],
+        [
+          -5.820000044,
+          3.280000044
+        ],
+        [
+          -3.099999896,
+          8.819999886
+        ]
+      ],
+      "sha256": "cca2c3c46079520574b34e972b91f80a7d50dfb4671d3fced18396cf641094e7"
+    },
+    {
+      "file": "TI_RPA0010A_3x3_BODY_ONLY_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 2,
+      "readback_bounds_mm": [
+        [
+          -1.5000000480000002,
+          1.5000000480000002
+        ],
+        [
+          -1.5000000480000002,
+          1.5000000480000002
+        ],
+        [
+          0.04999990000000001,
+          1.01100001
+        ]
+      ],
+      "sha256": "a205ecf0587344815d92b5ff1be7caa225da088947484ca856ec4829740f11ae"
+    },
+    {
+      "file": "TI_RGE0024M_4x4_2EP_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 28,
+      "readback_bounds_mm": [
+        [
+          -2.000000064,
+          2.000000064
+        ],
+        [
+          -2.000000064,
+          2.000000064
+        ],
+        [
+          0.0,
+          1.01100001
+        ]
+      ],
+      "sha256": "b26e1d3c7e6a204ec7bd10f93c6d9a4e03cc535ecc567dde15048a32e1e9a7c8"
+    },
+    {
+      "file": "Littelfuse_0287_ATOF_INSERTED_ASSUMED_PROVISIONAL.wrl",
+      "status": "PASS",
+      "shapes": 5,
+      "readback_bounds_mm": [
+        [
+          -9.54999995,
+          9.54999995
+        ],
+        [
+          -2.5499999800000004,
+          2.5499999800000004
+        ],
+        [
+          0.8700000379999999,
+          19.68999999
+        ]
+      ],
+      "sha256": "62f7adc34c1e23f9c5d6bd08ba38eeee0bc0546a54cf0ddfb825f276d1e525bc"
+    }
+  ]
+}

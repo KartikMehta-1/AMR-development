@@ -1,0 +1,109 @@
+{
+  "checked_date": "2026-10-13",
+  "kicad_version": "10.0.6",
+  "scope": "Saved copies and byte-preservation audit; not native save/reopen or hardware qualification",
+  "active_files_checked": 72,
+  "active_files_changed": 0,
+  "changed_copy_files": [
+    {
+      "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A",
+      "relative_path": "fp-lib-table"
+    },
+    {
+      "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A",
+      "relative_path": "sym-lib-table"
+    },
+    {
+      "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin",
+      "relative_path": "fp-lib-table"
+    },
+    {
+      "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\Orin",
+      "relative_path": "sym-lib-table"
+    },
+    {
+      "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB",
+      "relative_path": "fp-lib-table"
+    },
+    {
+      "project": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\USB",
+      "relative_path": "sym-lib-table"
+    }
+  ],
+  "frozen_assets": 44,
+  "frozen_asset_hash_failures": 0,
+  "net_graphs": [
+    {
+      "project": "main",
+      "identical": true,
+      "components": 194,
+      "nets": 135,
+      "graph_characters": 59258
+    },
+    {
+      "project": "orin",
+      "identical": true,
+      "components": 10,
+      "nets": 5,
+      "graph_characters": 2428
+    },
+    {
+      "project": "usb",
+      "identical": true,
+      "components": 17,
+      "nets": 12,
+      "graph_characters": 5635
+    }
+  ],
+  "copy_drc": [
+    {
+      "project": "main",
+      "design_rule_violations": 0,
+      "schematic_parity": 194,
+      "unconnected": 439,
+      "parity_by_rule": [
+        {
+          "rule": "footprint_symbol_field_mismatch",
+          "Count": 190
+        },
+        {
+          "rule": "missing_footprint",
+          "Count": 4
+        }
+      ]
+    },
+    {
+      "project": "orin",
+      "design_rule_violations": 0,
+      "schematic_parity": 10,
+      "unconnected": 27,
+      "parity_by_rule": [
+        {
+          "rule": "footprint_symbol_field_mismatch",
+          "Count": 10
+        }
+      ]
+    },
+    {
+      "project": "usb",
+      "design_rule_violations": 0,
+      "schematic_parity": 17,
+      "unconnected": 50,
+      "parity_by_rule": [
+        {
+          "rule": "footprint_symbol_field_mismatch",
+          "Count": 17
+        }
+      ]
+    }
+  ],
+  "main_field_warning_breakdown": {
+    "intentional_missing_dnp_footprints": 4,
+    "missing_custom_fields": 174,
+    "datasheet_differences": 16
+  },
+  "native_test_ui_check": "awaiting_user",
+  "active_projects_promoted": false,
+  "model_path_portability": "pending",
+  "copy_native_design_files_saved_in_kicad10": false
+}

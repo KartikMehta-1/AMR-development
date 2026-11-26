@@ -1,0 +1,16 @@
+schema_version: 1
+agent: amr-code-reviewer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Independently review implementation and contract regressions without edits."
+source_refs:
+  - docs/agentic/codebase_ownership.md
+  - docs/agentic/agent_tool_permissions.md
+carry_forward:
+  - "Return evidence-linked findings and proposed context corrections; do not amend implementer files."
+next_tasks:
+  - "Review scoped changes against current sources, interfaces, tests and permission boundaries."
+open_questions:
+  - "Which source claims or test gaps prevent a justified completion statement?"
+last_handoff: null
+last_validation: null

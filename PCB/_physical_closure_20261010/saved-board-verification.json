@@ -1,0 +1,23 @@
+{
+  "saved_board_sha256": "04978c27fc831bda96f8e9013965d7cff187a9446275d828005e43280b6873c0",
+  "netlist_sha256": "6b56adae3676fa36318fccba599570870f8d6aff0a39cd08648b2f5ac15ee77b",
+  "native_netlist_sha256": "9893487607ea7739b37c1f552e3aebd7137858e2b8b95402416856d4be284781",
+  "kicad_parser": "PASS",
+  "imported_footprints": 190,
+  "physical_pads": 600,
+  "omitted_refs": [
+    "J11",
+    "J7",
+    "K2",
+    "RPRE1"
+  ],
+  "exact_pad_net_and_schematic_paths": "PASS",
+  "inside_provisional_outline": "PASS",
+  "copper_layers": 4,
+  "tracks_vias_zones": 0,
+  "routing": "NOT STARTED",
+  "placement": "INITIAL functional-group staging; not optimized/frozen",
+  "mechanical_electrical_release": "NOT APPROVED",
+  "drc": "See separate initial-board-drc.json; unrouted errors expected",
+  "visual": "PENDING final manual inspection"
+}

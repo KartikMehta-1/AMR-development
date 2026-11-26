@@ -1,0 +1,12 @@
+{
+ "id":"local-wires-polish",
+ "operations":[
+  {"sheet":"07_connectors.kicad_sch","name":"move_schematic_net_label","args":{"netName":"CLEAR_INVALID_BASE","currentPosition":{"x":349.25,"y":154.94},"newPosition":{"x":361.95,"y":154.94}}},
+  {"sheet":"07_connectors.kicad_sch","name":"move_schematic_net_label","args":{"netName":"OPTO_DRIVER_GATE","currentPosition":{"x":285.75,"y":248.92},"newPosition":{"x":290.83,"y":248.92}}},
+  {"sheet":"07_connectors.kicad_sch","name":"edit_schematic_component","args":{"reference":"R74","fieldPositions":{"Reference":{"x":356.87,"y":177.8,"angle":0,"justify":"left"},"Value":{"x":356.87,"y":180.975,"angle":0,"justify":"left"}}}},
+  {"sheet":"06_regulators_logic.kicad_sch","name":"move_schematic_component","args":{"reference":"#FLG04","position":{"x":213.36,"y":59.69},"preserveWires":false}},
+  {"sheet":"06_regulators_logic.kicad_sch","name":"edit_schematic_component","args":{"reference":"MOD3","fieldPositions":{"Reference":{"x":170.18,"y":58.42,"angle":0,"justify":"right"},"Value":{"x":170.18,"y":61.595,"angle":0,"justify":"right"}}}},
+  {"sheet":"06_regulators_logic.kicad_sch","name":"delete_schematic_net_label","args":{"netName":"PACK_NEG","position":{"x":200.66,"y":96.52}}},
+  {"sheet":"06_regulators_logic.kicad_sch","name":"add_schematic_wire","args":{"waypoints":[[200.66,96.52],[176.53,96.52],[176.53,91.44]],"snapToPins":false}}
+ ]
+}

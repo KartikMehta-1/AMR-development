@@ -1,0 +1,397 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C3:Capacitor_THT:CP_Radial_D5.0mm_P2.00mm'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C12:Capacitor_THT:CP_Radial_D12.5mm_P5.00mm'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C14:Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C16:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C17:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C20:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C21:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C22:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C23:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C24:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C25:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C26:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C27:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C28:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C29:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C30:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C31:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C32:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C33:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C34:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C35:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C36:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C51:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C85:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'L5:AMR_CostMigration:Wurth_744325330_WE-HCI1050'.
+Info: Processing symbol 'D1:Diode_SMD:D_SMA'.
+Info: Processing symbol 'MOD3:AMR_CostMigration:TI_RPA0010A_VQFN-HR_3x3mm'.
+Info: Processing symbol 'D3:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'D4:Diode_SMD:D_SMA'.
+Info: Processing symbol 'C56:Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'.
+Info: Processing symbol 'D5:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'D6:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'MOD1:AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT'.
+Info: Processing symbol 'C57:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'D7:Diode_SMD:D_SMA'.
+Info: Processing symbol 'D2:Diode_SMD:D_SMC'.
+Info: Processing symbol 'D8:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'C58:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'D9:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'F8:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'D10:Diode_THT:D_DO-201AD_P15.24mm_Horizontal'.
+Info: Processing symbol 'C59:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'D15:Diode_SMD:D_SMB'.
+Info: Processing symbol 'J11:'.
+Info: Processing symbol 'D16:Diode_SMD:D_SMC'.
+Info: Processing symbol 'C60:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'Q2:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'F1:AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT'.
+Info: Processing symbol 'F2:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'C61:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'K1:AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT'.
+Info: Processing symbol 'F9:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'K2:'.
+Info: Processing symbol 'C62:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'F3:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'Q1:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'R24:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'C63:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J1:Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal'.
+Info: Processing symbol 'F4:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'J2:AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012'.
+Info: Processing symbol 'J3:Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical'.
+Info: Processing symbol 'J4:AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD'.
+Info: Processing symbol 'F5:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'J6:Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical'.
+Info: Processing symbol 'C64:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J7:'.
+Info: Processing symbol 'Q3:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'F6:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'J8:AMR_CostMigration:Connfly_DS1013_20SSIB1_B_0_ProjectGrid'.
+Info: Processing symbol 'K3:AMR_Power:Panasonic_CP1a_ACP331_DRAFT'.
+Info: Processing symbol 'C65:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'K5:AMR_Power:Panasonic_CP1a_ACP331_DRAFT'.
+Info: Processing symbol 'C66:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'L4:AMR_Power:L_Bourns_SRP1265A'.
+Info: Processing symbol 'C70:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J9:Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal'.
+Info: Processing symbol 'C83:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'J10:AMR_CostMigration:Connfly_DS1013_40SSIB1_B_0_ProjectGrid'.
+Info: Processing symbol 'C84:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F7:AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Info: Processing symbol 'Q4:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q5:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q6:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q7:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q8:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q9:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q10:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q11:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q12:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q13:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'R1:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R9:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R10:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R12:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R17:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R18:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R19:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R20:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R21:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R22:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R23:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R25:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R26:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R27:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R28:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R29:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R30:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R31:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R32:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R34:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R36:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R37:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R38:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R39:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R40:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R41:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R42:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R43:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R44:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R45:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R46:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R47:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R48:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R49:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R50:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R51:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R52:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R53:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R54:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R55:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R56:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R57:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R58:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R59:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R60:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R63:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R64:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R65:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R66:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R67:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R68:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R69:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R70:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R71:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R72:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R73:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R74:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R91:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'TP6:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'R93:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R94:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R95:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R96:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R97:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R112:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R113:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R114:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R115:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'RPRE1:'.
+Info: Processing symbol 'RSH1:AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT'.
+Info: Processing symbol 'RSH2:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'RSH3:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'RSH4:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'TP1:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP2:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP3:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP4:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP5:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP7:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP8:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP9:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP10:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP11:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP12:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP13:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP14:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP15:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP16:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP17:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP18:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP19:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP20:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'U1:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U2:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U3:Package_TO_SOT_SMD:TO-263-5_TabPin3'.
+Info: Processing symbol 'U4:Package_TO_SOT_SMD:SOT-23-5'.
+Info: Processing symbol 'U5:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U6:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U7:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U8:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U9:AMR_Power:TI_YWP0012A'.
+Info: Processing symbol 'U10:Package_SO:VSSOP-8_3x3mm_P0.65mm'.
+Info: Processing symbol 'U11:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'U12:Package_SO:SSOP-4_4.4x2.6mm_P1.27mm'.
+Info: Processing symbol 'U13:Package_TO_SOT_SMD:SOT-23-5'.
+Info: Processing symbol 'U14:AMR_Orin_Input:TI_RGE0024M_QFN24_4x4mm_2EP'.
+Update C58 fields.
+Change C59 value from 47uF 10V to 22uF25V.
+Update C59 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/c7ee7ee3-f433-4c07-a5a1-08ef130f53d8 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/1566ff8a-3ca0-4ea1-9a2b-71971fdf15b8.
+Update C59 fields.
+Change C60 value from 47uF 10V to 22uF25V.
+Update C60 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/6b90958d-f575-4212-b695-6417fe6ae8a4 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/1abe207d-515c-463d-a9c1-8eff88879852.
+Update C60 fields.
+Change C61 value from 47uF 10V to 22uF25V.
+Update C61 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/a173ce14-28f4-472f-8f4d-b041687297af to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/0a450aa7-40ac-4628-a4d0-2dbe4ac6a341.
+Update C61 fields.
+Change C62 value from 47uF 10V to 22uF25V.
+Update C62 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/f8f71ca1-db2a-42fb-b68d-210b6728792b to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/a977646a-79f9-4646-8276-c71d9e50eb0b.
+Update C62 fields.
+Change C63 value from 100nF 50V to 100nF50VBOOT.
+Update C63 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/6c951aac-8069-49de-96ba-a1f3d3914cea to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/3f62e55d-a4a0-4c5a-afe9-e9e3c501274c.
+Update C63 fields.
+Add net Net-(C63-Pad1).
+Reconnect C63 pin 1 from /Regulators Logic/USB_5V to Net-(C63-Pad1).
+Add net Net-(MOD3-SW).
+Reconnect C63 pin 2 from /Arm Safety/PACK_NEG to Net-(MOD3-SW).
+Disconnect MOD3 pin 17.
+Change C64 value from 22pF C0G to 150pF50VC0G.
+Update C64 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/cbefabf9-da02-4b3f-b381-1521697d5f05 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/4db34881-a7ae-464b-9210-4475866c006e.
+Update C64 fields.
+Add net /USB Converter/USB_FB.
+Reconnect C64 pin 2 from /USB Converter/FB_LOCAL to /USB Converter/USB_FB.
+Add C65 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add C66 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add C70 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add C83 (footprint 'Capacitor_SMD:C_1210_3225Metric').
+Add C84 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add C85 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Update C57 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/d5b685e8-5c48-4bb6-bd85-d0bcc0688ee7 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/3ec460ec-e962-469d-8a53-cc0fbca528d5.
+Update D6 fields.
+Update D9 fields.
+Add D15 (footprint 'Diode_SMD:D_SMB').
+Add D16 (footprint 'Diode_SMD:D_SMC').
+Change F2 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F2 fields.
+Add F2 'Do not place' fabrication attribute.
+Change F3 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F3 fields.
+Add F3 'Do not place' fabrication attribute.
+Change F4 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F4 fields.
+Add F4 'Do not place' fabrication attribute.
+Change F5 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F5 fields.
+Add F5 'Do not place' fabrication attribute.
+Change F6 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Change F6 value from 15 A ORIN CONVERTER INPUT - PROVISIONAL to 10 A ORIN INPUT - PROVISIONAL.
+Update F6 fields.
+Reconnect F6 pin 2 from /Branch Fuses/ORIN_CONV_FUSED_POS to /Branch Fuses/ORIN_INP_FUSED_POS.
+Reconnect F6 pin 2 from /Branch Fuses/ORIN_CONV_FUSED_POS to /Branch Fuses/ORIN_INP_FUSED_POS.
+Add F6 'Do not place' fabrication attribute.
+Change F7 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F7 fields.
+Add F7 'Do not place' fabrication attribute.
+Change F8 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F8 fields.
+Add F8 'Do not place' fabrication attribute.
+Change F9 footprint from 'Fuse:Fuseholder_Blade_Mini_Keystone_3568' to 'AMR_CostMigration:Keystone_3557-2_ATO_19.81x6.73mm'.
+Update F9 fields.
+Change J8 footprint from 'AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4' to 'AMR_CostMigration:Connfly_DS1013_20SSIB1_B_0_ProjectGrid'.
+Update J8 fields.
+Add J8 'Do not place' fabrication attribute.
+Change J10 footprint from 'AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4' to 'AMR_CostMigration:Connfly_DS1013_40SSIB1_B_0_ProjectGrid'.
+Update J10 fields.
+Change R91 value from 100k 0.1% to 73.2k0.1%.
+Add J10 'Do not place' fabrication attribute.
+Update R91 fields.
+Reconnect R91 pin 2 from Net-(R91-Pad2) to /USB Converter/USB_FB.
+Add L5 (footprint 'AMR_CostMigration:Wurth_744325330_WE-HCI1050').
+Change R93 value from 24.6k 0.1% to 10k0.1%.
+Update R93 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/fcc389f6-6beb-49de-bab4-cb52efd4b056 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/c21e77a7-616f-49d6-9d9a-7e068db571a7.
+Update R93 fields.
+Reconnect R93 pin 1 from /USB Converter/FB_LOCAL to /USB Converter/USB_FB.
+Change MOD3 footprint from 'USB_Candidates:TI_RDF0022A_MakerLand_DRAFT' to 'AMR_CostMigration:TI_RPA0010A_VQFN-HR_3x3mm'.
+Change R94 value from 15.8k 1MHz to 30.1kMODE.
+Update R94 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/1887b133-ae2d-4299-a27c-7eafd24f4df0 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/cac9e576-7fa7-457d-a5b6-5e114e8a1201.
+Update R94 fields.
+Reconnect R94 pin 1 from Net-(MOD3-RT) to /USB Converter/USB_MODE.
+Change MOD3 value from TPSM63610RDFR to TPS56837RPAR.
+Change R95 value from 100R BOOT to 0RBOOT.
+Update R95 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/9fd41571-018a-441f-990c-cc204036296a to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/97e9e9e2-6573-4c21-9d58-4c620d01341b.
+Update R95 fields.
+Reconnect R95 pin 1 from Net-(MOD3-RBOOT) to Net-(MOD3-BOOT).
+Reconnect R95 pin 2 from Net-(MOD3-CBOOT) to Net-(C63-Pad1).
+Update MOD3 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/5e3171d6-c091-4d17-a321-652281163faf to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/c911092c-9e1c-446f-b756-93bd6751c763.
+Add R96 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update MOD3 fields.
+Add R97 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add net /USB Converter/USB_EN.
+Add R112 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Reconnect MOD3 pin 1 from /Branch Fuses/USB_AUX_FUSED_POS to /USB Converter/USB_EN.
+Add R113 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Disconnect MOD3 pin 20.
+Add R114 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Disconnect MOD3 pin 16.
+Add R115 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add net /USB Converter/USB_SS.
+Reconnect MOD3 pin 5 from /Regulators Logic/USB_5V to /USB Converter/USB_SS.
+Reconnect MOD3 pin 2 from Net-(MOD3-RBOOT) to /USB Converter/USB_FB.
+Add net unconnected-(MOD3-PG-Pad4).
+Add net /Regulators Logic/ORIN_OUT_POS.
+Reconnect RSH3 pin 1 from /Regulators Logic/ORIN_CONV_OUT_POS to /Regulators Logic/ORIN_OUT_POS.
+Reconnect MOD3 pin 4 from unconnected-(MOD3-SW-Pad4) to unconnected-(MOD3-PG-Pad4).
+Reconnect MOD3 pin 8 from /USB Converter/FB_LOCAL to /Branch Fuses/USB_AUX_FUSED_POS.
+Remove TP1 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 13.
+Remove TP2 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 19.
+Remove TP3 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 18.
+Remove TP4 'exclude from position files' fabrication attribute.
+Reconnect MOD3 pin 6 from Net-(MOD3-SYNC_MODE) to Net-(MOD3-SW).
+Remove TP5 'exclude from position files' fabrication attribute.
+Update R91 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/b8fe794b-e0bf-4598-a1a7-6cad2a04b6db to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/eea7fe5d-c8cc-4827-b038-53917a222998.
+Remove TP6 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 22.
+Remove TP7 'exclude from position files' fabrication attribute.
+Reconnect MOD3 pin 9 from /Regulators Logic/USB_5V to /Arm Safety/PACK_NEG.
+Remove TP8 'exclude from position files' fabrication attribute.
+Add F9 'Do not place' fabrication attribute.
+Remove TP9 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 15.
+Remove TP10 'exclude from position files' fabrication attribute.
+Add net Net-(MOD3-BOOT).
+Remove TP11 'exclude from position files' fabrication attribute.
+Reconnect MOD3 pin 7 from /Arm Safety/PACK_NEG to Net-(MOD3-BOOT).
+Remove TP12 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 11.
+Remove TP13 'exclude from position files' fabrication attribute.
+Add net /USB Converter/USB_MODE.
+Remove TP14 'exclude from position files' fabrication attribute.
+Reconnect MOD3 pin 10 from /Regulators Logic/USB_5V to /USB Converter/USB_MODE.
+Remove TP15 'exclude from position files' fabrication attribute.
+Reconnect MOD3 pin 3 from Net-(MOD3-CBOOT) to /Arm Safety/PACK_NEG.
+Remove TP16 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 21.
+Remove TP17 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 14.
+Remove TP18 'exclude from position files' fabrication attribute.
+Disconnect MOD3 pin 12.
+Remove TP19 'exclude from position files' fabrication attribute.
+Update MOD3 unit metadata.
+Remove TP20 'exclude from position files' fabrication attribute.
+Add MOD3 'Do not place' fabrication attribute.
+Update U1 fields.
+Change C51 value from 10uF 100V to 10uF 50V.
+Update U2 fields.
+Update C51 symbol association from /d72efa89-0a3d-489b-ab95-a7285390ef71/a16e1d86-4e36-4668-a86c-afcdebb7544e to /d72efa89-0a3d-489b-ab95-a7285390ef71/f20869f4-2058-45d7-8532-7f1400c521a9.
+Update U3 fields.
+Update C51 fields.
+Update C51 sheetname to '/Orin Input Protection/'.
+Add net /Branch Fuses/ORIN_INP_FUSED_POS.
+Reconnect C51 pin 1 from /Branch Fuses/ORIN_CONV_FUSED_POS to /Branch Fuses/ORIN_INP_FUSED_POS.
+Update U7 fields.
+Change C56 value from 100uF 50V to 100uF50V.
+Update U8 fields.
+Update C56 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/03d0f4dd-231c-4ceb-aa76-23be16e9fa14 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/9099b5aa-25f4-47d2-a781-b2846e9c0a8e.
+Update C56 fields.
+Change C57 value from 10uF 50V to 10uF50V.
+Update C57 fields.
+Change C58 value from 10uF 50V to 10uF50V.
+Update C58 symbol association from /c3df002b-662d-41f8-9cbe-2c31e65eb51d/c0b1ea1c-b31a-4221-b42b-510668b0b563 to /c3df002b-662d-41f8-9cbe-2c31e65eb51d/fb723b9e-fbf5-4008-a5e2-efcf59463abc.
+Add U14 (footprint 'AMR_Orin_Input:TI_RGE0024M_QFN24_4x4mm_2EP').
+Error: Cannot add J7 (no footprint assigned).
+Error: Cannot add RPRE1 (no footprint assigned).
+Error: Cannot add K2 (no footprint assigned).
+Error: Cannot add J11 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 4.

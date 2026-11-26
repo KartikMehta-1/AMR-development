@@ -1,0 +1,10 @@
+{
+  "main_equals_reviewed_copy": true,
+  "changed_preexisting_files": [
+    "07_connectors.kicad_sch",
+    "AMR_Power_Safety_A.kicad_pcb",
+    "3dmodels\\README_20261102_PROVISIONAL.md"
+  ],
+  "missing_preexisting_files": [],
+  "board_sha256": "79e98ac9780cac128001069712f05c6b9ae210c8316c1a67823174298e22687f"
+}

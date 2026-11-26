@@ -1,0 +1,3097 @@
+{
+  "status": "final_candidate_native_readback",
+  "source_sha256": "db3f097f361106e9d157bdbd95a5ca92ea0e42de05df1bc95ceb61b73a3eb22e",
+  "page": "A2",
+  "components": [
+    {
+      "reference": "MOD2",
+      "lib_id": "Orin_CostMigration:LM51551DSSR",
+      "value": "LM51551DSSR",
+      "footprint": "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65",
+      "x": 160.02,
+      "y": 220.98,
+      "rotation": 0.0
+    },
+    {
+      "reference": "U14",
+      "lib_id": "Power_Management:TPS26630RGE",
+      "value": "TPS26630RGER",
+      "footprint": "Package_DFN_QFN:Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias",
+      "x": 449.58,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "Q14",
+      "lib_id": "Transistor_FET:CSD18540Q5B",
+      "value": "CSD18540Q5B",
+      "footprint": "Orin_CostMigration:TI_CSD18540Q5B_MakerLand",
+      "x": 180.34,
+      "y": 90.17,
+      "rotation": 0.0
+    },
+    {
+      "reference": "D14",
+      "lib_id": "Orin_CostMigration:STPS20L60CT",
+      "value": "STPS20L60CT",
+      "footprint": "Package_TO_SOT_THT:TO-220-3_Vertical",
+      "x": 220.98,
+      "y": 60.96,
+      "rotation": 0.0
+    },
+    {
+      "reference": "L6",
+      "lib_id": "Device:L",
+      "value": "6.8uH 19A",
+      "footprint": "Inductor_SMD:L_Bourns_SRP1770TA_16.9x16.9mm",
+      "x": 152.4,
+      "y": 60.96,
+      "rotation": 90.0
+    },
+    {
+      "reference": "R100",
+      "lib_id": "Device:R",
+      "value": "8mOhm 1W",
+      "footprint": "Resistor_SMD:R_2512_6332Metric",
+      "x": 182.88,
+      "y": 119.38,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C50",
+      "lib_id": "Device:C_Polarized",
+      "value": "1000uF 35V",
+      "footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "x": 88.9,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C51",
+      "lib_id": "Device:C",
+      "value": "10uF 50V",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "x": 111.76,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C52",
+      "lib_id": "Device:C",
+      "value": "10uF 50V",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "x": 134.62,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C70",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 66.04,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C53",
+      "lib_id": "Device:C_Polarized",
+      "value": "1000uF 35V",
+      "footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "x": 259.08,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C71",
+      "lib_id": "Device:C_Polarized",
+      "value": "1000uF 35V",
+      "footprint": "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm",
+      "x": 281.94,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C54",
+      "lib_id": "Device:C",
+      "value": "10uF 50V",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "x": 304.8,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C55",
+      "lib_id": "Device:C",
+      "value": "10uF 50V",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "x": 327.66,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C72",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 350.52,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R101",
+      "lib_id": "Device:R",
+      "value": "10k bleeder",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "x": 373.38,
+      "y": 86.36,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R102",
+      "lib_id": "Device:R",
+      "value": "4.7R gate",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 205.74,
+      "y": 210.82,
+      "rotation": 90.0
+    },
+    {
+      "reference": "R103",
+      "lib_id": "Device:R",
+      "value": "100k G-S",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 160.02,
+      "y": 119.38,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R104",
+      "lib_id": "Device:R",
+      "value": "10R bias",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 119.38,
+      "y": 210.82,
+      "rotation": 90.0
+    },
+    {
+      "reference": "C73",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 83.82,
+      "y": 223.52,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C74",
+      "lib_id": "Device:C",
+      "value": "1uF 25V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 106.68,
+      "y": 223.52,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C75",
+      "lib_id": "Device:C",
+      "value": "1uF 25V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 60.96,
+      "y": 210.82,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C76",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 38.1,
+      "y": 210.82,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R105",
+      "lib_id": "Device:R",
+      "value": "100R CS",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 274.32,
+      "y": 210.82,
+      "rotation": 90.0
+    },
+    {
+      "reference": "C77",
+      "lib_id": "Device:C",
+      "value": "100pF C0G",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 304.8,
+      "y": 228.6,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R106",
+      "lib_id": "Device:R",
+      "value": "56.2k UVLO",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 76.2,
+      "y": 274.32,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R107",
+      "lib_id": "Device:R",
+      "value": "10k UVLO",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 76.2,
+      "y": 299.72,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C78",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 101.6,
+      "y": 299.72,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C79",
+      "lib_id": "Device:C",
+      "value": "1uF SS",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 205.74,
+      "y": 259.08,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R108",
+      "lib_id": "Device:R",
+      "value": "87.6k RT",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 238.76,
+      "y": 259.08,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R109",
+      "lib_id": "Device:R",
+      "value": "180k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 160.02,
+      "y": 312.42,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R110",
+      "lib_id": "Device:R",
+      "value": "10k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 160.02,
+      "y": 337.82,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R111",
+      "lib_id": "Device:R",
+      "value": "10k COMP",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 213.36,
+      "y": 312.42,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C80",
+      "lib_id": "Device:C",
+      "value": "100nF COMP",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 213.36,
+      "y": 337.82,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C81",
+      "lib_id": "Device:C",
+      "value": "1.5nF C0G",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 246.38,
+      "y": 325.12,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C82",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 391.16,
+      "y": 124.46,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C83",
+      "lib_id": "Device:C",
+      "value": "10uF 50V",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "x": 502.92,
+      "y": 124.46,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C84",
+      "lib_id": "Device:C",
+      "value": "100nF 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 533.4,
+      "y": 124.46,
+      "rotation": 0.0
+    },
+    {
+      "reference": "C85",
+      "lib_id": "Device:C",
+      "value": "100nF dVdT",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 502.92,
+      "y": 177.8,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R112",
+      "lib_id": "Device:R",
+      "value": "4.7k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 533.4,
+      "y": 177.8,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R113",
+      "lib_id": "Device:R",
+      "value": "140k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 370.84,
+      "y": 223.52,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R114",
+      "lib_id": "Device:R",
+      "value": "10k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 370.84,
+      "y": 259.08,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R115",
+      "lib_id": "Device:R",
+      "value": "150k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 421.64,
+      "y": 208.28,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R116",
+      "lib_id": "Device:R",
+      "value": "2.49k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 421.64,
+      "y": 228.6,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R117",
+      "lib_id": "Device:R",
+      "value": "10k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 421.64,
+      "y": 259.08,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R118",
+      "lib_id": "Device:R",
+      "value": "140k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 477.52,
+      "y": 223.52,
+      "rotation": 0.0
+    },
+    {
+      "reference": "R119",
+      "lib_id": "Device:R",
+      "value": "10k 0.1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 477.52,
+      "y": 259.08,
+      "rotation": 0.0
+    },
+    {
+      "reference": "#FLG0801",
+      "lib_id": "power:PWR_FLAG",
+      "value": "PWR_FLAG",
+      "footprint": "",
+      "x": 66.04,
+      "y": 60.96,
+      "rotation": 0.0
+    },
+    {
+      "reference": "#FLG0802",
+      "lib_id": "power:PWR_FLAG",
+      "value": "PWR_FLAG",
+      "footprint": "",
+      "x": 259.08,
+      "y": 60.96,
+      "rotation": 0.0
+    },
+    {
+      "reference": "#FLG0803",
+      "lib_id": "power:PWR_FLAG",
+      "value": "PWR_FLAG",
+      "footprint": "",
+      "x": 83.82,
+      "y": 198.12,
+      "rotation": 0.0
+    }
+  ],
+  "component_metadata": [
+    {
+      "reference": "MOD2",
+      "fields": {
+        "MPN": "LM51551DSSR",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part Number": "LM51551DSSR",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "https://www.ti.com/lit/ds/symlink/lm51551.pdf",
+      "field_placements": {
+        "Reference": {
+          "x": 160.02,
+          "y": 205.74,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 160.02,
+          "y": 246.38,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "U14",
+      "fields": {
+        "MPN": "TPS26630RGER",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part Number": "TPS26630RGER",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tps2663.pdf",
+      "field_placements": {
+        "Reference": {
+          "x": 440.69,
+          "y": 69.85,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 474.98,
+          "y": 63.5,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "Q14",
+      "fields": {
+        "MPN": "CSD18540Q5B",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part Number": "CSD18540Q5B",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "http://www.ti.com/lit/gpn/csd18540q5b",
+      "field_placements": {
+        "Reference": {
+          "x": 185.42,
+          "y": 88.265,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 185.42,
+          "y": 90.17,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "D14",
+      "fields": {
+        "MPN": "STPS20L60CT",
+        "Manufacturer": "STMicroelectronics",
+        "Manufacturer Part Number": "STPS20L60CT",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "https://www.st.com/resource/en/datasheet/stps20l60c.pdf",
+      "field_placements": {
+        "Reference": {
+          "x": 220.98,
+          "y": 53.34,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 220.98,
+          "y": 68.58,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "L6",
+      "fields": {
+        "MPN": "SRP1770TA-6R8M",
+        "Manufacturer": "Bourns",
+        "Manufacturer Part Number": "SRP1770TA-6R8M",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 152.4,
+          "y": 55.88,
+          "rotation": 90.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 152.4,
+          "y": 66.04,
+          "rotation": 90.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R100",
+      "fields": {
+        "MPN": "WSL2512R0080FEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "WSL2512R0080FEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 190.5,
+          "y": 118.11,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 191.77,
+          "y": 121.92,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C50",
+      "fields": {
+        "MPN": "EEUFR1V102",
+        "Manufacturer": "Panasonic",
+        "Manufacturer Part Number": "EEUFR1V102",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 89.535,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 89.535,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C51",
+      "fields": {
+        "MPN": "GRM32ER71H106KA12L",
+        "Manufacturer": "Murata",
+        "Manufacturer Part Number": "GRM32ER71H106KA12L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 112.395,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 112.395,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C52",
+      "fields": {
+        "MPN": "GRM32ER71H106KA12L",
+        "Manufacturer": "Murata",
+        "Manufacturer Part Number": "GRM32ER71H106KA12L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 135.255,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 135.255,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C70",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 66.675,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 66.675,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C53",
+      "fields": {
+        "MPN": "EEUFR1V102",
+        "Manufacturer": "Panasonic",
+        "Manufacturer Part Number": "EEUFR1V102",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 259.715,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 259.715,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C71",
+      "fields": {
+        "MPN": "EEUFR1V102",
+        "Manufacturer": "Panasonic",
+        "Manufacturer Part Number": "EEUFR1V102",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 282.575,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 282.575,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C54",
+      "fields": {
+        "MPN": "GRM32ER71H106KA12L",
+        "Manufacturer": "Murata",
+        "Manufacturer Part Number": "GRM32ER71H106KA12L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 305.435,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 305.435,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C55",
+      "fields": {
+        "MPN": "GRM32ER71H106KA12L",
+        "Manufacturer": "Murata",
+        "Manufacturer Part Number": "GRM32ER71H106KA12L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 328.295,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 328.295,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C72",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 351.155,
+          "y": 83.82,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 351.155,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R101",
+      "fields": {
+        "MPN": "CRCW120610K0FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW120610K0FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 381.0,
+          "y": 85.09,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 382.27,
+          "y": 88.9,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R102",
+      "fields": {
+        "MPN": "CRCW08054R70FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW08054R70FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 205.74,
+          "y": 205.74,
+          "rotation": 90.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 205.74,
+          "y": 208.28,
+          "rotation": 90.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R103",
+      "fields": {
+        "MPN": "CRCW0805100KFKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW0805100KFKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 167.64,
+          "y": 118.11,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 168.91,
+          "y": 121.92,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R104",
+      "fields": {
+        "MPN": "CRCW080510R0FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW080510R0FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 119.38,
+          "y": 208.28,
+          "rotation": 90.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 119.38,
+          "y": 213.36,
+          "rotation": 90.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C73",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 84.455,
+          "y": 220.98,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 84.455,
+          "y": 226.06,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C74",
+      "fields": {
+        "MPN": "C0805C105K3RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C105K3RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 107.315,
+          "y": 220.98,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 107.315,
+          "y": 226.06,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C75",
+      "fields": {
+        "MPN": "C0805C105K3RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C105K3RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 61.595,
+          "y": 208.28,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 61.595,
+          "y": 213.36,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C76",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 38.735,
+          "y": 208.28,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 38.735,
+          "y": 213.36,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R105",
+      "fields": {
+        "MPN": "CRCW0805100RFKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW0805100RFKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 274.32,
+          "y": 205.74,
+          "rotation": 90.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 274.32,
+          "y": 215.9,
+          "rotation": 90.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C77",
+      "fields": {
+        "MPN": "C0805C101J5GACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C101J5GACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 305.435,
+          "y": 226.06,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 305.435,
+          "y": 231.14,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R106",
+      "fields": {
+        "MPN": "CRCW080556K2FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW080556K2FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 83.82,
+          "y": 273.05,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 85.09,
+          "y": 276.86,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R107",
+      "fields": {
+        "MPN": "CRCW080510K0FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW080510K0FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 83.82,
+          "y": 298.45,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 85.09,
+          "y": 302.26,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C78",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 102.235,
+          "y": 297.18,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 102.235,
+          "y": 302.26,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C79",
+      "fields": {
+        "MPN": "C0805C105K3RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C105K3RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 206.375,
+          "y": 256.54,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 206.375,
+          "y": 261.62,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R108",
+      "fields": {
+        "MPN": "CRCW080587K6FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW080587K6FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 246.38,
+          "y": 257.81,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 247.65,
+          "y": 261.62,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R109",
+      "fields": {
+        "MPN": "RT0805BRD07180KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD07180KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 167.64,
+          "y": 311.15,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 168.91,
+          "y": 314.96,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R110",
+      "fields": {
+        "MPN": "RT0805BRD0710KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD0710KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 167.64,
+          "y": 336.55,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 168.91,
+          "y": 340.36,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R111",
+      "fields": {
+        "MPN": "CRCW080510K0FKEA",
+        "Manufacturer": "Vishay",
+        "Manufacturer Part Number": "CRCW080510K0FKEA",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 220.98,
+          "y": 311.15,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 222.25,
+          "y": 314.96,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C80",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 213.995,
+          "y": 335.28,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 213.995,
+          "y": 340.36,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C81",
+      "fields": {
+        "MPN": "C0805C152J5GACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C152J5GACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 247.015,
+          "y": 322.58,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 247.015,
+          "y": 327.66,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C82",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 391.795,
+          "y": 121.92,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 391.795,
+          "y": 127.0,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C83",
+      "fields": {
+        "MPN": "GRM32ER71H106KA12L",
+        "Manufacturer": "Murata",
+        "Manufacturer Part Number": "GRM32ER71H106KA12L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 503.555,
+          "y": 121.92,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 503.555,
+          "y": 127.0,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C84",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 534.035,
+          "y": 121.92,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 534.035,
+          "y": 127.0,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "C85",
+      "fields": {
+        "MPN": "C0805C104K5RACTU",
+        "Manufacturer": "KEMET",
+        "Manufacturer Part Number": "C0805C104K5RACTU",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 503.555,
+          "y": 175.26,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 503.555,
+          "y": 180.34,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R112",
+      "fields": {
+        "MPN": "RT0805BRD074K7L",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD074K7L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 541.02,
+          "y": 176.53,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 542.29,
+          "y": 180.34,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R113",
+      "fields": {
+        "MPN": "RT0805BRD07140KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD07140KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 378.46,
+          "y": 222.25,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 379.73,
+          "y": 226.06,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R114",
+      "fields": {
+        "MPN": "RT0805BRD0710KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD0710KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 378.46,
+          "y": 257.81,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 379.73,
+          "y": 261.62,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R115",
+      "fields": {
+        "MPN": "RT0805BRD07150KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD07150KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 429.26,
+          "y": 207.01,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 430.53,
+          "y": 210.82,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R116",
+      "fields": {
+        "MPN": "RT0805BRD072K49L",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD072K49L",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 429.26,
+          "y": 227.33,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 430.53,
+          "y": 231.14,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R117",
+      "fields": {
+        "MPN": "RT0805BRD0710KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD0710KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 429.26,
+          "y": 257.81,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 430.53,
+          "y": 261.62,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R118",
+      "fields": {
+        "MPN": "RT0805BRD07140KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD07140KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 485.14,
+          "y": 222.25,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 486.41,
+          "y": 226.06,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "R119",
+      "fields": {
+        "MPN": "RT0805BRD0710KL",
+        "Manufacturer": "Yageo",
+        "Manufacturer Part Number": "RT0805BRD0710KL",
+        "Selection Status": "Prototype circuit; physical/thermal/OV/inrush qualification HOLD"
+      },
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 485.14,
+          "y": 257.81,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 486.41,
+          "y": 261.62,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "#FLG0801",
+      "fields": {},
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 66.04,
+          "y": 59.055,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 66.04,
+          "y": 57.15,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "#FLG0802",
+      "fields": {},
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 259.08,
+          "y": 59.055,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 259.08,
+          "y": 57.15,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    },
+    {
+      "reference": "#FLG0803",
+      "fields": {},
+      "datasheet": "",
+      "field_placements": {
+        "Reference": {
+          "x": 83.82,
+          "y": 196.215,
+          "rotation": 0.0,
+          "hide": false
+        },
+        "Value": {
+          "x": 83.82,
+          "y": 194.31,
+          "rotation": 0.0,
+          "hide": false
+        }
+      }
+    }
+  ],
+  "wires": [
+    {
+      "x1": 66.04,
+      "y1": 60.96,
+      "x2": 88.9,
+      "y2": 60.96
+    },
+    {
+      "x1": 66.04,
+      "y1": 139.7,
+      "x2": 88.9,
+      "y2": 139.7
+    },
+    {
+      "x1": 88.9,
+      "y1": 60.96,
+      "x2": 111.76,
+      "y2": 60.96
+    },
+    {
+      "x1": 88.9,
+      "y1": 139.7,
+      "x2": 111.76,
+      "y2": 139.7
+    },
+    {
+      "x1": 111.76,
+      "y1": 60.96,
+      "x2": 134.62,
+      "y2": 60.96
+    },
+    {
+      "x1": 111.76,
+      "y1": 139.7,
+      "x2": 134.62,
+      "y2": 139.7
+    },
+    {
+      "x1": 66.04,
+      "y1": 60.96,
+      "x2": 66.04,
+      "y2": 82.55
+    },
+    {
+      "x1": 66.04,
+      "y1": 90.17,
+      "x2": 66.04,
+      "y2": 139.7
+    },
+    {
+      "x1": 88.9,
+      "y1": 60.96,
+      "x2": 88.9,
+      "y2": 82.55
+    },
+    {
+      "x1": 88.9,
+      "y1": 90.17,
+      "x2": 88.9,
+      "y2": 139.7
+    },
+    {
+      "x1": 111.76,
+      "y1": 60.96,
+      "x2": 111.76,
+      "y2": 82.55
+    },
+    {
+      "x1": 111.76,
+      "y1": 90.17,
+      "x2": 111.76,
+      "y2": 139.7
+    },
+    {
+      "x1": 134.62,
+      "y1": 60.96,
+      "x2": 134.62,
+      "y2": 82.55
+    },
+    {
+      "x1": 134.62,
+      "y1": 90.17,
+      "x2": 134.62,
+      "y2": 139.7
+    },
+    {
+      "x1": 45.72,
+      "y1": 99.06,
+      "x2": 53.34,
+      "y2": 99.06
+    },
+    {
+      "x1": 53.34,
+      "y1": 99.06,
+      "x2": 53.34,
+      "y2": 60.96
+    },
+    {
+      "x1": 53.34,
+      "y1": 60.96,
+      "x2": 66.04,
+      "y2": 60.96
+    },
+    {
+      "x1": 45.72,
+      "y1": 104.14,
+      "x2": 48.26,
+      "y2": 104.14
+    },
+    {
+      "x1": 48.26,
+      "y1": 104.14,
+      "x2": 48.26,
+      "y2": 139.7
+    },
+    {
+      "x1": 48.26,
+      "y1": 139.7,
+      "x2": 66.04,
+      "y2": 139.7
+    },
+    {
+      "x1": 134.62,
+      "y1": 60.96,
+      "x2": 148.59,
+      "y2": 60.96
+    },
+    {
+      "x1": 156.21,
+      "y1": 60.96,
+      "x2": 200.66,
+      "y2": 60.96
+    },
+    {
+      "x1": 182.88,
+      "y1": 85.09,
+      "x2": 182.88,
+      "y2": 60.96
+    },
+    {
+      "x1": 200.66,
+      "y1": 60.96,
+      "x2": 200.66,
+      "y2": 58.42
+    },
+    {
+      "x1": 200.66,
+      "y1": 58.42,
+      "x2": 210.82,
+      "y2": 58.42
+    },
+    {
+      "x1": 200.66,
+      "y1": 60.96,
+      "x2": 200.66,
+      "y2": 63.5
+    },
+    {
+      "x1": 200.66,
+      "y1": 63.5,
+      "x2": 210.82,
+      "y2": 63.5
+    },
+    {
+      "x1": 259.08,
+      "y1": 60.96,
+      "x2": 281.94,
+      "y2": 60.96
+    },
+    {
+      "x1": 259.08,
+      "y1": 139.7,
+      "x2": 281.94,
+      "y2": 139.7
+    },
+    {
+      "x1": 281.94,
+      "y1": 60.96,
+      "x2": 304.8,
+      "y2": 60.96
+    },
+    {
+      "x1": 281.94,
+      "y1": 139.7,
+      "x2": 304.8,
+      "y2": 139.7
+    },
+    {
+      "x1": 304.8,
+      "y1": 60.96,
+      "x2": 327.66,
+      "y2": 60.96
+    },
+    {
+      "x1": 304.8,
+      "y1": 139.7,
+      "x2": 327.66,
+      "y2": 139.7
+    },
+    {
+      "x1": 327.66,
+      "y1": 60.96,
+      "x2": 350.52,
+      "y2": 60.96
+    },
+    {
+      "x1": 327.66,
+      "y1": 139.7,
+      "x2": 350.52,
+      "y2": 139.7
+    },
+    {
+      "x1": 350.52,
+      "y1": 60.96,
+      "x2": 373.38,
+      "y2": 60.96
+    },
+    {
+      "x1": 350.52,
+      "y1": 139.7,
+      "x2": 373.38,
+      "y2": 139.7
+    },
+    {
+      "x1": 259.08,
+      "y1": 60.96,
+      "x2": 259.08,
+      "y2": 82.55
+    },
+    {
+      "x1": 259.08,
+      "y1": 90.17,
+      "x2": 259.08,
+      "y2": 139.7
+    },
+    {
+      "x1": 281.94,
+      "y1": 60.96,
+      "x2": 281.94,
+      "y2": 82.55
+    },
+    {
+      "x1": 281.94,
+      "y1": 90.17,
+      "x2": 281.94,
+      "y2": 139.7
+    },
+    {
+      "x1": 304.8,
+      "y1": 60.96,
+      "x2": 304.8,
+      "y2": 82.55
+    },
+    {
+      "x1": 304.8,
+      "y1": 90.17,
+      "x2": 304.8,
+      "y2": 139.7
+    },
+    {
+      "x1": 327.66,
+      "y1": 60.96,
+      "x2": 327.66,
+      "y2": 82.55
+    },
+    {
+      "x1": 327.66,
+      "y1": 90.17,
+      "x2": 327.66,
+      "y2": 139.7
+    },
+    {
+      "x1": 350.52,
+      "y1": 60.96,
+      "x2": 350.52,
+      "y2": 82.55
+    },
+    {
+      "x1": 350.52,
+      "y1": 90.17,
+      "x2": 350.52,
+      "y2": 139.7
+    },
+    {
+      "x1": 373.38,
+      "y1": 60.96,
+      "x2": 373.38,
+      "y2": 82.55
+    },
+    {
+      "x1": 373.38,
+      "y1": 90.17,
+      "x2": 373.38,
+      "y2": 139.7
+    },
+    {
+      "x1": 231.14,
+      "y1": 60.96,
+      "x2": 259.08,
+      "y2": 60.96
+    },
+    {
+      "x1": 182.88,
+      "y1": 95.25,
+      "x2": 182.88,
+      "y2": 115.57
+    },
+    {
+      "x1": 182.88,
+      "y1": 123.19,
+      "x2": 182.88,
+      "y2": 139.7
+    },
+    {
+      "x1": 175.26,
+      "y1": 90.17,
+      "x2": 160.02,
+      "y2": 90.17
+    },
+    {
+      "x1": 160.02,
+      "y1": 90.17,
+      "x2": 160.02,
+      "y2": 115.57
+    },
+    {
+      "x1": 173.99,
+      "y1": 210.82,
+      "x2": 179.07,
+      "y2": 210.82
+    },
+    {
+      "x1": 201.93,
+      "y1": 210.82,
+      "x2": 196.85,
+      "y2": 210.82
+    },
+    {
+      "x1": 209.55,
+      "y1": 210.82,
+      "x2": 214.63,
+      "y2": 210.82
+    },
+    {
+      "x1": 173.99,
+      "y1": 215.9,
+      "x2": 179.07,
+      "y2": 215.9
+    },
+    {
+      "x1": 123.19,
+      "y1": 210.82,
+      "x2": 146.05,
+      "y2": 210.82
+    },
+    {
+      "x1": 83.82,
+      "y1": 198.12,
+      "x2": 106.68,
+      "y2": 198.12
+    },
+    {
+      "x1": 83.82,
+      "y1": 241.3,
+      "x2": 106.68,
+      "y2": 241.3
+    },
+    {
+      "x1": 83.82,
+      "y1": 198.12,
+      "x2": 83.82,
+      "y2": 219.71
+    },
+    {
+      "x1": 83.82,
+      "y1": 227.33,
+      "x2": 83.82,
+      "y2": 241.3
+    },
+    {
+      "x1": 106.68,
+      "y1": 198.12,
+      "x2": 106.68,
+      "y2": 219.71
+    },
+    {
+      "x1": 106.68,
+      "y1": 227.33,
+      "x2": 106.68,
+      "y2": 241.3
+    },
+    {
+      "x1": 38.1,
+      "y1": 193.04,
+      "x2": 60.96,
+      "y2": 193.04
+    },
+    {
+      "x1": 38.1,
+      "y1": 233.68,
+      "x2": 60.96,
+      "y2": 233.68
+    },
+    {
+      "x1": 38.1,
+      "y1": 193.04,
+      "x2": 38.1,
+      "y2": 207.01
+    },
+    {
+      "x1": 38.1,
+      "y1": 214.63,
+      "x2": 38.1,
+      "y2": 233.68
+    },
+    {
+      "x1": 60.96,
+      "y1": 193.04,
+      "x2": 60.96,
+      "y2": 207.01
+    },
+    {
+      "x1": 60.96,
+      "y1": 214.63,
+      "x2": 60.96,
+      "y2": 233.68
+    },
+    {
+      "x1": 146.05,
+      "y1": 215.9,
+      "x2": 140.97,
+      "y2": 215.9
+    },
+    {
+      "x1": 146.05,
+      "y1": 231.14,
+      "x2": 140.97,
+      "y2": 231.14
+    },
+    {
+      "x1": 146.05,
+      "y1": 236.22,
+      "x2": 140.97,
+      "y2": 236.22
+    },
+    {
+      "x1": 146.05,
+      "y1": 241.3,
+      "x2": 140.97,
+      "y2": 241.3
+    },
+    {
+      "x1": 146.05,
+      "y1": 220.98,
+      "x2": 140.97,
+      "y2": 220.98
+    },
+    {
+      "x1": 76.2,
+      "y1": 278.13,
+      "x2": 76.2,
+      "y2": 295.91
+    },
+    {
+      "x1": 76.2,
+      "y1": 285.75,
+      "x2": 101.6,
+      "y2": 285.75
+    },
+    {
+      "x1": 101.6,
+      "y1": 285.75,
+      "x2": 101.6,
+      "y2": 295.91
+    },
+    {
+      "x1": 76.2,
+      "y1": 270.51,
+      "x2": 76.2,
+      "y2": 260.35
+    },
+    {
+      "x1": 76.2,
+      "y1": 303.53,
+      "x2": 76.2,
+      "y2": 312.42
+    },
+    {
+      "x1": 76.2,
+      "y1": 312.42,
+      "x2": 101.6,
+      "y2": 312.42
+    },
+    {
+      "x1": 101.6,
+      "y1": 312.42,
+      "x2": 101.6,
+      "y2": 303.53
+    },
+    {
+      "x1": 173.99,
+      "y1": 231.14,
+      "x2": 179.07,
+      "y2": 231.14
+    },
+    {
+      "x1": 173.99,
+      "y1": 236.22,
+      "x2": 179.07,
+      "y2": 236.22
+    },
+    {
+      "x1": 173.99,
+      "y1": 226.06,
+      "x2": 179.07,
+      "y2": 226.06
+    },
+    {
+      "x1": 173.99,
+      "y1": 220.98,
+      "x2": 179.07,
+      "y2": 220.98
+    },
+    {
+      "x1": 205.74,
+      "y1": 255.27,
+      "x2": 205.74,
+      "y2": 247.65
+    },
+    {
+      "x1": 205.74,
+      "y1": 262.89,
+      "x2": 205.74,
+      "y2": 274.32
+    },
+    {
+      "x1": 238.76,
+      "y1": 255.27,
+      "x2": 238.76,
+      "y2": 247.65
+    },
+    {
+      "x1": 238.76,
+      "y1": 262.89,
+      "x2": 238.76,
+      "y2": 274.32
+    },
+    {
+      "x1": 160.02,
+      "y1": 308.61,
+      "x2": 160.02,
+      "y2": 299.72
+    },
+    {
+      "x1": 160.02,
+      "y1": 316.23,
+      "x2": 160.02,
+      "y2": 334.01
+    },
+    {
+      "x1": 160.02,
+      "y1": 341.63,
+      "x2": 160.02,
+      "y2": 353.06
+    },
+    {
+      "x1": 213.36,
+      "y1": 308.61,
+      "x2": 213.36,
+      "y2": 299.72
+    },
+    {
+      "x1": 213.36,
+      "y1": 299.72,
+      "x2": 246.38,
+      "y2": 299.72
+    },
+    {
+      "x1": 246.38,
+      "y1": 299.72,
+      "x2": 246.38,
+      "y2": 321.31
+    },
+    {
+      "x1": 213.36,
+      "y1": 316.23,
+      "x2": 213.36,
+      "y2": 334.01
+    },
+    {
+      "x1": 213.36,
+      "y1": 341.63,
+      "x2": 213.36,
+      "y2": 353.06
+    },
+    {
+      "x1": 213.36,
+      "y1": 353.06,
+      "x2": 246.38,
+      "y2": 353.06
+    },
+    {
+      "x1": 246.38,
+      "y1": 353.06,
+      "x2": 246.38,
+      "y2": 328.93
+    },
+    {
+      "x1": 436.88,
+      "y1": 73.66,
+      "x2": 431.8,
+      "y2": 73.66
+    },
+    {
+      "x1": 449.58,
+      "y1": 68.58,
+      "x2": 449.58,
+      "y2": 60.96
+    },
+    {
+      "x1": 502.92,
+      "y1": 73.66,
+      "x2": 533.4,
+      "y2": 73.66
+    },
+    {
+      "x1": 502.92,
+      "y1": 139.7,
+      "x2": 533.4,
+      "y2": 139.7
+    },
+    {
+      "x1": 502.92,
+      "y1": 73.66,
+      "x2": 502.92,
+      "y2": 120.65
+    },
+    {
+      "x1": 502.92,
+      "y1": 128.27,
+      "x2": 502.92,
+      "y2": 139.7
+    },
+    {
+      "x1": 533.4,
+      "y1": 73.66,
+      "x2": 533.4,
+      "y2": 120.65
+    },
+    {
+      "x1": 533.4,
+      "y1": 128.27,
+      "x2": 533.4,
+      "y2": 139.7
+    },
+    {
+      "x1": 462.28,
+      "y1": 73.66,
+      "x2": 502.92,
+      "y2": 73.66
+    },
+    {
+      "x1": 449.58,
+      "y1": 106.68,
+      "x2": 454.66,
+      "y2": 106.68
+    },
+    {
+      "x1": 391.16,
+      "y1": 120.65,
+      "x2": 391.16,
+      "y2": 114.3
+    },
+    {
+      "x1": 391.16,
+      "y1": 128.27,
+      "x2": 391.16,
+      "y2": 139.7
+    },
+    {
+      "x1": 436.88,
+      "y1": 88.9,
+      "x2": 431.8,
+      "y2": 88.9
+    },
+    {
+      "x1": 436.88,
+      "y1": 93.98,
+      "x2": 431.8,
+      "y2": 93.98
+    },
+    {
+      "x1": 462.28,
+      "y1": 78.74,
+      "x2": 467.36,
+      "y2": 78.74
+    },
+    {
+      "x1": 462.28,
+      "y1": 101.6,
+      "x2": 467.36,
+      "y2": 101.6
+    },
+    {
+      "x1": 462.28,
+      "y1": 99.06,
+      "x2": 467.36,
+      "y2": 99.06
+    },
+    {
+      "x1": 502.92,
+      "y1": 173.99,
+      "x2": 502.92,
+      "y2": 162.56
+    },
+    {
+      "x1": 502.92,
+      "y1": 181.61,
+      "x2": 502.92,
+      "y2": 193.04
+    },
+    {
+      "x1": 533.4,
+      "y1": 173.99,
+      "x2": 533.4,
+      "y2": 162.56
+    },
+    {
+      "x1": 533.4,
+      "y1": 181.61,
+      "x2": 533.4,
+      "y2": 193.04
+    },
+    {
+      "x1": 370.84,
+      "y1": 219.71,
+      "x2": 370.84,
+      "y2": 193.04
+    },
+    {
+      "x1": 370.84,
+      "y1": 227.33,
+      "x2": 370.84,
+      "y2": 255.27
+    },
+    {
+      "x1": 370.84,
+      "y1": 262.89,
+      "x2": 370.84,
+      "y2": 274.32
+    },
+    {
+      "x1": 477.52,
+      "y1": 219.71,
+      "x2": 477.52,
+      "y2": 193.04
+    },
+    {
+      "x1": 477.52,
+      "y1": 227.33,
+      "x2": 477.52,
+      "y2": 255.27
+    },
+    {
+      "x1": 477.52,
+      "y1": 262.89,
+      "x2": 477.52,
+      "y2": 274.32
+    },
+    {
+      "x1": 421.64,
+      "y1": 204.47,
+      "x2": 421.64,
+      "y2": 193.04
+    },
+    {
+      "x1": 421.64,
+      "y1": 212.09,
+      "x2": 421.64,
+      "y2": 224.79
+    },
+    {
+      "x1": 421.64,
+      "y1": 232.41,
+      "x2": 421.64,
+      "y2": 255.27
+    },
+    {
+      "x1": 421.64,
+      "y1": 262.89,
+      "x2": 421.64,
+      "y2": 274.32
+    },
+    {
+      "x1": 123.19,
+      "y1": 210.82,
+      "x2": 123.19,
+      "y2": 200.66
+    },
+    {
+      "x1": 160.02,
+      "y1": 123.19,
+      "x2": 160.02,
+      "y2": 130.81
+    },
+    {
+      "x1": 179.07,
+      "y1": 210.82,
+      "x2": 196.85,
+      "y2": 210.82
+    },
+    {
+      "x1": 278.13,
+      "y1": 210.82,
+      "x2": 304.8,
+      "y2": 210.82
+    },
+    {
+      "x1": 304.8,
+      "y1": 210.82,
+      "x2": 304.8,
+      "y2": 224.79
+    },
+    {
+      "x1": 304.8,
+      "y1": 232.41,
+      "x2": 304.8,
+      "y2": 241.3
+    },
+    {
+      "x1": 270.51,
+      "y1": 210.82,
+      "x2": 265.43,
+      "y2": 210.82
+    },
+    {
+      "x1": 115.57,
+      "y1": 210.82,
+      "x2": 115.57,
+      "y2": 180.34
+    },
+    {
+      "x1": 533.4,
+      "y1": 73.66,
+      "x2": 556.26,
+      "y2": 73.66
+    }
+  ],
+  "labels": [
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 259.08,
+      "y": 60.96,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 182.88,
+      "y": 139.7,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_SENSE_HI",
+      "label_type": "net_label",
+      "x": 182.88,
+      "y": 101.6,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_GATE",
+      "label_type": "net_label",
+      "x": 160.02,
+      "y": 90.17,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_SW",
+      "label_type": "net_label",
+      "x": 182.88,
+      "y": 60.96,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 66.04,
+      "y": 139.7,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 259.08,
+      "y": 139.7,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_GATE",
+      "label_type": "net_label",
+      "x": 214.63,
+      "y": 210.82,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_CS",
+      "label_type": "net_label",
+      "x": 179.07,
+      "y": 215.9,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_BIAS",
+      "label_type": "net_label",
+      "x": 83.82,
+      "y": 198.12,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 83.82,
+      "y": 241.3,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_VCC",
+      "label_type": "net_label",
+      "x": 38.1,
+      "y": 193.04,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 38.1,
+      "y": 233.68,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_VCC",
+      "label_type": "net_label",
+      "x": 140.97,
+      "y": 215.9,
+      "rotation": 180.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 140.97,
+      "y": 231.14,
+      "rotation": 180.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 140.97,
+      "y": 236.22,
+      "rotation": 180.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 140.97,
+      "y": 241.3,
+      "rotation": 180.0
+    },
+    {
+      "net": "ORIN_UVLO",
+      "label_type": "net_label",
+      "x": 140.97,
+      "y": 220.98,
+      "rotation": 180.0
+    },
+    {
+      "net": "ORIN_UVLO",
+      "label_type": "net_label",
+      "x": 76.2,
+      "y": 285.75,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_CONV_FUSED_POS",
+      "label_type": "net_label",
+      "x": 76.2,
+      "y": 260.35,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 76.2,
+      "y": 312.42,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_SS",
+      "label_type": "net_label",
+      "x": 179.07,
+      "y": 231.14,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RT",
+      "label_type": "net_label",
+      "x": 179.07,
+      "y": 236.22,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_COMP",
+      "label_type": "net_label",
+      "x": 179.07,
+      "y": 226.06,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_FB",
+      "label_type": "net_label",
+      "x": 179.07,
+      "y": 220.98,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_SS",
+      "label_type": "net_label",
+      "x": 205.74,
+      "y": 247.65,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 205.74,
+      "y": 274.32,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RT",
+      "label_type": "net_label",
+      "x": 238.76,
+      "y": 247.65,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 238.76,
+      "y": 274.32,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 160.02,
+      "y": 299.72,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_FB",
+      "label_type": "net_label",
+      "x": 160.02,
+      "y": 325.12,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 160.02,
+      "y": 353.06,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_COMP",
+      "label_type": "net_label",
+      "x": 213.36,
+      "y": 299.72,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 213.36,
+      "y": 353.06,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 431.8,
+      "y": 73.66,
+      "rotation": 180.0
+    },
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 449.58,
+      "y": 60.96,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_CONV_OUT_POS",
+      "label_type": "net_label",
+      "x": 502.92,
+      "y": 73.66,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 454.66,
+      "y": 106.68,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 391.16,
+      "y": 114.3,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 391.16,
+      "y": 139.7,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 502.92,
+      "y": 139.7,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_EF_UVLO",
+      "label_type": "net_label",
+      "x": 431.8,
+      "y": 88.9,
+      "rotation": 180.0
+    },
+    {
+      "net": "ORIN_EF_OVP",
+      "label_type": "net_label",
+      "x": 431.8,
+      "y": 93.98,
+      "rotation": 180.0
+    },
+    {
+      "net": "ORIN_EF_PGTH",
+      "label_type": "net_label",
+      "x": 467.36,
+      "y": 78.74,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_DVDT",
+      "label_type": "net_label",
+      "x": 467.36,
+      "y": 101.6,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_ILIM",
+      "label_type": "net_label",
+      "x": 467.36,
+      "y": 99.06,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_DVDT",
+      "label_type": "net_label",
+      "x": 502.92,
+      "y": 162.56,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 502.92,
+      "y": 193.04,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_ILIM",
+      "label_type": "net_label",
+      "x": 533.4,
+      "y": 162.56,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 533.4,
+      "y": 193.04,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 370.84,
+      "y": 193.04,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_EF_UVLO",
+      "label_type": "net_label",
+      "x": 370.84,
+      "y": 241.3,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 370.84,
+      "y": 274.32,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_CONV_OUT_POS",
+      "label_type": "net_label",
+      "x": 477.52,
+      "y": 193.04,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_EF_PGTH",
+      "label_type": "net_label",
+      "x": 477.52,
+      "y": 241.3,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 477.52,
+      "y": 274.32,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_RAW_19V",
+      "label_type": "net_label",
+      "x": 421.64,
+      "y": 193.04,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_EF_OVP",
+      "label_type": "net_label",
+      "x": 421.64,
+      "y": 241.3,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 421.64,
+      "y": 274.32,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_BIAS",
+      "label_type": "net_label",
+      "x": 123.19,
+      "y": 200.66,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_SENSE_HI",
+      "label_type": "net_label",
+      "x": 160.02,
+      "y": 130.81,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_SENSE_HI",
+      "label_type": "net_label",
+      "x": 265.43,
+      "y": 210.82,
+      "rotation": 180.0
+    },
+    {
+      "net": "ORIN_CS",
+      "label_type": "net_label",
+      "x": 289.56,
+      "y": 210.82,
+      "rotation": 0.0
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "net_label",
+      "x": 304.8,
+      "y": 241.3,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_CONV_FUSED_POS",
+      "label_type": "net_label",
+      "x": 115.57,
+      "y": 180.34,
+      "rotation": 0.0
+    },
+    {
+      "net": "ORIN_CONV_FUSED_POS",
+      "label_type": "hierarchical_label",
+      "x": 45.72,
+      "y": 99.06,
+      "rotation": 180.0,
+      "shape": "input"
+    },
+    {
+      "net": "PACK_NEG",
+      "label_type": "hierarchical_label",
+      "x": 45.72,
+      "y": 104.14,
+      "rotation": 180.0,
+      "shape": "passive"
+    },
+    {
+      "net": "ORIN_CONV_OUT_POS",
+      "label_type": "hierarchical_label",
+      "x": 556.26,
+      "y": 73.66,
+      "rotation": 0.0,
+      "shape": "output"
+    }
+  ],
+  "junctions": [
+    {
+      "x": 182.88,
+      "y": 60.96
+    },
+    {
+      "x": 76.2,
+      "y": 285.75
+    }
+  ],
+  "nc": [
+    {
+      "x": 173.99,
+      "y": 241.3
+    },
+    {
+      "x": 436.88,
+      "y": 78.74
+    },
+    {
+      "x": 436.88,
+      "y": 83.82
+    },
+    {
+      "x": 436.88,
+      "y": 101.6
+    },
+    {
+      "x": 436.88,
+      "y": 99.06
+    },
+    {
+      "x": 462.28,
+      "y": 91.44
+    },
+    {
+      "x": 462.28,
+      "y": 86.36
+    },
+    {
+      "x": 462.28,
+      "y": 88.9
+    },
+    {
+      "x": 439.42,
+      "y": 76.2
+    },
+    {
+      "x": 439.42,
+      "y": 81.28
+    },
+    {
+      "x": 439.42,
+      "y": 86.36
+    },
+    {
+      "x": 459.74,
+      "y": 76.2
+    },
+    {
+      "x": 459.74,
+      "y": 81.28
+    },
+    {
+      "x": 459.74,
+      "y": 83.82
+    }
+  ],
+  "notes": [
+    {
+      "text": "ORIN BOOST: F6 -> L6 / Q14 / D14 -> RAW 19V -> U14 eFuse -> RSH3 / J4\n75W CORE SIZING; protected output ~67W lower corner, 63W allocation. Carrier input limits HOLD.",
+      "x": 40.64,
+      "y": 30.48,
+      "rotation": 0.0,
+      "size": 1.27,
+      "justify": "left bottom"
+    },
+    {
+      "text": "CONTROLLER: BIAS / VCC, gate drive, Kelvin CS, feedback, UVLO, soft start and compensation.\nPGOOD unused; main-powered compute remains ON during actuator emergency stop.",
+      "x": 40.64,
+      "y": 165.1,
+      "rotation": 0.0,
+      "size": 1.27,
+      "justify": "left bottom"
+    },
+    {
+      "text": "OUTPUT ISOLATION: UVLO ~18V; OVP ~19.50V; ILIM ~3.83A; controlled output ramp.\nMODE / SHDN intentionally open; current/thermal faults latch until main cycle.\nOV cut-off recovers with its own hysteresis; no reverse-blocking BFET fitted.",
+      "x": 340.36,
+      "y": 162.56,
+      "rotation": 0.0,
+      "size": 1.27,
+      "justify": "left bottom"
+    },
+    {
+      "text": "PROTOTYPE HOLDS: Input/raw capacitors precharge through L6/D14 even when the controller is OFF.\nU14 does not limit that precharge. Verify BMS / F6 / relay inrush and source impedance.\nCarrier input limits, startup/dynamic OV, reverse paths, loop and hot thermal behavior remain unqualified.\nD14 tab is live RAW19V; do not ground its heatsink. Snubber omitted; fit only if qualified bench evidence requires it.\nKelvin CS from R100 body; keep FB / COMP / RT / SS returns quiet. No fabrication release or power-up approval.",
+      "x": 40.64,
+      "y": 383.54,
+      "rotation": 0.0,
+      "size": 1.27,
+      "justify": "left bottom"
+    }
+  ],
+  "retired_hierarchical_labels": [
+    {
+      "net": "ORIN_CONV_FUSED_POS",
+      "uuid": "31686f29-04e3-4a47-872b-54fea9353b44"
+    },
+    {
+      "net": "PACK_NEG",
+      "uuid": "de9506f4-c61c-4795-8b56-a2368f0c8164"
+    },
+    {
+      "net": "ORIN_CONV_OUT_POS",
+      "uuid": "17abeff7-1c05-4021-bed6-1dbb9e31a168"
+    }
+  ],
+  "canonical_library_alias": {
+    "Orin_CostMigration": "AMR_CostMigration"
+  },
+  "omit_optional": [
+    "R120",
+    "C86"
+  ],
+  "scope": "MCP operation parameters only, not a native text patch; reconstruct only authorized Sheet08, preserving root sheetUUID and instance identities."
+}

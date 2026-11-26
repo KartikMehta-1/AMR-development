@@ -1,0 +1,235 @@
+{
+  "proposal_only": true,
+  "native_writes": false,
+  "verified_backup_sha256": {
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\backup-before-f1-interface-20261010\\01_pack_entry.kicad_sch": "2a5cf602f9cec647e2881c252e46d8c33907c89e9c59bb40a79f4757a9e04eec",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\backup-before-f1-interface-20261010\\AMR_Power_Safety_A.kicad_pcb": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\backup-before-f1-interface-20261010\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050"
+  },
+  "original_sources_sha256": {
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch": "2a5cf602f9cec647e2881c252e46d8c33907c89e9c59bb40a79f4757a9e04eec",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\pcb-native.net": "422f60e08b2770bf58537c40e4061b080c8440028e35795a8e2d8c351f6dc684",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table": "58ee02b83c8c7fe92cd4614f4eb2969e880da26f201530f166b565b260503f2d",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-mounting.md": "db8b1c9fe5cf95ad15aa0e688a6f8efe38754c9a987fe4a13448b087da4a8f76",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\propose_f1_interface.py": "d2f1744d03f02323fadd25969bbd1c2bdadb9bc19bcae7d2d6ae945e2bc7b72c",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\build_initial_board.py": "6556d9346f9b3536ed849701630aeabf695cc3aed573d75a68827a4a6a5ed7e0",
+    "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod": null
+  },
+  "patches": [
+    {
+      "index": 0,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-interface-patch-000.txt",
+      "target": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+      "kind": "add_local_header_interface",
+      "characters": 2347,
+      "patch_sha256": "75d8e816fa3fd831b9f2a9a19fe4ce9bc2cfaec19f1c58ab5060b5128368e051",
+      "expected_sources_before": {
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch": "2a5cf602f9cec647e2881c252e46d8c33907c89e9c59bb40a79f4757a9e04eec",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\pcb-native.net": "422f60e08b2770bf58537c40e4061b080c8440028e35795a8e2d8c351f6dc684",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table": "58ee02b83c8c7fe92cd4614f4eb2969e880da26f201530f166b565b260503f2d",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-mounting.md": "db8b1c9fe5cf95ad15aa0e688a6f8efe38754c9a987fe4a13448b087da4a8f76",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\propose_f1_interface.py": "d2f1744d03f02323fadd25969bbd1c2bdadb9bc19bcae7d2d6ae945e2bc7b72c",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\build_initial_board.py": "6556d9346f9b3536ed849701630aeabf695cc3aed573d75a68827a4a6a5ed7e0",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod": null
+      },
+      "target_sha256_after": "2a6af666ac12e985c84e23f1c10a6d4af75eac52d707b55f9888873e44ede3f9"
+    },
+    {
+      "index": 1,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-interface-patch-001.txt",
+      "target": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch",
+      "kind": "F1_properties_and_short_note_only",
+      "characters": 5419,
+      "patch_sha256": "f6903dd68a923599a864c4ffd4e06d110157c997eb16b7594573a58cbffd39c2",
+      "expected_sources_before": {
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch": "2a5cf602f9cec647e2881c252e46d8c33907c89e9c59bb40a79f4757a9e04eec",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\pcb-native.net": "422f60e08b2770bf58537c40e4061b080c8440028e35795a8e2d8c351f6dc684",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table": "58ee02b83c8c7fe92cd4614f4eb2969e880da26f201530f166b565b260503f2d",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-mounting.md": "db8b1c9fe5cf95ad15aa0e688a6f8efe38754c9a987fe4a13448b087da4a8f76",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\propose_f1_interface.py": "d2f1744d03f02323fadd25969bbd1c2bdadb9bc19bcae7d2d6ae945e2bc7b72c",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\build_initial_board.py": "6556d9346f9b3536ed849701630aeabf695cc3aed573d75a68827a4a6a5ed7e0",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod": "2a6af666ac12e985c84e23f1c10a6d4af75eac52d707b55f9888873e44ede3f9"
+      },
+      "target_sha256_after": "f627a59bb8032e3d851e3905424451ac7239effd472c1e6d9b95850b41942d9e"
+    },
+    {
+      "index": 2,
+      "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-interface-patch-002.txt",
+      "target": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb",
+      "kind": "append_F1_no_existing_board_changes",
+      "characters": 3386,
+      "patch_sha256": "16c07c1a1e66664d34124fec5bab4ff8654808c77d7323262e52abd30de34752",
+      "expected_sources_before": {
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\01_pack_entry.kicad_sch": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_pcb": "9188dac3754bdd9c58efcaecc6b11c9b50228a61bbe17d58ae71dbad77cedb44",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012.kicad_mod": "5aca5dfad32994e2f7db3f119e732ea590dfeeb120b105107d02ad8bb06f7050",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\pcb-native.net": "422f60e08b2770bf58537c40e4061b080c8440028e35795a8e2d8c351f6dc684",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power_Safety_A.kicad_sch": "99cdedd41a4a0bb4d141ec72bfd0c8c97bf0df2e4474196c8f748a2a898dd7a6",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\fp-lib-table": "58ee02b83c8c7fe92cd4614f4eb2969e880da26f201530f166b565b260503f2d",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-mounting.md": "db8b1c9fe5cf95ad15aa0e688a6f8efe38754c9a987fe4a13448b087da4a8f76",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\propose_f1_interface.py": "d2f1744d03f02323fadd25969bbd1c2bdadb9bc19bcae7d2d6ae945e2bc7b72c",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\build_initial_board.py": "6556d9346f9b3536ed849701630aeabf695cc3aed573d75a68827a4a6a5ed7e0",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod": "2a6af666ac12e985c84e23f1c10a6d4af75eac52d707b55f9888873e44ede3f9",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-applied-sheet-normalization-audit.json": "78f5a24aa8c5f33255a0b0609dab8a8850ad0adcd9fd1b371215153b5b6f8041",
+        "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\audit_f1_applied_source.py": "4b86f38b8d74b9fb706c7048667a97a484370d33b90437521411d3fd3991be41"
+      },
+      "target_sha256_after": "06a7bba6793f7fbaa2f3f57cb0d112eabd5f4ebd17d754d0963837fc5b8e53b6"
+    }
+  ],
+  "F1": {
+    "ref": "F1",
+    "fp": "AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT",
+    "path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/16c7d086-47dc-4942-b04e-678db8077437",
+    "source": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\AMR_Power.pretty\\F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT.kicad_mod",
+    "source_sha256": "2a6af666ac12e985c84e23f1c10a6d4af75eac52d707b55f9888873e44ede3f9",
+    "sheet": "/Pack Entry/",
+    "stamps": [
+      "16c7d086-47dc-4942-b04e-678db8077437"
+    ],
+    "dnp": false,
+    "missing_nc": {},
+    "placement": {
+      "x": 220,
+      "y": 60,
+      "rotation": 0,
+      "zone": "f1_external_loop",
+      "preferred_zone": true
+    },
+    "pads": [
+      {
+        "number": "1",
+        "net_code": 84,
+        "net_name": "/Pack Entry/PACK_RAW_POS",
+        "local_xy": [
+          "0",
+          "0"
+        ],
+        "pad_type": "thru_hole"
+      },
+      {
+        "number": "1",
+        "net_code": 84,
+        "net_name": "/Pack Entry/PACK_RAW_POS",
+        "local_xy": [
+          "0",
+          "5.08"
+        ],
+        "pad_type": "thru_hole"
+      },
+      {
+        "number": "1",
+        "net_code": 84,
+        "net_name": "/Pack Entry/PACK_RAW_POS",
+        "local_xy": [
+          "0",
+          "7.62"
+        ],
+        "pad_type": "thru_hole"
+      },
+      {
+        "number": "2",
+        "net_code": 83,
+        "net_name": "/Pack Entry/PACK_FUSED_POS",
+        "local_xy": [
+          "7.62",
+          "0"
+        ],
+        "pad_type": "thru_hole"
+      },
+      {
+        "number": "2",
+        "net_code": 83,
+        "net_name": "/Pack Entry/PACK_FUSED_POS",
+        "local_xy": [
+          "7.62",
+          "5.08"
+        ],
+        "pad_type": "thru_hole"
+      },
+      {
+        "number": "2",
+        "net_code": 83,
+        "net_name": "/Pack Entry/PACK_FUSED_POS",
+        "local_xy": [
+          "7.62",
+          "7.62"
+        ],
+        "pad_type": "thru_hole"
+      }
+    ]
+  },
+  "placement": {
+    "x": 220,
+    "y": 60,
+    "rotation": 0,
+    "bounds_with_reference_margin": [
+      206.515,
+      48.15175,
+      241.105,
+      89.045
+    ],
+    "physical_body_bounds": [
+      207.515,
+      57.545,
+      240.105,
+      88.045
+    ],
+    "overlap_refs": []
+  },
+  "board_unit_path": "/ce804f79-e15c-4ae5-a49b-e4a5c7e46a65/a7b0dbf4-b4de-4305-a58d-5de0afa32578/16c7d086-47dc-4942-b04e-678db8077437",
+  "physical_pad_net_map": {
+    "2": {
+      "code": 83,
+      "name": "/Pack Entry/PACK_FUSED_POS",
+      "repeated_pads": 3
+    },
+    "1": {
+      "code": 84,
+      "name": "/Pack Entry/PACK_RAW_POS",
+      "repeated_pads": 3
+    }
+  },
+  "header": "Phoenix1720796",
+  "mate": "Phoenix1777833",
+  "external_fuse": "Littelfuse0498030.M",
+  "external_holder": "Littelfuse04980900ZXT",
+  "final_board_sha256": "06a7bba6793f7fbaa2f3f57cb0d112eabd5f4ebd17d754d0963837fc5b8e53b6",
+  "final_sheet_sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+  "interface_footprint_sha256": "2a6af666ac12e985c84e23f1c10a6d4af75eac52d707b55f9888873e44ede3f9",
+  "checks": {
+    "backup_matches_current_sources": true,
+    "header_pad_geometry_unchanged": true,
+    "six_active_legs_two_positive_nodes": true,
+    "source_electrical_graph_and_cached_library_unchanged": true,
+    "existing_189_board_footprints_identical": true,
+    "other_board_nodes_net_codes_uuids_routing_unchanged": true,
+    "nominal_header_bounds_reference_collision_check": true,
+    "no_dnp_bridge_or_negative_pole_added": true,
+    "source_note_lines": 11,
+    "fresh_visual_and_saved_native_ERC_DRC": "PRIMARY after application; not run on unapplied proposal"
+  },
+  "holds": [
+    "Crossmate/keying and electrically live connector contacts; NO HOT-PLUG",
+    "Unfused J1->PCB->holder path shielding, fuse coordination and battery fault current",
+    "Hot30A connector, mate, solder, copper, cable and lug thermal qualification",
+    "External holder mechanical support, cover access, harness bend/strain relief and mating-plug envelope",
+    "Manufacturer drawing/current delivery revision and assembly process reconciliation"
+  ],
+  "planned_final_sheet_normalized_sha256": "f627a59bb8032e3d851e3905424451ac7239effd472c1e6d9b95850b41942d9e",
+  "applied_sheet_normalization_audit": {
+    "file": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-applied-sheet-normalization-audit.json",
+    "sha256": "78f5a24aa8c5f33255a0b0609dab8a8850ad0adcd9fd1b371215153b5b6f8041",
+    "reason": "Exact intended normalized text and parsed scope proved; applied file preserves CRLF representation",
+    "original_predicted_normalized_sha256": "f627a59bb8032e3d851e3905424451ac7239effd472c1e6d9b95850b41942d9e",
+    "verified_actual_byte_sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0"
+  }
+}

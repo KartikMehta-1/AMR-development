@@ -1,0 +1,667 @@
+{
+  "native_source_hashes": {
+    "01_pack_entry.kicad_sch": "c4749df38e346c438c54a1dd8bd636ed093b9136f712c78c62576516cf0c6bdf",
+    "02_branch_fuses.kicad_sch": "7c3c4a0200e5a739b18d0c8f0793a6f095339090011c77dc87d6a8b528f18b97",
+    "03_drive_safety.kicad_sch": "a3adf25d18a9a4d41e880dfe0bfe5310620faa331b6370f9b4ddf2a04dfc27d2",
+    "04_arm_safety.kicad_sch": "22ac9fdf8174682d113b698f2df955bea767d3c9ffeabd9ecf591a43fba0bc35",
+    "05_current_monitoring.kicad_sch": "c3d6ea68da5999018ea1d5668a60b1775fc007d20b3d37067b671f713e80d2f0",
+    "06_regulators_logic.kicad_sch": "13d02686cc4faf1ec8b49bcde8fc434ea0f84da73067400fca3e74c435d4f72b",
+    "07_connectors.kicad_sch": "3ee5836c7da28d2ded23263d1a64dc741be0a55c7dee75bc74eeec692170e5fc",
+    "AMR_Power_Safety_A.kicad_sch": "bf3f6b56ccc4419c51cad3a88954d1945a3306f8f3657ec869fb84620aab577e",
+    "AMR_Power.kicad_sym": "8e1206f995e273870e0332c12edcf48e0062bac7e2931f12b26b2943c8806c42",
+    "AMR_Power.bak": "47be67f68803a51bdc3b42702708113882639847026405cee53c1b29601bcb0f",
+    "AMR_Power_Safety_A.kicad_pcb": "3e491cd8085eff0d6c95f0a11a135421cbcfce4c5620e6356c3896e122f1772b",
+    "AMR_Power_Safety_A.kicad_pro": "c21b949025ee96d690ae91b4220e6cc2efed4812bb47f6a5475d9d21a4c43e68",
+    "AMR_Power_Safety_A.kicad_prl": "8be2b3b077296f451e2c99376b562feb57edd45dad178973826113514e5060a0",
+    "sym-lib-table": "696c774244cb85b055f0785e58bf8147fc7bbdeca1cf90cc4f725d392fe83f78"
+  },
+  "native_unchanged_during_audit": true,
+  "components": 195,
+  "named_nets": 135,
+  "changed_components_vs_dated_checkpoint": [],
+  "changed_nets_vs_dated_checkpoint": [],
+  "erc_violations": 0,
+  "relay_inventory": {
+    "K1": {
+      "value": "MASTER_POWER_CONTACT_NO - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Switch",
+        "part": "SW_SPST",
+        "description": "Single Pole Single Throw (SPST) switch"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "ki_keywords",
+          "switch lever"
+        ]
+      ],
+      "pins": {
+        "2": "/Pack Entry/MASTER_CONTACT_OUT_POS",
+        "1": "/Pack Entry/PACK_FUSED_POS"
+      }
+    },
+    "L1": {
+      "value": "K1 MASTER RELAY COIL REPRESENTATION - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "L",
+        "description": "Inductor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "exclude_from_board",
+          null
+        ],
+        [
+          "exclude_from_bom",
+          null
+        ],
+        [
+          "ki_fp_filters",
+          "Choke_* *Coil* Inductor_* L_*"
+        ],
+        [
+          "ki_keywords",
+          "inductor choke coil reactor magnetic"
+        ]
+      ],
+      "pins": {
+        "2": "/Pack Entry/K1_COIL_LOW",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS"
+      }
+    },
+    "K3": {
+      "value": "DRIVE_POWER_CONTACT_NO - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Switch",
+        "part": "SW_SPST",
+        "description": "Single Pole Single Throw (SPST) switch"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "03_drive_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Drive Safety"
+        ],
+        [
+          "ki_keywords",
+          "switch lever"
+        ]
+      ],
+      "pins": {
+        "1": "/Branch Fuses/DRIVE_FUSED_POS",
+        "2": "/Connectors/DRIVE_SW_POS"
+      }
+    },
+    "L2": {
+      "value": "K3 DRIVE RELAY COIL REPRESENTATION - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "L",
+        "description": "Inductor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "03_drive_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Drive Safety"
+        ],
+        [
+          "exclude_from_board",
+          null
+        ],
+        [
+          "exclude_from_bom",
+          null
+        ],
+        [
+          "ki_fp_filters",
+          "Choke_* *Coil* Inductor_* L_*"
+        ],
+        [
+          "ki_keywords",
+          "inductor choke coil reactor magnetic"
+        ]
+      ],
+      "pins": {
+        "1": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "2": "/Drive Safety/K3_COIL_LOW"
+      }
+    },
+    "K5": {
+      "value": "ARM_POWER_CONTACT_NO - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Switch",
+        "part": "SW_SPST",
+        "description": "Single Pole Single Throw (SPST) switch"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "04_arm_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Arm Safety"
+        ],
+        [
+          "ki_keywords",
+          "switch lever"
+        ]
+      ],
+      "pins": {
+        "1": "/Arm Safety/ARM_7V5_UNSW_POS",
+        "2": "/Arm Safety/ARM_RELAY_OUT_POS"
+      }
+    },
+    "L3": {
+      "value": "K5 ARM RELAY COIL REPRESENTATION - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "L",
+        "description": "Inductor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "04_arm_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Arm Safety"
+        ],
+        [
+          "exclude_from_board",
+          null
+        ],
+        [
+          "exclude_from_bom",
+          null
+        ],
+        [
+          "ki_fp_filters",
+          "Choke_* *Coil* Inductor_* L_*"
+        ],
+        [
+          "ki_keywords",
+          "inductor choke coil reactor magnetic"
+        ]
+      ],
+      "pins": {
+        "1": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "2": "/Arm Safety/K5_COIL_LOW"
+      }
+    },
+    "Q1": {
+      "value": "NVRGS055N06CLT1G - PROVISIONAL CANDIDATE",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Transistor_FET",
+        "part": "Q_NMOS_GSD",
+        "description": "N-MOSFET transistor, gate/source/drain"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "ki_keywords",
+          "transistor NMOS N-MOS N-MOSFET"
+        ]
+      ],
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Pack Entry/K1_COIL_LOW",
+        "1": "/Pack Entry/K1_GATE"
+      }
+    },
+    "Q2": {
+      "value": "NVRGS055N06CLT1G - PROVISIONAL CANDIDATE",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Transistor_FET",
+        "part": "Q_NMOS_GSD",
+        "description": "N-MOSFET transistor, gate/source/drain"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "03_drive_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Drive Safety"
+        ],
+        [
+          "ki_keywords",
+          "transistor NMOS N-MOS N-MOSFET"
+        ]
+      ],
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "3": "/Drive Safety/K3_COIL_LOW",
+        "1": "/Drive Safety/K3_GATE"
+      }
+    },
+    "Q4": {
+      "value": "NVRGS055N06CLT1G - PROVISIONAL CANDIDATE",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Transistor_FET",
+        "part": "Q_NMOS_GSD",
+        "description": "N-MOSFET transistor, gate/source/drain"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "04_arm_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Arm Safety"
+        ],
+        [
+          "ki_keywords",
+          "transistor NMOS N-MOS N-MOSFET"
+        ]
+      ],
+      "pins": {
+        "1": "/Arm Safety/ARM_GATE",
+        "3": "/Arm Safety/K5_COIL_LOW",
+        "2": "/Arm Safety/PACK_NEG"
+      }
+    },
+    "D1": {
+      "value": "K1 COIL FLYBACK - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "D",
+        "description": "Diode"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "Sim.Device",
+          "D"
+        ],
+        [
+          "Sim.Pins",
+          "1=K 2=A"
+        ],
+        [
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*"
+        ],
+        [
+          "ki_keywords",
+          "diode"
+        ]
+      ],
+      "pins": {
+        "2": "/Pack Entry/K1_COIL_LOW",
+        "1": "/Pack Entry/MAIN_CTRL_FUSED_POS"
+      }
+    },
+    "D3": {
+      "value": "12 V MASTER_GATE_CLAMP - PROVISIONAL",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "D_Zener",
+        "description": "Zener diode"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*"
+        ],
+        [
+          "ki_keywords",
+          "diode"
+        ]
+      ],
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/K1_GATE"
+      }
+    },
+    "D4": {
+      "value": "K3 COIL TVS SUPPRESSION - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "D_TVS",
+        "description": "Bidirectional transient-voltage-suppression diode"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "03_drive_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Drive Safety"
+        ],
+        [
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*"
+        ],
+        [
+          "ki_keywords",
+          "diode TVS thyrector"
+        ]
+      ],
+      "pins": {
+        "2": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "1": "/Drive Safety/K3_COIL_LOW"
+      }
+    },
+    "D5": {
+      "value": "12 V DRIVE_GATE_CLAMP - PROVISIONAL",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "D_Zener",
+        "description": "Zener diode"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "03_drive_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Drive Safety"
+        ],
+        [
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*"
+        ],
+        [
+          "ki_keywords",
+          "diode"
+        ]
+      ],
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Drive Safety/K3_GATE"
+      }
+    },
+    "D7": {
+      "value": "K5 COIL TVS SUPPRESSION - TBD",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "D_TVS",
+        "description": "Bidirectional transient-voltage-suppression diode"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "04_arm_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Arm Safety"
+        ],
+        [
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*"
+        ],
+        [
+          "ki_keywords",
+          "diode TVS thyrector"
+        ]
+      ],
+      "pins": {
+        "2": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "1": "/Arm Safety/K5_COIL_LOW"
+      }
+    },
+    "D8": {
+      "value": "12 V ARM_GATE_CLAMP - PROVISIONAL",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "D_Zener",
+        "description": "Zener diode"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "04_arm_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Arm Safety"
+        ],
+        [
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*"
+        ],
+        [
+          "ki_keywords",
+          "diode"
+        ]
+      ],
+      "pins": {
+        "1": "/Arm Safety/ARM_GATE",
+        "2": "/Arm Safety/PACK_NEG"
+      }
+    },
+    "R1": {
+      "value": "100 Ohm gate resistor",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "R",
+        "description": "Resistor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "ki_fp_filters",
+          "R_*"
+        ],
+        [
+          "ki_keywords",
+          "R res resistor"
+        ]
+      ],
+      "pins": {
+        "1": "/Connectors/MAIN_SW_CMD_POS",
+        "2": "/Pack Entry/K1_GATE"
+      }
+    },
+    "R2": {
+      "value": "100 kOhm gate pull-down",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "R",
+        "description": "Resistor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "01_pack_entry.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Pack Entry"
+        ],
+        [
+          "ki_fp_filters",
+          "R_*"
+        ],
+        [
+          "ki_keywords",
+          "R res resistor"
+        ]
+      ],
+      "pins": {
+        "2": "/Arm Safety/PACK_NEG",
+        "1": "/Pack Entry/K1_GATE"
+      }
+    },
+    "R5": {
+      "value": "4.7k DRIVE_GATE_FEED - PROVISIONAL",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "R",
+        "description": "Resistor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "03_drive_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Drive Safety"
+        ],
+        [
+          "ki_fp_filters",
+          "R_*"
+        ],
+        [
+          "ki_keywords",
+          "R res resistor"
+        ]
+      ],
+      "pins": {
+        "1": "/Drive Safety/DRIVE_ESTOP_OK_POS",
+        "2": "/Drive Safety/K3_GATE"
+      }
+    },
+    "R12": {
+      "value": "4.7 kOhm ARM_GATE_FEED - PROVISIONAL",
+      "footprint": null,
+      "datasheet": "~",
+      "libsource": {
+        "lib": "Device",
+        "part": "R",
+        "description": "Resistor"
+      },
+      "properties": [
+        [
+          "Sheetfile",
+          "04_arm_safety.kicad_sch"
+        ],
+        [
+          "Sheetname",
+          "Arm Safety"
+        ],
+        [
+          "ki_fp_filters",
+          "R_*"
+        ],
+        [
+          "ki_keywords",
+          "R res resistor"
+        ]
+      ],
+      "pins": {
+        "1": "/Arm Safety/ARM_ESTOP_OK_POS",
+        "2": "/Arm Safety/ARM_GATE"
+      }
+    }
+  },
+  "arithmetic_screening": {
+    "full_charge_V": 14.6,
+    "CB_103ohm_each_W": 2.069514563106796,
+    "CP_225ohm_each_W": 0.9473777777777778,
+    "CPH_320ohm_each_W": 0.666125,
+    "three_CB_W": 6.208543689320388,
+    "working_CB_CP_CPH_coils_W": 3.683017340884574,
+    "working_coils_minus10pct_resistance_W": 4.092241489871749,
+    "illustrative_minus40C_minus10pct_coils_W": 5.354935213127124,
+    "F2_CB_coil_plus_existing_gate_network_W": 2.449114563106796,
+    "F9_CP_CPH_coils_W": 1.6135027777777777,
+    "F9_two_gate_inputs_ideal12V_W": 0.016153191489361698,
+    "working_coils_and_three_gate_inputs_ideal12V_W": 4.078770532373935,
+    "main_ideal12V_zener_W": 0.31055999999999995,
+    "main_100ohm_gate_resistor_W": 0.06759999999999998,
+    "low_current_clamp_each_ideal_W": 0.005198297872340425,
+    "TVS18_table_screen_MOS_VDS_V": 43.8,
+    "assumptions": "Reference-temperature coil resistance; ideal 12V gate clamp; Nominal values omit harness drop, tolerance, hot/cold and inductive energy; separate tolerance and -40C figures are explicitly illustrative copper models, not requirements or manufacturer guarantees. TVS table clamp screen is not measured or temperature-qualified."
+  },
+  "visual_gate": "NOT VERIFIED by this bounded source/part review",
+  "hardware": "NOT RUN",
+  "simulation": "NOT RUN"
+}

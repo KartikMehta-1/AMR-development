@@ -1,0 +1,292 @@
+{
+  "ACB36101": {
+    "file": "Panasonic_ACB36101_CB1a_T_P_12V_PROVISIONAL.wrl",
+    "bytes": 4149,
+    "sha256": "c80ce3309106904f1a6edb1d5688eeb0bc1782693dcd9896bc2da75b0977e58b",
+    "body_bounds_mm": {
+      "min": [
+        -20.5,
+        -11.0,
+        1.0
+      ],
+      "max": [
+        5.5,
+        11.0,
+        26.0
+      ]
+    },
+    "total_bounds_mm": {
+      "min": [
+        -20.499999999994202,
+        -11.0000000000068,
+        -3.5000000000114
+      ],
+      "max": [
+        5.5000000000034,
+        11.0000000000068,
+        25.999999999895998
+      ]
+    },
+    "pin_checks": {
+      "30": {
+        "model_xy_mm": [
+          0.0,
+          0.0
+        ],
+        "footprint_xy_mm": [
+          0.0,
+          -0.0
+        ],
+        "expected_pad_xy_mm": [
+          0,
+          0
+        ],
+        "PASS": true
+      },
+      "87": {
+        "model_xy_mm": [
+          -17.9000000000046,
+          0.0
+        ],
+        "footprint_xy_mm": [
+          -17.9000000000046,
+          -0.0
+        ],
+        "expected_pad_xy_mm": [
+          -17.9,
+          0
+        ],
+        "PASS": true
+      },
+      "86": {
+        "model_xy_mm": [
+          -9.5000000000001,
+          8.3999999999918
+        ],
+        "footprint_xy_mm": [
+          -9.5000000000001,
+          -8.3999999999918
+        ],
+        "expected_pad_xy_mm": [
+          -9.5,
+          -8.4
+        ],
+        "PASS": true
+      },
+      "85": {
+        "model_xy_mm": [
+          -9.5000000000001,
+          -8.3999999999918
+        ],
+        "footprint_xy_mm": [
+          -9.5000000000001,
+          8.3999999999918
+        ],
+        "expected_pad_xy_mm": [
+          -9.5,
+          8.4
+        ],
+        "PASS": true
+      }
+    },
+    "WRL_structure_PASS": true,
+    "millimetre_scale_PASS": true,
+    "absolute_legacy_vertices_PASS": true,
+    "no_Transform_PASS": true,
+    "installed_Z_status": "25mm body + conservative 1mm seating separation; exact installed Z HOLD",
+    "source_DXF_evidence": {
+      "body_DXF_x": [
+        -25.9999,
+        0.0
+      ],
+      "body_DXF_y": [
+        -46.6132,
+        -24.6132
+      ],
+      "COM_DXF_xy": [
+        -20.49995,
+        -35.613150000000005
+      ],
+      "front_body_height": 24.9998,
+      "bottom_DXF_terminal_centres": {
+        "30": [
+          -20.49995,
+          -35.613150000000005
+        ],
+        "87": [
+          -2.600385,
+          -35.613249999999994
+        ],
+        "86": [
+          -11.000225,
+          -27.213250000000002
+        ],
+        "85": [
+          -11.00022,
+          -44.013149999999996
+        ]
+      },
+      "source_to_model_pin_centres_mm": {
+        "30": [
+          -0.0,
+          0.0
+        ],
+        "87": [
+          -17.899565,
+          -9.99999999891088e-05
+        ],
+        "86": [
+          -9.499724999999998,
+          8.399900000000002
+        ],
+        "85": [
+          -9.499729999999998,
+          -8.399999999999991
+        ]
+      },
+      "source_pin_registration_PASS": true
+    }
+  },
+  "ACP331": {
+    "file": "Panasonic_ACP331_CP1a_12V_PROVISIONAL.wrl",
+    "bytes": 4108,
+    "sha256": "aa03bcfdffb1cb45f749a74bf5ad7be675812d6b5361c29e0e6005cb4c9fe6f1",
+    "body_bounds_mm": {
+      "min": [
+        -12.4,
+        -6.0,
+        0.0
+      ],
+      "max": [
+        1.6,
+        7.0,
+        9.5
+      ]
+    },
+    "total_bounds_mm": {
+      "min": [
+        -12.400000000001201,
+        -6.000000000001401,
+        -3.5000000000114
+      ],
+      "max": [
+        1.60000000000122,
+        6.9999999999974,
+        9.4999999999874
+      ]
+    },
+    "pin_checks": {
+      "1": {
+        "model_xy_mm": [
+          -2.7000000000057103,
+          -4.5000000000074
+        ],
+        "footprint_xy_mm": [
+          -2.7000000000057103,
+          4.5000000000074
+        ],
+        "expected_pad_xy_mm": [
+          -2.7,
+          4.5
+        ],
+        "PASS": true
+      },
+      "2": {
+        "model_xy_mm": [
+          -8.6999999999906,
+          -4.5000000000074
+        ],
+        "footprint_xy_mm": [
+          -8.6999999999906,
+          4.5000000000074
+        ],
+        "expected_pad_xy_mm": [
+          -8.7,
+          4.5
+        ],
+        "PASS": true
+      },
+      "3": {
+        "model_xy_mm": [
+          0.0,
+          0.0
+        ],
+        "footprint_xy_mm": [
+          0.0,
+          -0.0
+        ],
+        "expected_pad_xy_mm": [
+          0,
+          0
+        ],
+        "PASS": true
+      },
+      "4": {
+        "model_xy_mm": [
+          -10.700000000008,
+          0.0
+        ],
+        "footprint_xy_mm": [
+          -10.700000000008,
+          -0.0
+        ],
+        "expected_pad_xy_mm": [
+          -10.7,
+          0
+        ],
+        "PASS": true
+      }
+    },
+    "WRL_structure_PASS": true,
+    "millimetre_scale_PASS": true,
+    "absolute_legacy_vertices_PASS": true,
+    "no_Transform_PASS": true,
+    "installed_Z_status": "9.5mm seated envelope; conservatively fills 0.4mm underside standoff gap",
+    "source_DXF_evidence": {
+      "front_body_base": -13.2998,
+      "support_level": -13.6998,
+      "front_top": -4.19986,
+      "lead_tip": -17.1998,
+      "seated_height": 9.499939999999999,
+      "standoff": 0.40000000000000036,
+      "lead_length": 3.5,
+      "bottom_DXF_terminal_centres": {
+        "3": [
+          -12.399999999999999,
+          -28.6192
+        ],
+        "4": [
+          -1.699975,
+          -28.6192
+        ],
+        "1": [
+          -9.699985,
+          -33.1192
+        ],
+        "2": [
+          -3.6999700000000004,
+          -33.1192
+        ]
+      },
+      "source_to_model_pin_centres_mm": {
+        "3": [
+          -0.0,
+          0.0
+        ],
+        "4": [
+          -10.700024999999998,
+          0.0
+        ],
+        "1": [
+          -2.7000149999999987,
+          -4.5
+        ],
+        "2": [
+          -8.700029999999998,
+          -4.5
+        ]
+      },
+      "source_pin_registration_PASS": true
+    }
+  }
+}

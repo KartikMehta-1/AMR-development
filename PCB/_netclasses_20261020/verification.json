@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "failures": [],
+  "classes": 17,
+  "exactAssignments": 117,
+  "intentionalDefault": 27,
+  "changedNativeFiles": [
+    "AMR_Power_Safety_A.kicad_pro"
+  ],
+  "boardSha256": "ea0f478842da280cbe42185459d1cc2fe4ca12738ca658a734fa5dbe76a82a62",
+  "projectSha256": "4ec6ce07b4f321c8ae611e0cc06d4b1450574bbf4572470836065c5a2c58b320"
+}

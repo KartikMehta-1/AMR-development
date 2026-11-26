@@ -1,0 +1,23 @@
+{
+  "electrical_identity": "PASS",
+  "components": 195,
+  "named_nets": 135,
+  "erc": {
+    "before": 0,
+    "after": 0
+  },
+  "source_preservation": "PASS",
+  "changed_sheets": [
+    "07_connectors.kicad_sch"
+  ],
+  "physically_connected_pulldowns": [
+    "R51",
+    "R53",
+    "R55",
+    "R57",
+    "R59",
+    "R73"
+  ],
+  "new_verified_T_junctions": 6,
+  "root_and_other_project_files": "byte-identical"
+}

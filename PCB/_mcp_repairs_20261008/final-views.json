@@ -1,0 +1,14 @@
+{"id":"final-views","operations":[
+{"name":"edit_schematic_component","sheet":"06_regulators_logic.kicad_sch","args":{"reference":"C14","fieldPositions":{"Value":{"x":174.625,"y":26.67,"angle":0,"justify":"left"}}}},
+{"name":"get_schematic_view","sheet":"AMR_Power_Safety_A.kicad_sch","args":{"width":3200,"height":2263},"image":"after-root.png"},
+{"name":"get_schematic_view","sheet":"01_pack_entry.kicad_sch","args":{"width":3200,"height":2263},"image":"after-01.png"},
+{"name":"get_schematic_view","sheet":"02_branch_fuses.kicad_sch","args":{"width":2800,"height":1980},"image":"after-02.png"},
+{"name":"get_schematic_view","sheet":"03_drive_safety.kicad_sch","args":{"width":3200,"height":2263},"image":"after-03.png"},
+{"name":"get_schematic_view","sheet":"04_arm_safety.kicad_sch","args":{"width":3200,"height":2263},"image":"after-04.png"},
+{"name":"get_schematic_view","sheet":"05_current_monitoring.kicad_sch","args":{"width":4000,"height":2800},"image":"after-05.png"},
+{"name":"get_schematic_view","sheet":"06_regulators_logic.kicad_sch","args":{"width":4000,"height":2800},"image":"after-06.png"},
+{"name":"get_schematic_view","sheet":"07_connectors.kicad_sch","args":{"width":5000,"height":3500},"image":"after-07.png"},
+{"name":"get_schematic_view_region","sheet":"06_regulators_logic.kicad_sch","args":{"x1":140,"y1":12,"x2":249,"y2":61,"width":1900,"height":900},"image":"final-06-output.png"},
+{"name":"export_schematic_pdf","sheet":"AMR_Power_Safety_A.kicad_sch","args":{"outputPath":"D:/Kartik/Projects/AMR/PCB/_mcp_repairs_20261008/after.pdf"}},
+{"name":"run_erc","sheet":"AMR_Power_Safety_A.kicad_sch","args":{}}
+]}

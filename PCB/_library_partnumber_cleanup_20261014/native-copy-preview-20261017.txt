@@ -1,0 +1,523 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q13:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C55:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C3:Capacitor_THT:CP_Radial_D5.0mm_P2.00mm'.
+Info: Processing symbol 'D1:Diode_SMD:D_SMA'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J8:AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D2:Diode_SMD:D_SMC'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q6:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D3:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C56:Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J9:Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D4:Diode_SMD:D_SMA'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'Q3:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C12:Capacitor_THT:CP_Radial_D12.5mm_P5.00mm'.
+Info: Processing symbol 'D5:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J10:AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4'.
+Info: Processing symbol 'C14:Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'.
+Info: Processing symbol 'C57:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D6:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'C16:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'MOD3:USB_Candidates:TI_RDF0022A_MakerLand_DRAFT'.
+Info: Processing symbol 'C17:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'D7:Diode_SMD:D_SMA'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J11:'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D8:Diode_SMD:D_SOD-123F'.
+Info: Processing symbol 'C20:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C58:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C21:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'Q12:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C22:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D9:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'C23:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'K1:AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT'.
+Info: Processing symbol 'C24:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D10:Diode_THT:D_DO-201AD_P15.24mm_Horizontal'.
+Info: Processing symbol 'C25:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q8:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C26:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C59:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C27:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F1:AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT'.
+Info: Processing symbol 'C28:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'K2:'.
+Info: Processing symbol 'C29:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F2:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C30:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'Q11:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C31:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'F3:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C32:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C60:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C33:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'K3:AMR_Power:Panasonic_CP1a_ACP331_DRAFT'.
+Info: Processing symbol 'C34:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F4:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C35:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'Q4:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C36:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'F5:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C50:Capacitor_THT:CP_Radial_D10.0mm_P5.00mm'.
+Info: Processing symbol 'K5:AMR_Power:Panasonic_CP1a_ACP331_DRAFT'.
+Info: Processing symbol 'C61:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'F6:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'Q7:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'F7:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C51:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'Q10:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'F8:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C62:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'L4:AMR_Power:L_Bourns_SRP1265A'.
+Info: Processing symbol 'F9:Fuse:Fuseholder_Blade_Mini_Keystone_3568'.
+Info: Processing symbol 'C52:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'Q5:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J1:Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal'.
+Info: Processing symbol 'MOD1:AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT'.
+Info: Processing symbol 'C63:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J2:AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012'.
+Info: Processing symbol 'C53:Capacitor_THT:CP_Radial_D10.0mm_P5.00mm'.
+Info: Processing symbol 'Q1:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J3:Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical'.
+Info: Processing symbol 'MOD2:Orin_Candidates:TDK_i1C_6Pin_TOP_rev6_DRAFT'.
+Info: Processing symbol 'J4:AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD'.
+Info: Processing symbol 'C64:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C54:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'Q9:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J6:Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical'.
+Info: Processing symbol 'Q2:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J7:'.
+Info: Processing symbol 'R1:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R9:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R10:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R12:Resistor_SMD:R_1206_3216Metric'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R17:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R18:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R19:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R20:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R21:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R22:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R23:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R24:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R25:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R26:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R27:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R28:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R29:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R30:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R31:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R32:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R34:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R36:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R37:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R38:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R39:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R40:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R41:Resistor_SMD:R_2512_6332Metric'.
+Info: Processing symbol 'R42:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R43:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R44:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R45:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R46:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R47:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R48:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R49:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R50:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R51:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R52:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R53:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R54:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R55:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R56:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R57:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R58:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R59:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R60:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R63:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R64:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R65:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'TP1:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'R66:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R67:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R68:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R69:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R70:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R71:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R72:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R73:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R74:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R90:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R91:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R92:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R93:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R94:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R95:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'RPRE1:'.
+Info: Processing symbol 'RSH1:AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT'.
+Info: Processing symbol 'RSH2:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'RSH3:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'RSH4:Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm'.
+Info: Processing symbol 'TP2:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP3:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP4:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP5:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP6:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP7:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP8:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP9:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP10:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP11:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP12:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP13:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP14:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP15:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP16:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP17:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP18:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP19:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'TP20:TestPoint:TestPoint_Pad_D2.0mm'.
+Info: Processing symbol 'U1:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U2:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U3:Package_TO_SOT_SMD:TO-263-5_TabPin3'.
+Info: Processing symbol 'U4:Package_TO_SOT_SMD:SOT-23-5'.
+Info: Processing symbol 'U5:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U6:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U7:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U8:Package_SO:VSSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U9:AMR_Power:TI_YWP0012A'.
+Info: Processing symbol 'U10:Package_SO:VSSOP-8_3x3mm_P0.65mm'.
+Info: Processing symbol 'U11:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'U12:Package_SO:SSOP-4_4.4x2.6mm_P1.27mm'.
+Info: Processing symbol 'U13:Package_TO_SOT_SMD:SOT-23-5'.
+Add D4 (footprint 'Diode_SMD:D_SMA').
+Add D5 (footprint 'Diode_SMD:D_SOD-123F').
+Add D6 (footprint 'LED_SMD:LED_0805_2012Metric').
+Add D7 (footprint 'Diode_SMD:D_SMA').
+Add D8 (footprint 'Diode_SMD:D_SOD-123F').
+Add D9 (footprint 'LED_SMD:LED_0805_2012Metric').
+Add D10 (footprint 'Diode_THT:D_DO-201AD_P15.24mm_Horizontal').
+Add F1 (footprint 'AMR_Power:F1_External_Positive_Fuse_Loop_Phoenix1720796_6Leg_DRAFT').
+Add F2 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add F3 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add F4 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add F5 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add F6 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add F8 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add F9 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add J1 (footprint 'Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal').
+Add J2 (footprint 'AMR_Power:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012').
+Add J3 (footprint 'Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical').
+Add J4 (footprint 'AMR_Power:AMASS_XT30PW-M_J4_Pos1_Neg2_MAP_HOLD').
+Add J6 (footprint 'Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical').
+Add J8 (footprint 'AMR_Power:Molex_90130-1120_2x10_P2.54mm_Vertical_CA4').
+Add J9 (footprint 'Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal').
+Add J10 (footprint 'AMR_Power:Molex_90130-1140_2x20_P2.54mm_Vertical_CA4').
+Add K1 (footprint 'AMR_Power:Panasonic_CB1a_ACB36101_ROUND_DRAFT').
+Add K3 (footprint 'AMR_Power:Panasonic_CP1a_ACP331_DRAFT').
+Add K5 (footprint 'AMR_Power:Panasonic_CP1a_ACP331_DRAFT').
+Add L4 (footprint 'AMR_Power:L_Bourns_SRP1265A').
+Add MOD1 (footprint 'AMR_Power:Converter_Adapter_2xPhoenix1720796_4Node_DRAFT').
+Update MOD2 fields.
+Update MOD2 sheetname to '/Orin Converter/'.
+Update MOD2 sheetfile to '08_orin_converter.kicad_sch'.
+Update MOD2 unit metadata.
+Update MOD3 fields.
+Update MOD3 sheetname to '/USB Converter/'.
+Update MOD3 sheetfile to '09_usb_converter.kicad_sch'.
+Update MOD3 unit metadata.
+Add Q1 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q2 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q3 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q4 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q5 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q6 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q7 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q8 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q9 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add F7 (footprint 'Fuse:Fuseholder_Blade_Mini_Keystone_3568').
+Add Q10 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q11 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q12 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add Q13 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add C1 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R1 (footprint 'Resistor_SMD:R_1206_3216Metric').
+Add C2 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R2 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C3 (footprint 'Capacitor_THT:CP_Radial_D5.0mm_P2.00mm').
+Add R3 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C4 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R4 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C5 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R5 (footprint 'Resistor_SMD:R_1206_3216Metric').
+Add C6 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R6 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C7 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R7 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C8 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R8 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C9 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R9 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C10 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R10 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C11 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R11 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C12 (footprint 'Capacitor_THT:CP_Radial_D12.5mm_P5.00mm').
+Add R12 (footprint 'Resistor_SMD:R_1206_3216Metric').
+Add C13 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R13 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C14 (footprint 'Capacitor_THT:CP_Radial_D8.0mm_P3.50mm').
+Add R14 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C15 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R15 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C16 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R16 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C17 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R17 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C18 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R18 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C19 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R19 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C20 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R20 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C21 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R21 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C22 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R22 (footprint 'Resistor_SMD:R_2512_6332Metric').
+Add C23 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R23 (footprint 'Resistor_SMD:R_2512_6332Metric').
+Add C24 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R24 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C25 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R25 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C26 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R26 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C27 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R27 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C28 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R28 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C29 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R29 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C30 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R30 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C31 (footprint 'Capacitor_SMD:C_1206_3216Metric').
+Add R31 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C32 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R32 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C33 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R34 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C34 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R36 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C35 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R37 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add C36 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Add R38 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C50 fields.
+Add R39 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C50 sheetname to '/Orin Converter/'.
+Add R40 (footprint 'Resistor_SMD:R_2512_6332Metric').
+Update C50 sheetfile to '08_orin_converter.kicad_sch'.
+Add R41 (footprint 'Resistor_SMD:R_2512_6332Metric').
+Update C50 footprint filters to 'CP_*'.
+Add R42 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C50 unit metadata.
+Add R43 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C51 fields.
+Add R44 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C51 sheetname to '/Orin Converter/'.
+Add R45 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C51 sheetfile to '08_orin_converter.kicad_sch'.
+Add R46 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C51 footprint filters to 'C_*'.
+Add R47 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C51 unit metadata.
+Add R48 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C52 fields.
+Add R49 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C52 sheetname to '/Orin Converter/'.
+Add R50 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C52 sheetfile to '08_orin_converter.kicad_sch'.
+Add R51 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C52 footprint filters to 'C_*'.
+Add R52 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C52 unit metadata.
+Add R53 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C53 fields.
+Add R54 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C53 sheetname to '/Orin Converter/'.
+Add R55 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C53 sheetfile to '08_orin_converter.kicad_sch'.
+Add R56 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C53 footprint filters to 'CP_*'.
+Add R57 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C53 unit metadata.
+Add R58 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C54 fields.
+Add R59 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C54 sheetname to '/Orin Converter/'.
+Add R60 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C54 sheetfile to '08_orin_converter.kicad_sch'.
+Add R63 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C54 footprint filters to 'C_*'.
+Add R64 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C54 unit metadata.
+Update C55 fields.
+Update C55 sheetname to '/Orin Converter/'.
+Add R66 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C55 sheetfile to '08_orin_converter.kicad_sch'.
+Add R67 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C55 footprint filters to 'C_*'.
+Add R68 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C55 unit metadata.
+Add R69 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C56 fields.
+Add R70 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C56 sheetname to '/USB Converter/'.
+Add R71 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C56 sheetfile to '09_usb_converter.kicad_sch'.
+Add R72 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C56 footprint filters to 'CP_*'.
+Add R73 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C56 unit metadata.
+Add R74 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Update C57 fields.
+Update R90 fields.
+Update R90 sheetname to '/Orin Converter/'.
+Update R90 sheetfile to '08_orin_converter.kicad_sch'.
+Update R90 footprint filters to 'R_*'.
+Update R90 unit metadata.
+Update C57 sheetname to '/USB Converter/'.
+Update R91 fields.
+Update R91 sheetname to '/USB Converter/'.
+Update R91 sheetfile to '09_usb_converter.kicad_sch'.
+Update R91 footprint filters to 'R_*'.
+Update R91 unit metadata.
+Update C57 sheetfile to '09_usb_converter.kicad_sch'.
+Update R92 fields.
+Update R92 sheetname to '/USB Converter/'.
+Update R92 sheetfile to '09_usb_converter.kicad_sch'.
+Update R92 footprint filters to 'R_*'.
+Update R92 unit metadata.
+Update C57 footprint filters to 'C_*'.
+Update R93 fields.
+Update R93 sheetname to '/USB Converter/'.
+Update R93 sheetfile to '09_usb_converter.kicad_sch'.
+Update R93 footprint filters to 'R_*'.
+Update R93 unit metadata.
+Update C57 unit metadata.
+Update R94 fields.
+Update R94 sheetname to '/USB Converter/'.
+Update R94 sheetfile to '09_usb_converter.kicad_sch'.
+Update R94 footprint filters to 'R_*'.
+Update R94 unit metadata.
+Update C58 fields.
+Update R95 fields.
+Update R95 sheetname to '/USB Converter/'.
+Update R95 sheetfile to '09_usb_converter.kicad_sch'.
+Update R95 footprint filters to 'R_*'.
+Update R95 unit metadata.
+Update C58 sheetname to '/USB Converter/'.
+Update C58 sheetfile to '09_usb_converter.kicad_sch'.
+Add RSH1 (footprint 'AMR_Power:R_Shunt_Bourns_CSS4J_4026_DRAFT').
+Update C58 footprint filters to 'C_*'.
+Add RSH2 (footprint 'Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm').
+Update C58 unit metadata.
+Add RSH3 (footprint 'Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm').
+Update C59 fields.
+Add RSH4 (footprint 'Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm').
+Add R65 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Add TP1 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C59 sheetname to '/USB Converter/'.
+Add TP2 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C59 sheetfile to '09_usb_converter.kicad_sch'.
+Add TP3 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C59 footprint filters to 'C_*'.
+Add TP4 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C59 unit metadata.
+Add TP5 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C60 fields.
+Add TP6 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C60 sheetname to '/USB Converter/'.
+Add TP7 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C60 sheetfile to '09_usb_converter.kicad_sch'.
+Add TP8 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C60 footprint filters to 'C_*'.
+Add TP9 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C60 unit metadata.
+Add TP10 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C61 fields.
+Add TP11 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C61 sheetname to '/USB Converter/'.
+Add TP12 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C61 sheetfile to '09_usb_converter.kicad_sch'.
+Add TP13 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C61 footprint filters to 'C_*'.
+Add TP14 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C61 unit metadata.
+Add TP15 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C62 fields.
+Add TP16 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C62 sheetname to '/USB Converter/'.
+Add TP17 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C62 sheetfile to '09_usb_converter.kicad_sch'.
+Add TP18 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C62 footprint filters to 'C_*'.
+Add TP19 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C62 unit metadata.
+Add TP20 (footprint 'TestPoint:TestPoint_Pad_D2.0mm').
+Update C63 fields.
+Add U1 (footprint 'Package_SO:VSSOP-10_3x3mm_P0.5mm').
+Update C63 sheetname to '/USB Converter/'.
+Add U2 (footprint 'Package_SO:VSSOP-10_3x3mm_P0.5mm').
+Update C63 sheetfile to '09_usb_converter.kicad_sch'.
+Add U3 (footprint 'Package_TO_SOT_SMD:TO-263-5_TabPin3').
+Update C63 footprint filters to 'C_*'.
+Add U4 (footprint 'Package_TO_SOT_SMD:SOT-23-5').
+Update C63 unit metadata.
+Add U5 (footprint 'Package_TO_SOT_SMD:SOT-23-6').
+Update C64 fields.
+Add U6 (footprint 'Package_TO_SOT_SMD:SOT-23-6').
+Update C64 sheetname to '/USB Converter/'.
+Add U7 (footprint 'Package_SO:VSSOP-10_3x3mm_P0.5mm').
+Update C64 sheetfile to '09_usb_converter.kicad_sch'.
+Add U8 (footprint 'Package_SO:VSSOP-10_3x3mm_P0.5mm').
+Update C64 footprint filters to 'C_*'.
+Add U9 (footprint 'AMR_Power:TI_YWP0012A').
+Update C64 unit metadata.
+Add U10 (footprint 'Package_SO:VSSOP-8_3x3mm_P0.65mm').
+Add D1 (footprint 'Diode_SMD:D_SMA').
+Add U11 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Add D2 (footprint 'Diode_SMD:D_SMC').
+Add U12 (footprint 'Package_SO:SSOP-4_4.4x2.6mm_P1.27mm').
+Add D3 (footprint 'Diode_SMD:D_SOD-123F').
+Add U13 (footprint 'Package_TO_SOT_SMD:SOT-23-5').
+Error: Cannot add J11 (no footprint assigned).
+Error: Cannot add RPRE1 (no footprint assigned).
+Error: Cannot add K2 (no footprint assigned).
+Error: Cannot add J7 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 4.

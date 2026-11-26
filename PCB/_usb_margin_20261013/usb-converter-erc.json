@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-13T09:53:44+0530",
+    "kicad_version": "9.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/85984104-6f3a-566d-90ad-983558df82a2",
+            "violations": []
+        }
+    ],
+    "source": "USB_5V_Daughtercard_DRAFT.kicad_sch"
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "name": "edit_schematic_component",
+    "args": {
+      "reference": "MOD3",
+      "fieldPositions": {
+        "Reference": {
+          "x": 170.18,
+          "y": 58.42,
+          "angle": 0,
+          "justify": "left"
+        },
+        "Value": {
+          "x": 170.18,
+          "y": 61.595,
+          "angle": 0,
+          "justify": "left"
+        }
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Successfully updated MOD3: fieldPositions=Reference,Value"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 232.41,
+        "y": 147.32
+      },
+      "end": {
+        "x": 198.12,
+        "y": 147.32
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (232.41, 147.32) to (198.12, 147.32)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_wire",
+    "args": {
+      "start": {
+        "x": 198.12,
+        "y": 147.32
+      },
+      "end": {
+        "x": 198.12,
+        "y": 100.33
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted wire from (198.12, 147.32) to (198.12, 100.33)"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "delete_schematic_net_label",
+    "args": {
+      "netName": "USB_HUB_EN_UVLO",
+      "position": {
+        "x": 198.12,
+        "y": 139.7
+      },
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Deleted net label 'USB_HUB_EN_UVLO'"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_wire",
+    "args": {
+      "waypoints": [
+        [
+          232.41,
+          147.32
+        ],
+        [
+          208.28,
+          147.32
+        ],
+        [
+          208.28,
+          100.33
+        ]
+      ],
+      "snapToPins": false,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "Wire added successfully"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "name": "add_schematic_net_label",
+    "args": {
+      "netName": "USB_HUB_EN_UVLO",
+      "position": [
+        208.28,
+        147.32
+      ],
+      "orientation": 180,
+      "schematicPath": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\AMR_Power_Safety_A\\06_regulators_logic.kicad_sch"
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"message\": \"Added net label 'USB_HUB_EN_UVLO' at [208.28, 147.32]\",\n  \"actual_position\": [\n    208.28,\n    147.32\n  ],\n  \"orientation\": 180,\n  \"_backend\": \"swig\",\n  \"_realtime\": false\n}"
+      }
+    ],
+    "isError": false
+  }
+]

@@ -1,0 +1,263 @@
+{
+  "symbol_bindings": [
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector.kicad_sym",
+      "nickname": "Connector"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_Generic.kicad_sym",
+      "nickname": "Connector_Generic"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Device.kicad_sym",
+      "nickname": "Device"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Regulator_Linear.kicad_sym",
+      "nickname": "Regulator_Linear"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Regulator_Switching.kicad_sym",
+      "nickname": "Regulator_Switching"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Sensor_Energy.kicad_sym",
+      "nickname": "Sensor_Energy"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Switch.kicad_sym",
+      "nickname": "Switch"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Transistor_FET.kicad_sym",
+      "nickname": "Transistor_FET"
+    }
+  ],
+  "assets": [
+    {
+      "sha256": "7FF7930DC98C8FFF23974CBB70184BF03D1D3FAD1AC09B17CF198882C0F36308",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod"
+    },
+    {
+      "sha256": "2D3F22E9DE828B2D24733377B889D18C427483A8B07AC8AA4787A4EB1B3C5F2D",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_SMD.pretty\\C_1206_3216Metric.kicad_mod"
+    },
+    {
+      "sha256": "49C5DD8A0080A85C246AF6F9931683EB73A6D4DFCEAA0504AC164A2EBFE9B2CA",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Capacitor_THT.pretty/CP_Radial_D12.5mm_P5.00mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_THT.pretty\\CP_Radial_D12.5mm_P5.00mm.kicad_mod"
+    },
+    {
+      "sha256": "3CACB6CC7C9CE24E46CB44634D928721938ABE5B563DE9FE9C393072D350AB6E",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Capacitor_THT.pretty/CP_Radial_D5.0mm_P2.00mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_THT.pretty\\CP_Radial_D5.0mm_P2.00mm.kicad_mod"
+    },
+    {
+      "sha256": "1CFCE7BA029308B1245DE0C0E70E19347B8950808E2CC9D9746E2D74BD13CD1D",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Capacitor_THT.pretty/CP_Radial_D8.0mm_P3.50mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_THT.pretty\\CP_Radial_D8.0mm_P3.50mm.kicad_mod"
+    },
+    {
+      "sha256": "355E35A56D4877CA4DAFD4C7B761E1A0D0BA400EB8F7910118740EA1EE195642",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Connector_AMASS.pretty/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_AMASS.pretty\\AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.kicad_mod"
+    },
+    {
+      "sha256": "4DA91E33A37035D66850B2445521F06E5B86ED566E711817421544DBBACB2C94",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Connector_Molex.pretty/Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_Molex.pretty\\Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical.kicad_mod"
+    },
+    {
+      "sha256": "D8F9BD139EE2E63E8AA0A0F5E97249BCF753C6F4285443C9EB72AEA1709C016A",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Connector_Molex.pretty/Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_Molex.pretty\\Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical.kicad_mod"
+    },
+    {
+      "sha256": "3C508A3CDBDD8AEFD2E64C0284B79B32F6AE5D3BDC7110FE45F1D54A2137596C",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Connector_Molex.pretty/Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_Molex.pretty\\Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal.kicad_mod"
+    },
+    {
+      "sha256": "4E70841A3B21A71B1D9930698B42104255357B657F5D2E66B86C6CB2FBFCE750",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Diode_SMD.pretty/D_SMA.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Diode_SMD.pretty\\D_SMA.kicad_mod"
+    },
+    {
+      "sha256": "6F9FF6495F0437BE9A3A4557FB302BE9CEE329A6742EDCBF393529DC8B83B196",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Diode_SMD.pretty/D_SMC.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Diode_SMD.pretty\\D_SMC.kicad_mod"
+    },
+    {
+      "sha256": "F5EA957C65D08B525AAAD88A4EC7F21B9DBD20EB9958E630086A2818FC4491C7",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Diode_SMD.pretty/D_SOD-123F.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Diode_SMD.pretty\\D_SOD-123F.kicad_mod"
+    },
+    {
+      "sha256": "AF9FBCE35472E935040B52DD6F6D8616640F2EB05E64512D3CD8AE9D53B63ED6",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Diode_THT.pretty/D_DO-201AD_P15.24mm_Horizontal.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Diode_THT.pretty\\D_DO-201AD_P15.24mm_Horizontal.kicad_mod"
+    },
+    {
+      "sha256": "637C3180FCBF5C2BD6EF44F72EB4D7D2ED2C0C8FD46A3258AD5DC821CCC18B91",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Fuse.pretty/Fuseholder_Blade_Mini_Keystone_3568.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Fuse.pretty\\Fuseholder_Blade_Mini_Keystone_3568.kicad_mod"
+    },
+    {
+      "sha256": "669D33EEB06037891DCADE44B5F8F576E8842C5C4BAF5A022F1274AF33777B6D",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/LED_SMD.pretty/LED_0805_2012Metric.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\LED_SMD.pretty\\LED_0805_2012Metric.kicad_mod"
+    },
+    {
+      "sha256": "EB86E501695C382E2DF660C58B88158EEAE8F42D2EBBA52F1B1E2C44E17527CD",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_SO.pretty/SSOP-4_4.4x2.6mm_P1.27mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_SO.pretty\\SSOP-4_4.4x2.6mm_P1.27mm.kicad_mod"
+    },
+    {
+      "sha256": "E9AFE443F7296580BF19E779740D5E8DA084808DF6FD4CD3AAD24359A711E7E4",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_SO.pretty/VSSOP-10_3x3mm_P0.5mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_SO.pretty\\VSSOP-10_3x3mm_P0.5mm.kicad_mod"
+    },
+    {
+      "sha256": "931969998C9277F5EBA3AEDA8A35EE425E6133298089D885F959726C11326663",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_SO.pretty/VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_SO.pretty\\VSSOP-8_3x3mm_P0.65mm.kicad_mod"
+    },
+    {
+      "sha256": "C56EE80F979D89F350DD4D56D7AE67CC961CBDC3F8D1E2EE53AE55C65124993D",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod"
+    },
+    {
+      "sha256": "DE56B2DAAFFA644A7E90E6BD75D51B7D9887C0C7DC7D33F53801A8ED566FD849",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_TO_SOT_SMD.pretty/SOT-23-5.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_TO_SOT_SMD.pretty\\SOT-23-5.kicad_mod"
+    },
+    {
+      "sha256": "628E42A09C0E1893146BF323798CFA1396F42C3630FF5EA09A31234B6B999BCA",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_TO_SOT_SMD.pretty\\SOT-23-6.kicad_mod"
+    },
+    {
+      "sha256": "B034BC2464FD652333AFA4CB18E8284C83E112EA0ABD5AECA48E55D050A3A7B4",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Package_TO_SOT_SMD.pretty/TO-263-5_TabPin3.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_TO_SOT_SMD.pretty\\TO-263-5_TabPin3.kicad_mod"
+    },
+    {
+      "sha256": "3BE10A1D510F2DB8109E28050A0AC8495CC91C56EBD8A94084F4B8E4765A1F7E",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Resistor_SMD.pretty/R_0805_2012Metric.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Resistor_SMD.pretty\\R_0805_2012Metric.kicad_mod"
+    },
+    {
+      "sha256": "2281759AB980A05FE3AD73A93C88F0DAC02A9DFB4CDDAB3053936DBB9398A61C",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Resistor_SMD.pretty\\R_1206_3216Metric.kicad_mod"
+    },
+    {
+      "sha256": "D67BA5A27E97B0288C82195ADCC413B4A52E0B7846BE8CF6D15E7F2E463B3778",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Resistor_SMD.pretty/R_2512_6332Metric.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Resistor_SMD.pretty\\R_2512_6332Metric.kicad_mod"
+    },
+    {
+      "sha256": "DD2A16D99B2CAD1230948E38EFD3285BCCA99514673F6E16C13BD7D960A40457",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/Resistor_SMD.pretty/R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Resistor_SMD.pretty\\R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod"
+    },
+    {
+      "sha256": "6297B51CBD15CD317F512377A5EA9C5449034F75D75E5C9FB63B0F410BD8597B",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/footprints/TestPoint.pretty/TestPoint_Pad_D2.0mm.kicad_mod",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\TestPoint.pretty\\TestPoint_Pad_D2.0mm.kicad_mod"
+    },
+    {
+      "sha256": "3CFE78E4032ECCB0C9EF462967D92C639796007F6F2E35927CC74092D3852F93",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Connector.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector.kicad_sym"
+    },
+    {
+      "sha256": "E48BAAEA0D5256AC03CF9B72CF0F3827D460390C9098FA266CD135395921B4A4",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Connector_Generic.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_Generic.kicad_sym"
+    },
+    {
+      "sha256": "B01B412A00901D1DCB1B8A77DC8C3AFEBF109A4770C97EC26559194326AB4219",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Device.kicad_sym"
+    },
+    {
+      "sha256": "47FC5C7DACF158461D8D8F6908AA9D467F2D5C6191D875C2438C6AD070E155D9",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Regulator_Linear.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Regulator_Linear.kicad_sym"
+    },
+    {
+      "sha256": "4E0710FCE8FC66C073384ECDD417A1B4385D7379F05EC6684C853074C6387F7C",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Regulator_Switching.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Regulator_Switching.kicad_sym"
+    },
+    {
+      "sha256": "A646D36FA3407AD44A25F1DB48A753B70B89FEC78209AB70FB7BD37DB9161254",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Sensor_Energy.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Sensor_Energy.kicad_sym"
+    },
+    {
+      "sha256": "5BB7294E5815483AAEC4B87C71852861150DD19CC08D792D00653853AD6A6CA2",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Switch.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Switch.kicad_sym"
+    },
+    {
+      "sha256": "BD852A45940E4DD1D02A9FD9398EA9A8C77144D10D6F429B5598A6FB257A531F",
+      "source": "C:/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym",
+      "copy": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Transistor_FET.kicad_sym"
+    }
+  ],
+  "footprint_bindings": [
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_SMD.pretty",
+      "nickname": "Capacitor_SMD"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Capacitor_THT.pretty",
+      "nickname": "Capacitor_THT"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_AMASS.pretty",
+      "nickname": "Connector_AMASS"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Connector_Molex.pretty",
+      "nickname": "Connector_Molex"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Diode_SMD.pretty",
+      "nickname": "Diode_SMD"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Diode_THT.pretty",
+      "nickname": "Diode_THT"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Fuse.pretty",
+      "nickname": "Fuse"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\LED_SMD.pretty",
+      "nickname": "LED_SMD"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_SO.pretty",
+      "nickname": "Package_SO"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Package_TO_SOT_SMD.pretty",
+      "nickname": "Package_TO_SOT_SMD"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\Resistor_SMD.pretty",
+      "nickname": "Resistor_SMD"
+    },
+    {
+      "path": "D:\\Kartik\\Projects\\AMR\\PCB\\_kicad10_migration_20261013\\project-copy\\PCB_A\\Frozen_KiCad9\\TestPoint.pretty",
+      "nickname": "TestPoint"
+    }
+  ]
+}

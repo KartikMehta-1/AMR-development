@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"board\":\"D:/Kartik/Projects/AMR/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pcb\",\"project\":\"D:/Kartik/Projects/AMR/PCB/AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pro\",\"rules\":{\"min_clearance\":0.0,\"min_hole_to_hole\":0.25,\"min_trace_width\":0.0,\"min_via_drill\":0.3,\"min_via_size\":0.5}}"
+    }
+  ],
+  "isError": false
+}

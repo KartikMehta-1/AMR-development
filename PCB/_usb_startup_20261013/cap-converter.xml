@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Kartik\Projects\AMR\PCB\AMR_USB_Converter\USB_5V_Daughtercard_DRAFT.kicad_sch</source>
+    <date>2026-10-13T10:06:09+0530</date>
+    <tool>Eeschema 9.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>MOD3 USB 5V CONVERTER - SOURCE CANDIDATE</title>
+        <company/>
+        <rev>DRAFT</rev>
+        <date>2026-10-12</date>
+        <source>USB_5V_Daughtercard_DRAFT.kicad_sch</source>
+        <comment number="1" value="UNROUTED / PRIMARY OV REQUIRED / NOT FOR FABRICATION"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100uF 50V</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <fields>
+        <field name="MPN">UPW1H101MPD</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="UPW1H101MPD"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90585042-1547-5d54-abc7-2d90d28639ea</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>10uF 50V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="MPN">GRM32ER71H106KA12L</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM32ER71H106KA12L"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecf429d1-59d3-576c-bbd2-a5a2bf7370c0</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>10uF 50V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="MPN">GRM32ER71H106KA12L</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM32ER71H106KA12L"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e817d3c1-9cf2-5cc0-8044-af5d0c6a81a3</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>47uF 10V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="MPN">GRM32ER71A476ME15L</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM32ER71A476ME15L"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9452e77-4b5f-56b0-ac7a-05b05f6e8ea3</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>47uF 10V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="MPN">GRM32ER71A476ME15L</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM32ER71A476ME15L"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae9f0eb0-0836-518c-b6f2-324100d21258</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>47uF 10V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="MPN">GRM32ER71A476ME15L</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM32ER71A476ME15L"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a89575b-d180-51c9-b95d-5e89ed5ffb3b</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>47uF 10V</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="MPN">GRM32ER71A476ME15L</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM32ER71A476ME15L"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94af61f2-c9ad-54bf-a81c-884247fa8b8b</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://yageogroup.com/download/specsheet/C0805C104K5RACTU</datasheet>
+      <fields>
+        <field name="MPN">C0805C104K5RACTU</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Procurement specification">100nF 50V X7R 10% 0805; maker verified, India active catalog; effective capacitance/process HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://yageogroup.com/download/specsheet/C0805C104K5RACTU</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C104K5RACTU"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Procurement specification" value="100nF 50V X7R 10% 0805; maker verified, India active catalog; effective capacitance/process HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e85e527-3252-5498-ab31-dc30ff59dc77</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>22pF C0G</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://search.kemet.com/component-documentation/download/specsheet/C0805C220J5GACTU</datasheet>
+      <fields>
+        <field name="MPN">C0805C220J5GACTU</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Procurement specification">22pF 50V C0G 5% 0805; stability/process HOLD</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://search.kemet.com/component-documentation/download/specsheet/C0805C220J5GACTU</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C0805C220J5GACTU"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Procurement specification" value="22pF 50V C0G 5% 0805; stability/process HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>add5fbea-8c12-54a2-8282-d50d075d8b38</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>INPUT F8 + / -</value>
+      <footprint>USB_Candidates:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012</footprint>
+      <fields>
+        <field name="MPN">1720796</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">USB_Candidates:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Candidates" part="POWER_IN_1720796" description=""/>
+      <property name="MPN" value="1720796"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66fa21d3-0375-5832-afdc-9337aea67572</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>OUTPUT TO PCB-A U9</value>
+      <footprint>USB_Candidates:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012</footprint>
+      <fields>
+        <field name="MPN">1720796</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">USB_Candidates:PhoenixContact_PC5_2-GF-7.62_1720796_6Leg_2012</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Candidates" part="POWER_OUT_1720796" description=""/>
+      <property name="MPN" value="1720796"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00cbd65e-e456-5cb8-887f-7647f1ef0b14</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>100k 0.1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">TNPU0805100KBZEA00</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPU0805100KBZEA00"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93fc3791-c114-5a2b-bb9a-7e8619444ed3</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>249R 0.1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">TNPU0805249RBZEA00</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPU0805249RBZEA00"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6a219e9-cc14-5154-b90b-946e9072f404</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>24.6k 0.1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">TNPU080524K6BZEA00</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="TNPU080524K6BZEA00"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57ec70c8-ca9d-5bec-9393-6d35eaf66e20</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>15.8k 1MHz</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/20035/dcrcwe3.pdf</datasheet>
+      <fields>
+        <field name="MPN">CRCW080515K8FKEA</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Procurement specification">15.8k 1% 100ppm/K 0805; RT frequency qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/20035/dcrcwe3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW080515K8FKEA"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Procurement specification" value="15.8k 1% 100ppm/K 0805; RT frequency qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>896d2c80-4b8c-5142-9202-769a6fa97b3f</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>100R BOOT</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/20035/dcrcwe3.pdf</datasheet>
+      <fields>
+        <field name="MPN">CRCW0805100RFKEA</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Procurement specification">100ohm 1% 100ppm/K 0805; BOOT stress qualification HOLD</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/20035/dcrcwe3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="CRCW0805100RFKEA"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Procurement specification" value="100ohm 1% 100ppm/K 0805; BOOT stress qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bd79c75-587c-5cd1-863e-538416e6de43</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>TPSM63610RDFR</value>
+      <footprint>USB_Candidates:TI_RDF0022A_MakerLand_DRAFT</footprint>
+      <fields>
+        <field name="MPN">TPSM63610RDFR</field>
+        <field name="Selection Status">SOURCE CANDIDATE; hot/physical/process qualification HOLD</field>
+        <field name="Footprint">USB_Candidates:TI_RDF0022A_MakerLand_DRAFT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="USB_Candidates" part="TPSM63610RDFR_RAW" description=""/>
+      <property name="MPN" value="TPSM63610RDFR"/>
+      <property name="Selection Status" value="SOURCE CANDIDATE; hot/physical/process qualification HOLD"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB_5V_Daughtercard_DRAFT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb5061ac-a9b1-5d2c-8c6c-9f0d361ec77e</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Candidates" part="POWER_IN_1720796">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">IN_1720796</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Candidates" part="POWER_OUT_1720796">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">OUT_1720796</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="USB_Candidates" part="TPSM63610RDFR_RAW">
+      <docs>https://www.ti.com/lit/ds/symlink/tpsm63610.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPSM63610RDFR_RAW</field>
+        <field name="Footprint">USB_Candidates:TI_RDF0022A_MakerLand_DRAFT</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpsm63610.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN1" type="power_in"/>
+        <pin num="2" name="RBOOT" type="passive"/>
+        <pin num="3" name="CBOOT" type="passive"/>
+        <pin num="4" name="SW" type="output"/>
+        <pin num="5" name="VLDOIN" type="power_in"/>
+        <pin num="6" name="VCC" type="power_out"/>
+        <pin num="7" name="AGND" type="power_in"/>
+        <pin num="8" name="FB" type="input"/>
+        <pin num="9" name="VOUT1" type="power_out"/>
+        <pin num="10" name="VOUT2" type="passive"/>
+        <pin num="11" name="AGND" type="power_in"/>
+        <pin num="12" name="RT" type="input"/>
+        <pin num="13" name="PG" type="open_collector"/>
+        <pin num="14" name="SPSP" type="input"/>
+        <pin num="15" name="SYNC_MODE" type="input"/>
+        <pin num="16" name="NC" type="no_connect"/>
+        <pin num="17" name="EN" type="input"/>
+        <pin num="18" name="VIN2" type="power_in"/>
+        <pin num="19" name="PGND" type="power_in"/>
+        <pin num="20" name="PGND" type="power_in"/>
+        <pin num="21" name="AGND" type="power_in"/>
+        <pin num="22" name="AGND" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Device.kicad_sym</uri>
+    </library>
+    <library logical="USB_Candidates">
+      <uri>D:\Kartik\Projects\AMR\PCB\AMR_USB_Converter/USB_Candidates.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/COMMON_RETURN" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U1" pin="14" pinfunction="SPSP" pintype="input"/>
+      <node ref="U1" pin="19" pinfunction="PGND" pintype="power_in"/>
+      <node ref="U1" pin="20" pinfunction="PGND" pintype="power_in"/>
+      <node ref="U1" pin="21" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U1" pin="22" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U1" pin="7" pinfunction="AGND" pintype="power_in"/>
+    </net>
+    <net code="2" name="/FB_LOCAL" class="Default">
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="FB" pintype="input"/>
+    </net>
+    <net code="3" name="/USB_5V_LOCAL" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="VOUT2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VLDOIN" pintype="power_in"/>
+      <node ref="U1" pin="9" pinfunction="VOUT1" pintype="power_out"/>
+    </net>
+    <net code="4" name="/VIN_FUSED" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VIN1" pintype="power_in"/>
+      <node ref="U1" pin="17" pinfunction="EN" pintype="input"/>
+      <node ref="U1" pin="18" pinfunction="VIN2" pintype="power_in"/>
+    </net>
+    <net code="5" name="Net-(R1-Pad2)" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(U1-CBOOT)" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="CBOOT" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(U1-RBOOT)" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="RBOOT" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(U1-RT)" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="RT" pintype="input"/>
+    </net>
+    <net code="9" name="Net-(U1-SYNC_MODE)" class="Default">
+      <node ref="U1" pin="15" pinfunction="SYNC_MODE" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="VCC" pintype="power_out"/>
+    </net>
+    <net code="10" name="unconnected-(U1-NC-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="11" name="unconnected-(U1-PG-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="PG" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="12" name="unconnected-(U1-SW-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="SW" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

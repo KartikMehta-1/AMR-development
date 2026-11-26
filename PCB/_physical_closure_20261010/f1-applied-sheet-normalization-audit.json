@@ -1,0 +1,48 @@
+{
+  "backup": "D:\\Kartik\\Projects\\AMR\\PCB\\AMR_Power_Safety_A\\backup-before-f1-interface-20261010\\01_pack_entry.kicad_sch",
+  "backup_sha256": "2a5cf602f9cec647e2881c252e46d8c33907c89e9c59bb40a79f4757a9e04eec",
+  "approved_patch": "D:\\Kartik\\Projects\\AMR\\PCB\\_physical_closure_20261010\\f1-interface-patch-001.txt",
+  "approved_patch_sha256": "f6903dd68a923599a864c4ffd4e06d110157c997eb16b7594573a58cbffd39c2",
+  "intended_normalized_sha256": "f627a59bb8032e3d851e3905424451ac7239effd472c1e6d9b95850b41942d9e",
+  "actual_normalized_sha256": "f627a59bb8032e3d851e3905424451ac7239effd472c1e6d9b95850b41942d9e",
+  "actual_byte_sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0",
+  "original_endings": {
+    "bytes": 86945,
+    "crlf": 3329,
+    "bare_lf": 29,
+    "bare_cr": 0
+  },
+  "actual_endings": {
+    "bytes": 88645,
+    "crlf": 3328,
+    "bare_lf": 30,
+    "bare_cr": 0
+  },
+  "changed_property_names": [
+    "Assembly Inventory",
+    "Datasheet",
+    "Description",
+    "External Fuse Manufacturer",
+    "External Fuse Part Number",
+    "External Holder Manufacturer",
+    "External Holder Part Number",
+    "Footprint",
+    "Interface Pin Contract",
+    "Manufacturer",
+    "Manufacturer Part Number",
+    "Mating Plug Manufacturer",
+    "Mating Plug Part Number",
+    "Selection Status"
+  ],
+  "checks": {
+    "exact_backup_plus_approved_patch_reconstruction": true,
+    "actual_normalized_text_exactly_equals_intended": true,
+    "parsed_changes_only_F1_property_values_and_one_note_text": true,
+    "reference_value_and_all_electrical_objects_unchanged": true,
+    "cached_library_and_other_sheet_objects_unchanged": true,
+    "other_chunk2_guards_unchanged": true,
+    "native_writes": false
+  },
+  "audit_helper_sha256": "4b86f38b8d74b9fb706c7048667a97a484370d33b90437521411d3fd3991be41",
+  "emitter_sha256": "d2f1744d03f02323fadd25969bbd1c2bdadb9bc19bcae7d2d6ae945e2bc7b72c"
+}
