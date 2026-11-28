@@ -1,0 +1,11 @@
+#VRML V2.0 utf8
+# PROVISIONAL manufacturer-drawing envelope; visualization only, not exact supplier CAD.
+Transform { translation -2.854331 0.314961 5.728346 children [ Shape { appearance Appearance { material Material { diffuseColor 0.06 0.06 0.07 } } geometry Box { size 10.472441 10.236220 8.937008 } } ] }
+Transform { translation -1.496063 0.000000 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation 0.000000 0.000000 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation 1.496063 0.000000 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation -7.047244 1.496063 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation -7.047244 0.000000 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation -7.047244 -1.496063 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation -3.759843 -3.307087 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }
+Transform { translation -3.759843 3.307087 0.334646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.72 0.74 } } geometry Box { size 0.629921 0.629921 3.031496 } } ] }

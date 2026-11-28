@@ -1,0 +1,9 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "AMR_Power") (type "KiCad") (uri "${KIPRJMOD}/AMR_Power.kicad_sym") (options "") (descr ""))
+	(lib (name "Sensor_Energy") (type "KiCad") (uri "C:/Program Files/KiCad/9.0/share/kicad/symbols/Sensor_Energy.kicad_sym") (options "") (descr ""))
+	(lib (name "Orin_Candidates") (type "KiCad") (uri "${KIPRJMOD}/../../AMR_Orin_Converter/Orin_Candidates.kicad_sym") (options "") (descr ""))
+	(lib (name "USB_Candidates") (type "KiCad") (uri "${KIPRJMOD}/../../AMR_USB_Converter/USB_Candidates.kicad_sym") (options "") (descr ""))
+	(lib (name "AMR_CostMigration") (type "KiCad") (uri "${KIPRJMOD}/AMR_CostMigration.kicad_sym") (options "") (descr ""))
+	(lib (name "AMR_Orin_Input") (type "KiCad") (uri "${KIPRJMOD}/AMR_Orin_Input.kicad_sym") (options "") (descr ""))
+)
