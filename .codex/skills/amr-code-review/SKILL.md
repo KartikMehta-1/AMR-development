@@ -1,6 +1,6 @@
 ---
 name: amr-code-review
-description: "Use when reviewing AMR project code, docs, configs, scripts, firmware, ROS 2 packages, voice, perception, or manipulation changes before merge or hardware runs. Prioritizes safety regressions, robot motion risk, broken ROS/firmware contracts, missing tests, and hardware validation gaps."
+description: "Use when reviewing AMR code, docs, configs, firmware, ROS 2 or KiCad changes before merge or hardware runs. Prioritizes safety regressions, broken interfaces, schematic readability, missing tests and hardware validation gaps."
 ---
 
 # AMR Code Review
@@ -43,6 +43,14 @@ Read additional contracts only when the diff touches that area:
    - missing tests for deterministic behavior
 6. Do not edit files unless the user explicitly asks to fix findings.
 7. Do not run hardware-facing commands.
+
+## KiCad reviews
+
+When the review includes native schematics or PCB drawings, read the PCB section
+of the review role and `.agents/skills/amr-electrical-pcb-design/SKILL.md`, including
+its linked schematic-readability reference. Keep electrical and visual findings
+separate: zero ERC is not a readability pass. For review-only work, inspect/export
+without native repairs, retain source identity and return findings to the writer.
 
 ## Output Format
 
