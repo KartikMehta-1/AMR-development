@@ -69,3 +69,13 @@ agent_harness/**/__pycache__/
 # codex-config generated data and older versions
 .codex/**/__pycache__/
 .agents/**/__pycache__/
+
+# embedded-firmware generated data and older versions
+STM/**/Debug/
+STM/**/Release/
+STM/**/*.elf
+STM/**/*.o
+STM/**/*.map
+/STM_Firmware_/
+/STM_Firmware_AMR_v2/
+/STM_MotorCheck/

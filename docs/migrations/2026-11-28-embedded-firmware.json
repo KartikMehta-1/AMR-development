@@ -1,0 +1,1536 @@
+{
+  "source_commit": "7299c76f633c3a4585887e20a6eff3e21c9a2408",
+  "base_commit": "91b888cbacf1c9368ab4ae04cc3759e918f4a9c9",
+  "files": [
+    {
+      "path": "STM/STM_Firmware_AMR_v2/.mxproject",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "77e3fe2d6877eb54f8b9c7c2e2dd818ef64c2ce1",
+      "stored_bytes": 14657,
+      "bytes": 14685,
+      "sha256": "59169906f1b36b5b30c3ac4e19e7ed467fd0c78c72b3f29c1afca9803a17fc8f"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/AMR_Firmware Debug.launch",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "482b1b4372ebe51ea51de479003df57c59b376d6",
+      "stored_bytes": 9759,
+      "bytes": 9848,
+      "sha256": "473a2096063264c18c4fbf4638180828e2816f5ee5cb8362baa9ee0ba9d30c3a"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/AMR_Firmware.ioc",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dd70800beaad005394200dc093a9d883cd31a703",
+      "stored_bytes": 11814,
+      "bytes": 12133,
+      "sha256": "f853472532abdd30f5020b2782ad63553439d5b8934f92db9f5bd1ee395da4b6"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/FreeRTOSConfig.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2c3e910c557472a778eee54833a4f91dea7f43d0",
+      "stored_bytes": 7494,
+      "bytes": 7667,
+      "sha256": "c4ad0326cbe39fde8147a083334ba146f80e64343a679b134d19dfb19fb851af"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/app_config.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "74405431a9f4fb315e00c947cfbdb51f52ebeeca",
+      "stored_bytes": 8190,
+      "bytes": 8349,
+      "sha256": "9d65844bc156e155d9de46d8e4d5e49cab52bf5e79c8f6f99553e8c58b769e03"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/control_loop.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1c35fa130d993ac8a6e4d29a2ccff3362c161b66",
+      "stored_bytes": 952,
+      "bytes": 990,
+      "sha256": "e470015b7baf62e134c35b5d3d28a87ea701607bfa7ed0988ff751e533597202"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/control_state.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5f5238054bd5d46d604d0fba7e20b90a62646a64",
+      "stored_bytes": 1559,
+      "bytes": 1604,
+      "sha256": "ec02f6f52c8aa8665a49a75b5222734a6c84acad43b09617d4b2598a5b3a653b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/current_monitor.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3632a73b5dceea8ec6680a9c4ec0e86b4d07cd09",
+      "stored_bytes": 1091,
+      "bytes": 1127,
+      "sha256": "e6ac9306fa1c6139484766e8263519a95fd594106a7c0812178c0bf3f22a8d20"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/current_sense.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "870dd646fa63882ba83df8010cdc831efee6c0ee",
+      "stored_bytes": 690,
+      "bytes": 713,
+      "sha256": "91dcf44ccbad1f07f2f958fedc345af8f1965f51f8604af6b989be76a1dcbfa0"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/encoder.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5ac5766bd026db8e12809427ee079ee5814676cc",
+      "stored_bytes": 1295,
+      "bytes": 1327,
+      "sha256": "f8623618a2eb09f58b8875b7244a11d37123d8e18f72b5bfaa195fdac8bccc0e"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/fault_monitor.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fea3f4d20da3361299764542678201c5e55132e4",
+      "stored_bytes": 824,
+      "bytes": 854,
+      "sha256": "14c72a19dd4446fa64fc8b9cee48b0924376f15a3ea529cb4987842415dc07cb"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/main.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "da5175062940a3a331f4ed4e1b107973d08550e1",
+      "stored_bytes": 3127,
+      "bytes": 3233,
+      "sha256": "6634bd293b763c8b5cd97af565d3478b20acf2a776114416feb0262548cab967"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/mode.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "da166dd4a3c12c7139239288de0260de1cb01ae1",
+      "stored_bytes": 476,
+      "bytes": 505,
+      "sha256": "0281c1889f2cd9a57dacd5bf246fcad0dafbfd101791cb070a0ee1791aa8851c"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/motor.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9153971a412a9c8f8b7dcaf1b841c61a99449c83",
+      "stored_bytes": 815,
+      "bytes": 843,
+      "sha256": "c7f61221ae3303c9a045510eb413d328d6cb91aad097d809edfd1c02b77c09e9"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/pid.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1487effeb48eb1861938da48d10dc7f4854939ab",
+      "stored_bytes": 662,
+      "bytes": 696,
+      "sha256": "6a8f4707b9d9694381c6e08345299164c45466ce65f9210183cd77a69ea28fc0"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/ramp.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "27b57d6680e6cb2c6670913f1766434b95d669f0",
+      "stored_bytes": 1209,
+      "bytes": 1257,
+      "sha256": "04df654ff9952e12db74ef7b0ca845af2b9be6cd1fbe7ebd13c0d8903384f286"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/safety.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f7fb8a25270b42863e17f9269150186bef08a2a2",
+      "stored_bytes": 1319,
+      "bytes": 1365,
+      "sha256": "0a79c77e5bb45e5391e0e08790f36a4296944523abdb224943a43301abf316e1"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/sensing.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "391e7b5a896f4f581b1c6abd23252b76aa22ac3b",
+      "stored_bytes": 1062,
+      "bytes": 1108,
+      "sha256": "6e0f3cf3d0abcd6d87b1f3315208b889e6cbe900a200a47cf2933b8117b5b3ee"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/stm32f4xx_hal_conf.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "36738385db603d3c7992ee999928d90a68d04bfe",
+      "stored_bytes": 19536,
+      "bytes": 20031,
+      "sha256": "d19c6d40b5dedca3387e8fcf8c1428e09189341ce57e28b7bf878a9ab5dd434f"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/stm32f4xx_it.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6984b34efa966fef6366e5f1725ed444a0d7e84b",
+      "stored_bytes": 2012,
+      "bytes": 2082,
+      "sha256": "70604828e0a6bc9901a3e4a484566a463464ef3fbc9ca146c250a8569347d23b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/telemetry.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7717628a32b0a836751e3c1a8baa79c5e01a3402",
+      "stored_bytes": 875,
+      "bytes": 914,
+      "sha256": "8a9bb855a4bc29bab935c556cf432bf139f5557b1f0674017868c5437444c937"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Inc/tuning_profiles.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "93aee03cc4acb6e5990b2fc8624776308d1f42b3",
+      "stored_bytes": 900,
+      "bytes": 930,
+      "sha256": "c14d492e9db709ec197fce3df2b3dc5094d4e4edf2ee68e72911505f9c71dfde"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/control_loop.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8afafebaa9195ae2b17dbe035c658264d472ce96",
+      "stored_bytes": 4869,
+      "bytes": 5009,
+      "sha256": "0080276c4457829963d4160184fb942a2bdbcaee5101624a1e0a6c0ac92c0134"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/control_state.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "362970fbaf8f4e440e015ca07abbfa9ffa8aefa4",
+      "stored_bytes": 802,
+      "bytes": 841,
+      "sha256": "f4513026867e930e3dc46b1925d9cc837f5f103d18f0ec2b1fb73ffb5b21d9fa"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/current_sense.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "297e60f40bfae4d2c8c6ff82245bc2ad78d2766f",
+      "stored_bytes": 4512,
+      "bytes": 4657,
+      "sha256": "f33536467f1b3f78df90f779ee3a0291a6decbee889c210d49ba10d9b9d916c9"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/custom_memory_manager.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "101debf8d9d05011c9ce69ddf775c8a6b8cc3a2b",
+      "stored_bytes": 13452,
+      "bytes": 13911,
+      "sha256": "604a08f95dedcfaec0ed03eab95f8d52327ca0031860e920d1f14fc41fc90c7a"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/dma_transport.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f6d7383695bbf6745fc6de00cc6be44bf391db11",
+      "stored_bytes": 4017,
+      "bytes": 4143,
+      "sha256": "6d9ea079b75f941cf74ce68489633170e48c2a1c446a490316bdac283241ed63"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/encoder.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6c0652d2db29ac17a3772bf35d4459c684c4bc46",
+      "stored_bytes": 1524,
+      "bytes": 1571,
+      "sha256": "b3112c6d96177fbe890ee948ce101c5289e4a90e1d491b74369c6068827a3384"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/fault_monitor.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5b53753af182e39d2476dc384abac8f799f16eb6",
+      "stored_bytes": 4156,
+      "bytes": 4244,
+      "sha256": "7843d4b7751f91685a9d098694f32f87fbc420a4270ae460cfaa2a4d8150f452"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/freertos.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ac677692854ac168a28279b82d1afabeb6ac2dd5",
+      "stored_bytes": 1836,
+      "bytes": 1895,
+      "sha256": "e4aeed75eeda90e44fb60e3c51c8b52a7007ee61f26167f36f1356f7b8443d9d"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/main.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "908f854ab9efc80f3eb35e9eade392871183fb4d",
+      "stored_bytes": 61638,
+      "bytes": 63486,
+      "sha256": "ec674465ea053126f4c41ca679681f99880786e656eaa20c4a11fcfc694558a5"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/microros_allocators.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2d1104ca4cc91b0da6f22c97a91445b85e3438d5",
+      "stored_bytes": 1690,
+      "bytes": 1741,
+      "sha256": "cf393d8c84f4f024ca92011bae878368fe55cb13be303eb3ede3e9f66c2cff30"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/microros_time.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "102217154aec9fd31e59294e316757c414687f6a",
+      "stored_bytes": 2257,
+      "bytes": 2313,
+      "sha256": "87fec4610db334b45c5a6b6f94e09098be14e7ac97536de2633bed50094fa499"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/motor.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b9a3a04f12a6aca2d2336fee4d7df9b68dcd2fd1",
+      "stored_bytes": 1600,
+      "bytes": 1654,
+      "sha256": "b1f25b6a2610ffe7f2b82810b5ace24e5e14e5327abd938e3b4ab50cc3d3a727"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/pid.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4cb7d53418a7ad90185013c073dd539ebd984383",
+      "stored_bytes": 1985,
+      "bytes": 2064,
+      "sha256": "c8adaf8f5474a2a3f1724f6dbcde8abf5393f8be234781af4214090a25c91b08"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/ramp.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "db681e83e665c43bbc6250afffdc4ac0a871ad10",
+      "stored_bytes": 163,
+      "bytes": 167,
+      "sha256": "ecf41ba19e78eedb0de2ee66d2cd00a90846629f54a421f665d7325e38a2de9b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/sensing.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "504a965fa5ff9814f4381f554307572a8d385b61",
+      "stored_bytes": 2563,
+      "bytes": 2656,
+      "sha256": "2a5fc1620fad98519afd93ac249ceea33af1f96833e3a31b4ae898bd908a4964"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/stm32f4xx_hal_msp.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dc03661646fc9c4269a8a19e3e16999c1fe95a3d",
+      "stored_bytes": 14621,
+      "bytes": 15161,
+      "sha256": "a5cbc2126123860a9897cca988a682c589b1e4d10b4d015bf04f16332861bf61"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/stm32f4xx_hal_timebase_tim.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7437ed5df4898a120bc8e4f353586fed68a48c08",
+      "stored_bytes": 4338,
+      "bytes": 4475,
+      "sha256": "76095960f10ff5a91b63343357f4549430d0531c2628702ca757188eb2e6af27"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/stm32f4xx_it.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f091ab133685585264df75fc99e053b9f36acf85",
+      "stored_bytes": 6802,
+      "bytes": 7070,
+      "sha256": "978cab29aa895ff96ad8bbc9a6040e4b34908a89f9c4be6d76f83ca56dc8c676"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/syscalls.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8884b5aad2053c71778fa066d61ddc4ec84378c1",
+      "stored_bytes": 2847,
+      "bytes": 3023,
+      "sha256": "2a18192fe02cbb0491f8fed0bc759dd7ec21547d53dc00d7ec35efbb6e1bf002"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/sysmem.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5d9f7e67f3251ac7605138f85bf03e80e3cf856f",
+      "stored_bytes": 2726,
+      "bytes": 2805,
+      "sha256": "e00be9ce9b834538f99984b02a5c6e3a1d10b50d763013fba0afdda9996a6887"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/system_stm32f4xx.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7a61e9cf7655ad16d493260dc9afc3888c67c71c",
+      "stored_bytes": 26695,
+      "bytes": 27442,
+      "sha256": "077c7d9b06d04e9fe3d60ea68f9e228edf98b2f801f80e5349a3ba1465197b00"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Src/telemetry.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "638af010660d5442833a5034d96bf4630897f1ef",
+      "stored_bytes": 1951,
+      "bytes": 1996,
+      "sha256": "25944f2c320c89af1c702e9845080e323e73f8a8b95fd6c03b3b709ee326e1e8"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Core/Startup/startup_stm32f401retx.s",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b5f41109e1ed613aa3934630df0ffa3a66c57d41",
+      "stored_bytes": 20084,
+      "bytes": 20518,
+      "sha256": "6db7b46c9d5e0d545f274d76db037c2907e1541c9cfa066c852fafbba1b8fdb7"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f401xe.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "87e4fb54a6d4be7a95c230dc975320aa22134db6",
+      "stored_bytes": 644303,
+      "bytes": 652948,
+      "sha256": "89ecba0430ebd99848bef0b3010001fb28ff577818d4df6279e367eda65ef9b6"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8e1346aefcd2e7ffe884621cfbdbf359a5d8f1c9",
+      "stored_bytes": 11928,
+      "bytes": 12229,
+      "sha256": "fbce462cc1c35dca569d04b95042862ae00590c26286c3aafc8cd4a76fdff6b1"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "15208a55650c6b8085f9b4e42cc603736420b6cd",
+      "stored_bytes": 2214,
+      "bytes": 2318,
+      "sha256": "6ba46a957d0c32196d03304b981db5be8c3969d41953a53a364ca861085277d1"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Device/ST/STM32F4xx/LICENSE.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "872e82b467048e278c4c62de79b9ed601d3bd69c",
+      "stored_bytes": 371,
+      "bytes": 377,
+      "sha256": "d65cad1327eb8dae95d0aeab71fb22505f99a3d7cd1ce2530d7d40c52aece002"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cachel1_armv7.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "abebc95f946029af684920d31314fbf8ce5b7b3f",
+      "stored_bytes": 12087,
+      "bytes": 12498,
+      "sha256": "6cdb5b324f2fd1bb5b2f47298ba6e6777e735d7cad3bb8d942cd36e2c6e65328"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_armcc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a955d4713911e6e1ca711291c52f26ca8366d595",
+      "stored_bytes": 27999,
+      "bytes": 28887,
+      "sha256": "d074534d7106cec83474b3b0a897bd2553e1a8895ecbd54f4f4fb25928066eee"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_armclang.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "691141774773f5c92147909b4f90d720d1ed6f2b",
+      "stored_bytes": 48417,
+      "bytes": 49920,
+      "sha256": "11b39b96ddc1125124762b3423a77b90dd40ea5b4582a3513830245046b24311"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_armclang_ltm.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1e255d5907f66949787589c1467d4d7ff61aa582",
+      "stored_bytes": 56021,
+      "bytes": 57949,
+      "sha256": "8621969ea669a1b230ff2125a760ef66d575c48cb45e9e457f768909abcbda46"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_compiler.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "adbf296f15a47a93e5058abddad6742bb4b9854d",
+      "stored_bytes": 9481,
+      "bytes": 9764,
+      "sha256": "869640702d811c4c63abb52206715c891a93fd03be954df5ad40d378355af3d6"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_gcc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "67bda4ef3c38dadc4471129d39eb4e870dc08fc7",
+      "stored_bytes": 63374,
+      "bytes": 65585,
+      "sha256": "3d4e265d0aa42f888385ccf073666e6ebb5ec9f834760b9da27c474e177f708d"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_iccarm.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "65b824b009caa14008b18314ef97c35060d04e88",
+      "stored_bytes": 29069,
+      "bytes": 30071,
+      "sha256": "f28119adbc81fb0e3c957c9aebe8fb423ad93634e76ead3caa2b0818d2e123ae"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/cmsis_version.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b4765f186efe577be5245b59c610056d3c54cbc",
+      "stored_bytes": 1680,
+      "bytes": 1719,
+      "sha256": "8cda7ac3ff6f0eb5e83c4fe613dd195151b24da54167f5c3c007e599a03f1edc"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_armv81mml.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "94128a1a7095c4813764b213c0214bd149566fa7",
+      "stored_bytes": 276640,
+      "bytes": 280868,
+      "sha256": "255663bc446feb00e341d682f7f78ec6f301a5c1802d856bcdd18d7552393dff"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_armv8mbl.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "932d3d188bfa0df0a5930c9df7fe1adb4bc0ce41",
+      "stored_bytes": 115004,
+      "bytes": 117226,
+      "sha256": "b5a662723f65a9fe1fbde82b83681daec28aadb78c2dc95e531d6fb6bb396dde"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_armv8mml.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c119fbf24246728c7a0e8163b564b0e27018a21e",
+      "stored_bytes": 183191,
+      "bytes": 186400,
+      "sha256": "17021c385f47945f2376fbb30f2f2e3fc28bd0f3d97eb857d212c192c54ab3fc"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm0.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6441ff34190a97ff10abe39229705d0ac132efe7",
+      "stored_bytes": 41643,
+      "bytes": 42595,
+      "sha256": "5cc53e723ee0e97455233f8dee892940209e2fff66071d66d74bab56c528b199"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm0plus.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4e7179a6146cd573f32cb8d1d96546de43d92f97",
+      "stored_bytes": 49877,
+      "bytes": 50964,
+      "sha256": "a19e24c136145b4c72630d0ab7c83a7aef010f3ba165e34c56a05057a2d9fed5"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm1.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "76b4569743a651d8c8188924c487c159ec3132a3",
+      "stored_bytes": 42626,
+      "bytes": 43605,
+      "sha256": "c243c4afb291068fe7078d2911b2f0001e78a4d5466c26728611b06147d65c2b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm23.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "55fff9950965312a23e68af03afd4db7825afdb6",
+      "stored_bytes": 121556,
+      "bytes": 123853,
+      "sha256": "b6fb9bb5faedffe8eec563550e21dc9097c9f64956258b2af51e6d4d88ca4411"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm3.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "74fb87e5c561f39588388d3bf1d5a560ee1a63f4",
+      "stored_bytes": 109529,
+      "bytes": 111472,
+      "sha256": "0fb7749ea828cad4fded65bbeefc3fd0cff1effbb7c784f7086526fd69e26719"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm33.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "18a2e6fb0343abe4dcfc99ba89e46f845d485326",
+      "stored_bytes": 189524,
+      "bytes": 192801,
+      "sha256": "d5c5fc559cbbbc1e495af4ac2ea81959bcadb35aa69ecb1c20d183c3ed9cfeae"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm35p.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3843d9542c5ab15644c2d61f38afd31c6108f3ee",
+      "stored_bytes": 189539,
+      "bytes": 192816,
+      "sha256": "e52a069ffdacdbf000ffcc6f1766f0dcdfef1bb60f5e8ca0602bcbcfd2b69fa1"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm4.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e21cd149256038244e709070864c347136d5af2a",
+      "stored_bytes": 120975,
+      "bytes": 123104,
+      "sha256": "d59a9e3ed4cf43a3c74a2e48f344d41be2b6363ef9394ea2c551052fe553a6af"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm55.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "faa30ce36a98b94a8a8243922544c980404b0af6",
+      "stored_bytes": 317450,
+      "bytes": 322267,
+      "sha256": "bf661f2b792ad123795207bafd405d6b250690c65a28232a92485d6fdbb76d98"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm7.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "010506e9fa430758fede292291be90722352f99b",
+      "stored_bytes": 138948,
+      "bytes": 141314,
+      "sha256": "a361f5ff7b053831cdbbc068eae9609cd6681414c9a95c26df582d686a2378b8"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_cm85.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "60463111897f832f1503a57ab029d8c00eb8daf6",
+      "stored_bytes": 308328,
+      "bytes": 313000,
+      "sha256": "062019526b524285bee161459f65ce7c9bf827c2ceabc4101fd150f6d80b37f5"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_sc000.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dbc755fff39b96852377304cbc0f9062bcd381ba",
+      "stored_bytes": 46562,
+      "bytes": 47592,
+      "sha256": "4ec2d6ff893658c6bb7b1c56e6256087f3a2ed1e662c226e4ba11cfaad28d05d"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_sc300.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d66621031e09b359269ef445a9126938639c93bd",
+      "stored_bytes": 108524,
+      "bytes": 110441,
+      "sha256": "4ca0e6f1fec869e4942c70028ce2f3c9ae00a65a69c35f467840af3fc3d03ae5"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/core_starmc1.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d86c8d3857ff322a57ae7c0553ff03509e265350",
+      "stored_bytes": 193055,
+      "bytes": 196647,
+      "sha256": "47978dc5bfb51c5edd09178d99c9b9163d500d48181985da4ead5a3c20d9a85b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/mpu_armv7.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d9eedf81a64c381157c7cfff6f9acfb2309ddff5",
+      "stored_bytes": 11731,
+      "bytes": 12006,
+      "sha256": "de1b5eb9ed566527b66dc06f4ecb6a43ab6800f7dac47e87c9cb42984dca41bb"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/mpu_armv8.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3de16efc86a6ff2cb269e7ef477158829d4e7351",
+      "stored_bytes": 11370,
+      "bytes": 11722,
+      "sha256": "467a5ce9d65d9b37fc32e01001ed184500d56576f303713d27b76e68dd67911c"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/pac_armv81.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "854b60a204cc96f46b30fd90802497988032251c",
+      "stored_bytes": 6062,
+      "bytes": 6268,
+      "sha256": "f3497af055e95873809e4a79420e2b08915582466cef2eb4235d8e03faa7c3ab"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/pmu_armv8.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f8f3d8935b82467b9c1d09d2b91f4fc9f07ee9bf",
+      "stored_bytes": 22786,
+      "bytes": 23123,
+      "sha256": "ef9aa2f1c5b03bea488d4b74d33db14acdc6c87e500273d68d75a6d3902a4f62"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/Include/tz_context.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0d09749f3a5066f0e061783a1e67972b72ab61a7",
+      "stored_bytes": 2687,
+      "bytes": 2757,
+      "sha256": "7fcc21fc190f6fd970390e9caaa6a86d72fd10f9edf4efab36f12aecf1a8baa0"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/CMSIS/LICENSE.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "stored_bytes": 11357,
+      "bytes": 11558,
+      "sha256": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c3b84738b8b2d0d4d44fdf87fba10e61670dc0d5",
+      "stored_bytes": 240833,
+      "bytes": 245255,
+      "sha256": "c006468890df1e5fd6ab9f378af2f5648607164a80a2851a832e1a098e5cfdff"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f7eb847b3c1546bbe5b1c775e76f56dcd9cf9d84",
+      "stored_bytes": 12683,
+      "bytes": 12980,
+      "sha256": "78f46c52267d3bb7a68349fbf02ecd9f6e2e375e3feb80ac0829a870bddcd514"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c79a073e913dc6bd23b29561db4916755c75ff22",
+      "stored_bytes": 45720,
+      "bytes": 46618,
+      "sha256": "5a9cd8e4b06ea0bda4a6f0568cf581a214461ef0fa8f15f39fa8599aa0399ff2"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8ce8484dda77cff800f032d9bb3aba84c518e094",
+      "stored_bytes": 25761,
+      "bytes": 26168,
+      "sha256": "10d9c6114a3c455342ad6e897a26adc29c03ec1c08165b4d640dc165ae4cfb24"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "76909305142c2c6f4875da2641891eabb4897096",
+      "stored_bytes": 17098,
+      "bytes": 17508,
+      "sha256": "9a63853adf125773901e75451eac8431680a4a31f9e0bf53f1f2b6a878215255"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1df0d7d07496a0fad45f052e0ce8005d558b5b75",
+      "stored_bytes": 7563,
+      "bytes": 7775,
+      "sha256": "c6f30eaa09b8a72e7f503c757f312745ec10c317d37d568500dccab9587c1a6b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7ff3836b65bf12f5d0890c62d8ba0985add7fb8e",
+      "stored_bytes": 37869,
+      "bytes": 38671,
+      "sha256": "4dc4d29c8930a5ec06b6f4b13480bed13c238d2674b3afac47e6f71b2ae25b98"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9858c741047d96466df0609c1bf88f0800b30ace",
+      "stored_bytes": 2651,
+      "bytes": 2753,
+      "sha256": "8aa0a347b502d924077675ad9bb446cf40b3a6dab47cf8a6b5a9f9e21dbfcf20"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b18a2287a1fb892603312c2cb7bd7a3aa0affbca",
+      "stored_bytes": 14833,
+      "bytes": 15199,
+      "sha256": "e786fc8c276267ec0650ab0fc5853b2ca63697131947321a4e7e7175554c3b04"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "41f77d28f19b914a2d0dbabe22a66c90cfbd569e",
+      "stored_bytes": 14303,
+      "bytes": 14728,
+      "sha256": "b0d68b1b3ef9172687986cbaab80e0bad907e08993ef1766eb5599035131a173"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5fa89db5dcc680dce56b5f44662dfb3077d8e6f6",
+      "stored_bytes": 64011,
+      "bytes": 65074,
+      "sha256": "2b6e01cf00f37574d95f15e25496b814d85b88796f58a47f9f2bef260b6c4fde"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2112e747ce76591d7752f78099b12731b669d554",
+      "stored_bytes": 2206,
+      "bytes": 2282,
+      "sha256": "b37ac28b36e597feca914f63e8046967c092d6b372e1a70ca9ab9fbf37a3bae5"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5f3d749ede93a4a3b41062f68451d9bf6a3fdcab",
+      "stored_bytes": 13687,
+      "bytes": 14012,
+      "sha256": "5829d91f2e060d30f5798dc71e4fef5d7ffa7d99da21e751ee03d527d664307f"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5e0b7cc6d7c2d0ac4e79d0cf235d69a78451ca5c",
+      "stored_bytes": 81141,
+      "bytes": 82731,
+      "sha256": "5963c4ea366cfd6de3a91792a382de6327d86542a6278592cc2b79e594c8ad91"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a7273d5ed8d28f11fe4ca5c25e2406ee883eba07",
+      "stored_bytes": 14456,
+      "bytes": 14892,
+      "sha256": "2a8a5905165b97971b44b5f0768e55ed30f28659d0bdf40dfc3e0eb9b1a34e1e"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "57fd4d93a7a9fb16b00c2bc211fd72d9ef8c10b2",
+      "stored_bytes": 15884,
+      "bytes": 16224,
+      "sha256": "3f0cac843abd6c0ae3ef9a4edc6353b6f96052f8d297bf8a474f23bdd9a1576b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2e3909ada856b4c9e2d15e1cab7c1d8698e45a16",
+      "stored_bytes": 73468,
+      "bytes": 74926,
+      "sha256": "5d271e215214b0d83307e4ca3c85a90c3b36d101cd75e26b6f4b3b98a37c59ee"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3b6213407ff9fccd8d0eb80cc3bfbc910e7c7887",
+      "stored_bytes": 436806,
+      "bytes": 443996,
+      "sha256": "35780221cccec55b0954cd47725c415304eec98a80626589ef15737e650684a9"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "53c9bf66870c9711b0be99393aa8f1be3c2c65d5",
+      "stored_bytes": 122010,
+      "bytes": 124167,
+      "sha256": "97477ceb9c7477137b2cd629bcdf3e76f020b4d068b4bda918eb209c776f5311"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4f1d01b07d9f9356bc168c5794208cb808f09fed",
+      "stored_bytes": 16732,
+      "bytes": 17089,
+      "sha256": "caba7038fd35f65d7369e2e2262ccad59b59e7f66729a322966e2824fca902b9"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e6ce82fca7d5018d8f30049d0bba42387f44a422",
+      "stored_bytes": 45527,
+      "bytes": 46436,
+      "sha256": "5d79bf1566c0767f1985fcd106412d6cd4bdecad978aa8a5b2995320191c8040"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_adc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "13f6751b2e1c218d4b62d0aff84a7fbac949120a",
+      "stored_bytes": 284748,
+      "bytes": 289530,
+      "sha256": "3d52c9dfe3ecd03b1f66003d0c8f20b850b5885b1d365f27de34978517342d9b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ce19d4d963d1dc73bed284c34daa09bdb7860e6b",
+      "stored_bytes": 99874,
+      "bytes": 101979,
+      "sha256": "dd633fe4127649dd610dd9d9841599ed554a145fdde20ae4ea085cfd5210c9e5"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_cortex.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9a183ea7557d82e75cd7d06e8ed054d77c9f7846",
+      "stored_bytes": 24301,
+      "bytes": 24948,
+      "sha256": "b7c6d00b91d1df94ee68104735ad09e1e19c5dc5d526f1b74025c831353a9815"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "055ba5f226f1a1d09e929b74bdc4f5ad88afbc2d",
+      "stored_bytes": 106997,
+      "bytes": 109865,
+      "sha256": "94f66c2401fc2753a1832fb1dd96f2cfa7ba665879ba4d6b85de5cf8e444a6a3"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_exti.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "65ab691840834f89b01152c4bac354b2e1729ce5",
+      "stored_bytes": 34065,
+      "bytes": 35019,
+      "sha256": "96329e1fc07ea1d7db3a7970af4d97a5172e29cf9be5e7a45b7a011c960a33b9"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6bee7fd15e9b53c220733732c5b2f97047cb7b79",
+      "stored_bytes": 37445,
+      "bytes": 38426,
+      "sha256": "b874a353f6075b18a7b352f8eac77497c32eff162ec0005be4c75346fdff3908"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_pwr.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ea23dc528a787a20e3f0d013631c098a9fcfc67f",
+      "stored_bytes": 31539,
+      "bytes": 32524,
+      "sha256": "187dec9842b95cf7f2a448bbb7a2c1b98ac8c8d0ea69d68cbcd5b05c4eaeb6b9"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0a6a5b9286274ebd31a007215aea57a972e90c86",
+      "stored_bytes": 341256,
+      "bytes": 348357,
+      "sha256": "e7f35b31956cc376aacf5406aceefd897ae8bc9fc9bbf164411ed30627d2c0ef"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_system.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "84ea5c4d1a32511168b9bc305d26583d410cd350",
+      "stored_bytes": 70672,
+      "bytes": 72383,
+      "sha256": "fef5ea5a5bfb7f2c4059fb2c1262d884f0f25b379a3a982ddefd81c50ed5cd89"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a11f561933535928537591725d512633eaee4671",
+      "stored_bytes": 174976,
+      "bytes": 179072,
+      "sha256": "ecd43402eb66a91d63734ee50f7eed67ebafd2b354a3069df0e6a171b90f41cd"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed83b6c6ec032f3fd1fd0c74ef52b0d49f89bd7f",
+      "stored_bytes": 97617,
+      "bytes": 100138,
+      "sha256": "7c20ff842f7840d8d5b177d1283a5cff886e3de9cf0296e188ee196e3259506d"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_utils.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "accdac7b8dc4d2a19ac0b9a69d91c614e047d293",
+      "stored_bytes": 10642,
+      "bytes": 10949,
+      "sha256": "650207da540d4d262d0a82c23b0d970c8a83bb1f36a4b2fd65388331475154df"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/LICENSE.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3edc4d14644557136d3d0bb8724362a59cea8c98",
+      "stored_bytes": 377,
+      "bytes": 383,
+      "sha256": "bdc7b0f98db4846279336431024c49a01d578a2ea1d19ec68797bbe33e718d2d"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "862ec732ee46eec100fd2678bb500bcdb5d732c9",
+      "stored_bytes": 19188,
+      "bytes": 19804,
+      "sha256": "1456812822a1bf149e34f0aeb349cf22effd67b1d848129f53b89474ccf8bb9c"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f37d00e1fda16a9aa6cc6f952771e640d7d66746",
+      "stored_bytes": 76918,
+      "bytes": 79028,
+      "sha256": "c0b96aeb571e283f4ed3f737a9d91203fda18c8766396761ceaa7e5d8a4c86e7"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9e7a66998a38159c804bd948cdb47b11882f00c8",
+      "stored_bytes": 41132,
+      "bytes": 42247,
+      "sha256": "c96e1886f304e8e23d4e3d60cce5edc2fdb73452dd3ebb5b463a57ece7ea3c40"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c3d2ba8e5aa0505f40e4694f94f61dd31b10a03c",
+      "stored_bytes": 19368,
+      "bytes": 19906,
+      "sha256": "18363923c4447c984ddda1ae1d6b3b7cf3ae4ded19933a561874dda3c69e56bc"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3dbb47766e308c7d5718cde0883f734252f1d6f0",
+      "stored_bytes": 39525,
+      "bytes": 40830,
+      "sha256": "f3da7dc31942b79a88349c7f7dd38f6b586656b47c6fc78c8283925176368763"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7167e77e3445fa79f29199d10a235a5cec9f5eef",
+      "stored_bytes": 10274,
+      "bytes": 10587,
+      "sha256": "000253cec2e4c9e0678add30a7b01f854b27f4271cd3124f43023b993eec54ea"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3e46312297bc7a18bc4a0e472cc0c10cc7e3cb2d",
+      "stored_bytes": 15072,
+      "bytes": 15625,
+      "sha256": "1150dcd5b4ef4dd5c7c99af54272b7baf1e89054accf6887ef7526d400c24056"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "808949ea2d9bb5c4315df5c78b298463026d810e",
+      "stored_bytes": 24084,
+      "bytes": 24860,
+      "sha256": "6803e334866857361fbab3a1ad6746f4ad6172fb6e325fcb2bd44cbcae67cff2"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "839c91b121a1c344dcdf4a62f6e3a58d7b3631f6",
+      "stored_bytes": 49826,
+      "bytes": 51170,
+      "sha256": "942c5264ade5416b321f5ac78dc8d93656e2fdfb048bee12710aa94a4fc4f06e"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e6ab3ac863bebd8cf17bd33f58556fb3b22e474d",
+      "stored_bytes": 5965,
+      "bytes": 6137,
+      "sha256": "d4fbfc99a7f5298bd59080c6a5847169850ac7af3125986b1a9bcf6f058d1c55"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b3ce9bbcbe5d2d910cce40692663b8f832fd7180",
+      "stored_bytes": 18844,
+      "bytes": 19377,
+      "sha256": "72d8f3cb23a396cdbf9183c5cea2a0c00cfa0336def3736652480c4491f38788"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5ccde6489e2405b5b3a2347f01364fd831bec0db",
+      "stored_bytes": 21984,
+      "bytes": 22582,
+      "sha256": "89ea9ba1d4d0d40b21a7094935bfb8ce2a9b90df4d742f5d04a51e1d7bbc8d68"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "77f9c35b1604b87a849c93bac9f16b7aaad1213f",
+      "stored_bytes": 22773,
+      "bytes": 23373,
+      "sha256": "fc8a26ad3a0f8359817c1b08c68af50b9f7905a69c44e4599225eaa53a66e856"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c18fa09b202e256947b0aebbf0ce315d351e722f",
+      "stored_bytes": 42493,
+      "bytes": 43617,
+      "sha256": "13811ad463cc7f065e39a98a2c3af00f878f2de6535407fff1b5a97fd569525c"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "04317181b80b72c9f0e4a91a035212ca830aaf4b",
+      "stored_bytes": 156313,
+      "bytes": 160146,
+      "sha256": "51c15df04a3bf41d372c6f1988e6298af7990c473ffa0396820168fc6a19d949"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f056ebf24e5984aa90316466fe6140be8d126b4f",
+      "stored_bytes": 244117,
+      "bytes": 251746,
+      "sha256": "5d9f7c06f7a06ac797cde196ed6ccfac67fdc034a3eb2770c2df40008e29490a"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "889f8fb9a76c3d7b28d254c092cd06a9fb8dadcb",
+      "stored_bytes": 81598,
+      "bytes": 84008,
+      "sha256": "b3f85b80eccc5b00f5df119711c5dc8b93f7d297490a951aa600a971d28d6f6e"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cf6d201ba4562904a911c808bb909eb029c8dfa7",
+      "stored_bytes": 136921,
+      "bytes": 140728,
+      "sha256": "94dddd799cf2a02835070558faad3bc04c0b3ce96166e15b2bf7e6575148cb51"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_adc.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cdb750fe6f57130e4346bba6df2c503ddb26bd51",
+      "stored_bytes": 42704,
+      "bytes": 43626,
+      "sha256": "767fe798f30cb2c8739e2b6f91379c318abb2889cee0d81ebf977807dbdbf5d6"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "711408a52a1d8a1940b94605d215d257680cf29e",
+      "stored_bytes": 35893,
+      "bytes": 36739,
+      "sha256": "9f18b2e616411def39b415994b7fbe8e782a185e045c894ad2645c1ab7e83100"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "69ac328cabd487b82f3dc5d011f8041ce27fb4e8",
+      "stored_bytes": 57969,
+      "bytes": 60451,
+      "sha256": "0dd9ec29eb5862c4520eede87b05e063a4c80223555140c0187e80f97ae9e8aa"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9774cc7b59c6708bd8985ddbf91f61745e53e9bd",
+      "stored_bytes": 35134,
+      "bytes": 35868,
+      "sha256": "f116a1a3f842194aabbbeddf3d0f9f345ab7d35d4de7be0f04af289f9b1fdfc8"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cea5017eeb3f1558488d6941b2ef724b0e5169fa",
+      "stored_bytes": 2395,
+      "bytes": 2458,
+      "sha256": "eed1c836ed2f0cde7d41a93da7e7e208c539d59162e872351526e1ddbd56b1b3"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c125e2a5b6d0633505a85e1fd1aec6ed41c0a046",
+      "stored_bytes": 12812,
+      "bytes": 13122,
+      "sha256": "3ddb74193daf32483caee33e31a3ef0d40703e909e0e41e896839ccf37edcffc"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/LICENSE",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2ce4711898ead34f160928a1632cf45d6c8376ea",
+      "stored_bytes": 1101,
+      "bytes": 1119,
+      "sha256": "49678287e48228d68af25ed82841491552b0646e31a8080165758fa72b67105a"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/croutine.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9ce50030d3ffc1f7801f92cd35fb5073c39a8670",
+      "stored_bytes": 12824,
+      "bytes": 13177,
+      "sha256": "e31cd1c9c280c919a92edc28885e9bebce589d4cfab71cefab832a73683200fb"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bf4ec246a84ca5a97b7d8f62e987005040e717ce",
+      "stored_bytes": 26038,
+      "bytes": 26791,
+      "sha256": "a72063c3977fad098a87a5430e04e9fc5b892d703e01fbe09ea907f67aacf20e"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ceb469a7246450800088949f0d6923336b498fa6",
+      "stored_bytes": 42752,
+      "bytes": 44047,
+      "sha256": "b7a81501c3f4ff9537df5c9a5e0231f37638cdc8324965ae10064128fded840f"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/StackMacros.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "56439917f0880dcfcbc4ec8a72edddb249317cb5",
+      "stored_bytes": 6083,
+      "bytes": 6216,
+      "sha256": "c27d1653d2f7f34292387cab8a8b074426cc1ef73aeaa27663d56ba634f7f8ab"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/atomic.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ceca69609b177e896ecf63f2c165768e18ee64ab",
+      "stored_bytes": 11851,
+      "bytes": 12265,
+      "sha256": "b74ab6f4aae9a397565adb5f14c9d8e33b9f782a2e35f77535af751413ac68de"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8d7069c0bd447c585e714c9d287031d35a85119b",
+      "stored_bytes": 25818,
+      "bytes": 26538,
+      "sha256": "8df4c5eec7eb30262f09b7c47fc2eb0534a27721293b0d260a3398846494f9ac"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "21657b9dff83a0521ba5dfec6cddb6232513e046",
+      "stored_bytes": 7295,
+      "bytes": 7574,
+      "sha256": "382f8a7a0e00240fb69911dff8d8515248beb9dadfe77c22c4e5544f49cc76eb"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a87fdf374e15e62ce4d3738220a1c4329bfe561e",
+      "stored_bytes": 29678,
+      "bytes": 30435,
+      "sha256": "3b9cbd64db721c4317544700fff4e42ac68d989f71b7d610b31087bb19175839"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/list.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a3e3024924e15c590a1b905a17741cbc0a584352",
+      "stored_bytes": 18159,
+      "bytes": 18571,
+      "sha256": "f9b239f168976f7b167e054fa72616826f55ae4d74d76b87c9e70b2df079363f"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/message_buffer.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0c3edb9c76d37d7b537016dfa85e417f10f05b2f",
+      "stored_bytes": 37401,
+      "bytes": 38204,
+      "sha256": "504a77558f13b66fd1eec5adf4d81e274f0b54c12880424833c24f577be0800a"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_prototypes.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a21b7a668a92b32ebc10f21697bc0ccd58dddb2e",
+      "stored_bytes": 13874,
+      "bytes": 14034,
+      "sha256": "3fafd21399ef619a55b2f8112750d750685c8ae1cb458363d21ee37a105ac6e7"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5f63d4f2d12623e56930d7bf45ad657fdd42e97c",
+      "stored_bytes": 9216,
+      "bytes": 9405,
+      "sha256": "c1fc47acdb79efb0fb8a0fb8a169ae4423fdc3a6d820b2f81d49e8e077c1ed48"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/portable.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a2099c33dd3c1e5390cf883676f2a11b9dd4fc2e",
+      "stored_bytes": 7943,
+      "bytes": 8142,
+      "sha256": "39795c8dded505f24f53646ecd8192251851c74f366d2a5b0aae3fbfa68c191b"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0d95130b60df9496eea29ce4847045c1214e93da",
+      "stored_bytes": 5627,
+      "bytes": 5751,
+      "sha256": "399814721d9735e91d74ca07be3974edb20639acb46a6792230ff9f61f67b353"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/queue.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "52ccca551ea392627bc6de992601b35c0d05a3e8",
+      "stored_bytes": 60107,
+      "bytes": 61762,
+      "sha256": "39d58a203f1b67fdb1099293914a2af9722d223586cfc5ff06e230e047919dea"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "787c791272483dd7094dcad769de6d99dc7a2164",
+      "stored_bytes": 47151,
+      "bytes": 48291,
+      "sha256": "b9b2ff28a0c80fa21443690bb28de64c8b9451cccd57e484de0bcf02fc367575"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b5bac0836e60f8041acecce632a3d0fa22fb4a7a",
+      "stored_bytes": 5836,
+      "bytes": 5965,
+      "sha256": "7d1d30b6c9ae34bebb26b14402f78a59a35ae826f460a1ad28534c9590b32151"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a8b68ad6738e595aeecc38b5b01b9a81d4e146b8",
+      "stored_bytes": 37648,
+      "bytes": 38507,
+      "sha256": "0607fcca1927ba782a29a3814481d69db3569e6e53a68ebf2c01f5598a3af2b8"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/task.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b0cc60b6e0af6a695341d0a46bfcdfe0345a229d",
+      "stored_bytes": 105243,
+      "bytes": 107786,
+      "sha256": "830990f7b17b8e0ce3bdb0a7475d2cdc7d659eafff16b88a855c84c06a7a2a3e"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/include/timers.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "307ea1f98d41d9b78732471073b44728520b270b",
+      "stored_bytes": 60173,
+      "bytes": 61482,
+      "sha256": "7fa62f648014533ce5bd8da1775ddd814cbf208f9af7c748a40bb8b50a8e8912"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/list.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7618ee8b864cf54e319792e1a70fd9e77f88d659",
+      "stored_bytes": 8277,
+      "bytes": 8475,
+      "sha256": "e735517f308fad5dd77d03b6858c16bdbc937bb9d0754735849fc7799ebe2b59"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "89a912c086c75f90b9bb40f23002d6edd3ad0905",
+      "stored_bytes": 29442,
+      "bytes": 30217,
+      "sha256": "89f24a509ec85bf502724334c2607eeb7a432e1f26afbc9b7291254b8f7971dc"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d0a566a7c7b273827ffe58d6446df31109b536d8",
+      "stored_bytes": 8263,
+      "bytes": 8506,
+      "sha256": "356ce2ec084883d8fc41d380910f828aee559f140e877629974752ea26a89792"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "eaf443f4a5611d7ccd5c2c907c6766522e993409",
+      "stored_bytes": 15642,
+      "bytes": 16134,
+      "sha256": "c697b88e48e9906a19cabef187e5797a5a45009144f9e473262752c86a5d2c50"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/queue.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b3203b806e0a6af14ccd4a4fc54ba2b7294ee162",
+      "stored_bytes": 93655,
+      "bytes": 96600,
+      "sha256": "06a153c1ce111213af32dfc8797bd2e5c7819e264dfa338b4049f058dc1edb11"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7ad5d54abbd4bdb0f8acfa53d1bc9c2461db94b2",
+      "stored_bytes": 42465,
+      "bytes": 43728,
+      "sha256": "4376714fecad0f72dc4c8b45236591a7e0ffe24dd018382f56e8b0dfc2230b28"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/tasks.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f6a6a9b42fd4f596a8336a48672d0900571f733d",
+      "stored_bytes": 173337,
+      "bytes": 178647,
+      "sha256": "8cb1eabe18f130b2b8980e880847f773fb12a4071c763d26c51624223b32a3a4"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/Middlewares/Third_Party/FreeRTOS/Source/timers.c",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "00200b8f6375c3e9ee46640485c3eb077806da43",
+      "stored_bytes": 40088,
+      "bytes": 41215,
+      "sha256": "0d16405e621a2c4b003b5f0324b9713cd4865364133df6f742f482a6b2dbc773"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/STM32F401RETX_FLASH.ld",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0dae5e3a2ca1f2f5419b39a4945c58b8ee6cdcee",
+      "stored_bytes": 5339,
+      "bytes": 5527,
+      "sha256": "f0b8dd6665449327f9407589842409e595387c1f9072d37a16f1fc7f82b9f6e4"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/STM32F401RETX_RAM.ld",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ae10d83e120f3e7669d499425a3bad89c512c146",
+      "stored_bytes": 5332,
+      "bytes": 5520,
+      "sha256": "329c76a7e30afe30f9bffa80c573f2fd2140b3eed375e8645bae95d07f80e4a0"
+    },
+    {
+      "path": "STM/STM_Firmware_AMR_v2/micro_ros_stm32cubemx_utils",
+      "mode": "160000",
+      "kind": "commit",
+      "blob": "231fb1cf15f45f8752f0399147707d2021236648",
+      "stored_bytes": 0
+    }
+  ],
+  "excluded_tracked_count": 131,
+  "lfs_paths": []
+}
