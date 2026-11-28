@@ -1,0 +1,4505 @@
+{
+  "source_commit": "7299c76f633c3a4585887e20a6eff3e21c9a2408",
+  "base_commit": "02055a44b293c2c06f5ecc3b0e56ad19e58e4fdf",
+  "files": [
+    {
+      "path": "CAD/1 Assembly/AMR_assembly.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cbb54c7acfa1bd5f43d95e208b1f79b2dd7033f1",
+      "stored_bytes": 133,
+      "bytes": 62338560,
+      "sha256": "3d8e29bccc3b73f35ca67f219e51a8080f8ce595a523f6cf3c6c7500d1a2c263",
+      "source_blob": "3fe53e18fcbc77e31f93b1d6a4296a43d21a7288"
+    },
+    {
+      "path": "CAD/2 Sub-assembly/PCB enclosure.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "99c937731a8e859995b41fd8313fd8d97ad79db2",
+      "stored_bytes": 6301696,
+      "bytes": 6301696,
+      "sha256": "53bc18400a95a644363a33625b54a66729445f660e028a25c59cb52f0f7361d6"
+    },
+    {
+      "path": "CAD/2 Sub-assembly/PCB enclosure_v2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "467eb00d57d35ba80e05f0e83e557eec88072b9e",
+      "stored_bytes": 8031232,
+      "bytes": 8031232,
+      "sha256": "bed7afdff05addb6e9228750c4ea11e369f5906d0b304eb467e55db3d25263cb"
+    },
+    {
+      "path": "CAD/2 Sub-assembly/PCB enclosure_v3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cc0d1af3ed54cc505bebf818f5f8ea3fb451df4e",
+      "stored_bytes": 15635968,
+      "bytes": 15635968,
+      "sha256": "6e044e5f706361ad6d4175623bb93c6c8bd99794ae38303cd685c315dab8b8a9"
+    },
+    {
+      "path": "CAD/2 Sub-assembly/sensor_subassy.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "00858839ee572ff49422ca958a7957a3621bcc62",
+      "stored_bytes": 717312,
+      "bytes": 717312,
+      "sha256": "09ed9b13b1d7ce4a69b4b0e92a93771692c719cae4cf133e2bb7760837f65028"
+    },
+    {
+      "path": "CAD/3 Parts/AMR_base.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f96c3f169400b2c798759de9caea335f6d0d1be7",
+      "stored_bytes": 116736,
+      "bytes": 116736,
+      "sha256": "020f5013e6f686e9a6a016a0365403d711bacf87d6f8756cea3f9fc7a6c1401a"
+    },
+    {
+      "path": "CAD/3 Parts/Base_MDD20A.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0c8dd5a29008149f07a0682bbe9814633fe808f2",
+      "stored_bytes": 147968,
+      "bytes": 147968,
+      "sha256": "702fefe2a86f97ee9aa3c5f3ef4eaef11562e0714471fdcca574145302b26994"
+    },
+    {
+      "path": "CAD/3 Parts/Base_ST_nano.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c2f178b1db89a9635f53257a0d7092a655bcfe90",
+      "stored_bytes": 174592,
+      "bytes": 174592,
+      "sha256": "5fb2abfbcf3c18f2b940513cd1dbe22b0e2984b58a5bd11f38fb4f3acfd95bbc"
+    },
+    {
+      "path": "CAD/3 Parts/Battery.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "75700ddffeea63e55d515c7204cb74020523211d",
+      "stored_bytes": 67072,
+      "bytes": 67072,
+      "sha256": "5ba93259418c315319de58bad4d0da67daf8b832f61a92fea65fd126e1526147"
+    },
+    {
+      "path": "CAD/3 Parts/Bottom_Enclosure_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "905795e450ffd91e27e77692bfc3b8a82b58c619",
+      "stored_bytes": 97792,
+      "bytes": 97792,
+      "sha256": "c190c0678411140bced87fca622ac8f8437428ef9068ca87c84a266963f55238"
+    },
+    {
+      "path": "CAD/3 Parts/Bottom_Enclosure_1_v2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ce34636c57e5c7b2e3e7aa335b153e6a16b245bf",
+      "stored_bytes": 186880,
+      "bytes": 186880,
+      "sha256": "45adcecacdf63bd1a0d605a18fa232c120b54a08e800cf104a59136fe038c1b9"
+    },
+    {
+      "path": "CAD/3 Parts/Bottom_Enclosure_1_v2_MIRROR.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "04340ce70a6a8dfd3340fb2805434886ff8d1a40",
+      "stored_bytes": 201728,
+      "bytes": 201728,
+      "sha256": "8520f294c900656c1522fcd3099719b217f845e6492f716b83774c82fbab018c"
+    },
+    {
+      "path": "CAD/3 Parts/Bottom_Enclosure_2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dac4f34d81e1b14106079df794d00bc48ae5f7c1",
+      "stored_bytes": 116736,
+      "bytes": 116736,
+      "sha256": "0f87213e1d95995e72141652e8a38f9ba1b78184849d19bf5f6c06d456347d0d"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure cover.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f9b06a4256b8ebc548547785454d3b8ed5399787",
+      "stored_bytes": 134656,
+      "bytes": 134656,
+      "sha256": "0e1eae42e519a782d57b89ff80652c1dd7d236c5930bd5dac308cf5cd5a38cbc"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6604a68346fc7d6bf4ac8235a9e2faca0691ef96",
+      "stored_bytes": 71168,
+      "bytes": 71168,
+      "sha256": "463f0884d23c332ecdc1e01a13cdca3b4f8e53a008502bd4ecc0e018c90e2488"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e600a26299eb8a6da90c475a67bd7e82cdf0e3e4",
+      "stored_bytes": 358400,
+      "bytes": 358400,
+      "sha256": "97d993bc19b64a3ad1f2f9d6ac59cf135ed2755c29614ee99c4463505c20f426"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6e37df0b118204ac6cd266a7a83f383dbd7ee9cd",
+      "stored_bytes": 159744,
+      "bytes": 159744,
+      "sha256": "efe57080f6b4d6fc2cdb651486f1087669a1577757c63e115978b60e7bbaf819"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "05f5e60a0eb56a832b93346818cc4202b8a8d001",
+      "stored_bytes": 159232,
+      "bytes": 159232,
+      "sha256": "79c935a49e6139f89224f89836c5f9764335fb953dd5e6b06872d3442106b8fa"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_4.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bad80710fad48c78745914671b9e389731475c33",
+      "stored_bytes": 121344,
+      "bytes": 121344,
+      "sha256": "a321aec1695c7e2b77280211ec5018421b2e33678a413c0e533a52a6665b074e"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_5.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "61fdb05957644468363d48a4f6a116192b6b751c",
+      "stored_bytes": 121344,
+      "bytes": 121344,
+      "sha256": "b52b3595da154644a53ce8ea8281d8f5d68934ed370246068a27c509926b1baf"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_6.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1a60dc5f20dbf96cbe9322dae01d63d6eaff82f9",
+      "stored_bytes": 213504,
+      "bytes": 213504,
+      "sha256": "3afa09c6c0834eb991dacf7979ed271bb02f701659411637163cef598cc07892"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_7.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "68e55d27d80e8805e410a697bba9e2e7f4d6e49f",
+      "stored_bytes": 166912,
+      "bytes": 166912,
+      "sha256": "53accb6e3e63b0df01f531d676af0f8ad7be323155fb0276cb6fc0ff980128ee"
+    },
+    {
+      "path": "CAD/3 Parts/Enclosure_Plate.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "333f95f54ded8890f950c8fe9708d0ed23945245",
+      "stored_bytes": 358400,
+      "bytes": 358400,
+      "sha256": "33df9dadbbe9d34d7ee9f55594d45ce6d307907cbb0074b14bca716c2efa25a8"
+    },
+    {
+      "path": "CAD/3 Parts/Encoder.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ee499e2cf1f2435ffbb5187cb470c7f7c023e9d5",
+      "stored_bytes": 79872,
+      "bytes": 79872,
+      "sha256": "0a1926d0e725b64e549411cf5463cd4fac624073b471d1d2441330177f68d2e7"
+    },
+    {
+      "path": "CAD/3 Parts/Frame_member.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "15a595873a82e2a605e2e0523845e8af18288d77",
+      "stored_bytes": 69632,
+      "bytes": 69632,
+      "sha256": "0adb59be4dcae424d33ebd62024dd232729fb700d14e50f5b423ba9a2d662190"
+    },
+    {
+      "path": "CAD/3 Parts/LIdar_p1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "490c9b4bc055db67279408b2e12e4e7f03c61c38",
+      "stored_bytes": 67072,
+      "bytes": 67072,
+      "sha256": "63698f8fb44dcd419520e3aa3a566f4d767bb8d7f23021c2a9dbc9fc45b1366e"
+    },
+    {
+      "path": "CAD/3 Parts/LIdar_p2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "429e25c6f949f136dd51b385d881d46c0ea54cc0",
+      "stored_bytes": 81408,
+      "bytes": 81408,
+      "sha256": "098b21dfa3526adb3554e29140aafa4383cbfc66a2ff84926cd61a6f767625a8"
+    },
+    {
+      "path": "CAD/3 Parts/Motor.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "41a4649c8b617fb77f3f9c18d9fd2935de925205",
+      "stored_bytes": 139264,
+      "bytes": 139264,
+      "sha256": "944e5bdce00c2048a4bb21d01e07d8ce5c11d387e9465f56afd3aae58ce0be38"
+    },
+    {
+      "path": "CAD/3 Parts/Motor_mount.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "83e2dace1d66ec418b5fc05bdf1c71361296f301",
+      "stored_bytes": 103936,
+      "bytes": 103936,
+      "sha256": "ffa0484c355011ca130e5e41a9c8fd2715e3ee4f34216bad9783df2f2d3165ca"
+    },
+    {
+      "path": "CAD/3 Parts/Pulley.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cabce02f6f87b19f8609a064fb0827ab4eb76cef",
+      "stored_bytes": 96256,
+      "bytes": 96256,
+      "sha256": "a8c68d718f2d1ab99e6f2112d73427e6a6a38c520349316d425af6a783152db7"
+    },
+    {
+      "path": "CAD/3 Parts/SO101 mount.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ad262c4ea70987660e416b883d7bb385206d61a9",
+      "stored_bytes": 102400,
+      "bytes": 102400,
+      "sha256": "f93c74abbfc49f9507dc130d51f19a3ce555b321bdbaac20513cbdd0095a2c8c"
+    },
+    {
+      "path": "CAD/3 Parts/Spacer.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "813861aec836fbf1f6da0e3c73872f4706cf6b62",
+      "stored_bytes": 76800,
+      "bytes": 76800,
+      "sha256": "cb05bf7cca3ece6727329a769566436db3a272ca1c4e0038e990a05a60a2e642"
+    },
+    {
+      "path": "CAD/3 Parts/Wheel_Cover.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1caff4ad9e741524d8b3e85342725131a2dacacd",
+      "stored_bytes": 162816,
+      "bytes": 162816,
+      "sha256": "d586b0fa1e45aa4926c6d7c416f11a1dec151b4f76131a7a61b60fbef1f7d712"
+    },
+    {
+      "path": "CAD/3 Parts/Wheel_rubber.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5550ccba400b031531ac64b45f8530c185ef04d4",
+      "stored_bytes": 91648,
+      "bytes": 91648,
+      "sha256": "0eabe43b47a3f2f5ce0e854784df31cc2b5c958b950a36243261a8967d4af9b4"
+    },
+    {
+      "path": "CAD/3 Parts/camera insert holder.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "328ffc5db09e247c8dbdb434be3834d8c3609cb9",
+      "stored_bytes": 64000,
+      "bytes": 64000,
+      "sha256": "bf26018013018f0618e4342ffa8ba4d4b19cb1809142f3531173fcc6fad5ef9c"
+    },
+    {
+      "path": "CAD/3 Parts/current sensor.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7ed19501186394cf67300f95ccbecc56fd209614",
+      "stored_bytes": 185856,
+      "bytes": 185856,
+      "sha256": "33a64e295c1ef089564ccf5bfc6afb5037e29e000abdb6bf85fc8df6eebeee7b"
+    },
+    {
+      "path": "CAD/3 Parts/layer1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b80dc60d0c57a76bac01c8d74edcc80f3c5136e0",
+      "stored_bytes": 59904,
+      "bytes": 59904,
+      "sha256": "c25cf0e5e7df16d5009de54ef5091a9ac1979bce4efdc5b21b9f2da57709661a"
+    },
+    {
+      "path": "CAD/3 Parts/layer2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "887f51fd6a1ce0a06f17eca8a886059b905c0629",
+      "stored_bytes": 65536,
+      "bytes": 65536,
+      "sha256": "9f80642176aad238ba7a1f024068900bf8acf5f4acecb270dcc32dd48a364feb"
+    },
+    {
+      "path": "CAD/3 Parts/sensor_cover_ultrasonic.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fcebe0cf7c85b2d36c9033bbcc7b0aa6a9613ca8",
+      "stored_bytes": 149504,
+      "bytes": 149504,
+      "sha256": "e3215ae21d31da01859a66b01c7aaa87fa0b82d8cf155c2a42fffac1bac725c0"
+    },
+    {
+      "path": "CAD/3 Parts/sensor_cover_ultrasonic_2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "df1c28e7c36aae6d381315bdfabd13fcede2c215",
+      "stored_bytes": 144896,
+      "bytes": 144896,
+      "sha256": "f93e846d6426ffd25cd36722be43dd7abfacc74f4872487caccda25bfbdff59f"
+    },
+    {
+      "path": "CAD/3 Parts/sensor_cover_ultrasonic_3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5930c698eea1fd00b831a28b332f89309d7c2d67",
+      "stored_bytes": 115200,
+      "bytes": 115200,
+      "sha256": "54aaa85796ca669089a8d1b0556aacd0412674f5a86a11d395bd9d7e87cde657"
+    },
+    {
+      "path": "CAD/4 Boughtouts/40 x 80 mm Aluminum Profile - 200.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "81884a6da3f981b46177d1c101f0b0bc9e29e2e5",
+      "stored_bytes": 538112,
+      "bytes": 538112,
+      "sha256": "8e28f73c7add0888c02f687a984f160512d1ff2e43c466450947da652ee0aaca"
+    },
+    {
+      "path": "CAD/4 Boughtouts/40 x 80 mm Aluminum Profile - 200/40 x 80 mm Aluminum Profile - 200-01.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c1b116557ab3cbeb1c35d6de1f43e0b2fc64f55c",
+      "stored_bytes": 523264,
+      "bytes": 523264,
+      "sha256": "af2ac935eb1637f85217bd99772ad9b6998278438feeb4db4c41aed2fa5029b3"
+    },
+    {
+      "path": "CAD/4 Boughtouts/LM2596 DC-DC StepDown Converter v1.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "075ba4b51034b53fe5d76358925ad175ab0163bf",
+      "stored_bytes": 4116242,
+      "bytes": 4116242,
+      "sha256": "185adf2526c3024b5aa94d9b372e34887a3896ca69fb96543fbda32a1e52c478"
+    },
+    {
+      "path": "CAD/4 Boughtouts/LM2596 DC-DC StepDown Converter v1/LM2596 DC-DC StepDown Converter v1/LM2596 DC-DC StepDown Converter v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0cb8797954825d3c484adace89b06664043aae9d",
+      "stored_bytes": 2439680,
+      "bytes": 2439680,
+      "sha256": "ab25cc6570df8dfde2a0be0a16bc2d3c340af3fa7252457030c23f352655f01d"
+    },
+    {
+      "path": "CAD/4 Boughtouts/MDD20A CAD/MDD20A.IGS",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "10c863927e6344ec8275ff14be5405ca87946bbd",
+      "stored_bytes": 14790033,
+      "bytes": 14972626,
+      "sha256": "5ce953ec0e1accdad1fe8b55f7ac3f41596ea481d3749708bc97091e59bbc296"
+    },
+    {
+      "path": "CAD/4 Boughtouts/MDD20A CAD/MDD20A.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a7e337bf24ee510db707f94add9e15f887d7fb56",
+      "stored_bytes": 6424575,
+      "bytes": 6424575,
+      "sha256": "e402a91de61d67e1c2b626d0ef5541a64a7f69d80e6fbe18a569adcbac9368f1"
+    },
+    {
+      "path": "CAD/4 Boughtouts/MDD20A CAD/MDD20A/MDD20A/MDD20A.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7f1ebe60a9eabbd09eed207c4ff4e77fb2109c56",
+      "stored_bytes": 2753024,
+      "bytes": 2753024,
+      "sha256": "0c766a6be14f3bfb61b3666b7565c9e0347de4c7f9d8dbd3eafa7521ea0db226"
+    },
+    {
+      "path": "CAD/4 Boughtouts/NUCLEO-F401RE--3DModel-STEP-56544.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8291187e67a95fa0845219021f99bef517790f3e",
+      "stored_bytes": 21627176,
+      "bytes": 21627176,
+      "sha256": "071c9ea8bda443ce7c3515e3c544e47fb2ed28859572525532072541f8cd3fe8"
+    },
+    {
+      "path": "CAD/4 Boughtouts/NUCLEO-F401RE--3DModel-STEP-56544/Arduino UNO R3 screw Shield v2 Left/Arduino UNO R3 screw Shield v2 Left.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cc49a921654976153b79d51415f0a2fae314c155",
+      "stored_bytes": 3649024,
+      "bytes": 3649024,
+      "sha256": "33ca76b8790fe15961a18ea39f9daa69ab185d8f08d016c9f5547607db80f3f0"
+    },
+    {
+      "path": "CAD/4 Boughtouts/NUCLEO-F401RE--3DModel-STEP-56544/Arduino UNO R3 screw Shield v2 Right/Arduino UNO R3 screw Shield v2 Right.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a1cdfaa25b81defa6a22662c8ff351c288481079",
+      "stored_bytes": 3356160,
+      "bytes": 3356160,
+      "sha256": "2fe5ac7d2371e68058e892638feaea5ab2671894327b57aee6295bbe807f17b8"
+    },
+    {
+      "path": "CAD/4 Boughtouts/NUCLEO-F401RE--3DModel-STEP-56544/NUCLEO-F401RE--3DModel-STEP-56544/NUCLEO-F401RE--3DModel-STEP-56544.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "43548389ace652371ae24f2be1650eb7b20eb99f",
+      "stored_bytes": 5568512,
+      "bytes": 5568512,
+      "sha256": "7d406dae892c9d531e018a3e935b18926103666b4f741260848ad33cdf8f09f6"
+    },
+    {
+      "path": "CAD/4 Boughtouts/P3766-P3768SKU4-P3767ENVELOPE.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d9c01a4941d3417d577ebd7b5d0c1e40b120188f",
+      "stored_bytes": 133,
+      "bytes": 74004141,
+      "sha256": "02dafef626d5ac6ee029d1ead431d6096c27c7c51fef6b49d5189e1765fb9d2f",
+      "source_blob": "dba4aa64478440d99f5df02dfc46a3975991f811"
+    },
+    {
+      "path": "CAD/4 Boughtouts/amass-xt60e1-m-1/AMASS-XT60E1-M-Male [New Versioin].jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f494ca8f7c445a81673b06c85c3b330b2e559eb7",
+      "stored_bytes": 56564,
+      "bytes": 56564,
+      "sha256": "355e40154cc9da4cb64e0627882764ebf72d1bbfa205a9d3185f16477164699e"
+    },
+    {
+      "path": "CAD/4 Boughtouts/amass-xt60e1-m-1/Amass XT60E1-M v4.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b99599d257be8cd0d32e55c7be99c240c3ad79cf",
+      "stored_bytes": 2478084,
+      "bytes": 2478084,
+      "sha256": "fccccb3fcee09e2298ac3aba66a0e8d2779ee5b975327dc51373f04db0aa2916"
+    },
+    {
+      "path": "CAD/4 Boughtouts/amass-xt60e1-m-1/Amass XT60E1-M.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4a640fe0ae0a388f30a0afa8dd684fb6ed6b6412",
+      "stored_bytes": 174564,
+      "bytes": 174564,
+      "sha256": "21914e57cd788bb5409bf2aa081491d3de7f3f815144781c59340dcf33595d18"
+    },
+    {
+      "path": "CAD/4 Boughtouts/amass-xt60e1-m-1/Amass XT60E1-M/Amass XT60E1-M .f3d",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "be15e38050b86833426620a5066d69fa084c361b",
+      "stored_bytes": 744975,
+      "bytes": 744975,
+      "sha256": "5c0dbbf5ddb3f21e92579f6034df1ae642bfd55949b90b5def761c8e427f6ae4"
+    },
+    {
+      "path": "CAD/4 Boughtouts/amass-xt60e1-m-1/Amass XT60E1-M/Amass XT60E1-M .step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9ada10662689bee16965be960fe11ae1a01ff0c3",
+      "stored_bytes": 717590,
+      "bytes": 717590,
+      "sha256": "9faab2fec725cb5ace8d75644968880806b10acb090b6e154de8513bd042d6b7"
+    },
+    {
+      "path": "CAD/4 Boughtouts/arduino-uno-screw-shield-1/0467bda1-4859-41b6-84f7-e0f14bcb8b81.PNG",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "73ae80495e6e6f09bde10dc358ac7bec9adcfa17",
+      "stored_bytes": 1891326,
+      "bytes": 1891326,
+      "sha256": "4d9db6e0c15b840bd31147b50922b7d46a8669db5139887ffe3d842f9e67f60e"
+    },
+    {
+      "path": "CAD/4 Boughtouts/arduino-uno-screw-shield-1/Arduino Uno Screw Shield.f3d",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6a8fecd3e18d9ee361f1643999bc94bff2b4067e",
+      "stored_bytes": 3071406,
+      "bytes": 3071406,
+      "sha256": "ce195b35807d4dd034fa4493739f95d7adfec9dd79da6a4f558604718cc83387"
+    },
+    {
+      "path": "CAD/4 Boughtouts/arduino-uno-screw-shield-1/Arduino Uno Screw Shield.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9aefdca7e0d934c59cf785e338f634894cb2213f",
+      "stored_bytes": 5456237,
+      "bytes": 5456237,
+      "sha256": "c2b5718370dfc648fc56d1d9004ea3ed71e9c4b963ebed6bf22c7d0a43c7bcf9"
+    },
+    {
+      "path": "CAD/4 Boughtouts/arduino-uno-screw-shield-1/Arduino Uno Screw Shield/Arduino Uno Screw Shield/Arduino Uno Screw Shield.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "aaac4a7984497602e4f41a540da1c1689f875288",
+      "stored_bytes": 3769856,
+      "bytes": 3769856,
+      "sha256": "dc6393af725f9cb8886c4996abfdef41cea3baaa4fd1873309c374f07664b488"
+    },
+    {
+      "path": "CAD/4 Boughtouts/arduino-uno-screw-shield-1/Arduino_Uno_Screw_Shield_2020-Apr-12_04-04-14PM-000_CustomizedView19579382363.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e8ab2dae98489bd2f5926f7d16649d824c43e9dd",
+      "stored_bytes": 619597,
+      "bytes": 619597,
+      "sha256": "904d8004fe77d4fd9e1d84760f7b52d2542b43a14b848253ecc4c92babd1a00e"
+    },
+    {
+      "path": "CAD/4 Boughtouts/arduino-uno-screw-shield-1/ScrewShield.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ee97475ac5a3e3131cad5fe38db3c2f2ab4c9097",
+      "stored_bytes": 1195923,
+      "bytes": 1195923,
+      "sha256": "00cabc3fefbba1d0aa8f5d7731762930eb72e0c8d73782cd3db7a846fd722ac3"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder - CONQUER CQ-201N_.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a8d65a39bf0e0b491fc013fa04a91709e51b4959",
+      "stored_bytes": 180736,
+      "bytes": 180736,
+      "sha256": "fdb8f3316ffc930ba172c78ec92ecf805b3f494527d4c987a968120a7e917948"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder - CONQUER CQ-201N_.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ea3f4d429bce85a21d3dbb820cff0541f2f3c8ba",
+      "stored_bytes": 267169,
+      "bytes": 267169,
+      "sha256": "535466a21d6b7b5c5714d42a24c6045ff547255bddea814e8c385981b70bd0db"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder - CONQUER CQ-201N_.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "18542e5449876df5900e1e39321c30594867cad9",
+      "stored_bytes": 257282,
+      "bytes": 257282,
+      "sha256": "55521619cdc081a098f2d26b41f78a542752a216f917e1d2b93a3a3d5b7ca5d4"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder Base.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f6752a7f5e340417b76d0f9279f81c85dea66793",
+      "stored_bytes": 171008,
+      "bytes": 171008,
+      "sha256": "52a0eb10f2a547ef5b298d7ef7d345fa1f2b4a93577e6e8f879cb9392f4e4b0c"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder Clamp.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8116e4417719c073edc1e996065e17b9cd0064bd",
+      "stored_bytes": 225280,
+      "bytes": 225280,
+      "sha256": "0f75222e66ab563ea72e7d37cb38e77dd9e3fff2d0df4fca80f1762b131479e1"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder Pin.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5898e9df2d74a905a8edcb05bbddaed94a201bbc",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "01138a01c6bce6fe8d23be90cd1b4f6afa303ed6d7df9a9071da5b05256ef062"
+    },
+    {
+      "path": "CAD/4 Boughtouts/electrical-part-fuse-holder/Fuse Holder Terminal End Plate.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b027da8c284a63712f60438561e412a813c3647b",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "11eb0a157614ac5becc988c121f4474ab611c12fae935dcb3602321fce6b982f"
+    },
+    {
+      "path": "CAD/4 Boughtouts/emergency-stop-push-button-switches-ab6-v-series-16mm-1/AB6-V.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "789ec92c1fc27b9056f7d793686617bef319ae2a",
+      "stored_bytes": 184014,
+      "bytes": 184014,
+      "sha256": "98ba3e6b487608a394f7ab24a4cb80e461265e782e2d57af8f24d3a21d45efcc"
+    },
+    {
+      "path": "CAD/4 Boughtouts/emergency-stop-push-button-switches-ab6-v-series-16mm-1/AB6-V.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cd4dc1a3ced9061113ddfdf1e620f1fe8b6c91fd",
+      "stored_bytes": 79165,
+      "bytes": 79165,
+      "sha256": "601d277973471f04b96ad47be14098dc92d1ee572628e9184668aba3b0dd5197"
+    },
+    {
+      "path": "CAD/4 Boughtouts/emergency-stop-push-button-switches-ab6-v-series-16mm-1/AB6-V/AB6-V/AB6-V.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "297f9fddba7a9214914f615d64af8245ef8f2489",
+      "stored_bytes": 107008,
+      "bytes": 107008,
+      "sha256": "0e656456899ae2428a832dcc6adc68a70ebd19d07c52e74b95247e44b3cab6f1"
+    },
+    {
+      "path": "CAD/4 Boughtouts/emergency-stop-push-button-switches-ab6-v-series-16mm-1/ab6v.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "393b0e4ac2a2184656172f09d9613d06e8bfbcca",
+      "stored_bytes": 184640,
+      "bytes": 184640,
+      "sha256": "6bca5badc2e7622a23f4aa026f2360121d27e4f8f629c3af6fdc35a5505f3068"
+    },
+    {
+      "path": "CAD/4 Boughtouts/hc-sr04-ultrasonic-sensor-12/Ultrasonic sensor.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d6b9adea3d7fa18c1c3694206dbbd31fe623801c",
+      "stored_bytes": 974340,
+      "bytes": 974340,
+      "sha256": "06419d6d13192aba7a65488738e5b0adf803ae9dbdb53bd0eccd416c39163037"
+    },
+    {
+      "path": "CAD/4 Boughtouts/hc-sr04-ultrasonic-sensor-12/Ultrasonic sensor.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4c9c139817b92c6ab7dc634a66c045913e30bec1",
+      "stored_bytes": 10925134,
+      "bytes": 10925134,
+      "sha256": "21addf6c5a1764abb77741fcfccbecba7ff9be4efc6d0479b677f5ab74810ba3"
+    },
+    {
+      "path": "CAD/4 Boughtouts/hc-sr04-ultrasonic-sensor-12/Ultrasonic sensor/Ultrasonic sensor/Ultrasonic sensor.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "83b258949b80354c46eb8dda7a5fa44f53174ca1",
+      "stored_bytes": 3801600,
+      "bytes": 3801600,
+      "sha256": "dfec0eb3d55955988621f23e077377539901da2196080efd21ce2159e4af04f4"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Assem1.SLDASM",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "938a6abbc013b89eedc7f0698aae5ffdc801cc95",
+      "stored_bytes": 252731,
+      "bytes": 252731,
+      "sha256": "9399f678b4ae8b9479ca6d8c9cce2071e6f89452d618b9ddce3f893029587935"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Assem1/Assem1/Assem1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c30d9ba5e56bc808ec393138838ebd3f335c21e5",
+      "stored_bytes": 350720,
+      "bytes": 350720,
+      "sha256": "a5990aaf07508c5e4121aec0111f55aef5839f4b0d43995c35193a9cf27f2adc"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Blocco D455.3mf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f87b24e1ddd1e6d19178670e48dbf13306e8d54e",
+      "stored_bytes": 713583,
+      "bytes": 713583,
+      "sha256": "777ba37eca14b0e65d78df877cbf9bec7674a5fe6cbe746e6a3c293300d67a16"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Blocco D455.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "23b7fb9290976a8a9d12adf61d8d32f39af37df7",
+      "stored_bytes": 151876,
+      "bytes": 151876,
+      "sha256": "cccf63232594e19fa7481f8e06a5e8d236df78d581cd7842730157b96cbb2ea6"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Blocco D455.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1a86d847653106d449cddd8cd77ad5c29a28105d",
+      "stored_bytes": 68989,
+      "bytes": 68989,
+      "sha256": "578c28b304ddf0fccce29d6830d42ce62b0999b69ffbfb2c96c5b9382e363ced"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Blocco D455/Blocco D455/Blocco D455.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "03064ed7a795cfdefae265dae64182db1c08f441",
+      "stored_bytes": 112640,
+      "bytes": 112640,
+      "sha256": "5f25d2d22a74e6419f3fe43e92f3d3ae9489c7e079a343cee165ae96d3b0268e"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Cover Telecamera.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "734fd6b4910c5865f8cd05e447b0c5941a233f86",
+      "stored_bytes": 306093,
+      "bytes": 306093,
+      "sha256": "5f261ba5ad98744852976ac7cb27c68c85ec754d28d234545357ce981ac0b486"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Cover Telecamera.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1941cb9881b6b9fba874f0ac8a6c5ae87a60bb2d",
+      "stored_bytes": 360925,
+      "bytes": 360925,
+      "sha256": "8ca16b665baca6d9b1036fa517fbb024c6d6f4d1e39ed8eafc0047ab478e9654"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Cover Telecamera/Cover Telecamera/Cover Telecamera.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2d153416423168a103ceb4e9bfe98963facc1691",
+      "stored_bytes": 270336,
+      "bytes": 270336,
+      "sha256": "be9706c9d64f5a8b6c6bb793cc31ca4167b3ee10d960a50094401c3585d4c37f"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Untitled Project 3.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ad10a8182b996c181ee84684ebd8a35bab72b54f",
+      "stored_bytes": 607989,
+      "bytes": 607989,
+      "sha256": "0af23618e1c79612645fe1fcda1ff0d7223c2a71f1614d52cb5a46347ba7367f"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Untitled Project 4.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3aae96d97cfb6be6d0a99bdcdb24ab62f2d10644",
+      "stored_bytes": 590152,
+      "bytes": 590152,
+      "sha256": "74003d66f70889b0ba2988dcc79e55185d4efa02f147ba05a6c7ef812aa09724"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/Untitled Project.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "13da60e5ffa406d787328ccbe7b6d1e615ca0334",
+      "stored_bytes": 555760,
+      "bytes": 555760,
+      "sha256": "863a139c1cd3136053aed93c85acca8bcf588f5900c28d3346e1427a1fdc9203"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/stand.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4651dc30fc55298dafb07c2667967f6e79e14b9c",
+      "stored_bytes": 97771,
+      "bytes": 97771,
+      "sha256": "7ec6c906d55d27420d2876b771e71329f65fa9919799405d81ec332af2dc600b"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/stand.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a5cac1f806af2d5404f94c5c9aab2c0f33c35e4f",
+      "stored_bytes": 25386,
+      "bytes": 25386,
+      "sha256": "6f3868742e1b3c0401e600b8785186bfc12a6dfe40e998a13be9491500a63c81"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-d455-mount-1/stand/stand/stand.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ce21753705400d2929b11755380bbd1c64f75405",
+      "stored_bytes": 97792,
+      "bytes": 97792,
+      "sha256": "8b64577d7b696c2a6cd422308e10bbfa8740d38dae823d9d79b52cc4591c9dfc"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-depth-camera-d455/INTEL REALSENSE  DEPTH CAMERA D455/DEPTH_CAM_D455_-_INTEL_REALSENSE_2024-Apr-07_06-36-18AM-000_CustomizedView17896791250_png.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8209926e9264d98396736ec190779be4930287a7",
+      "stored_bytes": 411220,
+      "bytes": 411220,
+      "sha256": "32a2c40446e8f44a69f4ab16b5b3a74fd46f10c0c3ebecfc08a762d27c60dd55"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-depth-camera-d455/INTEL REALSENSE  DEPTH CAMERA D455/DEPTH_CAM_D455_-_INTEL_REALSENSE_2024-Apr-07_06-36-47AM-000_CustomizedView7305898893_png.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bf80b2845fc71e862a8cdfd34f0bfec64926c6ac",
+      "stored_bytes": 236650,
+      "bytes": 236650,
+      "sha256": "e9764e1a799227e563f5e80658e9a9eedf61c88377e446c7bd9cc31f55ea90f8"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-depth-camera-d455/INTEL REALSENSE  DEPTH CAMERA D455/INTEL REALSENSE  DEPTH CAMERA D455.f3d",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "70d95dd4e924db0b5a66fb2cdae73c69f03dd50f",
+      "stored_bytes": 189910,
+      "bytes": 189910,
+      "sha256": "f00f90909be7eab295a697aa07491483b31a4ff30ac92371d2c5094d6f658fd7"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-depth-camera-d455/INTEL REALSENSE  DEPTH CAMERA D455/INTEL REALSENSE  DEPTH CAMERA D455.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0786026689c850deeb4645ef1c378f9414d4bdda",
+      "stored_bytes": 140662,
+      "bytes": 140662,
+      "sha256": "aec53a30965c7c1b473bc3172b389e5da3d7960d9f177cbe0181e7edb0ffc5ad"
+    },
+    {
+      "path": "CAD/4 Boughtouts/intel-realsense-depth-camera-d455/INTEL REALSENSE  DEPTH CAMERA D455/INTEL REALSENSE  DEPTH CAMERA D455/INTEL REALSENSE  DEPTH CAMERA D455/INTEL REALSENSE  DEPTH CAMERA D.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c4cf1a654a609c0157bebb42acea3b2f0d0350c8",
+      "stored_bytes": 172032,
+      "bytes": 172032,
+      "sha256": "1e275e5d899a71d7ce1fa24bb83d4d32fc343788c03e7e541e45ba00332f283e"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/61Lq4wSqFnL._AC_SY355_.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c0202930d18f3879d8140e79443b76c75b184341",
+      "stored_bytes": 14989,
+      "bytes": 14989,
+      "sha256": "3ba82c306a991721f4f91c8fd0ff40e7e076e0df2bdeb430c622b92488441f5a"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/91305A002_JIS Steel Flat Head Screws.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7267f1ba167ca33aaaf0325d4edf98b83c9f7651",
+      "stored_bytes": 601925,
+      "bytes": 601925,
+      "sha256": "850af5f5a57b73c22522a7ba7421ed2276ed5fd6010c4e2dbd9dcab1ccd51cb2"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM B.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1eb2b299f00ada4a8d7a3d7d2d2a4ebf8f853109",
+      "stored_bytes": 796246,
+      "bytes": 796246,
+      "sha256": "f399dd4a1025fc213e832f2ee7fb99ab006b730ab51031c6a67481d56b3e2bba"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM STL.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3c38bc565850744d1789e80f8e18af211e121137",
+      "stored_bytes": 134,
+      "bytes": 132964784,
+      "sha256": "2b61d8696bbc3191288da89ce1b19d409406caed3d5827f4d0b1d9106eaea4c1"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM.SLDASM",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0a1e854fb6aafb5d95d94a67a47fb7228c1705cf",
+      "stored_bytes": 640517,
+      "bytes": 640517,
+      "sha256": "fb2a233c327dcc360d4b52517138acd5c58a788c2d7249b9fd2b8f7c4d84b117"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fd45bcefe144ce785f925e0f42f0062ded997fce",
+      "stored_bytes": 441212,
+      "bytes": 441212,
+      "sha256": "d88f392e9b27ec504030633bb223bec8d969bf79717ce9f401be860898cd4d69"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d8595db0f1a4f6b765c9f07c84ada5b680badb46",
+      "stored_bytes": 1919065,
+      "bytes": 1919065,
+      "sha256": "d80e0a5c89ba7751d39b87db6fc593798c78fc084287e50130a1e82eccc899ef"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM/91305A002_JIS Steel Flat Head Screws.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e1c2840b5f2927a89014a71ac96b162deca3d71c",
+      "stored_bytes": 318464,
+      "bytes": 318464,
+      "sha256": "695b80d9348c0a7d923b60c5fce006a87023e8507befc1a95825ca8a5d2d10f4"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM B.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "855146c9b4bd2a37b6f5fa2d0c45908fc592fd90",
+      "stored_bytes": 275456,
+      "bytes": 275456,
+      "sha256": "550301fcb4c4b52fd7d7d54419961ffa4b9b08a3705bc4e1c3dd312770024af3"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e8b83ac013575d43035d394e7ff233a8b40e41b4",
+      "stored_bytes": 532480,
+      "bytes": 532480,
+      "sha256": "2a0f3d90626ca6b6ab10e7019df5308c2a4c0d2069250eb6791060863aef8217"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "85998fb219852ccff12071edb8e9b74ebd0d0ace",
+      "stored_bytes": 298496,
+      "bytes": 298496,
+      "sha256": "de57402132d1258511b26662968faaf5794a54f38027f0a0fcabe783cbb37f7b"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM/Logitech c270c.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "47d6cd351447f5ab6d5016b14158d7b75866848c",
+      "stored_bytes": 163328,
+      "bytes": 163328,
+      "sha256": "003f55f8999e053446cd4ef14e800df3f238620e583876be51a7c7fb785af01c"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM/Logitech C310 HD WEB CAM/Shaft for Logitech C310 HD WEB CAM.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "266a9593e585887d9316efb53cd7ce3c1fddc074",
+      "stored_bytes": 87040,
+      "bytes": 87040,
+      "sha256": "7ab77d3efb3118936816b217e71bfe49f3182464dd77af38aa3bd22682ea9c5d"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech Logitech C310 HD Webcam (2).png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "64208ea8d11f4a45c1ae2bdf0897972a72ebe09b",
+      "stored_bytes": 1083006,
+      "bytes": 1083006,
+      "sha256": "6c91686a964f669dfcb18ebfc88970ecc3cb0f491b993a0600659903ad819102"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech Logitech C310 HD Webcam.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "668df910d4f23048e8e0626a22f1bd3fd64db2d6",
+      "stored_bytes": 745497,
+      "bytes": 745497,
+      "sha256": "95d10b03f7988b082103253c7c36db29b6a9acbbbe2cc72ce98d839f2d8f29d3"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech c270c.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d622252f2c650fa3aeaffdc6db1e633c5dd64172",
+      "stored_bytes": 209338,
+      "bytes": 209338,
+      "sha256": "49bfb8d947b1c3aad2d179d973734dd42b66cb1f5f9df8c36c34a56db4bb561f"
+    },
+    {
+      "path": "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Shaft for Logitech C310 HD WEB CAM.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "86e47751a17be3c437615761f7c5938498c1cd4d",
+      "stored_bytes": 89822,
+      "bytes": 89822,
+      "sha256": "e4b65a461e78b3cb3bd01324f4f453ccb4debbd9f739f05f48622ed1d2753656"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/5mm DPDT Mini Toggle Switch.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0d9bdb0686f2b07d2f18efabce5ee61529954e47",
+      "stored_bytes": 839443,
+      "bytes": 839443,
+      "sha256": "f4bc9d06f79083bd2b7d028e2caf90be10cec92b92e28ec64b55e87ba4487066"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/6mm DPDT Mini Toggle Switch.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "95d760735635005b1535ebbe59c5fa0be226ea7e",
+      "stored_bytes": 775931,
+      "bytes": 775931,
+      "sha256": "b51151c4bb43f5f4df2eda74a2ddfb20186cf9783f36baf42a69fcb5c7889d94"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/6mm SPDT Mini Toggle Switch.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e1d535ff1f10196d9a5abe6a0ac76957acb7bf1e",
+      "stored_bytes": 646418,
+      "bytes": 646418,
+      "sha256": "51472d1a45670bc8d383041669e0715c8f771ba1980fc189ad763cf4d7e3dd94"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/6mm SPDT Mini Toggle Switch/6mm SPDT Mini Toggle Switch/6mm SPDT Mini Toggle Switch.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a0fc236e01af08193eca8aa7c4a3afce16b84320",
+      "stored_bytes": 471552,
+      "bytes": 471552,
+      "sha256": "de1c96afbb1210d58ffa305cabcc82dd9cedc49f116df523be1d0e1614436052"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/FreeCAD Files/5mm DPDT Mini Toggle Switch.FCStd",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e4ce15bc64ea4b0474c4b19b15d6d1b42237476c",
+      "stored_bytes": 385718,
+      "bytes": 385718,
+      "sha256": "6af6121dd341e07bcfc4b4aef09eda11102bcecf83d250ad36aad059ca6aed14"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/FreeCAD Files/6mm DPDT Mini Toggle Switch.FCStd",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "79519e4773da0717585d2458efd14e8e0c53bd81",
+      "stored_bytes": 402238,
+      "bytes": 402238,
+      "sha256": "b81fc27dd1d4f5dde55d100af6d28e0437a41250a101e0ca97f1dfb44d64b9ea"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/FreeCAD Files/6mm SPDT Mini Toggle Switch.FCStd",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f659235b7de35dcddba6d40316ddb54ccc720d04",
+      "stored_bytes": 302665,
+      "bytes": 302665,
+      "sha256": "52a7b5db6913b2fe8b0af2c5aeea0e088e275ee348d3098219dc77e42d277582"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/FreeCAD Files/Set.FCStd",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2f1826704270fa3e64f57bdecfb3431338980803",
+      "stored_bytes": 188294,
+      "bytes": 188294,
+      "sha256": "6e7c7411ab2dc870599fff51223b4751c7bfff6cafac59eddad924b41ed1d381"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/Mini Toggle Switches.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1c44b565cc6054a16b1ed74d7a8fbf05dfdf2652",
+      "stored_bytes": 2810436,
+      "bytes": 2810436,
+      "sha256": "a0b145733557eff97ec5eac72522aab8b83d7fcded008f847733edb3b7d359f9"
+    },
+    {
+      "path": "CAD/4 Boughtouts/mini-toggle-switches-1/Set.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "34618745139e2da9eaabb3c227f0507edc472c72",
+      "stored_bytes": 78276,
+      "bytes": 78276,
+      "sha256": "6ca5b7e622672597b2ec66758ce8ff3380e154d3c93bc58b7fe63cee8b400d12"
+    },
+    {
+      "path": "CAD/4 Boughtouts/nvidia-jetson-nano-4gb/Jetson nano 4GB.f3d",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "eaad93e044e926b6f93055b4f8d458d65bcd14d3",
+      "stored_bytes": 9183691,
+      "bytes": 9183691,
+      "sha256": "944ea03f123ceb9c95947ec88ed8d1f55a44a6ad22eb37a3e885389594042eb8"
+    },
+    {
+      "path": "CAD/4 Boughtouts/nvidia-jetson-nano-4gb/Jetson nano 4GB.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d93107dff64244b2b1c144afe09835fa1b799291",
+      "stored_bytes": 34149356,
+      "bytes": 34149356,
+      "sha256": "04d121994ad5eb0c96cb7cd1375c2dfe34095ced040eeb227af2e896d49c382f"
+    },
+    {
+      "path": "CAD/4 Boughtouts/nvidia-jetson-nano-4gb/Jetson nano 4GB/Jetson nano 4GB/Jetson nano 4GB.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c00e8760888c232627afc280d1a0f2502c37c9d6",
+      "stored_bytes": 19351552,
+      "bytes": 19351552,
+      "sha256": "03fa99349ff978cfcb3f66e6a851935c096a9936e9ffde219f05e4db06d15141"
+    },
+    {
+      "path": "CAD/4 Boughtouts/nvidia-jetson-nano-4gb/Screen Shot 2021-07-30 at 10.22.48 am.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "15d8f208efabf6402fec74c9cdbae96238402016",
+      "stored_bytes": 441150,
+      "bytes": 441150,
+      "sha256": "bd0fa4d0ac28da2e151f4de1aab96e5dd818bc47d48c20cfe1c72aa78abac6a8"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/Body.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "778a044d95a64133271cb1f74a06c8f973816be4",
+      "stored_bytes": 6006944,
+      "bytes": 6006944,
+      "sha256": "686673822eb170e28b641a773f379ead3f920e3ff1112dca1a78178afcbd9f5f"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/Button_16mm_1.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "174c45af81d93aae22d695e82f553d519e201804",
+      "stored_bytes": 548981,
+      "bytes": 548981,
+      "sha256": "502ed930769f1f0fa1b30cf5241ec64fb0b44dfacf39b7658e84f35cd2a23185"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/Button_16mm_2.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2331145c52841e9afc32bb12840f10b75e9c0894",
+      "stored_bytes": 2528063,
+      "bytes": 2528063,
+      "sha256": "b22491aa71d72b88d34586b0d8a65c497c8db46144e93f2fd937ca72276614b3"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/LED_Button_16mm.SLDASM",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b0b82656b35bfbb10e71d6b402c1f42380ab2f5c",
+      "stored_bytes": 5402292,
+      "bytes": 5402292,
+      "sha256": "6f9351414f6fccd1fec4c55978d8bc2a7ea16524f44feca2b2c90b467a76763d"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/LED_Button_16mm.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5e7ebb50dec5e13ab134187fa6b1e34389da0db5",
+      "stored_bytes": 5921297,
+      "bytes": 5921297,
+      "sha256": "ab48612df19e25eed86df280af261dab4241c0eb566ee21963256b7eb76c6c73"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/LED_Button_16mm/LED_Button_16mm/LED_Button_16mm.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "876b40b0a6a59dc16017a0a1b316e3290c1b6b42",
+      "stored_bytes": 2664448,
+      "bytes": 2664448,
+      "sha256": "fb4c8a6e3ee0a0a75e8a7122b0f393104309c219e7280d683df861a40b5a73ce"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/O-Ring.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "65f13a2f7e15b75c2396c2a173e56de16ee51976",
+      "stored_bytes": 125905,
+      "bytes": 125905,
+      "sha256": "f91adb5e67f9e731f855e48d2bc93173b43919ba8bd26cfa306210588737e289"
+    },
+    {
+      "path": "CAD/4 Boughtouts/push-button-16-mm-led-1/LED_Button16mm/Thread.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "12a623781a88bbc9bd7cf459df5ac6294ba68455",
+      "stored_bytes": 774028,
+      "bytes": 774028,
+      "sha256": "ea894e908247fa7aff95f4f10ca518d6b64e2bdfe61e54e3c7f4f94b1d4edc56"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino Screw Shield v2 Right.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c4ba8514848f647b8a34c4bbad2785edc09ddd70",
+      "stored_bytes": 259649,
+      "bytes": 259649,
+      "sha256": "024e66d799672a516754ae2384cfbdd3dff139a906bc57e6f175af7542a2ad87"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 and Screw shield v2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b69bb50cbf2bcc789a879d086b17f63ec0e17060",
+      "stored_bytes": 3102208,
+      "bytes": 3102208,
+      "sha256": "26d3d72918e4a75dcc4630c7b2887b953d7248a91fa3fec29fbddfa4f3db8360"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 and Screw shield v2.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "35cf8e11df037c5e15976b44d1a5c118e7c68c13",
+      "stored_bytes": 302291,
+      "bytes": 302291,
+      "sha256": "a81974236d20e1f9465c8b3935d325e8f4f6e66a5e74173319ad6193e3ebcb4e"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 and Screw shield v2.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "227811d2bae5d3e08924689ebe43987a912df20a",
+      "stored_bytes": 40396259,
+      "bytes": 40396259,
+      "sha256": "bff18731d18528ca3b04da35bc68c74602982bc5bf0948e4cb4a913b11d07025"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw Shield v2 Left.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3e189c48d8d5be5769c2f13f12e52539a764a282",
+      "stored_bytes": 597504,
+      "bytes": 597504,
+      "sha256": "30f4c03e1ba587b49d2f62d59f4a6f366c8875a0ab519e2895cd5f187bba1d7b"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw Shield v2 Left.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f60dc396bbe5dba8b464592152b0c6a53aee2054",
+      "stored_bytes": 6193743,
+      "bytes": 6193743,
+      "sha256": "8c7aa5a4eea6632f3606003fa97854f4b5cbd2064e3fcb882abd7c17a6b27da8"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw Shield v2 Right.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f179fbe70062054e454ce7eaff80546b893c601c",
+      "stored_bytes": 594432,
+      "bytes": 594432,
+      "sha256": "d126ed299bc8d366971eb0172d107bcf643c2257e4a04574b1d95e38b76a60d4"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw Shield v2 Right.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ce0917175af839b9ec5626328892ce904c859e7e",
+      "stored_bytes": 5793431,
+      "bytes": 5793431,
+      "sha256": "2634b70d2e4ec2fc2b8f813316f37f07da3a2aab08e261e62c0dbc91db72e100"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2  Left.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "10229d96efb991b5c3c303096716d45f43a11350",
+      "stored_bytes": 7845376,
+      "bytes": 7845376,
+      "sha256": "ecb142ce6b6debb120bec11f609a0e8d9f3171e72456b1cfd2b0565fdb50a1a2"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2  Left.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "38e9aacb6325330eaca219e0ff0f229988a6a92a",
+      "stored_bytes": 217458,
+      "bytes": 217458,
+      "sha256": "dcf9cfd662f8f9f4244f0b5642c12224470e8c84f0828c3e1ea0cb1a8b81c6b0"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2  Right.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "82dbfcb097cd64d65cb80171f8aff3e8f730e832",
+      "stored_bytes": 7099392,
+      "bytes": 7099392,
+      "sha256": "3a79d6b66fc8fab148ce4d4acaa7830605613c9d88513fbe450ebce12f769f8b"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2 board Left.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "329421a22e53d9321dd0d3067c47d7c3742c0d04",
+      "stored_bytes": 1509376,
+      "bytes": 1509376,
+      "sha256": "95da40ea54154c38488a8c15d7a99f8d39f13a9c2dea3a4ffd193943b1a76c72"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2 board Left.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3655415e7a7acd126237fbb040f7f527e2d616b1",
+      "stored_bytes": 223100,
+      "bytes": 223100,
+      "sha256": "a73d6ba7a253369a60c98a0b1a15139a9280c8259af36ddeb4f0f4ef79e991bf"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2 board Left.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5d214d4a20fb337f9fe36d8621bcad394941df77",
+      "stored_bytes": 1892936,
+      "bytes": 1892936,
+      "sha256": "da78026b3cbcf3e295113781def36ec8cf42ea5890b75714bbb397921dcf5eb4"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2 board Right.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ffd36344aa908fa96d1ba07809fbc608a2d48e55",
+      "stored_bytes": 1575424,
+      "bytes": 1575424,
+      "sha256": "a5f0dca6b0282f5ad63b2e71a2fcfebeba8e6e82a504808a691e160ae7b3eca7"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2 board Right.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6e96514c6ee593d10e7d2b2cdaf87402d8f3931d",
+      "stored_bytes": 221951,
+      "bytes": 221951,
+      "sha256": "cd240d3c0cb45dc55600d4f626365ff77c667e7d80c86ae002ab744cfcaa89b5"
+    },
+    {
+      "path": "CAD/4 Boughtouts/screw-shield-v2-for-arduino-uno/Arduino UNO R3 screw shield v2/Arduino UNO R3 screw shield v2 board Right.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c84c37a651a4ae0df6a0d0d3ebb368e2ee1be332",
+      "stored_bytes": 2059981,
+      "bytes": 2059981,
+      "sha256": "8d924502e7c0d71a46ace7099e0583067e708d6f1bd1ce6611325cd53255f88b"
+    },
+    {
+      "path": "CAD/4 Boughtouts/terminal-block-for-button-d19-1/Button d19 terminal block.IGS",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4fd106530330a5e94d3f278442b582475ba3d361",
+      "stored_bytes": 1542564,
+      "bytes": 1561608,
+      "sha256": "897fba2c8cf15aa983d71941a2d4fc2f1ac372a857d30996877fe7df58f5a2d2"
+    },
+    {
+      "path": "CAD/4 Boughtouts/terminal-block-for-button-d19-1/Button d19 terminal block.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c3645dd84a550e7dd9824350697a6fc440157d07",
+      "stored_bytes": 944505,
+      "bytes": 944505,
+      "sha256": "ae8785d847861147a0ab3a333fa23e1785e3ced4c9e0083f4e664d860cbec074"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/Display 01.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "956e52b49f9dc330c8de146ab2cd422f9f0474d4",
+      "stored_bytes": 136719,
+      "bytes": 136719,
+      "sha256": "d90671ef7f0c9c2561c2276bd37c04d9b8034d7145738ad11b7a9111ec4e0689"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/Display 02.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "986545376fc34cd535803554d5c381f3356e3fd6",
+      "stored_bytes": 156154,
+      "bytes": 156154,
+      "sha256": "efb03e64ea2b4ad48ec635bf8b8322d5a916f93c4de586c12d9c89b8c02c4717"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/Display 03.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "98a6d03f106b916590065023f54249eea14ad246",
+      "stored_bytes": 141025,
+      "bytes": 141025,
+      "sha256": "189eeeaba27032eab357e2e51553375e859daa62bda72680093c4338c8aca34c"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/Display 04.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ef1ece9e2c2f37e1f07d4a3361827daa9bc1e9ac",
+      "stored_bytes": 75771,
+      "bytes": 75771,
+      "sha256": "461c07682991238be6b19a9d9dadbf2309ab09fe974b1534726c3e8dc753a152"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/LED Display v3.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9d05f64a2456060a6d8e328dab647774939e836b",
+      "stored_bytes": 374676,
+      "bytes": 374676,
+      "sha256": "22fefca3d392e78cb7e44e0e53205da3deaf1611bf0df1d76c17fe1d9e6b1756"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/LED Display v3/Amass XT60E1-M v4.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d083e7edca94458399a90b76c499b613d6388c77",
+      "stored_bytes": 539648,
+      "bytes": 539648,
+      "sha256": "7d194d0543b9d209d0d29647e27605a57f648fa03c2aa088d316b4b5fadc71a6"
+    },
+    {
+      "path": "CAD/4 Boughtouts/volt-meter-led-display-1/LED Display v3/LED Display v3/LED Display v3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "64afc53cdeb286c9e8cbab0ce3a894bd17238e0e",
+      "stored_bytes": 248320,
+      "bytes": 248320,
+      "sha256": "484d81dc6c7a0e7c9c79aa9d698da461f77b7dee31d11cecc947d0a937363148"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xh-m401-buck-converter/Rendering.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f681ad0532b2ad57ca09b7797b1415c95cebdda2",
+      "stored_bytes": 294645,
+      "bytes": 294645,
+      "sha256": "ace8afac370d43091abd474a76de59e16820ecb97a2fd91e4de4ca3c2fd3b847"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xh-m401-buck-converter/XH-M401 Buck converter (XL4016E1).f3d",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ad9328bb123a1bc225ccd0f92c95ea714079063b",
+      "stored_bytes": 1062080,
+      "bytes": 1062080,
+      "sha256": "7337fbd0d9d42f6c28b60f3cf7059faa97c8b813cdc8010025de9d94144004df"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xh-m401-buck-converter/XH-M401 Buck converter (XL4016E1).step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "51f536503a19b0e21f0f1650bae2c1fe00a40c0f",
+      "stored_bytes": 1043255,
+      "bytes": 1043255,
+      "sha256": "d205cdcc3ca0676d98127ac4397e2b3a37d2e7cf78fa85402e4e5fa0aacdd837"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xh-m401-buck-converter/XH-M401 Buck converter (XL4016E1)/XH-M401 Buck converter (XL4016E1)/XH-M401 Buck converter (XL4016E1).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8dc9ad4158ce8fe2adaffb5d53afe1140a6eb596",
+      "stored_bytes": 1042944,
+      "bytes": 1042944,
+      "sha256": "cc5d9337bae18589751f6ab69cf8a4c306f0560147b174069d3878bfb2ed7dcc"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xt60-female-connector-1/XT60_Hembra.IGS",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f53796066521a3f00339614db222f386853852bb",
+      "stored_bytes": 2128680,
+      "bytes": 2154960,
+      "sha256": "a2105702a52fde5025a289d019fea1f6eb5dbc241d795bf41cc1eb5a1a092f3a"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xt60-female-connector-1/XT60_Hembra.STEP",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "03bd343b64d52cc305e50a61059262a5b06bdbc0",
+      "stored_bytes": 1223686,
+      "bytes": 1223686,
+      "sha256": "eab3f6c728422591f5b6edbccae94aa82ca3648a4a939c704047244333d3834b"
+    },
+    {
+      "path": "CAD/4 Boughtouts/xt60-female-connector-1/fiche-technique-xt60.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "53db64bfceb40bf7c2f4aa465ee11d932f3d50cb",
+      "stored_bytes": 50338,
+      "bytes": 50338,
+      "sha256": "6eca41487f6a5c9d1897debd5d82010e654f398166f7e602db2a19490ca474ab"
+    },
+    {
+      "path": "CAD/5 3D_print/Base_MDD20A.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "033dc4d9ec75e63bd61d018751b546dc09b2e398",
+      "stored_bytes": 81484,
+      "bytes": 81484,
+      "sha256": "96a42abe84f0788f762f671926f31ca5badbcaa4f2efa17fafcd5f2d51f7cc4b"
+    },
+    {
+      "path": "CAD/5 3D_print/Base_ST_nano.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "886449f67c25c64f3724ba3e6aae5355756b57f6",
+      "stored_bytes": 108584,
+      "bytes": 108584,
+      "sha256": "0691f50d2ff74be28561360404d9a03841b894b9529367345a862ced4eaa9f0b"
+    },
+    {
+      "path": "CAD/5 3D_print/Bottom_Enclosure_1_v2.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f7fd43c0dcc5fc4cb0dc4aa78ae312f3019e78bf",
+      "stored_bytes": 55694,
+      "bytes": 55694,
+      "sha256": "c5664d27f71d1eb7c430a71a11dd82d9edc2c05505cfb4eca41e4cfd75fb2cf0"
+    },
+    {
+      "path": "CAD/5 3D_print/Bottom_Enclosure_1_v2_MIRROR.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3a67c6f839783e4bed6e77b1ff0da3ee443f2c26",
+      "stored_bytes": 55519,
+      "bytes": 55519,
+      "sha256": "a75ba4be0ce940919a9699ef46949d04dbbb5b219e9aad7eb0182344bb11fac7"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure cover.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "47c58e52953d896beb317e2af0ac66558b148971",
+      "stored_bytes": 47778,
+      "bytes": 47778,
+      "sha256": "1ccac356adaec3d0326304bde3248e1ede4a88d73dea0e22fcb5eba07ded4b53"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_1.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6b4bed86c67e1d138ab263462db68f162d296d65",
+      "stored_bytes": 209054,
+      "bytes": 209054,
+      "sha256": "7465f134911b77b594e45a6851f5f270e57c68c883cbf10c19c1a87242e2ff76"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_2.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1d8864b6a6219845bcc9f0949c7d23302342e876",
+      "stored_bytes": 110581,
+      "bytes": 110581,
+      "sha256": "a80c2463cd0bff9f75f995c3cd4e6818fe4f0624ba1013c96a2a9c376c052b57"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_4.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "97b31e24082424a629d3ea7c62c5428a209ee76f",
+      "stored_bytes": 63235,
+      "bytes": 63235,
+      "sha256": "525f0e642a8e73064c53174615cce1f458642cd36c0243756491255219117937"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_6.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "584688cd0bbc7147e12f6906f7552cc1ba979ad9",
+      "stored_bytes": 131758,
+      "bytes": 131758,
+      "sha256": "6cbd362f1340c2965ff7fa9f5f29c615a0e83dc78cb77f0aba277b3dc15ef49f"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_7.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5135f2ae4886149857447f995095f97ce7a6c803",
+      "stored_bytes": 88672,
+      "bytes": 88672,
+      "sha256": "b4a0678d6d148aa04f8ceac9d7f972af4d094472a154bebfba4fdfd38bfc12bd"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_Plate.dwg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c3761b795e12bbffd088eccb953b048c2cb8ca23",
+      "stored_bytes": 160073,
+      "bytes": 160073,
+      "sha256": "a7a0e9695d82ef98d8994029cbf3fb198488499eb4ee37b93c9d23604cbb11d6"
+    },
+    {
+      "path": "CAD/5 3D_print/Enclosure_Plate.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "869f025238b157dd656cb636ed3c176496d7fd93",
+      "stored_bytes": 307749,
+      "bytes": 307749,
+      "sha256": "c78107e56758e2c34aa5689d1350b7d19e4c25bba6044536f188b7cd5a6481b2"
+    },
+    {
+      "path": "CAD/5 3D_print/Frame_member.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1f3adc2e407a978c4bb40b0a1fd06887920722a0",
+      "stored_bytes": 11698,
+      "bytes": 11698,
+      "sha256": "ba99cee8f6e97796b21281c336f767a3a68188ef35fec8ee5b722ba47e8e2555"
+    },
+    {
+      "path": "CAD/5 3D_print/Spacer.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c9b99bbb086671309e200a17106af8f1991654de",
+      "stored_bytes": 11484,
+      "bytes": 11484,
+      "sha256": "0a1e16623c9d554047927061b713b2406005eee6b0400769970424b0c09f5769"
+    },
+    {
+      "path": "CAD/5 3D_print/camera insert holder.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8a2138414bda042fa244c8a8be4c847b67a9661c",
+      "stored_bytes": 7352,
+      "bytes": 7352,
+      "sha256": "6552f308b6140854af7187b5f6781735216db39609ccb9f50ca0f9627096bd49"
+    },
+    {
+      "path": "CAD/5 3D_print/frame_1.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "93cff7e7cbbe652c18d8985640aa9b65b27b8670",
+      "stored_bytes": 11693,
+      "bytes": 11693,
+      "sha256": "becee93ddc4c9120f6763fc269ec6e4df4766fca488c1ea6865778bbdbe31d85"
+    },
+    {
+      "path": "CAD/5 3D_print/jetson_case_base.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b10e21d0bd18f15f6c20a21705f51f27165793f4",
+      "stored_bytes": 67818,
+      "bytes": 67818,
+      "sha256": "7514fea5dc1aa8d991b351fd69286be3feaa8a79cf4aa4ec3e9851c2ddff57d5"
+    },
+    {
+      "path": "CAD/5 3D_print/jetson_case_hood.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8255adf1c1ad0fd464ab4af857c834922655b25e",
+      "stored_bytes": 107357,
+      "bytes": 107357,
+      "sha256": "25eeabeb67c41f4012c8819ae581095c39f5f6d6c1d74254a7f037b4a39af0bc"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_case_base.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ff72ca1d7260ec795e520d3525d8c7b04a371817",
+      "stored_bytes": 133199,
+      "bytes": 133199,
+      "sha256": "ab790bfde23e3408f418310ef23bcc5bbba23b86032b7d0e10c64faf80dd80a8"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_case_hood.SLDPRT",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f6c8c3a9b5948779fdb4d13c5ae0b615575cebec",
+      "stored_bytes": 190433,
+      "bytes": 190433,
+      "sha256": "6e9cb32bbd66a3e9da47468098795f1343b71edaa702353be4d8acc024438b1b"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_enclosure.SLDASM",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d64727c2c9075fcfdce162c60d121f7e3fec0379",
+      "stored_bytes": 92098,
+      "bytes": 92098,
+      "sha256": "c60b56241d45d9bb6bc62085643592dd20557b102c97093339a3d8a0e9bf3514"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_enclosure.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "878220c9a4588dd043141d69b1f6c8d1b64800ef",
+      "stored_bytes": 82484,
+      "bytes": 82484,
+      "sha256": "87d903ea58c55d86536ab7dcf45b3e4a6a6230edf3cf038cadddee131a09236b"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_enclosure/jetson_enclosure/jetson_case_base.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "830eb006115e2348ea0c66076866aebd4ec0728e",
+      "stored_bytes": 135168,
+      "bytes": 135168,
+      "sha256": "c5170ad77acefa6fc7f6044ad2e87f7e1d7102c023c6fa87b3f2725a19b3fa5b"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_enclosure/jetson_enclosure/jetson_case_hood.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "325b069d7251944fec166674db505a9fc82f75e2",
+      "stored_bytes": 329728,
+      "bytes": 329728,
+      "sha256": "dc83997713f6c079e572884dbbbcf1bc4722da6d51c33048226695ccf5ae4c74"
+    },
+    {
+      "path": "CAD/5 3D_print/orin enclosure/Nvidia Jetson Orin Nano Super Dev Kit/jetson_enclosure/jetson_enclosure/jetson_enclosure.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4c23923285549b26cc244ef719629e6c5191c2c4",
+      "stored_bytes": 4857344,
+      "bytes": 4857344,
+      "sha256": "eb63ac756125aeb778989f86779a491d0fb7d4479651e5068503d8d058b480d2"
+    },
+    {
+      "path": "CAD/5 3D_print/sensor_cover_ultrasonic.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "797be137d5eb478571c49bbada6741eebdc8d4c4",
+      "stored_bytes": 46091,
+      "bytes": 46091,
+      "sha256": "3332d4f98040ad49547664428562df0580d9a0fb0f4170173e85349c86e1c30d"
+    },
+    {
+      "path": "CAD/5 3D_print/sensor_cover_ultrasonic_2.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b14952d9e5c63f14674db1b7601fa7e366b22496",
+      "stored_bytes": 51709,
+      "bytes": 51709,
+      "sha256": "ea10aad4f547a6657f8e66d965c7f39ec58885954203ff5b4b2258434282f39a"
+    },
+    {
+      "path": "CAD/5 3D_print/sensor_cover_ultrasonic_3.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8d1008437c1e8505fb583e1c0f0bbde19f8e71ca",
+      "stored_bytes": 33331,
+      "bytes": 33331,
+      "sha256": "5c352acbc939865a9e0bce85043039ad49e960aefce662649113808f8a11677f"
+    },
+    {
+      "path": "CAD/5 3D_print/sensor_cover_ultrasonic_v2.stp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f6758e008cd1f3bacd3938c86ad6014a176a4c52",
+      "stored_bytes": 46031,
+      "bytes": 46031,
+      "sha256": "85cab7db92868197241bf0ca7fd0d465e62cbbd8fd96e77081bb8753878ea057"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Base_08q.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d85b9d7f5e4263f696392eb345c0cad88a17efb3",
+      "stored_bytes": 1169462,
+      "bytes": 1169462,
+      "sha256": "b75c7050a79d41f7909c750a7792d1415f898ae580589346e9f0c818133d4b95"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Base_attachment.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6865bfc56991d841a3a2c04110af30ff68b8f03c",
+      "stored_bytes": 37755,
+      "bytes": 37755,
+      "sha256": "37f2954fa800554e2cc4e8abf6dcbc8bc72d0f711776673abb7e5b5b3908ff14"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Follower_Specific/Moving_Jaw_08d v1.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f3d3b8e38e8d2122f229e448cd2fcf82aa9d43d5",
+      "stored_bytes": 595807,
+      "bytes": 595807,
+      "sha256": "7cd791e07cd66d6dd6ad1480f3073c81b35d5a6d106a7f0c09a712b0ba9bd3fc"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Follower_Specific/SO_5DOF_ARM100_Assembly.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d6c520822678ae6576ba2d5dbd0d40d1979da187",
+      "stored_bytes": 7174037,
+      "bytes": 7174037,
+      "sha256": "094c99f7df6b73a4a9a277dfdc53b9064d8b15a75aed8878207d8f31d95ec531"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Follower_Specific/Wrist_Roll_08c v1.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d6d18962b7d4e9e853375cade695ba49ddf09f9a",
+      "stored_bytes": 846684,
+      "bytes": 846684,
+      "sha256": "d1719832b9cbf56073881468389b7f3c31e6faef7683d3a4d43262074769b195"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Leader_Specific/SO_5DOF_ARM100_Assembly.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d4627a9a5d7f5ab9d4d4e9d5b66432af640dd968",
+      "stored_bytes": 6376118,
+      "bytes": 6376118,
+      "sha256": "6d2a03dc1832979ba3ebcba60bd9bcb6c003fbe5409db05f18da8c185f20d4d1"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Leader_Specific/Trigger_04e v1.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0f63e97e0a9c86726771b103683a8092c0f9fdae",
+      "stored_bytes": 259353,
+      "bytes": 259353,
+      "sha256": "d5ef628b787359d59d6725a3926c9cf7c44b399fe3b56b89820a474398b31f31"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Leader_Specific/Wrist_Roll_05m_Leader_02ba v1.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ccb9f0784d28ee991916d7f4c519a72eb07d8edb",
+      "stored_bytes": 710928,
+      "bytes": 710928,
+      "sha256": "ad524e861ee5227514e4e916762dee92f1f7105aa06dcd9740615795b4beb051"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Motor1_holder.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3f1dd654bdda26a16f4c337db883d2c59e7ab217",
+      "stored_bytes": 244702,
+      "bytes": 244702,
+      "sha256": "baa8a7adecf6cadad4a9976bbe987d97cd3965343b52dac094cb99a5806accc6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Passive_Horn_01.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b96056f37bccaf721eade230e577b7d99cba1655",
+      "stored_bytes": 9150,
+      "bytes": 9150,
+      "sha256": "f7de4f3b7a4477fd42547aa884a3f15556a8cb16d93b9da8fcda7a5ff566c84f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Rotation_Pitch_08i.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "026a856b6979bf9908496ab68e6da9c7ea23fce3",
+      "stored_bytes": 554140,
+      "bytes": 554140,
+      "sha256": "9d0c4492d9efd513135a46abb5e672fe801734a35bbbb8971388d48ed65743eb"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/SO_ARM100_08k (1).step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "76ee8d9a6e72962c8e17a5ca791a27126aeaf54c",
+      "stored_bytes": 556030,
+      "bytes": 556030,
+      "sha256": "cc47fc03568a6064ce2b5149cebd66bd4217a966547c7c8b7b96a7512f663cb4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/SO_ARM100_08k (2).step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "50dde377f1e2c47422db5592e45baf65cc845e47",
+      "stored_bytes": 537810,
+      "bytes": 537810,
+      "sha256": "df9e0f8c7f296d60448f601dd1ab8291c35d72ae91cc8a8143f3ff2fbc8c5ce6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/SO_ARM100_08k.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8bba52d3a505c6f03f0712c8fed0c3503ce01254",
+      "stored_bytes": 251897,
+      "bytes": 251897,
+      "sha256": "f6b9d3bb308e42219f3957cf19ef64cf433f323996150bacded7933c43ef7750"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/STS3215_03a.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2057c1adc8b26a0623861d820b2061195bf18b06",
+      "stored_bytes": 252719,
+      "bytes": 252719,
+      "sha256": "de6b493adb1d9f21d348a36c2a5b5e29c00ee44fa5f4b1f69db6957fb0ef4fc0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO100/Wrist_Roll_Pitch_08i.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f624b44503abed18f39877b116870c7514a73582",
+      "stored_bytes": 1037828,
+      "bytes": 1037828,
+      "sha256": "9ed3898a71f122af7b29810c55d3a31776e0222af2beff671dd2dfa836be9574"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Base_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bce64e1aa0045ab5941e3d80ddfda581d8b64ad5",
+      "stored_bytes": 1113520,
+      "bytes": 1113520,
+      "sha256": "c16544333956eac7da60a00841174b97d50dd94f8cc8630e08b3d16bffbe675d"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Base_motor_holder_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "04ccca15c08cb67060de1bb9944f97708ab7bf6a",
+      "stored_bytes": 305995,
+      "bytes": 305995,
+      "sha256": "d72cd7264046f63af046da659431513713b8b7a1c6cc84d6a96160625aaf897e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Follower_Specific/Moving_Jaw_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4aeb32cb1f7720c7b9cb88b1725ce761c1215866",
+      "stored_bytes": 630920,
+      "bytes": 630920,
+      "sha256": "c9d292403a360a9256f46f3ba121305051124c731867d95e459396d65ffb5e30"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Follower_Specific/Wrist_Roll_Follower_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c7245930e422a74540107da2c02f80526b346e2f",
+      "stored_bytes": 884187,
+      "bytes": 884187,
+      "sha256": "96a494473d9e25fd4ce3ebcdc402ddf373aef40c064f0d1a3d33310a0c930c75"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Leader_Specific/Handle_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "57cba8b756b4a15385366ee3b1a961084f6f95f4",
+      "stored_bytes": 378686,
+      "bytes": 378686,
+      "sha256": "c40ac8373fa085a6d388992731652f4e6da4bdacf4c8f2d7f5ec16a424aa2f64"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Leader_Specific/Trigger_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4c8474d66cfff0dcc9c608182e137306e75458e5",
+      "stored_bytes": 259212,
+      "bytes": 259212,
+      "sha256": "6fc2e11aed05fff864a2437546fcd6e2f01bb2d1384626f6d1afa64749597cc4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Leader_Specific/Wrist_Roll_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "58e37ca9e0336fa3bfaa09f97861cde917bd2d5b",
+      "stored_bytes": 382270,
+      "bytes": 382270,
+      "sha256": "db3495ac3c3d1a03cb5146eafa5cad695bfcb9c635aea5e2d498ca5f0328e1fa"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Motor_holder_SO101_Base.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3d954eba1592c2bcf701d41997a80b2a0b1e0eda",
+      "stored_bytes": 359363,
+      "bytes": 359363,
+      "sha256": "a656df6c580ae89836889c90d1491021cfbfa89c4025ac3a71b3789fea19baa5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Motor_holder_SO101_Wrist.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "66b854c41f3e93d0e7303a73fd11b3cd12d4a5f2",
+      "stored_bytes": 353046,
+      "bytes": 353046,
+      "sha256": "f95828d998f05a901b53d454e8c33770a8a2b1fbb7552262e2831fb97787688f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Rotation_Pitch_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "33ab14f18f308bbc2e6420c4b5f5d893bf23da2e",
+      "stored_bytes": 378802,
+      "bytes": 378802,
+      "sha256": "eb39971e144414c5a82901710d52387d3ebf519947c9186420df2c1bbe9e2f76"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cbfc3dd3b5086e5ebaf1d58ff6098f157a25a285",
+      "stored_bytes": 20886839,
+      "bytes": 20886839,
+      "sha256": "ee67779bc5bb4cb3563068455f3dc8d57fc8cb0673d0f84af3053265ad9b2d77"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/050375033 v3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b9b3c6e18606c63920f62a9ca15d9978204e8be8",
+      "stored_bytes": 131584,
+      "bytes": 131584,
+      "sha256": "b3ec0038e94002aa646da4438238bd49faed1bb7ad417a5f96df5356eee3a1f1"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "63d93f538c10c3da16445dafd291afa7c6edd562",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "2123e2436e1caeb19c4228184e62c457e91f2cf8ea694912a0b075037e22e7ab"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cca86a220de0ef89457eedceda5ef8d3477bc6c4",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "873287146ecb528f11fd01ac28d62849225c62ca0ca8daae259577eb315df378"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "16ee4a151b1d9d4d61617d83165c0e1c64047fa0",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "b9ba6a6bd58a9a3d2552eb1a824de6db3a3efe75b91a1ad236ccd5bde29441c3"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "16ea62afbff0acba751e8b7f35e98e9431fc52e0",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "47874cb261afeaa11a1efa7a732e180cf055945ab22d1335fd2e290f4f923b2a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2d151141449d669d185e93dfb19eb3b92e367d34",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "a717d1d22f788544c336e5eaf3d630cadf2eac8f7646a454b2994bce61363ce4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b541fdcd1dd87e753025916b8190a9e325ccacc6",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "cbcb8be5246eb68b549d370c19c8cd86a9cd3403f53ca29043f3cd0604da6a97"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "265445eb1b14d4c7409a3b4263784038dfbc3215",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "98e507e208ca9251a555e29f580ade35527f5600b7bc56f0c8c3214d7ac23a78"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "041c231279a09f1bb6a53824bd928addef030f19",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "449ca85272e381a34d06fdd105f70df8d0c39f12997d7ec0b987cceaba7e545c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4b31046848a7cd1c39e81a7757bff5fa8168ac89",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "68c70d0bca61bc72519b30c53de7f27e2ec1166db8e2cdee1748e5851dcad72c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653192640_9.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f9421f4b204a59f4ec77d5d9e3e6f8edfb232c75",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "ba1242490db2cd770351691649270638ccd356080a5fe83182b6b49bf1332ef6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/1653246912.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5bfc25fc127ddeac8111f25bce97db24e09656e2",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "1628c72fe5adb719be5fb357ba26be7048be9ed6cee9e95f8d96f65578510d4a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/2_1_200.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "84e859e96110d850ee8c57660416d76f4fa0fb4e",
+      "stored_bytes": 78848,
+      "bytes": 78848,
+      "sha256": "6c7c69f98210a54b99b7aacb08541ecc457a810becc35f6e1d98d93bd6708cf7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/3_1_2_A.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8c99bd8b6eeed2a4a79adfe6d8ac4ff5dcdeaff3",
+      "stored_bytes": 293376,
+      "bytes": 293376,
+      "sha256": "a8c74c18e50c20547731d1d91d7a3139ca7661158c938914f813dc9ee29864a4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/5_1_2_3_400.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d265e9fbbb9a44bd10da0ea8034559d1c64e9b0b",
+      "stored_bytes": 72192,
+      "bytes": 72192,
+      "sha256": "7f1eaaa0b004371aabaab8f66776b3c812c9a62b7969e2eec1da959987ee862e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/698b116-264-211.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bf712e2b51be54292d4f5362b978eb500824fbeb",
+      "stored_bytes": 370688,
+      "bytes": 370688,
+      "sha256": "b230b4bf57bd448d394615d65eed14d84b4b1acc7b89b3e0e9cb98480edbb0fb"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/736125216.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "71ae3848408c921d0d495424c8a6b8cd6b1e7dfb",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "6e24fa5af6656c43a6d127a2d816629863e8c20eab1c890a35810b7924426d31"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/736125216_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3deb06a94ca709b4e9e78169471fea81df06cac9",
+      "stored_bytes": 52736,
+      "bytes": 52736,
+      "sha256": "4d95714c0d6a34dcc3894a82644338f62aa73c9a9fe7a2b49d8ff7ae6b05ac36"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721632.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "22699d9261ab3cc168ba48160b58ac9b74807db3",
+      "stored_bytes": 54784,
+      "bytes": 54784,
+      "sha256": "127628a316c8fa877d709f6be9a94a511062fdde3eb41bd4d1098977649e6632"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721632_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "63776e4b89fd7b969ad0e99459db42bbce8053c9",
+      "stored_bytes": 54784,
+      "bytes": 54784,
+      "sha256": "3d21cdbd000a471e055c52f0a89382d735249b9d63cdb07b180cb88419b85663"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721632_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1b57dd6f3d060a373200b967aecd083db8c29070",
+      "stored_bytes": 54784,
+      "bytes": 54784,
+      "sha256": "04e9fb64e7086058eae08ed6bcdd6330013d210c76dc6669139adca7855292db"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721632_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "159f39bcddfccc24c6203611bba3130a4fe093a1",
+      "stored_bytes": 54784,
+      "bytes": 54784,
+      "sha256": "caf5ec9d85fcc75241bbe6e9f19fd3c78a73fce86c41712237aa5f91a7109c87"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721632_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2586b0adf4cbec47e6b31e8ba19fd16228067056",
+      "stored_bytes": 54784,
+      "bytes": 54784,
+      "sha256": "993cc907c3b48fa6fc959955f3419d7855e9a660833b58211b5ed71c6b33721c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "285f006cb3b91de2f73bb1119043e2ce60d71143",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "f66adee45625b7a2b4a8219b8025bdbb25971d9c695cb440832512470e1b4fd1"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "77bef01c06a1c338d86fb04c36753a127c988d92",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "120867827c7528d65c5b4ee9614ade1b7beaeddd66e3e475d3c879defac809dd"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4f132f50a9c8034d6813d54229b53bde036c81c7",
+      "stored_bytes": 54272,
+      "bytes": 54272,
+      "sha256": "c62b1b058c2feb15f53c3e8eb5ce1d1283a0bd6b0d272b0d58abaa534b027d96"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b46eac9229df4a8ba8f8c87032f444382bd25823",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "dcd85819d19b43a05828820371506ed1c8a373c55266e31f046e606a6f7d34c4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "37aff5ffc639563ab9463110bae413cb8f1e2fe6",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "1e1c1cf25a297c32dc3bcc71162199effe6a5d64de30afde0c5fbb9a06d75dfb"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6d5fc67b0a25e9953404c40cb9dc1e7088be2862",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "216d48db13b3f8ac6a4263bb8cd5f8dcd45f93dbd59f128370187776ca90da55"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "04a3b89117ce08d6daea45386181de37d76c4f15",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "06435f908a2ee2a0bbb61ec74ddca34773a3c127f894b6cc2e8f8476a33c6305"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5b2d7195d8615520cc4acb167cbc01de2d8f9881",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "0dd70d1b4b244311ac6a576e66847ce48f3d4bf36c29e6eb23dda03c94f7e9e9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/840721760_8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1ba48d3c7bd190687b0d9b600b028dd2789cff94",
+      "stored_bytes": 53760,
+      "bytes": 53760,
+      "sha256": "c55daef6314a2f7a373c422278d544ec8c07378c5d8a58c030dec9aadf642a69"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Base_08p v18.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "14ae972308e9c7aeb05395a60150910c1919ffef",
+      "stored_bytes": 246784,
+      "bytes": 246784,
+      "sha256": "ba2c9be73f4cd05662fb4b3811e46f9a89d30aaebe8e63b1a3ab0af9bf7b7223"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Base_SO101 v12.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "59945de387d5ecb98a879360e66c0a67884f8039",
+      "stored_bytes": 571904,
+      "bytes": 571904,
+      "sha256": "6b99b9163f804d40b4077bd9aa568162c0f9baef8209b164da902739903b89f0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Board.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "50896965968b566d631308c0f105a1f1d431c868",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "a9445fb9413e9becda6851060f5ec9e1da41b379153386465c0ba20b7a2a1726"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Bus Servo Adapter (A) v3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "55945ce7943f950312aa2f6f40557c6821da394c",
+      "stored_bytes": 862208,
+      "bytes": 862208,
+      "sha256": "8efb501bf5c6d36bd353e69ccb11864f5c9fec406b3a219c96cba2d377a7c3e2"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "803b227a5dffe458b0eb695b756ce5db7fa2c40c",
+      "stored_bytes": 79360,
+      "bytes": 79360,
+      "sha256": "da4ed5b99fefd0e00d8b6099034219cd88d56398bd39b52dd22b85a376edd57e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C10.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "90c1cabff9dee81e62ed392c08eb06e389c75629",
+      "stored_bytes": 120320,
+      "bytes": 120320,
+      "sha256": "6e924d6e1451e59004a7e674aa1ef6f985c0c0073336540e1d78c89641610059"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7db1dc33116314996164dfd9fef7c9cdd6378bf5",
+      "stored_bytes": 86016,
+      "bytes": 86016,
+      "sha256": "f2a13b3766fcfbe18a3e7d4bcb05ea796e05c044a46f747e87b3c0ba1fd4faf2"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a9e6a9cf02d8223d33aadac81bd3728a20ea8689",
+      "stored_bytes": 86016,
+      "bytes": 86016,
+      "sha256": "9ddf2e4485d1a5b38cd1df67b144e954483611bdc0496ece83c20edf4fb040b4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ad3857bda8c2ebf45c631517fe6c5288bb7e280e",
+      "stored_bytes": 79360,
+      "bytes": 79360,
+      "sha256": "988ee190b9e3a36cc761943dea1b6025e4a246626de4b6b4e329801556e8b33d"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1bf48b827f81d0c3163be8f0f60dcc64abeadf92",
+      "stored_bytes": 79360,
+      "bytes": 79360,
+      "sha256": "ebdb89df9ff147b528d5fec6d53f4699c399a19774ed4b1d8a19213d3ba3ed1a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1eeeb1c956f0772d7f92cbbf4a70421ec207c89a",
+      "stored_bytes": 86016,
+      "bytes": 86016,
+      "sha256": "58fd3e7c300e7cf218b5efb54c7f5e1f1109a14ab74734e01d01df3b7a7822ce"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a8f406d47ed5c8da8c3dedb40ef7fe682d12cbf2",
+      "stored_bytes": 120320,
+      "bytes": 120320,
+      "sha256": "a1e4bb039efac0f2dd6689ca3550e310cef3aa40d4bc68f56560d319e271763c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "82404267fba2ee339b1cb5a7f6979f8ef3f58b29",
+      "stored_bytes": 79360,
+      "bytes": 79360,
+      "sha256": "3a01b628e6c40bea1660bb88ac8a8268c6e9e338b00ce73d9f156609326ee69c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C9.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f120a59135a2d6ff533cd51256d068a7e3d5176d",
+      "stored_bytes": 120320,
+      "bytes": 120320,
+      "sha256": "4aacb407c9eea2c81915bdf16b70bca8c207bca0b359bca4b57c6f0fa726be2e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603-683_AF0_ASM.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2cc8af45d3f03f6ebf69aa58c875f07196d12a9c",
+      "stored_bytes": 131072,
+      "bytes": 131072,
+      "sha256": "8282ffc2388c5622fe7bcb9a01756a25da5a0beab8464077fdebf709e6bec485"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603-683_AF0_ASM_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "089246352fbc1583b148fe51533d208bdaf96126",
+      "stored_bytes": 130560,
+      "bytes": 130560,
+      "sha256": "8849c73813458ff673850354ff45713f6ef824b2f264df0a0ecaba96176b6b55"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603-683_AF0_ASM_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7a764d98e7c2f05064fc8f8c00d8d4057a6829d6",
+      "stored_bytes": 131072,
+      "bytes": 131072,
+      "sha256": "67c4c3358a1a589e53d039a8ee70f9fcb5677b49d33a3253af910c225ee0cc02"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603-7177_AF0_ASM.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "17fa96c04518be5236a20bb579df76ea708d852a",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "e5b1b4e4c90cdf60259697c59a689f6eb3267c4c614140fc1be461c2f6e1184a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603-7177_AF0_ASM_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4d175b0c0ab0dc2b5a5e6ac9efc818a0106424c1",
+      "stored_bytes": 127488,
+      "bytes": 127488,
+      "sha256": "f55bc18fe5afb47d8a2f0a96729a19c8fcb648ad71cda531f1c09bf9badd2903"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603-7177_AF0_ASM_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "40df23967f94924f29ab2b95db91f0ee1cf32421",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "97ec6238d15818e27ed5c90ea4a470d6152fbf71a99cb1681c7ba7f38f3f9838"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fd5bd1609540a1ea22b00bb8bdf9d7e6cb956dc9",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "993d256e0459fe5641db989f9e75e3305790ec08397fca8bd8456bf0d80f4300"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d68b00031b4d7b30d945b1c68e49053e9365e0b6",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "e3d14418b94939cbf1289928d75bbc3775666bc0e320c5b3976e6ec70011446b"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/C_0603_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9fe1834e1dfb21e48362582010c9d21ea20ac4cf",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "4d69f8c415a05ce34e1e5398b8079474c2cfa5d82ae23d0076d232ab56d19290"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Component1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4977a36d7d3157c1482a458900726678319e92d9",
+      "stored_bytes": 328192,
+      "bytes": 328192,
+      "sha256": "7bb777ce952aeb72a2d257b9e875d2d84555a1a079783caa1214f8f37c374105"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Component2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8c4022dc0c8507dd84fb5fbbed777638258e6fa7",
+      "stored_bytes": 229376,
+      "bytes": 229376,
+      "sha256": "8b30ee079909f34267c0b38256609e4519ccc114b13361ae05c8833237808b12"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Component3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4f59aa24c4377099c61552bc706f0cf9f747f5bc",
+      "stored_bytes": 221696,
+      "bytes": 221696,
+      "sha256": "d334a6ede2bef4c3bd8f15b629abe0480b07632a15a96697e0a888deba78fbd4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Component4.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "61524ab5e8762f4ddd64d0a077c37d22d3351c8f",
+      "stored_bytes": 274944,
+      "bytes": 274944,
+      "sha256": "d77ec73a0c970f480bcb31839051906512b394a814300592cb7958b4e60a2cc2"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Component6.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9cbb8b1b3841442bb4b70a364398478ab85fc279",
+      "stored_bytes": 268288,
+      "bytes": 268288,
+      "sha256": "df7a6c499f750ac8f19122fa2a0d912201512cc0d193c18f27228349736842dc"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Component7.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0d100c7926bf7743f82926aeeb691557b591d814",
+      "stored_bytes": 251392,
+      "bytes": 251392,
+      "sha256": "7192f983f190a6512c5f071aeadeafb4e32ba2eb2065b4ad75ef31de00d22154"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/D1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d4c7827418b6a5c094156c8443a16c39c18c67e2",
+      "stored_bytes": 82432,
+      "bytes": 82432,
+      "sha256": "6b76a349d3b0e7c9e3c4054ae848e0301a6004f8203b69547f157812c38671e9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/D2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "54e4c9da80eb418c5b5676aa7c75e17cf925d2ed",
+      "stored_bytes": 82432,
+      "bytes": 82432,
+      "sha256": "0b58a5fe4292691f588a12d1549fa5d87616429fb9fb345e0d5152524b276442"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/D3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c220678ef73a970c761bf459fefcb7539c006c7d",
+      "stored_bytes": 82944,
+      "bytes": 82944,
+      "sha256": "dbaadc704814481d03d8d17d9ef7aabf18d0593d16aee5594b5a8b8b472ee18f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/D4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bebbe9a3390831c86c7f8f88291ab1cf413abe2f",
+      "stored_bytes": 82944,
+      "bytes": 82944,
+      "sha256": "c42b66b3d9107fd94eb58f7144ca3c2b5266f80cd450490e9ba9219f622601d9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/DC1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e3c379825968bd327c66528b5c1b3f86069f268f",
+      "stored_bytes": 91648,
+      "bytes": 91648,
+      "sha256": "c84620641b22828e4d6f25b6f4bd88496b74862666a4339f1a1c7680b2f0c2e1"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Extruded (1).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d439e4288fc49b483cdd68852b369387d43d5dd1",
+      "stored_bytes": 67584,
+      "bytes": 67584,
+      "sha256": "fd418f69a79773668188c9ca9682bf67f53bd98fd3b5f3b2d394aa858f8db680"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Extruded (2).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4e33e572e9d84c047f9e1da83274ec7ac546ce5f",
+      "stored_bytes": 74752,
+      "bytes": 74752,
+      "sha256": "bdac6333992d186022a21153d26ca244bc1f1519ed6b1e38b5cc9c4603295de4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Extruded (3).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "79ade9aa77be4a687015345f9824eaa0b6eb85b9",
+      "stored_bytes": 74752,
+      "bytes": 74752,
+      "sha256": "374fd012732b8e98d248fc400d047274c167758f46dfca7b7ea1daf57bead45c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Extruded (4).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "30456e2ce47f3762291de5bb6834e854465b8952",
+      "stored_bytes": 74752,
+      "bytes": 74752,
+      "sha256": "c68c75789a30b573acd347a5bd0caa88b3110b413c9a71ce48c4f9ad87a51c7a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Extruded.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3062a9003743cd0f39844c3d649fed80096642bb",
+      "stored_bytes": 68096,
+      "bytes": 68096,
+      "sha256": "d3b7b76c8254df6622b2c4240808e47b607180e360e47c59e703ded94b0ad31c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/GE_27.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c10a32343f778deb5acf9f25ec0fb00385a50441",
+      "stored_bytes": 1589248,
+      "bytes": 1589248,
+      "sha256": "6aca94b41f9d3f66ce1a3dfbb646449839a4f4a844f21f2d6e2621375cb92945"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/H1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9d45628f1c8de8fd54e92da8486fc31c2cdb277d",
+      "stored_bytes": 90112,
+      "bytes": 90112,
+      "sha256": "33d66e36aa34f26a0c385a655a8b662055ba830a05768327fb3e17dea0faf714"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/H2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "55f49b25e66cfc1ca196a851644d5ac03d8ab50a",
+      "stored_bytes": 75264,
+      "bytes": 75264,
+      "sha256": "8a91f0bda1d8bc0b72564f5289538815e5c7ba362015a1719263325b87a4213f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/H3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "601772ffee2b6cf6457263f7d79598a726ba54cb",
+      "stored_bytes": 78336,
+      "bytes": 78336,
+      "sha256": "cca0ede844cc1856df0d50e0652876dab50173d2eaf1aa29885cf0d489983db7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/H4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "46479147f750efdd0a0b87a7613049e93ca8e5f3",
+      "stored_bytes": 88576,
+      "bytes": 88576,
+      "sha256": "8cd650442b16643520fa2b0a670160d1c9492cec8d9ea19df2f7d072b813d43b"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/H5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3e130e29372e19ec3c811644727ab3508b8ace23",
+      "stored_bytes": 78336,
+      "bytes": 78336,
+      "sha256": "7333fa8c75354a4eb9f37e2b398eb2a50a2243954ba78c4172f2c73d51369e40"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Hexagon Nut DIN 555 - M3 Steel 6 Plain v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0645b1deaf000ef71f31a103071512f0d3fd32fe",
+      "stored_bytes": 91136,
+      "bytes": 91136,
+      "sha256": "4ee43314afad8436d282083751cbf8b20a62e8689db6d5f9e78e5d86dff04a46"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Hexagon Nut DIN 934 - M3 x 0.5 Steel 6 Plain v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bad93a9fc80f94f246d151521e3766617122cd4a",
+      "stored_bytes": 90624,
+      "bytes": 90624,
+      "sha256": "36b906144afd5889d6962d54de7ef645ffcbb53fdabdda5cff8b2c2ebae80a80"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/LED1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f9d4ed28d29eece36d89b89ca6e5c5c70f203693",
+      "stored_bytes": 68608,
+      "bytes": 68608,
+      "sha256": "a7f97f734e00145e81b2bb10255f4ac939dbec733a6bbf6e49160cab104c8390"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/M1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ff412240059fa03b591090cfd750d414a7d49ba2",
+      "stored_bytes": 75776,
+      "bytes": 75776,
+      "sha256": "7ef06826742ff81d8999edd63f80c0ec50004cad4f5f1d60761edf06a687b477"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/MOTOR-1723_3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "269e5ae3a5cf8f26e86759ba974e399916d76f57",
+      "stored_bytes": 107520,
+      "bytes": 107520,
+      "sha256": "bebe5833a7f7b3ee36becd7d9a435365ff1a5426536326fbe142aea950dce224"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Motor_holder_SO101_Base v6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e31a4360f865c26d99803a9957c328cd9fd3e350",
+      "stored_bytes": 129536,
+      "bytes": 129536,
+      "sha256": "713c6dea8461ef6cdf48b67faef93ac667562e1a89050c1100b76852e3eb5145"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Motor_holder_SO101_Wrist v8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d3657d93d8339c7494665b276c9696af671de838",
+      "stored_bytes": 130560,
+      "bytes": 130560,
+      "sha256": "0778962d1a36c3398ecb762c4ef0dc829aa59538cb64691b37480ab4f2434028"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Moving_Jaw_SO101 v3.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f23613e921126309cff931343b1cb0b2200f8bde",
+      "stored_bytes": 467456,
+      "bytes": 467456,
+      "sha256": "4160861e45ad0743fc8e760e633d929a5536c1a867c9dfae4f7afff4bf1eb075"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/PCB-CHAZUO_92.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fca4dfaffd5389f2a5a7a5944cc2af4b4f3a45e5",
+      "stored_bytes": 80384,
+      "bytes": 80384,
+      "sha256": "9639e30effaf409809f7effa8868a820e10877cc308d5309995df06073311b6e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Pan Head Screw DIN EN ISO 7045 - M2.5 x 4 - H Steel 4.6 Plain v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "671f8a821cf989cf6cf71c6c6f9a9539162ca381",
+      "stored_bytes": 134144,
+      "bytes": 134144,
+      "sha256": "a87bd97dc523aa79227e411a4eb3dcf46d0ac5a9ce9d99d8e3082117a84355f7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Pan Head Screw DIN EN ISO 7045 - M3 x 6 - H Steel 4.6 Plain v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "205e514fac521943054b654e13f9c7816f64442a",
+      "stored_bytes": 132608,
+      "bytes": 132608,
+      "sha256": "01b4f4af4512bfef43f263a541b45602458e9814e1792b860a042db8fc4a28b5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Part10.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2913a46acbaf402c530d166a17f237a66cfb2309",
+      "stored_bytes": 455168,
+      "bytes": 455168,
+      "sha256": "a48c428eb0e80de456f08710d8b1748372afe2c30c32afe27d0cf91356758656"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Part12.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0bfed0ca779028026b3ada9d9c224a9eccc8eadf",
+      "stored_bytes": 279040,
+      "bytes": 279040,
+      "sha256": "36c9beb435d3b4b6a43f8cf6c6bdc1d45c0e7d31227c610eef621a402f13f416"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Part13.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ddf7bf1324592f407aca49e1e6105b670955db1a",
+      "stored_bytes": 278528,
+      "bytes": 278528,
+      "sha256": "144f9a69bca9a9b39c057e369049eb1ded30681eb35bfbe3537edfd6a82c20e7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Part14.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "694463afa8692035e2e1bd3ca6229e17cfefaf53",
+      "stored_bytes": 866304,
+      "bytes": 866304,
+      "sha256": "5cdc2457914234137c3d4b18ecbe73dfd7ede9240441310cf4acbd9a3c3d4923"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Part15.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "56a4b9eb3f80d6244faa69f62c6214314347feb3",
+      "stored_bytes": 563712,
+      "bytes": 563712,
+      "sha256": "0d8bcdfaff21a4a41c812040e03c86d6face4a8e04520b728e777da727ef2214"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Part9.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "41e527de0ee566cf8503f07dc717a00daf91ecea",
+      "stored_bytes": 365056,
+      "bytes": 365056,
+      "sha256": "aca54386afb3ed9de1b5cb7563165f077bc6e7388668b4f7a2381506c47db84f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Q1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "90ca440617be3eff9ccf4b78de2626a2d2757ba0",
+      "stored_bytes": 108032,
+      "bytes": 108032,
+      "sha256": "8d4247ed0265c58a97bb6dad0584d1ef12a6b92d62c37c68b0b8297d2c24cad7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "35ff5e896961f944e4367ea31e4903d993387eee",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "f59ed4edb6b332382e79f09f72721e5ca87cf565e1d27cb2717c0cf1813758b5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5d44432159435be56308f36ec79b39b569b830cd",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "015f783aa5a1031d0b967f37b740b29f5fa97febfadfd60ecb0a3a044c230e32"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9998591a4c1ee24cd491ee9c80f5aa1444034041",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "6aa3eeddb3d8dedff5174646584696283a373a60979957b3f8124c9f0d02c1c8"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bade47f17091408225ad1ff2826fde9f5d43e80f",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "1788896baa07cde60ac9fbd1024605151bf4f22cf4545caefbaee8261b1fa58e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e75a303847a8c92b023838cc56cf9d7b24b357bf",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "6364c7d8f3c748258afe468e8f757a53c1719cf1b8f73fcece274bc0d6059eef"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2e922d95198af9a4e4657f99f1a60c41569fe74f",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "2160b262842421b1ea71abc1496ba5559a9ff0dc286aac4b391914adac8b11d4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9d80fd7cfd29ccea767ca190a0997429afd1eab8",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "e100f105945b855deb2971fcfb353a5d3b5ca6054f63b1b968e649e12654b77a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6f54110e65ce27e761170951e99acbf2f6bad714",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "38cbb55a8a14b3adf1ef3ab5069e003bf014b9f2ab5dfc472f78dc765a00d69b"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R0603_8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "698d05a7c1bf65deb0a2dd43e01af630c4c2e915",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "55988044bdc3e5b003917f66e72f7a5d072ec07ffb87d0b00870c22503e84d83"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "552ab83c83ea481d141bb30f6e478f259a7276eb",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "9787ea0529b4a48cd385d23598d04ba4192b25b66d9905afebd5afb6eb4b61b0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "642eebb1ddf5268dcbdae952afb5dac27059f1c7",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "3ed0ce7fecde4cf30733213de97dcfc4b8633a17629a7f5ba4885321d2c4d071"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3e609858c8d2acf5c0460cd2bfd11c4c01f66a83",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "20b9a3a2728e17fa22234077eb97b8ff033b03978f19e64bb01f4b8d2d9ae3ff"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2e7bdda75935006abac66eab6dee5ce1e990252e",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "abf2b0c61283c5ea565156d920a5687bd93b29af1626e0169fdc795d46e82963"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6f08f3ce2c814d7b1736057b6e04a41bd21caaf3",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "e7caa8d2a147e2813d77f60e9730ee6b5c094ff7be33157528b201c149d58464"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "33118b7c3fa5a219556d77bc85dfef0c2dde4794",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "48c42509ecd5e43f250d45f40c17a3d3bcd37496e0b4cece78fa90863bd4b4f4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b8618d13f91d3e7aec899dabe7ea34dae57f6db1",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "a8ab9d0267ffa5071c898333eeee5f87051afbff56934b4d3ad0151e5467bc82"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ee9ad7af788c38c52a5adc4fa767054725adf464",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "ee787ca7702840212423a4855c3ff8aa319547e2d5013ae6e1cb6508614c0d54"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R9.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "20c35834714460e8720d968acc329d330ca421bc",
+      "stored_bytes": 124416,
+      "bytes": 124416,
+      "sha256": "d611d7e5a8c1d111c04198963a8e44f3b9249e5b395b373fee7255a6d041b222"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cdfb495d3dad2961e5535c2e652fa2a522b42ed8",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "ee22b6734d258573c3969fab38dd83ef262eb37f37114df8a12d1533f718da9f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8a4b76b3ce7e23a4bc2b17661ed6262bfe86a406",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "f800304f379502293a0fd64432c5395c8783f76fff816dba725ac642bec106cd"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "45e5f2235e0775d8a6d04d6e7c44779836feb1a2",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "3c2a5bdf2b8ca707c6bcb466ccfb2472e6cd93612005ca22ee87d6fc57e93de5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2f7fda6d1ca2e2b1f39ded777c6f40982af39b01",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "7a50f3e18ebc32b53b52f8b1a7a328a0600d1a5345fa2db414a5ad8988233977"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a4a6518d79468cd9d6e1efb67507596b9c6d8487",
+      "stored_bytes": 127488,
+      "bytes": 127488,
+      "sha256": "e75df4b17a66df1dd94c1fe70f9a099dc36ffbb00cc88ce5326d169e8a3647ce"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4acd33c41e16ab03fb26a3b94e5e2f0c1d738118",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "98dbf0b746318af3ba68c59ed4f3affcd2f848736b2abdffd669a6d0588141bd"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a215f471fa7c361a2a0ba37d15504777e2065dee",
+      "stored_bytes": 128512,
+      "bytes": 128512,
+      "sha256": "e9655a3cb932e8ab2a64e5a566c8704121af554c355341500f71b08cb8f80449"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "23ce87828c911d8252c76eecc6d8ef6f6c7a2471",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "5d2d667921416e8d8ea49f3b305a07600a57cc4ab879793b89dc4fce624977ca"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3601_AF0_ASM_8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2cd3ce298fae4533be2098b399ec66306a11d095",
+      "stored_bytes": 128000,
+      "bytes": 128000,
+      "sha256": "301878757a8d34f48ec052ceb554814bf46f09fbb8730f6dcbaa7e04e61eb626"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "086822f946b71c03d4294a9c2c1501c4ea70a6a3",
+      "stored_bytes": 123904,
+      "bytes": 123904,
+      "sha256": "9243f9b2b99f982c613975b928f3a68b7de9ddad7560f7ac3f14c8f766b4db87"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "58b6cee445ebcb9c429c2335e264439757163b9b",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "09295cf6e945b41e0cd2289ca9846d9198cbc9b5894c7fe69efbb5474903131e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9944a04659c368b6bac79a08fea5264843e7bd4d",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "3155bd0000324119dfc8a73c64981877ae604d2142c4f7f1a2341ea20becfe36"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "17cf1a30c1b624650ec6b6537d668852dad80647",
+      "stored_bytes": 125440,
+      "bytes": 125440,
+      "sha256": "83b9cb72f90b2e41054e521b1c6380f370b15384eefe87b282f4ed225852779b"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1382c6f52ab878298edb6d5d7de5c2537be1c8f9",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "6ff87f028b98c10efba06ea734635a68922b95dc6f8586c58ec6d83cf65f8090"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "301c3088a77d38018e980aa486f322eff04c0bc5",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "f77d52ccafa0738a7e66c2e2ad52f128b27628916d576d7a299e20de9399f6dc"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_6.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cd4bbefcdb0f2a15ec555ffa8ae41ce9aa49779e",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "dfaa19086e761f0a33b2713d28a6d73df6b6b3226cab8d5564f8480869dd4d86"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "09f9515c90c935e2dac46d3478b0a04a368906ca",
+      "stored_bytes": 123904,
+      "bytes": 123904,
+      "sha256": "db8ed349e353e8809d5445315b8662697d738a3dbe69e3dd332640ef08490f7a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/R_0603-3615_AF0_ASM_8.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f51388e2cff9f79485f7ff5f5946f80b8c992086",
+      "stored_bytes": 124928,
+      "bytes": 124928,
+      "sha256": "bce8ee6f461cc43b8562f319d2760bf162c5116e35bde64853e90def25f576c1"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Rotation_Pitch_SO101 v8.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1e44513508bf0af87a942995f50c720fd0207938",
+      "stored_bytes": 318976,
+      "bytes": 318976,
+      "sha256": "44a4eb36eb056722d11ac563407082ba4e7a014749806aed65fa87269d5e5b28"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SCS215 v6_7.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b26f817892212dc1bcca60a0254d16a7a0179e93",
+      "stored_bytes": 769024,
+      "bytes": 769024,
+      "sha256": "036e2f16badf5959f12647145ac199f1615d689155922732a4a029d02f1f0459"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SCS215 v6_7_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bf87a8646fe5ae3024821b5e9c1478e8fe6267c9",
+      "stored_bytes": 769024,
+      "bytes": 769024,
+      "sha256": "b7923109bf48c2f3e6a5d2ac7aec8f85045d0dba60b4dc9dafb1beb8605161ae"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SCS215 v6_7_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "58648538136a3eff35a4cc6c86ceaab01ae967dd",
+      "stored_bytes": 769024,
+      "bytes": 769024,
+      "sha256": "39616c17daf2cbeb5263d89634ac2d2938529d6bdb09135b7103afcf82584805"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SCS215 v6_7_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f04a114be442c3c9c49411ac0fbe3eae55679270",
+      "stored_bytes": 769024,
+      "bytes": 769024,
+      "sha256": "a694cc4bf50150b9a8eb3a3c3d00bc1a939dfaba83e63d28cef1d216b1c3e787"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SCS215 v6_7_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "872d6c42673239d2680301601566edcc9c80e979",
+      "stored_bytes": 749056,
+      "bytes": 749056,
+      "sha256": "a5d582a9636502c6df4434703641249f01fdfa4a097a901b39a18bc744d8c98f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SCS215 v6_7_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2f325c4c51e73b89c865a47f7f09a50c9e0bea50",
+      "stored_bytes": 769024,
+      "bytes": 769024,
+      "sha256": "73481a3ea54b198d597b2b60209ed84b9be0289499b9c044916cb4c4ca89e731"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SG-ZIJI_15.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "17e40331240add259fe170a96063514b67eb94f6",
+      "stored_bytes": 287744,
+      "bytes": 287744,
+      "sha256": "a29034f985caa25c751cf95af3c25ac169ba8773daf7722690a006cef8c884a9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SO101 Assembly.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "32c51f55595ed53c7a1eddb6288ec5c579152674",
+      "stored_bytes": 2463232,
+      "bytes": 2463232,
+      "sha256": "46dbd8d3849add70ba0050a333a156856e78f17c005cfbcb19a31052443dd19e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOD323.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1b0689fb118fd96c0bd565fdb062d55eba71ebf7",
+      "stored_bytes": 213504,
+      "bytes": 213504,
+      "sha256": "94f6fa10aa3710da44ba26615bce06f004d7d253f35eec8e5fb467f8db06ec68"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (1).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "edb1283899707c8007bc9a02da9842ca772c1d33",
+      "stored_bytes": 75264,
+      "bytes": 75264,
+      "sha256": "2fc8882cf924ac3d2652b95e138673f07e6f9126223100d2f91a980bc822a9f6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (10).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9f1c8a2d9df6ef7c5dad63fef881b18796a62ee9",
+      "stored_bytes": 73728,
+      "bytes": 73728,
+      "sha256": "e51ff6c88cb6c4d2e1aba5bf87fdf39b5c1f11f1271fad90c865b5fa3985f6da"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (11).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5edd0358dd8cf81eb5b230ac4b44f3a0241189e5",
+      "stored_bytes": 100864,
+      "bytes": 100864,
+      "sha256": "30a45c4abeacf40dc1b00040fe3bfb754e23a27d808c50c2eae3140d58a50f82"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (12).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "62fbbc9e445c46218de3de28869a3043a1493124",
+      "stored_bytes": 104448,
+      "bytes": 104448,
+      "sha256": "3464c4fb55fc0049d3dca6540c94dda7c91b5791dc9072d1b6ced22ca260d469"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (13).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0e4041636d067428cb42a64b8e812628baed8830",
+      "stored_bytes": 94720,
+      "bytes": 94720,
+      "sha256": "a56be6c46ee7f8df078b2f89b4b6059ac7c70ebe84f8f8f55148533251023b95"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (14).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8cbe1fd4b70ec2278d573fb9f7ae410bfc0892f1",
+      "stored_bytes": 105472,
+      "bytes": 105472,
+      "sha256": "2747894106bccf0669f54068f410c4b3a6cb0981a1e4b4f59d27e742fff49262"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (15).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "822222672110c76dc792b35604429a04ddfab82c",
+      "stored_bytes": 94208,
+      "bytes": 94208,
+      "sha256": "c6f07e78b0db91227571cb685872dc8652bf10c7c986a3be020670125031edad"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (16).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "78a34ea6c89db4fb0dc503c8bbb0b5ff8877b389",
+      "stored_bytes": 100352,
+      "bytes": 100352,
+      "sha256": "634c935dcfd3a401114f97bc0822b799d3596cd34ce96be575bf5da8f13e1ee5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (17).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "127345a3de2226c0c4a2b541f6f63aadafb4c7ea",
+      "stored_bytes": 74752,
+      "bytes": 74752,
+      "sha256": "9b3b031a4f56e4d91863bedff268dfd7a26a30392e08facdec68f9105fb6af51"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (18).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e40244856ebde487809be92cbabf3369506b2528",
+      "stored_bytes": 74752,
+      "bytes": 74752,
+      "sha256": "df57753396d73e6b8a2d6173b1c63bc714904bb66635554997f9ea1e3061160e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (19).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0fbc58b5fa2ce0cc41f3afcf9122aba14d350e29",
+      "stored_bytes": 111104,
+      "bytes": 111104,
+      "sha256": "252e67e77bf4f5bc5b2a8ed04fd70d37ea5342d00e92452297bb4559013f9880"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (2).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "31110682c7f98410281bd39432d58913dc1bd0ab",
+      "stored_bytes": 74752,
+      "bytes": 74752,
+      "sha256": "8875f023caba84af4d31c36972f3a3e283c0346945fb23c475a75be315c814ae"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (20).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6099b4f86086901b8efae89f217d9739f07a722a",
+      "stored_bytes": 111104,
+      "bytes": 111104,
+      "sha256": "d45d77f037744e943d7f8b0b32065c7c140bece1b3b686bd0dc7d86772b8fa3f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (21).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2690316f93cfe990885b7c8121ce7e1e978bb0b2",
+      "stored_bytes": 430592,
+      "bytes": 430592,
+      "sha256": "1b6228836aef805a39e5572d8a3147bda9961641a56007782ddc85ecebe6e8b5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (3).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "65336b77e41292fb9c49a7bf3386bfdfcc7247f2",
+      "stored_bytes": 75776,
+      "bytes": 75776,
+      "sha256": "cb60a052c3a0c56fe9265962fe7ed4a690a7c69b806f67991750e391b81b447d"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (4).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bf87501f1068511d0cb75b8fc6786211d8346cd9",
+      "stored_bytes": 75776,
+      "bytes": 75776,
+      "sha256": "0ce764a9337cb769a21f59785d6e389825d91a9b76ba1cb1d270c430aec5c11e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (5).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "540782635f820abed3de552017719718a875d147",
+      "stored_bytes": 83968,
+      "bytes": 83968,
+      "sha256": "69a19e0418a2d07a61d380667004c3754e5a4ec34a1b834c72ac6162e07cc88a"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (6).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8a0b1e310ae69f0eb2532c8fddf3a7840c7a458c",
+      "stored_bytes": 83968,
+      "bytes": 83968,
+      "sha256": "097c80d821bc49136eef19f4ccede55686e5b1055e5e7ec1c1571bd96ebdf059"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (7).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "be6252ea9ec9ef1a7d9410c5021362070339a11a",
+      "stored_bytes": 82432,
+      "bytes": 82432,
+      "sha256": "0fa73a223d1b2ef327ebb46f44310d7904f86cd2f679c9a4602286a9cec48349"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (8).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2952fbd907fbd06ea5154cf60d8df68d0a7947d3",
+      "stored_bytes": 82432,
+      "bytes": 82432,
+      "sha256": "04768056cc4b79474aa227c5919e22f70ae560b0d95cba9b4d4a08950b9eacc5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID (9).ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "021e7d41a734c8539af41478041d4584d884a18a",
+      "stored_bytes": 73728,
+      "bytes": 73728,
+      "sha256": "af2b65602cbb0fec480638859f8303958febace46e9c2c1d4a272122e09488c0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOLID.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "595e053f666452c250a5f7d9349f4503ed670b54",
+      "stored_bytes": 801792,
+      "bytes": 801792,
+      "sha256": "e977724e2e8955e4105009fb1aaf1c52f04fc5746c16949bd7dfe6e2a42bfcc9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/SOT-23.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7d40ac9933dfd08fc280d593a4c4ce80937f7e3e",
+      "stored_bytes": 340992,
+      "bytes": 340992,
+      "sha256": "240cf155b73f7100ec2f43deca28b1b1ad261b50f5605e8b3328881744182d30"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ST3215 Servo v2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dab1ff7a4d6778a12df26a849a030dd6e2ae2429",
+      "stored_bytes": 759296,
+      "bytes": 759296,
+      "sha256": "41bc73e388773a4c34608cff098814280d2a6b3b942c8045003bb1618af6a515"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ST3215 Servo v2_1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f83d1e166c7d2d997e4345f05601244ddf0f6249",
+      "stored_bytes": 759296,
+      "bytes": 759296,
+      "sha256": "1ea28c3856e19ad5e698005f7d7b56c295f62af5f9809b23eca853ce2f57bcb4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ST3215 Servo v2_2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1daf04b7764ac93ab64381724ccfcc474b5bcb5d",
+      "stored_bytes": 759296,
+      "bytes": 759296,
+      "sha256": "11e17659774625e2fc5a653ffb267e11e6c9fce0b00d3d001d1c2364cc12f2d2"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ST3215 Servo v2_3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1a109174a028fb9e87106de25eb303ccdaa6dc01",
+      "stored_bytes": 759296,
+      "bytes": 759296,
+      "sha256": "d3700a123d0ac48514964c3394c57c3a5129ce8daa9d4c9adfe9d495f30aa439"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ST3215 Servo v2_4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "255fb26362f7f3e7e05a2a69a4fa197270361164",
+      "stored_bytes": 740864,
+      "bytes": 740864,
+      "sha256": "4c60b103a5ddeef767cfd9e2d792724126105c52cd8d57b472990314f08271f4"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ST3215 Servo v2_5.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "185be5fb4b6fab06663169c59f49700155194aad",
+      "stored_bytes": 760320,
+      "bytes": 760320,
+      "sha256": "2755c3ab1d9970b3e4124b7123fb9e8345bf2311902ce9426126a3fd37cefba9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/TO-223.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "64fc5212f4ec7b26a5700578f37638ac7be36703",
+      "stored_bytes": 73728,
+      "bytes": 73728,
+      "sha256": "5575cceff259cf1bf905ef8e4698f7d880b834457899ba99546305567d619168"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 0-48 x 0.1875 Type AB Steel Grade 2 Plain v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "806716cda39b3e2f5f8d2d14b505288608a0305f",
+      "stored_bytes": 105984,
+      "bytes": 105984,
+      "sha256": "819f23e2dd9add27f830382eb14154735a6306843e15045eaed494bd51ed24db"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Type I Cross Recessed Fillister Head Tapping Screw ANSI B18.6.4 1-42 x 0.1875 Type AB Steel Grade 2 Plain v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ae91bdb3a1940bd815716cec98b553cb20274394",
+      "stored_bytes": 112128,
+      "bytes": 112128,
+      "sha256": "6f6bc6498405de069a085d56456212c6440f51834bb2d7b3d7e59e60430449e5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Type_C1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6a03a5b2a9a12d0e3779cb9b45f76a9a117c8d47",
+      "stored_bytes": 326656,
+      "bytes": 326656,
+      "sha256": "6fc31282a9c89374c1bb70ff3e75ea13610a17abf196b0b4b4766674143b92ed"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/U1.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b07bbb377bbfbba35026133835be119dc26e081f",
+      "stored_bytes": 62976,
+      "bytes": 62976,
+      "sha256": "08270b2d9bc8ab231dbab9522af80b558e326a9448bed5e0baf4d143e1c1af97"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/U2.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "952556f2a0462a331bdd06a9cf75d1af056de96d",
+      "stored_bytes": 64512,
+      "bytes": 64512,
+      "sha256": "e1cdc0ce78e2552aa2963fb3fdbf4ec75f8c5a93dab5e405c846355e77ba3fa9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/U3.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "faed3de6b7b8855b5f9394bd4084f9ea1b39a97c",
+      "stored_bytes": 67072,
+      "bytes": 67072,
+      "sha256": "af93bc359498daa8ac5f95cc6d3c801e75c52ec88a0e44dbf84c2e387eee1d6c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/U4.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e9679cf1dc2680db21f0ea1f7392d312b03dd75c",
+      "stored_bytes": 67072,
+      "bytes": 67072,
+      "sha256": "7f24115281f4c365f8020d04c05a15677a12bd4ddcaa108a5738a2b803f14fd3"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Under_arm_SO101 v12.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "914524ac39a51a886ab372fc121ee634d0661999",
+      "stored_bytes": 164864,
+      "bytes": 164864,
+      "sha256": "eb13b312ecb016dfdaa84a18eb2ebebabe6f33ade674adcca5b96a5dddc73cd7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Upper_arm_SO101 v9.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "11a067ae59bc97283aaa3aafa6479846f92958c4",
+      "stored_bytes": 148480,
+      "bytes": 148480,
+      "sha256": "efb881e9d586c27a815d04b5d8f2e26bfa8a242bd7bb204e6aa0c0689a38fcf2"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-0603_SMD_Capacitor.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1abbd815c83b9aaf889f61e196967365762c8d25",
+      "stored_bytes": 183808,
+      "bytes": 183808,
+      "sha256": "cc789fda2b15a2bfba84d6271651228ff176aa147e45ce360faec1c671f14696"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-DG350-3,5-02P.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "82ebae5febc9a5473e158e5fa8ef91729bd4aa72",
+      "stored_bytes": 180224,
+      "bytes": 180224,
+      "sha256": "e01b28299a72e15b55842ad28f9530ad682577ae8755ae357ce42f1e9f70c1ec"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-LED_0603_R.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "06b8e8cb13c3cdbbaa7badef5e9b7827302516f6",
+      "stored_bytes": 78336,
+      "bytes": 78336,
+      "sha256": "01881a9ef23dec230e95c388d5c5ccdefdfb27ee8346b0e215791599927e2c66"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-LED_0603_R_Fillet.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8eae559976d4f4714d3d11bdf535a1cce2598260",
+      "stored_bytes": 77824,
+      "bytes": 77824,
+      "sha256": "2b7e5ebd5628d4e24efd80e63b04ecfa0f007093abe3c13063d04dd6b64421a0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-LED_0603_R_Pad.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4ffe3857641d4cd72c2bb9ce38ef77799c2bdeb9",
+      "stored_bytes": 67584,
+      "bytes": 67584,
+      "sha256": "8a3cd91007862e142d3c738bdffa425aad5bb26dbee7ed125f8b5f786c6c5d35"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-LED_0603_R_Pad004.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "32aaa16ea45b640632b398abac65a4cc0bb4d2e5",
+      "stored_bytes": 67072,
+      "bytes": 67072,
+      "sha256": "3304b3903e9efb1979ce9e3481c803e4138317d958c18666955af46ab03dfdf0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-LED_0603_R_Pocket001.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "677dd0a37d9fca7539bbb779387f7df000dd50f5",
+      "stored_bytes": 76288,
+      "bytes": 76288,
+      "sha256": "61ce539d87e7e05799f98bc569c88762831195829dbeb394353173ab4228f08c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-LED_0603_R_Pocket002.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "30a1945fcb86bbac58d67f0450008ed409681b4b",
+      "stored_bytes": 80896,
+      "bytes": 80896,
+      "sha256": "5be62863cb27835a409a2116628005b36c6573b1daa62c059e5df65699a18df7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-QFN-16.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "162220e7b41e51be2c91fb1a5f61a8e02a755e28",
+      "stored_bytes": 131072,
+      "bytes": 131072,
+      "sha256": "bf9caf87fe1f6a95a55d9b5fa0235817f9569c25a9f7bb2335b9fc4595a31214"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-TO-223_1_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "25c4cf8281c94ebcdaa10b3e6e2b39f90da7766c",
+      "stored_bytes": 71168,
+      "bytes": 71168,
+      "sha256": "408fabe85b02d615e05f0a4c598f06fdf3f6f7a311beafe6a62e8e0d45f608a0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-TO-223_2_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ba8479755b6b61be7fa7bb9ed57f15f71fe4def3",
+      "stored_bytes": 75776,
+      "bytes": 75776,
+      "sha256": "d39f8fd390277bd579e74fe6491fefe1955bcb6458dda34e31e075aa455475f5"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-TO-223_3_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "00172b65d501bca7956a92a83866566824e49b69",
+      "stored_bytes": 84480,
+      "bytes": 84480,
+      "sha256": "905fe07b9b77337102ec30e16787c15c42087eef390f94d217220b037492ea47"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-TO-223_4_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f8f49476ecb97c4594170451b6b1553bf2847a4a",
+      "stored_bytes": 84480,
+      "bytes": 84480,
+      "sha256": "0f771937cfad1159b81932021f155e83f93edd3e65927ac39d5e206e800aa803"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-TO-223_5_1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "851451589069faee5d7f4d921f60a3bd3d031f0a",
+      "stored_bytes": 84480,
+      "bytes": 84480,
+      "sha256": "20a178cbbb45e6bc2b92aecf2a91df9e9818846b5b8132155c12cf866b67c009"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/User_Library-sop-8.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2b0c2c1c73b1bc6faacb7e44c60622b432e7f31d",
+      "stored_bytes": 135680,
+      "bytes": 135680,
+      "sha256": "6f66ccb87cd46a73469ef4014140933f6a0e3f2c49b381e8b139907ec08e39e9"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/WaveShare_Mounting_Plate_SO101 v4.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "90c3e620a2f8a40d9c323124c9abc1088eb909ed",
+      "stored_bytes": 95744,
+      "bytes": 95744,
+      "sha256": "02c05da56a7ddb32bc4a5e854b23e9c880167a13cf7f896702e79e14a6bc80ac"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Wrist_Roll_Follower_SO101 v10.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "858553c024b75db261eeb8b373d7d99bafcaee69",
+      "stored_bytes": 169472,
+      "bytes": 169472,
+      "sha256": "d5847dfb00e6d99abea08a3c6a23719e60ade00be9872c5c1f8093d7e2f604f6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/Wrist_Roll_Pitch_SO100 v15.iam",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7af867b5a42d393c75d9e56ecd853c4fe66a4028",
+      "stored_bytes": 240640,
+      "bytes": 240640,
+      "sha256": "d2d7e74b1d29e103fa8038897f30a6d291a4e427857852142a6e68f6042eed38"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/X2564WV-03-N0SN.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6ead4ecd903b31e8ca9184a9553b88099e162c3e",
+      "stored_bytes": 131072,
+      "bytes": 131072,
+      "sha256": "f2979050d3bd661f4a33bff2f1eccae7807bf272ecd3346034dde81e220204f6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/XG-ZIJI_16.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "523869af666ca0ca3db857185734f163265d356c",
+      "stored_bytes": 273408,
+      "bytes": 273408,
+      "sha256": "d01d3b85b6a9c885e3253009b276f3b8c3ed598d6733e143edfded9174ab9572"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/ZK_122.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f3dd35def4fa1336bbcaca8c2f10c5e55a8616c9",
+      "stored_bytes": 116224,
+      "bytes": 116224,
+      "sha256": "691b758eee6c7e21536e62c786ba768c2404320203f4454bd75f6db30a7f60ec"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/_1_1_20001.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "561dff4362ee591cafcd2694a1f1a5fd005d142a",
+      "stored_bytes": 205312,
+      "bytes": 205312,
+      "sha256": "471308d6e3e0d1726b35babe86d30cc01790c34b4cc8419cfc5462c4b46b713c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/_2_1_2_3_4_AF0.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "53742d93a987ffa2d410b84c9d6e0079f02d1da7",
+      "stored_bytes": 368128,
+      "bytes": 368128,
+      "sha256": "a98b3a7ba65467e82cb465b5068c281377c41fde015c13142156bd795353bb88"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/_7_1_2_AF0.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1504cb3379887b23e83f509f2ffc5a1c168926bc",
+      "stored_bytes": 196096,
+      "bytes": 196096,
+      "sha256": "8bb134d079cef3d2e56e42d77cb07be2633fd732336b29f7176e5b99ebb8e5d7"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/dc-005-5a-20.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e1bc4af8a553895e5a4ee1e8fac267704da1f332",
+      "stored_bytes": 145920,
+      "bytes": 145920,
+      "sha256": "af2930b1b096167ed98615a40c5f1fa85fbe70119bea45809610c8f346de4b8f"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/hexagonal_spacer_FF_M2.5_H06_HEX5_pass_through v1.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "32e3c9ca9f43aa8f1a5c2895950473bc2b425dcb",
+      "stored_bytes": 102912,
+      "bytes": 102912,
+      "sha256": "8423f7525a1844df38fda6644ecaef1656ce9965240d0f204ed2dc4fcaa67e16"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/\u91d1\u5c5e\u8235\u76d8\uff08\u4ece\u52a8\uff09 v2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3eb6f5114190d43a12088c0b6dd9ebc51236c942",
+      "stored_bytes": 94720,
+      "bytes": 94720,
+      "sha256": "3a7dfee7ebc9ed8f938a74d381d64d1a4960cfa3da777d204fcd9c172520308c"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/SO101 Assembly/SO101 Assembly/\u91d1\u5c5e\u8235\u76d8\uff08\u9a71\u52a8\uff09 v2.ipt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9d5bc13b46a49340997e4a2779d8cbf8d2d059de",
+      "stored_bytes": 209408,
+      "bytes": 209408,
+      "sha256": "27aacada7b13996f73669326df3d9279e94005e4637898e6e68c01c84e00e5b6"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Seeedstudio_Mounting_Plate_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a6135e8bee8d5475750acbbcf56941fe51ca53ef",
+      "stored_bytes": 46298,
+      "bytes": 46298,
+      "sha256": "a849228b4a553ea6f449040a98ad2014adeee63222053ec0deab265ae9e4a531"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Under_arm_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e82edd1164f3104b285355e88ebd86a1fe47f93c",
+      "stored_bytes": 637765,
+      "bytes": 637765,
+      "sha256": "84023c9bc3e04b556d27aad2957cdece368d5e8a76b6365f16f5f1113fc4a63e"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Upper_arm_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6301eac186e105c1addb19dd38add053e0e5665e",
+      "stored_bytes": 562835,
+      "bytes": 562835,
+      "sha256": "cde626c4b7d2eb38d1009304a13e3fb96714e1bc63b9dca884c165198fe4f1b0"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/WaveShare_Mounting_Plate_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "814eed62fa6f55576a8772a739fbf0701906695d",
+      "stored_bytes": 50290,
+      "bytes": 50290,
+      "sha256": "d3631454e1c6754edc35ddadfa340bbc20df177c6bf7a9352a6c2156952cfe15"
+    },
+    {
+      "path": "CAD/6 Exports/STEP/SO101/Wrist_Roll_Pitch_SO101.step",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "338ca4d67b2af059e094e1d992d43f75524698e9",
+      "stored_bytes": 1223094,
+      "bytes": 1223094,
+      "sha256": "0d222f99433839a622a37c53a71e9f0d43cfc62ce91b2f4c4aa3a3cb9ddaa311"
+    },
+    {
+      "path": "CAD/6 Exports/STL/Gauges/Gauge_0.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cda07f5a727b9782b975627cb6cc1391becf4d7e",
+      "stored_bytes": 88384,
+      "bytes": 88384,
+      "sha256": "ba5b60f80ac9a47b1ba92c8c7d28e3128717e9497f6cc289f8d1e31a0243eb41"
+    },
+    {
+      "path": "CAD/6 Exports/STL/Gauges/Gauge_tight_1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f1c1a0945cfc94c1f85a821ea89eae3b64df4ee9",
+      "stored_bytes": 20884,
+      "bytes": 20884,
+      "sha256": "8cc075ed3ead3a7de08fbfd15e44e9be0fae61798b8672ebff1df2005ff918dc"
+    },
+    {
+      "path": "CAD/6 Exports/STL/Gauges/Lego_Size_Test_02_minuspoint1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "144d645007d683ac85652acd553aabb719e705a6",
+      "stored_bytes": 39184,
+      "bytes": 39184,
+      "sha256": "8ba003d668b410d1adf06c78cf7f6f83f59ecb497299dc446dd2b933f3b8d098"
+    },
+    {
+      "path": "CAD/6 Exports/STL/Gauges/Lego_Size_Test_02_zero.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f7e4f25d2b05ba98d94f573caee60b06a7a7b06b",
+      "stored_bytes": 70784,
+      "bytes": 70784,
+      "sha256": "f4e77c8e872fc7b20f014c53c0d9064ab70f76a5125cdee19e79e282d575a12d"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Follower/Print_Follower_Bambu_P1P.3mf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ae902d2f0953e2d49be06683663ac12e15215509",
+      "stored_bytes": 1470156,
+      "bytes": 1470156,
+      "sha256": "24f8eb8082c0eb1863a3d435dd7d4ca2eaf15be697ac702e310e9918a46cabc6"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Follower/Print_Follower_SO_ARM100_08k_Ender.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fee4d226b9e652c93da53d06773561cdaca84caf",
+      "stored_bytes": 5636084,
+      "bytes": 5636084,
+      "sha256": "3798b57252745d9511e8b9f90f8e5b2ffe2bf77ce09317a68fb69f948ed3fbc1"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Follower/Print_Follower_SO_ARM100_08k_UP_BambuLabA1Mini_part1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "822335b49ca25e57b1f91ccc7a2e59519c41cc47",
+      "stored_bytes": 2709584,
+      "bytes": 2709584,
+      "sha256": "744f09a3bd41dde1ecd12c59bccb38e1acdee01d9e71e90bc091fc310174659c"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Follower/Print_Follower_SO_ARM100_08k_UP_BambuLabA1Mini_part2.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "52733d8be90318c6343a14f04bab8a7c68d2b0a0",
+      "stored_bytes": 2926584,
+      "bytes": 2926584,
+      "sha256": "56a997246804b5c669ea32c8ccd70e49b298696fa126672be68726b8ebbf53b7"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0238dd75c84b16a652950b8f93f0409135283306",
+      "stored_bytes": 5636084,
+      "bytes": 5636084,
+      "sha256": "e29e9b547544a6c97ab06f15b89b56d6ed9d76cdd6647d1bc454b75864ba5274"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Base_08q-3.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "28ea10a6ea698f8030874f6052f71e2455cedbed",
+      "stored_bytes": 726184,
+      "bytes": 726184,
+      "sha256": "a9ab6b1b4db31a03072ae19d531f132039cba29f34764a1b57ee21c9aa8441de"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Base_08q-4.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c31cf25c8a826e58c1d50babae26e5215a72ba01",
+      "stored_bytes": 35484,
+      "bytes": 35484,
+      "sha256": "890c51911e132e34970bc61079dda10519c04fd2b9548fc0f8d7e4793381ff6e"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Base_08q-5.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bbbb30ea766409c3fee53e06f7a56ca1c2e36d5b",
+      "stored_bytes": 343484,
+      "bytes": 343484,
+      "sha256": "944ce4fd8ac3f338516d69d1e0b5862e2eeacb4a00988fd1bff25252ff4602c8"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Moving_Jaw_08d-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e84985d2d1ebfc7fdbfc988e39d513f2823abaa7",
+      "stored_bytes": 534984,
+      "bytes": 534984,
+      "sha256": "a963a0cf3f5433d2d37e4e43955ca3faa0a17e106e44a7dc3c06fa6e03550cfb"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Rotation_Pitch_08i-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9287e2d037d1877fb75eaf01f01c6498eced6aec",
+      "stored_bytes": 549984,
+      "bytes": 549984,
+      "sha256": "bdca78198deb4f72f14ff79b7970521d1023530a40b3dfc2ebe5a6de42eaa792"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b46ba980497b82701f5c7f71ac870615d8fc60c5",
+      "stored_bytes": 544084,
+      "bytes": 544084,
+      "sha256": "ea2824621fbc1b02836ccc1a657897b4bf4d045d814acc51cc1af79bb48a214f"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-2.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4facdda2e84100a7fb40a0bb1e0417f507c14917",
+      "stored_bytes": 609784,
+      "bytes": 609784,
+      "sha256": "bb0c578bb1be7a7329b6e4d15d76b8a12c0cf0369f5dacfed19ed9d6ad2e5fc3"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-3.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1068db574bdd5f60e3e18067fd140e7b9f8a1cff",
+      "stored_bytes": 272884,
+      "bytes": 272884,
+      "sha256": "3426b597b5ad2620315304e4e1eaa5c64440b0376f3e86e291ba7553a7e2ad2c"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-4.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0fb99c7a3627a78068bec4eb0b1d8e09d14a828f",
+      "stored_bytes": 272884,
+      "bytes": 272884,
+      "sha256": "c32bca73f179ddd2c83a18ad486e6b8d851e9f8f2bc6ec88f726b6fdbda45bdb"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - WaveShare_Mounting_Plate_01d-3.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "34e10b6e4a39d8f5960e78adea4ea7e1fa1c56d6",
+      "stored_bytes": 34184,
+      "bytes": 34184,
+      "sha256": "0b5fdc45375ece43c78c477b4a93ee53691f1dce16b9534d771add7d929aeada"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Wrist_Roll_08c-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3baa6881a8cda6bc6c9658935e9af2f7f04b19d7",
+      "stored_bytes": 740784,
+      "bytes": 740784,
+      "sha256": "98ac8cfe3566cfc6c8d9312d1cb386548d402d3a6de8229f44d07a0e5a0c25f6"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Follower/Print_Follower_SO_ARM100_08k_UP_Prusa - Wrist_Roll_Pitch_08i-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "442ff4886bad9edfa99beca07524d0eb01d37a8f",
+      "stored_bytes": 898384,
+      "bytes": 898384,
+      "sha256": "a9fc570732aba6b149bf57ff8f2075597b806f6ab753dd117fdfe4b3273d7036"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Base_08q-3.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9a082bef6072138fed496bdf34ac10cf39740738",
+      "stored_bytes": 726184,
+      "bytes": 726184,
+      "sha256": "836b38c82aa8bba3d62f3b83585abead226b5b83eea6ae87741a60f4a1fe3a5f"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Base_08q-4.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d4dafc805d794d625e880a57cd0c0335108634a0",
+      "stored_bytes": 35484,
+      "bytes": 35484,
+      "sha256": "31bc7654218f8922c87226f6144f671127d14b5081071c2c685920d702a3aaa0"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Base_08q-5.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "25605bbb4fb05039d1eff347aa0c5c5f3dcb6fb7",
+      "stored_bytes": 343484,
+      "bytes": 343484,
+      "sha256": "2639bb3e49e68fb40c3231ab67a2355dad89276f4b083cce37c6204593f18300"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Rotation_Pitch_08i-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "111a3a16fc8bb57b71d3ef4f15e0276a6e476060",
+      "stored_bytes": 549984,
+      "bytes": 549984,
+      "sha256": "34d75e269ab5c1f3e9436a3b4a8a5502d6a907d7a5f1a8260a0856fcb526040a"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "de4080bfb2f6e19b8ea2e1803a59fde0d7615dec",
+      "stored_bytes": 544084,
+      "bytes": 544084,
+      "sha256": "5ead1abf154995915117c53c348db3a2877bbb4c4bff705f2c0ba33dfe5012a9"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-2.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "02fe2303ec29469c5c3effec085a8a30f783d422",
+      "stored_bytes": 609784,
+      "bytes": 609784,
+      "sha256": "d5f90ab94456d6e82c8301c8e405f694a35e4f36af9af4a7f8edd76930c81901"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-3.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2f3da551aa907416bef6218379e57482e2581520",
+      "stored_bytes": 272884,
+      "bytes": 272884,
+      "sha256": "d159802ca40bc9c53e3c5c9c2f3711eaaa15167a925d53e363fd9a7f341d4d1e"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - SO_ARM100_08k-4.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ef17877f4f588f17211b02358423f6a7e97e744c",
+      "stored_bytes": 272884,
+      "bytes": 272884,
+      "sha256": "cd619a8c97076656afda04bf4d9fe79e755b8a1905d4462c8ebe5e34f263d99c"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Trigger_04e-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f6b93b324dff2c63b13c52cadc4f0765e22ab9c0",
+      "stored_bytes": 502984,
+      "bytes": 502984,
+      "sha256": "9b2dd92c51a4d5463a5d44ac66d1aeedc261a00d26148cfcba4c6f6a663b84b0"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - WaveShare_Mounting_Plate_01d-2.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1899164cd7b9f000ac63e0d527e23cf928c12a5d",
+      "stored_bytes": 34184,
+      "bytes": 34184,
+      "sha256": "dffe326c9436180def9f23ad2cc30512d00d822e3ed201351735fa48f26d64d1"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Wrist_Roll_05m_Leader_02ba-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1ec630224e1848b07531405caee278923487289a",
+      "stored_bytes": 272184,
+      "bytes": 272184,
+      "sha256": "c574d167b4ec9085f247720ad134ace3280db42621366bc4cbacf9efe98b8d62"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Wrist_Roll_05m_Leader_02ba-2.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed3879596230cafa0a766618c73df33cb4dd2186",
+      "stored_bytes": 278684,
+      "bytes": 278684,
+      "sha256": "e101d526583d733877f96b85a1f35c24bd32a1923b3543d84a3148189ce46346"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Individual/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa - Wrist_Roll_Pitch_08i-1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b66dfa7914dc70929af1f7a4bbe6ae1f9e0c71fb",
+      "stored_bytes": 898384,
+      "bytes": 898384,
+      "sha256": "7631e0d264b9ff9546a7a359167b745ce99c21d3745e7dda0a2c90e3061a9ac4"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Leader/Print_Leader_Bambu_P1P.3mf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c6edf4f8f84c59b7feff20ac4eda2fbdd2af0ab9",
+      "stored_bytes": 1392189,
+      "bytes": 1392189,
+      "sha256": "fc6d21919777e410fa935308c7bf4981b88132e0b858404e4c26cfd2c36e61b6"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Leader/Print_Leader_SO_ARM100_08k_Ender.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1875d4a9bf90487f398ee7ebdf65f3cfca6772b6",
+      "stored_bytes": 5424284,
+      "bytes": 5424284,
+      "sha256": "fed94c77fd8c426bab2cd4a67ec99205d5d69a6deb191f58ea8629f57ce3fe06"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Leader/Print_Leader_SO_ARM100_08k_UP_BambuLabA1Mini_part1.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "83401263d9e19a808a516f63dd12603e90698f28",
+      "stored_bytes": 3456484,
+      "bytes": 3456484,
+      "sha256": "a0a6c023c193cff0b03baf825abb3a1726f008c8c0f146647881852cedcb0ad2"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Leader/Print_Leader_SO_ARM100_08k_UP_BambuLabA1Mini_part2.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4d1f448b796ffc82dbab95999c74bd66f73a0acf",
+      "stored_bytes": 1935884,
+      "bytes": 1935884,
+      "sha256": "35e9e4e6acf393729cf47fd58e6773e0c7f05c9a91b6ca213c06ec746e0b114c"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO100/Leader/Print_Leader_SO_ARM100_08k_UP_Prusa.STL",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3b146ae8d75a831aae66bf8ecad902dd5a926cc5",
+      "stored_bytes": 5426384,
+      "bytes": 5426384,
+      "sha256": "c1b0efd071c413837e0e9089119b5e21e6605ce11b8152b790839f207fb95382"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Follower/Ender_Follower_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "091c51bcdbca96c6a337b1dd701c15b64e918e38",
+      "stored_bytes": 24823670,
+      "bytes": 25499760,
+      "sha256": "b2dd159c06c0ff5a78f46cc8a9e784e05162f75aec6758b22d9aa863bb31f649"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Follower/Prusa_Follower_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5ff6a90e062512a90e957e6a53468e0faac63bc2",
+      "stored_bytes": 4829284,
+      "bytes": 4829284,
+      "sha256": "e1604c622f0d48d7e83e939b3ca7d7b199057da1b99b8a1d76ba43bbfb93363d"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Base_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5547cc71c478d34e6bee6973d8b09f9f8cb41292",
+      "stored_bytes": 477984,
+      "bytes": 477984,
+      "sha256": "19f3c6baafc23a3bc92805762e906df9514d1008be84d490a90a9096ffdcf3c8"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Base_motor_holder_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "80045f1052c352af8c4b47ef05643ef169e872dc",
+      "stored_bytes": 340884,
+      "bytes": 340884,
+      "sha256": "e10eb1296560bc00dca91af5f35d9be637be026a5b544c0ebfcac51501aa3c70"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Handle_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d45f8c04839d419056db33c50ad34128108b9731",
+      "stored_bytes": 561084,
+      "bytes": 561084,
+      "sha256": "fb8757bdff009c04c207481dd664813ccdac2ad989acea6057df780b52327281"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Motor_holder_SO101_Base.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2bdae17b7e53578d578d2866982125c24413986b",
+      "stored_bytes": 292784,
+      "bytes": 292784,
+      "sha256": "f9971aa805e2d6fb61726d2787e752a6fe0ff21d3c66023296ee4c57a2b100a4"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Motor_holder_SO101_Wrist.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "eca7d25d1502895f1a6b252f8ddd79547d27ce7f",
+      "stored_bytes": 400584,
+      "bytes": 400584,
+      "sha256": "936c84ed2c918b3ec14e2c3ec3f742f47bed10a4e3d0a2c9bf7869d0a2a55149"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Moving_Jaw_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "78d8cc42fe68b6840390cf60cac09540fecb7bb1",
+      "stored_bytes": 563084,
+      "bytes": 563084,
+      "sha256": "403763bbab8656cc7ce5ea6374741d0860bd19426b5b4b0041de3a2c1275f90b"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Rotation_Pitch_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0c994930dbc6df4c8d6d60a803d4ee148599b7bf",
+      "stored_bytes": 334884,
+      "bytes": 334884,
+      "sha256": "5ef34a5420071627d01323be13e80b7ac8af0760c72d8382c0664c914f281800"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/SO101 Assembly.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7256cf80907e3b41520287be4e7806ffab615453",
+      "stored_bytes": 37635784,
+      "bytes": 37635784,
+      "sha256": "efe5ed131286e0fa2b95c355886cd9009a34ad5d6a0c7f042a1ba5071f1520cb"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Seeedstudio_Mounting_Plate_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "62ca9fe5e8a16d9dc44f9644de48eb6fd424dd4e",
+      "stored_bytes": 97684,
+      "bytes": 97684,
+      "sha256": "96942f7245dd3b384090b228d2e37c18b7dc92f14295f7036a421fcd78e5090b"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Trigger_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "147cf29781dfcd4f2963123790a80c50bb06a080",
+      "stored_bytes": 448084,
+      "bytes": 448084,
+      "sha256": "48ecec3a3710cffdc0ae96d28547e49ddf4cbc93ccd915be7549f78e00ad2850"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Under_arm_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d7852a7804b58c893b26d0258b62f45f50dd8b02",
+      "stored_bytes": 525484,
+      "bytes": 525484,
+      "sha256": "537b03e68ff7c061da4cc70bf0b5a61018a76c00bccc72d61f022d1644230db5"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Upper_arm_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2fcfd22d60fdc4055baa003235e3d83ec7754ba2",
+      "stored_bytes": 401984,
+      "bytes": 401984,
+      "sha256": "96333913c296b13ecb1c81e63e57e4352fb6b5dea7722c84ec1fbd5073e23865"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/WaveShare_Mounting_Plate_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fcd09913c1b5d70cb7fd22dff93cdb1fe463944b",
+      "stored_bytes": 37684,
+      "bytes": 37684,
+      "sha256": "6275f05ef28cd407be13ea882735282c4a8b2ef64930c77a9e7b5a3811740be1"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Wrist_Roll_Follower_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5e3ff9095827bb0abace8b29cb7ed9921b21fe32",
+      "stored_bytes": 602884,
+      "bytes": 602884,
+      "sha256": "3f47a4b889b95a4c71046bda9ddfc9399d96d80a57ad7fc079700e240323a302"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Wrist_Roll_Pitch_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "076ed76c940ad89820182d2a108f6e151833bdbe",
+      "stored_bytes": 851884,
+      "bytes": 851884,
+      "sha256": "14eb2f45ab1b279025ed2aea358f0091aad6aff967faef58527fd216f28fb6e5"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Individual/Wrist_Roll_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "234d0bc78bdd78f9b47836e0c6b44f471f1968c6",
+      "stored_bytes": 307984,
+      "bytes": 307984,
+      "sha256": "de3a65044dd4ae8bcb9659d8ca2b49598e3f5571edf89f45ad975e9776a7ffee"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Leader/Ender_Leader_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "db089263b33534b6830cc09d18de6f032834126b",
+      "stored_bytes": 25489030,
+      "bytes": 26186274,
+      "sha256": "b99767477b6d1a69721a9a87c84f0fb3b2b4877a64699027135ae88392d9df7b"
+    },
+    {
+      "path": "CAD/6 Exports/STL/SO101/Leader/Prusa_Leader_SO101.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f98f014adeb0207128e3f257f5abcd789939113e",
+      "stored_bytes": 4980384,
+      "bytes": 4980384,
+      "sha256": "e0169d49114c47f9b10ba1604f96c670ba7ec5bcd71447ffd74899ceb2c15f1e"
+    },
+    {
+      "path": "CAD/AMR.ipj",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f22cffa5725697353155f4904c24107f9bc02b92",
+      "stored_bytes": 10308,
+      "bytes": 10308,
+      "sha256": "bdd1b7a472f9443de3fc924128f0cc3584211ea89acca12124b91ad02ab0d2ae"
+    }
+  ],
+  "excluded_tracked_count": 48,
+  "lfs_paths": [
+    "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM STL.STL",
+    "CAD/1 Assembly/AMR_assembly.iam",
+    "CAD/4 Boughtouts/P3766-P3768SKU4-P3767ENVELOPE.stp"
+  ]
+}

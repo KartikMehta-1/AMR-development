@@ -13,3 +13,16 @@ sym-lib-table -text
 *.iam -text
 *.ipt -text
 *.idw -text
+"CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM STL.STL" filter=lfs diff=lfs merge=lfs -text
+*.stl -text
+*.STL -text
+*.ipj -text
+*.dwg -text
+*.sldprt -text
+*.sldasm -text
+*.f3d -text
+*.fcstd -text
+*.3mf -text
+*.igs -text
+"CAD/1 Assembly/AMR_assembly.iam" filter=lfs diff=lfs merge=lfs -text
+"CAD/4 Boughtouts/P3766-P3768SKU4-P3767ENVELOPE.stp" filter=lfs diff=lfs merge=lfs -text
