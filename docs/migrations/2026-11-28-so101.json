@@ -1,0 +1,548 @@
+{
+  "source_commit": "7299c76f633c3a4585887e20a6eff3e21c9a2408",
+  "base_commit": "30ea0a69d7fe8674d5d446df10327f0b55131889",
+  "files": [
+    {
+      "path": "SO101/SO-ARM100/.gitignore",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "496ee2ca6a2f08396a4076fe43dedf3dc0da8b6d",
+      "stored_bytes": 9,
+      "bytes": 9,
+      "sha256": "e2eb93a61ffd7877ea5c751abcb3a618e8e2e9a2073a27f66d4114fe10819f86"
+    },
+    {
+      "path": "SO101/SO-ARM100/3DPRINT.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "28e8494041bb844270adcd60048283f4d6cde6cf",
+      "stored_bytes": 3270,
+      "bytes": 3329,
+      "sha256": "2cb72b2f9d71f238c27559d2ef76d8af9671b8b2e2e285180036051a9e0b731f"
+    },
+    {
+      "path": "SO101/SO-ARM100/CHANGELOG.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "653b2178672b9cdb6c97f5d98b59d1909e799c6c",
+      "stored_bytes": 2259,
+      "bytes": 2316,
+      "sha256": "4f38e5c5a0fbb1a155c406a7662b0f1ac52998b5a06e564782befd66d94dbdd0"
+    },
+    {
+      "path": "SO101/SO-ARM100/CITATION.cff",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "35a25fc9cb55fa4c7b5aae99b4195ae7b95173a6",
+      "stored_bytes": 760,
+      "bytes": 789,
+      "sha256": "0b2ca13ebcc1b38bb59c8715b51aecdb0b6a245d5f11276baa79eb240e9966ed"
+    },
+    {
+      "path": "SO101/SO-ARM100/LICENSE",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "stored_bytes": 11357,
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "SO101/SO-ARM100/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "928d03de5b0fac1933017877be538dcb266d8e99",
+      "stored_bytes": 25919,
+      "bytes": 26174,
+      "sha256": "c65669d986a9eb947ce3d1ef8c6942e590f0e6ae23d6d11f0fdb516062a2197d"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f012eb90804dcd8fca7da77aaf4e9c0947a9f6a9",
+      "stored_bytes": 1100,
+      "bytes": 1130,
+      "sha256": "d844d896f11c4ba3d2580a2c355ef658d462775dd7f4de9a3be89e40a0b33f58"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "44d954daf2ef168fdbfd9c2831d36094a15eceb9",
+      "stored_bytes": 1431,
+      "bytes": 1466,
+      "sha256": "7e68c990f967813b8fec2ea4ac7247ae565e4c2f6dd95aaa21ce4cb1138422cb"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/base_motor_holder_so101_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9ea635ff909c72635752119a2a491306937fd94c",
+      "stored_bytes": 443,
+      "bytes": 456,
+      "sha256": "159a5801ba4d464d46e27a3b58c1786fb1285fb672a77cca3a490ac200ba1b8d"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/base_motor_holder_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cac2b8dd98d3d8a6dcdf429b36aaa4b576d82041",
+      "stored_bytes": 1877084,
+      "bytes": 1877084,
+      "sha256": "8cd2f241037ea377af1191fffe0dd9d9006beea6dcc48543660ed41647072424"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/base_so101_v2.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "39b15539e415e9b6ef982105e3ee9c750fcf15e7",
+      "stored_bytes": 430,
+      "bytes": 443,
+      "sha256": "e75777919cde62c6744b3321d9a9a0ec6b2d6a829785661f2c68b16c216e7363"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/base_so101_v2.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed10aa61d1181f8001c908ee5cae5c4f970ba417",
+      "stored_bytes": 471584,
+      "bytes": 471584,
+      "sha256": "bb12b7026575e1f70ccc7240051f9d943553bf34e5128537de6cd86fae33924d"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/motor_holder_so101_base_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "74dfba90540bf8eb8376e4d5d4357e2e36fbb2b9",
+      "stored_bytes": 443,
+      "bytes": 456,
+      "sha256": "9139e3e7efcf57683902beb1258624d2ff8e1f4b7568dd11203ce66c9e1a1ba8"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/motor_holder_so101_base_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9eaf67243a5ffc2dacb3fbd026b4c0620adcdd66",
+      "stored_bytes": 1129384,
+      "bytes": 1129384,
+      "sha256": "31242ae6fb59d8b15c66617b88ad8e9bded62d57c35d11c0c43a70d2f4caa95b"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/motor_holder_so101_wrist_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7df4b345aed88b7092d4dccef76cb01dd8d8e7d9",
+      "stored_bytes": 444,
+      "bytes": 457,
+      "sha256": "88a4e312b1a59bdc510405eef51b5818ef4ab47fe90cc3dab46c100c756bf582"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/motor_holder_so101_wrist_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d0aa18b15a9cd63f41fa4d48e82df7a3b618c75d",
+      "stored_bytes": 1052184,
+      "bytes": 1052184,
+      "sha256": "887f92e6013cb64ea3a1ab8675e92da1e0beacfd5e001f972523540545e08011"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/moving_jaw_so101_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a29451038c6c5cd1a0877759793c73bacb2e4a95",
+      "stored_bytes": 436,
+      "bytes": 449,
+      "sha256": "f7581480d585dc326fbf7311df9f196ba10813f1c3228f489b0e038a88e5df68"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/moving_jaw_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7e8736686592072cf34c7f6e2e6e88f8a3ba60bb",
+      "stored_bytes": 1413584,
+      "bytes": 1413584,
+      "sha256": "785a9dded2f474bc1d869e0d3dae398a3dcd9c0c345640040472210d2861fa9d"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/rotation_pitch_so101_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b873134bf5957dd67c89b3e364213b11b3a3bfb6",
+      "stored_bytes": 440,
+      "bytes": 453,
+      "sha256": "d1f0a5e512d8903daff2a043e2a38921361313670010ce86236ebb041f2f8d5d"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/rotation_pitch_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5c05dee570623f62c4ab7597d76c7bdea20eacea",
+      "stored_bytes": 883684,
+      "bytes": 883684,
+      "sha256": "9be900cc2a2bf718102841ef82ef8d2873842427648092c8ed2ca1e2ef4ffa34"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/sts3215_03a_no_horn_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f5483ea8796a7e6d2485f3f852da241204a54b98",
+      "stored_bytes": 439,
+      "bytes": 452,
+      "sha256": "74bc3c5d9613cafde5eb8610f150f542cb076132d203368f8f28e5f3ee011309"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/sts3215_03a_no_horn_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2a89597702f5ec6849b6b1b894c867b35b98ca42",
+      "stored_bytes": 865884,
+      "bytes": 865884,
+      "sha256": "75ef3781b752e4065891aea855e34dc161a38a549549cd0970cedd07eae6f887"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/sts3215_03a_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d5ff13eda8d43208e6e785d1f059faea62c8798b",
+      "stored_bytes": 431,
+      "bytes": 444,
+      "sha256": "9faf7022ddc0159eb98c7dbc3eb532b8d49e35a8d81c153c8bfb3312572bc9d5"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/sts3215_03a_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fe05403dbfac7a26822b8c8cd0fc3d5288a69fc8",
+      "stored_bytes": 954084,
+      "bytes": 954084,
+      "sha256": "a37c871fb502483ab96c256baf457d36f2e97afc9205313d9c5ab275ef941cd0"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/under_arm_so101_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bef615a2383908ef1f312b05fd61dc7191da089a",
+      "stored_bytes": 435,
+      "bytes": 448,
+      "sha256": "503281b05e974c0cb7b080b71bea5c1326f97a2ca16c69cfcfea2cf2badd47ca"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/under_arm_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "480e0583c8bb27ff9affefbebee72b784fb054c8",
+      "stored_bytes": 1975884,
+      "bytes": 1975884,
+      "sha256": "d01d1f2de365651dcad9d6669e94ff87ff7652b5bb2d10752a66a456a86dbc71"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/upper_arm_so101_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9198a2beaab118ad85c6cb15fcad641837d3b3e8",
+      "stored_bytes": 435,
+      "bytes": 448,
+      "sha256": "6969851ec6cfce01177cdf6103be51596de50cc66c41fae9898c197fd769f074"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/upper_arm_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9c0f9b275a51f720476e529c92193f4f69d4784c",
+      "stored_bytes": 1303484,
+      "bytes": 1303484,
+      "sha256": "475056e03a17e71919b82fd88ab9a0b898ab50164f2a7943652a6b2941bb2d4f"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/waveshare_mounting_plate_so101_v2.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c71d88964176a4f54444b25761fde5099cc2a706",
+      "stored_bytes": 450,
+      "bytes": 463,
+      "sha256": "f8a9b79c053a5adb3da8a242f04ef282bf43b60c95f56c22bf590ebfb3ced679"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/waveshare_mounting_plate_so101_v2.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4dba1f22b01ab9afef2466872fcb3e1efca89e38",
+      "stored_bytes": 62784,
+      "bytes": 62784,
+      "sha256": "e197e24005a07d01bbc06a8c42311664eaeda415bf859f68fa247884d0f1a6e9"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/wrist_roll_follower_so101_v1.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "40d1cf56de5c952c566b301762619620adea7f98",
+      "stored_bytes": 445,
+      "bytes": 458,
+      "sha256": "083ecea7b48594a31167ecd1ae38f5cbae74e52603f4b9d0d92fa908eb4e16ca"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/wrist_roll_follower_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "123ce374ad3efc240e4d7022f31314e59fe4b0c0",
+      "stored_bytes": 1439884,
+      "bytes": 1439884,
+      "sha256": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/wrist_roll_pitch_so101_v2.part",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1c099e932199ccc9c5f83a43b2abeb77b1b0f79f",
+      "stored_bytes": 442,
+      "bytes": 455,
+      "sha256": "4b3db0b02da52b37c2716de831579454c558f9cc923833bbaf208e5ae65bdd02"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/assets/wrist_roll_pitch_so101_v2.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ac5172a35e6da3e9fdea21e25803f23cc61e31f1",
+      "stored_bytes": 2699784,
+      "bytes": 2699784,
+      "sha256": "6c7ec5525b4d8b9e397a30ab4bb0037156a5d5f38a4adf2c7d943d6c56eda5ae"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/joints_properties.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0e2b2a5f6f2b16755821d1cd90d38884891b0e97",
+      "stored_bytes": 470,
+      "bytes": 481,
+      "sha256": "1538dee66add3d8dd00b9cd359ad2e9bf8bb3dafddd46d6c00aae68cd6fff17d"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/scene.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "255b970b33735ff20d970fdd762218a7ea1e4004",
+      "stored_bytes": 931,
+      "bytes": 954,
+      "sha256": "9ee80b36871b57c72dc63e0785491ebcc75ab895e0623e9982e2da3a4b4d1908"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/so101_new_calib.urdf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9552a231d8b23bed68ec15779eba620c5d875ec4",
+      "stored_bytes": 16231,
+      "bytes": 16683,
+      "sha256": "651ea00a3efe02a3c984b21a1b52273bd1b320ed635b3eae92fd52e99d0a393b"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/so101_new_calib.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e24ff77732ffaa966aa686a00c1574f16469ea56",
+      "stored_bytes": 13735,
+      "bytes": 13897,
+      "sha256": "a92c4b946146a2e42202f69df8ba17a38d59a839bf03d64ac898e1d2b59091e2"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/so101_old_calib.urdf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c75bb38ea232542c0a36e62834450e8cc4004a0f",
+      "stored_bytes": 15422,
+      "bytes": 15857,
+      "sha256": "ab6a7e640e0bd5db3ebc24b60ce87380e0e08eca150040273f5a5aa679917aef"
+    },
+    {
+      "path": "SO101/SO-ARM100/Simulation/SO101/so101_old_calib.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7bc79e982ccd9208caaa2132801d6496ecbe0425",
+      "stored_bytes": 13567,
+      "bytes": 13727,
+      "sha256": "82e625c08dab445e1facdebb604cdc3cd5aff7b57cc10a75960ca0ef44d4c87d"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/craftcloud1.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ee1615dfd464a05a6dd2299915f3b7b4574e4fc4",
+      "stored_bytes": 298130,
+      "bytes": 298130,
+      "sha256": "344cc93f55165d3f621eb5c05a000004c8a701e213edf84188b11c9849c60721"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/craftcloud2.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e18a55d2fc78efd47fbe037cd1ba0d572e6060bb",
+      "stored_bytes": 102283,
+      "bytes": 102283,
+      "sha256": "192bddec7764f11b4c2df9cd39f368326203626e67beca5262adae20c11b155e"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/craftcloud3.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fe346aeb82abae30f07bfbfafbb22e2e9596c3ee",
+      "stored_bytes": 104621,
+      "bytes": 104621,
+      "sha256": "fca0a7acfafe23f800b77a36da698cce563b0259164fb64745a54a978e31cecb"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/craftcloud4.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f8bedb696a73be410aa266272b9ebd10cec3bd2f",
+      "stored_bytes": 112720,
+      "bytes": 112720,
+      "sha256": "e7555852807a18e6d96d1ed5b14be2204c2281cea19c79f7aca8fea4d289ba20"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/craftcloud5.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e8b9db869e4385dc8ddf47dd45448ad0904425cc",
+      "stored_bytes": 197105,
+      "bytes": 197105,
+      "sha256": "aeb1c3621d2d6dbad6e90743bbf87048f56e6d58b7dd2dbddfa80e60fc9f89ef"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/pcb_way.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "632843aac4a3f83420ee380bcde9bd5755a9f961",
+      "stored_bytes": 137198,
+      "bytes": 137198,
+      "sha256": "d92eb28e2d7f3552e3cb6aa6ffd0a0674f0e6f31f730a880e21c2abf247effe5"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/pcb_way2.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "500f39ceb5b752a7190ae1bb9e20ba910068bccf",
+      "stored_bytes": 345064,
+      "bytes": 345064,
+      "sha256": "2859e02f01ac46277f395814b21ad33ef4d4778b2c82d92bcbc7e8f895435834"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/3dprinting/pcb_way3.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d144b088ef43d290de4e5868a2e8fd9781068a32",
+      "stored_bytes": 1932679,
+      "bytes": 1932679,
+      "sha256": "60246aa1dc7f53392fd1b456b178f628ea7ce66555cbc7e9d30e3c1c6b0569ca"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/4040_base_mount.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4cf01edafae13347564b06cc162a272b223d8090",
+      "stored_bytes": 1958943,
+      "bytes": 1958943,
+      "sha256": "d6efbb0d43decf54057b6b88669c63be7050eb9c20e5f847ff198c30c5c2be3e"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/Raised_Base.jpeg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b88d4800c5b9ecf51063059f9ff8691872c23565",
+      "stored_bytes": 108194,
+      "bytes": 108194,
+      "sha256": "192a3f580ff998cdb9976c457c4a4f1fd5cf649c8d195c69fe9a235a12101815"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/UVC_cam_mount_plugin.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ea9b63b61dcea26fcd812153f9a73b6f9bbebcbf",
+      "stored_bytes": 2674611,
+      "bytes": 2674611,
+      "sha256": "20daedb0d9dfd0245a6b962d9b91503e3da163fbcbe8632907541e0738743b29"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/UVC_cam_mount_so101.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c173d13c1b88e9dedae1a6c61c40faaa69a26f4f",
+      "stored_bytes": 1100706,
+      "bytes": 1100706,
+      "sha256": "67eba59e2f02f478f61f7c49a9e601d0e697049698179039cc4e4b0081fc572a"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/Wrist_Cam_Mount_32x32_UVC_module_1.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ad042e9e34c56a8ea3fe97ec0764813a25fef654",
+      "stored_bytes": 577496,
+      "bytes": 577496,
+      "sha256": "202395e1e3ffa125ef74e5bf84c71894e206630c08bdcc76049a462f71df986e"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/cam_mount2.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fc39a7926195808d9463c9e7747994ba9f2c3b30",
+      "stored_bytes": 354063,
+      "bytes": 354063,
+      "sha256": "9e6b05209425d8b0907e05e7487a5d27f9bc27e5178ab007e10c6bd559eb8ecb"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/d405_mount.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f897ee0744bfa3a73ba00c797e65dd52f2134692",
+      "stored_bytes": 1015354,
+      "bytes": 1015354,
+      "sha256": "4d408c8cab7b87198671c91a18ebd6b1c4683368f7448504c98f6f2efb6b2db2"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/d435_mount.jpg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "53270cd09a9c16e810c707c96ff1f71675383eb2",
+      "stored_bytes": 237219,
+      "bytes": 237219,
+      "sha256": "8f3af7f0bc64a54e218e827fa17244e395aa9d0107c3f54ed9d5d83ac8cfa5fd"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/mount_helper.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9fb02ce8e42855dfa7905e370231945ad7487ee1",
+      "stored_bytes": 469117,
+      "bytes": 469117,
+      "sha256": "9e84381bd0f4600ec1a6bf3d14b41e5408e471236a68903bbb1b608c13a78dc6"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/overhead_cam_two_followers.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3e1d78ede4a6b6b901cbb2197bf79432c8343507",
+      "stored_bytes": 782905,
+      "bytes": 782905,
+      "sha256": "033b83259e6f59a7cada79db2c1e576f774f2c4cd44566ab10dee166d09b1441"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/so100_urdf.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4e3f9824facee21f854f35f17b9ae2273015b9f0",
+      "stored_bytes": 1592403,
+      "bytes": 1592403,
+      "sha256": "86f99ca3152171f3f35481c66566769c6f77b81f2444b3a94f9a9aa4a8684cbf"
+    },
+    {
+      "path": "SO101/SO-ARM100/media/tactile_sensor_anyskin.png",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0f4105f979227278534d2bc220c343c0fe5c243b",
+      "stored_bytes": 40054,
+      "bytes": 40054,
+      "sha256": "cd06ae83a5869d06d00e8e89bc966298fd36747c1934e0e989d7e74509ceb4c1"
+    }
+  ],
+  "excluded_tracked_count": 78,
+  "lfs_paths": []
+}
