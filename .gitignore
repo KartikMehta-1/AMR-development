@@ -17,3 +17,23 @@ models/
 .metadata/
 Debug/
 Release/
+
+# Keep authored PCB BOMs and model assets when transferring the project.
+!PCB/**/*.csv
+!PCB/**/models/
+!PCB/**/models/**
+
+# Local editor state, automatic backups, scratch files and downloaded build tools.
+*.kicad_prl
+*.lck
+*.bak
+fp-info-cache
+.history/
+**/*-backups/
+PCB/_konnect_identity_repair_20261014/build-tools/
+PCB/_konnect_identity_repair_20261014/konnect-src/
+tmp/
+
+# Historical PCB experiments and backups stay out of the working source tree.
+PCB/_*/
+PCB/**/backup-*/

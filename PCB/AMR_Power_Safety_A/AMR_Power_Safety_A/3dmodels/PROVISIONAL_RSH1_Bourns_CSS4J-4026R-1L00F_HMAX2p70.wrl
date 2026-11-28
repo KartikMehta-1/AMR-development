@@ -1,0 +1,144 @@
+#VRML V2.0 utf8
+# ORIGINAL PROVISIONAL VISUALIZATION ONLY
+# Not manufacturer CAD. No physical-fit or tolerance qualification.
+# Vertices in KiCad WRL units (mm / 2.54); no Transform nodes.
+WorldInfo { title "PROVISIONAL_RSH1_Bourns_CSS4J-4026R-1L00F_HMAX2p70.wrl" info [ "Original selected1L00F body and force envelopes Hmax2.70; SENSE TERMINALS OMITTED pending draft land registration review; no terminal-fit claim." ] }
+Group {
+  children [
+    # PART AMBER_BODY_ENVELOPE_BRIDGE
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.95 0.52 0.1
+        specularColor 0.18 0.18 0.18 shininess 0.25
+      } }
+      geometry IndexedFaceSet { solid TRUE
+        coord Coordinate { point [
+          -1.19291339 -1.10236220 0.89370079,
+          1.19291339 -1.10236220 0.89370079,
+          1.19291339 1.49606299 0.89370079,
+          -1.19291339 1.49606299 0.89370079,
+          -1.19291339 -1.10236220 1.06299213,
+          1.19291339 -1.10236220 1.06299213,
+          1.19291339 1.49606299 1.06299213,
+          -1.19291339 1.49606299 1.06299213,
+        ] }
+        coordIndex [
+          3, 2, 1, 0, -1,
+          4, 5, 6, 7, -1,
+          0, 1, 5, 4, -1,
+          1, 2, 6, 5, -1,
+          2, 3, 7, 6, -1,
+          3, 0, 4, 7, -1,
+        ]
+      }
+    }
+    # PART FORCE_ENVELOPE_LEFT
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.72 0.74 0.77
+        specularColor 0.18 0.18 0.18 shininess 0.25
+      } }
+      geometry IndexedFaceSet { solid TRUE
+        coord Coordinate { point [
+          -1.98031496 -1.10236220 0.00000000,
+          -1.19291339 -1.10236220 0.00000000,
+          -1.19291339 0.74803150 0.00000000,
+          -1.98031496 0.74803150 0.00000000,
+          -1.98031496 -1.10236220 0.16929134,
+          -1.19291339 -1.10236220 0.16929134,
+          -1.19291339 0.74803150 0.16929134,
+          -1.98031496 0.74803150 0.16929134,
+        ] }
+        coordIndex [
+          3, 2, 1, 0, -1,
+          4, 5, 6, 7, -1,
+          0, 1, 5, 4, -1,
+          1, 2, 6, 5, -1,
+          2, 3, 7, 6, -1,
+          3, 0, 4, 7, -1,
+        ]
+      }
+    }
+    # PART BODY_ENVELOPE_RISER_LEFT
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.72 0.74 0.77
+        specularColor 0.18 0.18 0.18 shininess 0.25
+      } }
+      geometry IndexedFaceSet { solid TRUE
+        coord Coordinate { point [
+          -1.19291339 -1.10236220 0.00000000,
+          -1.02362205 -1.10236220 0.00000000,
+          -1.02362205 1.49606299 0.00000000,
+          -1.19291339 1.49606299 0.00000000,
+          -1.19291339 -1.10236220 1.06299213,
+          -1.02362205 -1.10236220 1.06299213,
+          -1.02362205 1.49606299 1.06299213,
+          -1.19291339 1.49606299 1.06299213,
+        ] }
+        coordIndex [
+          3, 2, 1, 0, -1,
+          4, 5, 6, 7, -1,
+          0, 1, 5, 4, -1,
+          1, 2, 6, 5, -1,
+          2, 3, 7, 6, -1,
+          3, 0, 4, 7, -1,
+        ]
+      }
+    }
+    # PART FORCE_ENVELOPE_RIGHT
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.72 0.74 0.77
+        specularColor 0.18 0.18 0.18 shininess 0.25
+      } }
+      geometry IndexedFaceSet { solid TRUE
+        coord Coordinate { point [
+          1.19291339 -1.10236220 0.00000000,
+          1.98031496 -1.10236220 0.00000000,
+          1.98031496 0.74803150 0.00000000,
+          1.19291339 0.74803150 0.00000000,
+          1.19291339 -1.10236220 0.16929134,
+          1.98031496 -1.10236220 0.16929134,
+          1.98031496 0.74803150 0.16929134,
+          1.19291339 0.74803150 0.16929134,
+        ] }
+        coordIndex [
+          3, 2, 1, 0, -1,
+          4, 5, 6, 7, -1,
+          0, 1, 5, 4, -1,
+          1, 2, 6, 5, -1,
+          2, 3, 7, 6, -1,
+          3, 0, 4, 7, -1,
+        ]
+      }
+    }
+    # PART BODY_ENVELOPE_RISER_RIGHT
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.72 0.74 0.77
+        specularColor 0.18 0.18 0.18 shininess 0.25
+      } }
+      geometry IndexedFaceSet { solid TRUE
+        coord Coordinate { point [
+          1.02362205 -1.10236220 0.00000000,
+          1.19291339 -1.10236220 0.00000000,
+          1.19291339 1.49606299 0.00000000,
+          1.02362205 1.49606299 0.00000000,
+          1.02362205 -1.10236220 1.06299213,
+          1.19291339 -1.10236220 1.06299213,
+          1.19291339 1.49606299 1.06299213,
+          1.02362205 1.49606299 1.06299213,
+        ] }
+        coordIndex [
+          3, 2, 1, 0, -1,
+          4, 5, 6, 7, -1,
+          0, 1, 5, 4, -1,
+          1, 2, 6, 5, -1,
+          2, 3, 7, 6, -1,
+          3, 0, 4, 7, -1,
+        ]
+      }
+    }
+  ]
+}
