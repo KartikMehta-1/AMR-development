@@ -57,3 +57,7 @@ ros_ws/install/
 ros_ws/log/
 Workspace/**/*.psdata
 Workspace/motor_PID_tuning/*.png
+
+# so101 generated data and older versions
+SO101/**/__pycache__/
+SO101/**/.history/
