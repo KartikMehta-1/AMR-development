@@ -37,3 +37,10 @@ tmp/
 # Historical PCB experiments and backups stay out of the working source tree.
 PCB/_*/
 PCB/**/backup-*/
+
+# cad generated data and older versions
+CAD/**/OldVersions/
+CAD/**/.history/
+CAD/**/*.bak
+CAD/**/*.zip
+CAD/1 Assembly/AMR_assembly.stp
