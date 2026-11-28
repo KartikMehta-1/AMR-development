@@ -5,6 +5,181 @@
 	(uuid "feb70e64-c5cb-451d-a4f2-9f62973996bb")
 	(paper "A3")
 	(lib_symbols
+		(symbol "AMR_CostMigration:HFV16_P_12_HST"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HFV16-P/12-HST"
+				(at 0 -2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://source.hongfa.com/Uploads/Product/PDF/HFV16_en.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HFV16_P_12_HST_1_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "NO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HFV16_P_12_HST_2_1"
+				(rectangle
+					(start -1.27 -1.27)
+					(end 1.27 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "85"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "86"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "AMR_Power:CB1a_T_P_12V_UNQUALIFIED"
 			(pin_names
 				(offset 0)
@@ -2505,184 +2680,6 @@
 			)
 			(embedded_fonts no)
 		)
-	
-		(symbol
-		  "AMR_CostMigration:HFV16_P_12_HST"
-		  (pin_names
-		    (offset 1.016)
-		    (hide yes)
-		  )
-		  (exclude_from_sim no)
-		  (in_bom yes)
-		  (on_board yes)
-		  (in_pos_files yes)
-		  (duplicate_pin_numbers_are_jumpers no)
-		  (property "Reference" "K"
-		    (at 0 3.8100 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "Value" "HFV16-P/12-HST"
-		    (at 0 -2.7940 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "Footprint" ""
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "Datasheet" "https://source.hongfa.com/Uploads/Product/PDF/HFV16_en.pdf"
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "Description" ""
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (symbol "HFV16_P_12_HST_1_1"
-		    (polyline
-		      (pts
-		        (xy -2.54 0)
-		        (xy 1.27 1.27)
-		      )
-		      (stroke
-		        (width 0.254)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (circle
-		      (center 2.54 0)
-		      (radius 0.254)
-		      (stroke
-		        (width 0.254)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (pin passive line
-		      (at -5.08 0 0)
-		      (length 2.54)
-		      (name "COM"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "30"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		    (pin passive line
-		      (at 5.08 0 180)
-		      (length 2.54)
-		      (name "NO"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "87"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		  )
-		  (symbol "HFV16_P_12_HST_2_1"
-		    (rectangle
-		      (start -1.27 -1.27)
-		      (end 1.27 1.27)
-		      (stroke
-		        (width 0.254)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (pin passive line
-		      (at 0 3.81 270)
-		      (length 2.54)
-		      (name "A1"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "86"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		    (pin passive line
-		      (at 0 -3.81 90)
-		      (length 2.54)
-		      (name "A2"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "85"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		  )
-		  (embedded_fonts no)
-		)
 	)
 	(text "MAIN POWER CONNECTION AND LOAD-CURRENT SENSING\n\nEnergizing the relay coil closes normally-open contact K1. Battery power then\nflows through K1 and RSH1 to SYS_BUS_POS, which supplies the downstream branch\nfuses.\n\nRSH1 is a very low-resistance shunt. Load current creates a small voltage\nacross it. Separate Kelvin connections carry this voltage to the\ncurrent-monitoring sheet without carrying the main load current.\n\nIMPORTANT: The F2 control branch is upstream of RSH1. Therefore, this\nmeasurement covers downstream system loads but excludes the\nmaster-coil/control-branch consumption.\n\nOpening K1 removes the normal battery feed to SYS_BUS_POS; stored energy or\nanother connected supply can keep voltage present temporarily. K1 is not the\nseparate actuator E-stop."
 		(exclude_from_sim no)
@@ -2738,6 +2735,17 @@
 			(justify left top)
 		)
 		(uuid "76d5fe9a-6d8f-40ac-97f1-f25626703041")
+	)
+	(text "BATTERY INPUT AND ONBOARD MAIN FUSE\n\nJ1 brings PACK_RAW_POS and PACK_NEG onto the board.\nF1 is a replaceable Littelfuse0299030.TXN MAXI30A32V fuse,\nmounted in Keystone3555-2 PCB holder. No external MIDI loop.\nF1.1 RAW+ -> fuse -> F1.2 FUSED+. BOTH POSITIVE.\nNeither pole is PACK_NEG. Do not bridge the fuse poles.\n\n30A is provisional: validate hot current, inrush and fault duty.\nKeep J1-to-F1 raw-positive copper short and protected.\nAn onboard fuse does not protect battery wiring upstream of it."
+		(exclude_from_sim no)
+		(at 300.99 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "81609718-4a11-43f3-85c4-bd81b20701d4")
 	)
 	(text "SCALED SYSTEM-BUS VOLTAGE FOR STM MONITORING\n\nR3 and R4 divide SYS_BUS_POS into a lower voltage at SYS_BUS_SENSE_DIV for the\nplanned STM measurement input.\n\nWith R3 = 47 kOhm and R4 = 10 kOhm: sense voltage = bus voltage x 10 / 57. For\nexample, a 14.6 V bus produces approximately 2.56 V.\n\nC1 filters rapid disturbances at the divider midpoint.\n\nThis measures the switched system bus, not raw battery voltage when K1 is\nopen. It is a measurement signal, not a power output or a safety interlock."
 		(exclude_from_sim no)
@@ -3773,11 +3781,6 @@
 		)
 		(uuid "f65c72bd-433d-4516-9b7a-e8892a37ede6")
 	)
-  (text "BATTERY INPUT AND ONBOARD MAIN FUSE\n\nJ1 brings PACK_RAW_POS and PACK_NEG onto the board.\nF1 is a replaceable Littelfuse0299030.TXN MAXI30A32V fuse,\nmounted in Keystone3555-2 PCB holder. No external MIDI loop.\nF1.1 RAW+ -> fuse -> F1.2 FUSED+. BOTH POSITIVE.\nNeither pole is PACK_NEG. Do not bridge the fuse poles.\n\n30A is provisional: validate hot current, inrush and fault duty.\nKeep J1-to-F1 raw-positive copper short and protected.\nAn onboard fuse does not protect battery wiring upstream of it."
-    (at 300.99 20.32 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "81609718-4a11-43f3-85c4-bd81b20701d4")
-  )
 	(symbol
 		(lib_id "Device:R")
 		(at 240.03 97.79 0)
@@ -4110,6 +4113,28 @@
 				)
 			)
 		)
+		(property "Holder Manufacturer" "Keystone Electronics"
+			(at 73.66 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Holder Part Number" "3555-2"
+			(at 73.66 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3242b1e1-a368-4b8c-9c6a-6671c8c8a70c")
 		)
@@ -4124,25 +4149,7 @@
 				)
 			)
 		)
-	
-		(property "Holder Manufacturer" "Keystone Electronics"
-			(at 73.66 25.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Holder Part Number" "3555-2"
-			(at 73.66 25.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 38.1 30.48 0)
@@ -5137,6 +5144,17 @@
 				)
 			)
 		)
+		(property "Footprint Status" "Manufacturer PCB bottom-view translated to TOP; exact physical leads mapped; no socket"
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "85"
 			(uuid "dfb97520-a18f-47c5-8fa4-d58d69db8cac")
 		)
@@ -5157,16 +5175,7 @@
 				)
 			)
 		)
-	
-		(property "Footprint Status" "Manufacturer PCB bottom-view translated to TOP; exact physical leads mapped; no socket"
-			(at 48.26 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 49.53 140.97 270)
@@ -5625,6 +5634,17 @@
 				)
 			)
 		)
+		(property "Footprint Status" "Manufacturer PCB bottom-view translated to TOP; exact physical leads mapped; no socket"
+			(at 198.12 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "30"
 			(uuid "2c24a30a-cc3f-4afd-bb4a-99f292d614f2")
 		)
@@ -5645,16 +5665,7 @@
 				)
 			)
 		)
-	
-		(property "Footprint Status" "Manufacturer PCB bottom-view translated to TOP; exact physical leads mapped; no socket"
-			(at 198.12 25.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 223.52 97.79 0)

@@ -44,3 +44,8 @@ CAD/**/.history/
 CAD/**/*.bak
 CAD/**/*.zip
 CAD/1 Assembly/AMR_assembly.stp
+
+# This dated directory is the authoritative latest routed PCB project.
+!PCB/_cost_implementation_20261104/
+PCB/_cost_implementation_20261104/*
+!PCB/_cost_implementation_20261104/working/

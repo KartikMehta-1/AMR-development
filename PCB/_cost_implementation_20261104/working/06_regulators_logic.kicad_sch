@@ -2969,6 +2969,17 @@
 		)
 		(uuid "3b07fab6-a460-4d15-ab9c-e235ca917f20")
 	)
+	(text "INTEGRATED USB CONVERTER - SHEET 09\n\nMOD3 is TPS56836RPAR with Bourns3.3uH L5 and local support.\nF8 -> converter -> USB_5V -> U9 -> RSH4 -> J6/hub is retained.\nLocal EN divider gives normally-ON supply; STM service cycling\nremains through U9/Q6. 8A reserve; protected path nominal6A.\nTPS56836 uses Out-of-Audio light-load mode; R94 selects500kHz."
+		(exclude_from_sim no)
+		(at 300.99 135.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "91e89d86-89a9-4776-8835-86697616a4c0")
+	)
 	(text "LOGIC-RAIL VOLTAGE FEEDBACK TO STM\n\nR28/R29 divide LOGIC_5V down to LOGIC_5V_SENSE_DIV. C18 filters the signal;\nTP12 provides measurement access.\n\nR30/R31 divide LOGIC_3V3 down to MON_3V3_SENSE_DIV. C19 filters the signal;\nTP13 provides measurement access.\n\nBoth dividers use 47 kOhm above and 10 kOhm below: sense voltage = rail\nvoltage x 10 / 57.\n\nThese signals allow STM to monitor the PCB-A supply voltages. They do not\nmeasure load current or control the regulators.\n\nThe 3.3 V measurement is of PCB-A's monitoring rail, not the STM's local 3.3 V\nsupply.\n\nTP11 provides the common PACK_NEG reference. ADC compatibility and\nunpowered-STM backfeed behavior remain part of the final interface review."
 		(exclude_from_sim no)
 		(at 300.99 196.22 0)
@@ -5398,11 +5409,6 @@
 		)
 		(uuid "f29fbe52-e5b3-45c5-afa7-e34c28db013e")
 	)
-  (text "INTEGRATED USB CONVERTER - SHEET 09\n\nMOD3 is TPS56836RPAR with Bourns3.3uH L5 and local support.\nF8 -> converter -> USB_5V -> U9 -> RSH4 -> J6/hub is retained.\nLocal EN divider gives normally-ON supply; STM service cycling\nremains through U9/Q6. 8A reserve; protected path nominal6A.\nTPS56836 uses Out-of-Audio light-load mode; R94 selects500kHz."
-    (at 300.99 135.16 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "91e89d86-89a9-4776-8835-86697616a4c0")
-  )
 	(symbol
 		(lib_id "Device:C")
 		(at 191.77 139.7 180)
@@ -6795,10 +6801,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2de7b228-6dea-4eb9-96a9-72f89c2df368")
 		(property "Reference" "RSH3"
-			(at 158.75 232.41 90)
+			(at 158.75 240.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6808,7 +6813,7 @@
 			)
 		)
 		(property "Value" "10m 1% 1W KELVIN"
-			(at 158.75 234.95 90)
+			(at 158.75 242.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

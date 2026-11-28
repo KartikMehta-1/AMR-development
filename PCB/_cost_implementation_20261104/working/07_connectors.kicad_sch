@@ -3978,6 +3978,17 @@
 		)
 		(uuid "9afa381e-94a4-45d0-9cc0-0f2709f77496")
 	)
+	(text "J8 / J10: RIGHT-ANGLE KEYED IDC - NEW HARNESS\nCONNFLY DS1013-20RSIB-B-0 / -40RSIB-B-0. Logical signals unchanged.\nPROJECT PCB TOP: pad1(0,0), pad2(0,2.54); odd/even pairs continue +X.\nMating direction LOCAL -Y, outward at present 180-degree placement.\nKEYTOP 3D is provisional (20-pin photo; 40-pin family inference).\nUse matched DS1016-20MA2BB / -40MA2BB sockets; verify key and every wire.\nFactory numbering, cable current/drop, strain relief and sample fit remain HOLD."
+		(exclude_from_sim no)
+		(at 35.56 350.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9ded6611-e7c0-49d6-ac6e-ef9c2f9ba358")
+	)
 	(text "LED COMMON ANODE: PROTECTED 5 V (P4)"
 		(exclude_from_sim no)
 		(at 139.7 64.77 0)
@@ -7385,11 +7396,6 @@
 		)
 		(uuid "f0919422-4b5f-451b-aecf-e8b4858f2de0")
 	)
-  (text "J8 / J10: RIGHT-ANGLE KEYED IDC - NEW HARNESS\nCONNFLY DS1013-20RSIB-B-0 / -40RSIB-B-0. Logical signals unchanged.\nPROJECT PCB TOP: pad1(0,0), pad2(0,2.54); odd/even pairs continue +X.\nMating direction LOCAL -Y, outward at present 180-degree placement.\nKEYTOP 3D is provisional (20-pin photo; 40-pin family inference).\nUse matched DS1016-20MA2BB / -40MA2BB sockets; verify key and every wire.\nFactory numbering, cable current/drop, strain relief and sample fit remain HOLD."
-    (at 35.56 350.52 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "9ded6611-e7c0-49d6-ac6e-ef9c2f9ba358")
-  )
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x04_Odd_Even")
 		(at 177.8 78.74 0)
