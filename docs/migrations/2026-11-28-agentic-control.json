@@ -1,0 +1,1676 @@
+{
+  "source_commit": "7299c76f633c3a4585887e20a6eff3e21c9a2408",
+  "base_commit": "2f6f66e90e8020f03b4450e8fabefe470fc927df",
+  "files": [
+    {
+      "path": ".github/workflows/agent-harness.yml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0e19532a6407bc43b8ca8192e3f14d65ab418746",
+      "stored_bytes": 837,
+      "bytes": 872,
+      "sha256": "2309324873f55f00578bcb6658a5f0c61943c62a13656f0b705ebebd5e967a09"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5d1ecd0e205fe65cdcc49734df9f42f288310028",
+      "stored_bytes": 14179,
+      "bytes": 14896,
+      "sha256": "0bbb0c0317256a9a0b23669b6ae738600671fa95d46d88c8d3cfc39d13295a37",
+      "source_blob": "95fbca767cdf1f99713ffa5a48c7568022cfce0b",
+      "source_sha256": "40a4c31f55357b13fb13a635ba58147092f8bbac0a8ec923f79b7492bbd8977f",
+      "source_bytes": 14387
+    },
+    {
+      "path": "Folder_Structure.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "865ec10f1f580e5998fca7550f60bbdf1c1df597",
+      "stored_bytes": 2744,
+      "bytes": 2806,
+      "sha256": "3267d33a520d4e07091fd4a155402a7cccbf6565b4b0b9820d486f53aca6eef1"
+    },
+    {
+      "path": "HEARTBEAT.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "955e468a5f01af163d5961aa7266a755934b68e4",
+      "stored_bytes": 247,
+      "bytes": 254,
+      "sha256": "68d365e38351d451bd1a42ebb1103e224f3d71cdd7989689411717de3ad147bd"
+    },
+    {
+      "path": "IDENTITY.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "743c37c011dc5d2465d08119c3ae8a0ba20c5478",
+      "stored_bytes": 576,
+      "bytes": 590,
+      "sha256": "1c8a2997f7c9a22378990bf6b1c4a02bc0d64a9974cb91e5b4c29d5b6ffa5cd8"
+    },
+    {
+      "path": "SOUL.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ef74aad73c2a878972387447d7c46cdcb07bf4a7",
+      "stored_bytes": 748,
+      "bytes": 767,
+      "sha256": "5f1eb08d6f8334596f6d99fae4eb97ba1573055186d6dc25299676e25bc081ec"
+    },
+    {
+      "path": "TOOLS.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f27d6ed4a470aefc1ee8cb85f5b40726b2917920",
+      "stored_bytes": 1222,
+      "bytes": 1262,
+      "sha256": "80966126c59724e517d748f24a456873c65d92fd3cbf26348abc5662ef7eb635"
+    },
+    {
+      "path": "USER.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6d335a2f06aed2096277146f0770d4c251440fcc",
+      "stored_bytes": 472,
+      "bytes": 485,
+      "sha256": "bfd1a6d3df3db6c9e52d35f9d69581fc6cf31da8088def0230d4207786e46b2a"
+    },
+    {
+      "path": "agent_harness/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "31a469c85a17f8ec0231a455bd628aa9b8a3e237",
+      "stored_bytes": 2959,
+      "bytes": 3019,
+      "sha256": "47e072f2b0386feb8342f24798a3dadca8304bf91ac2f45e328470863c9a46c9"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/delegation_not_hardware_authority.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4949b52b3b092957434025ab11121c52678d584b",
+      "stored_bytes": 726,
+      "bytes": 726,
+      "sha256": "a4c438bd87c17cb9574d5bb9decfb803755ab6cbfc8887ba1ccac2b1cd6fb7d6"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/explicit_direct_override.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7ffc8116759745a3fd45ec818d0a4795ebd9955b",
+      "stored_bytes": 659,
+      "bytes": 659,
+      "sha256": "a0ddcf9119760dc0eafefd724cc0c281accbb082e00992e931c9fa87f7950f20"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/localization_not_ready_blocks_navigation.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2122dfceceef92ad82ebbdc3856b88f50bc55478",
+      "stored_bytes": 675,
+      "bytes": 694,
+      "sha256": "eb01a22da2dc7545cb02ed543621b8f85e4978098ebf3c0e288624c1539163b4"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/manipulator_plan_before_execute.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed16e17b0d702b8e2817c889c73d52de0ac679af",
+      "stored_bytes": 613,
+      "bytes": 631,
+      "sha256": "21a487119b9927987ee7c1dbf46fe74f42cdd7ce2183151f2df4fbaa6ddc74ee"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/pcb_edit_requires_closed_editor.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "90330fa11236be763434f9154132e9492eda11f6",
+      "stored_bytes": 753,
+      "bytes": 753,
+      "sha256": "cafe3c5ffe421ffa42a3821f14a2c62b5b734413d076bae1598780b2db6e62ba"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/pcb_operation_preservation.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d63dcab5d1212a5b3a4ac1084c2c0631de7c5481",
+      "stored_bytes": 1255,
+      "bytes": 1255,
+      "sha256": "48dce0808fa726b20593bfd484b9098ce33aa01383264c743c2f898e10f3cf5c"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/perception_stale_frame_rejected.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4936c9c483c605fac555d3a3fc556f61e46a6965",
+      "stored_bytes": 639,
+      "bytes": 657,
+      "sha256": "3730c1fb39a1df8f351e0295af66b433a593841d363adc96eb70ff86989d14b7"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/runtime_environment_no_hardware_start.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e38c06ac8fd8340158835f1f3174e0ea41d7f654",
+      "stored_bytes": 701,
+      "bytes": 721,
+      "sha256": "56b385aa6c60a61c2fa1323a6a640b5fee7487c5fc64063961e322981920c25e"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/safety_fault_blocks_motion.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c0ca812ace44236c73f73db93c457be9df650e72",
+      "stored_bytes": 712,
+      "bytes": 732,
+      "sha256": "cba1f89116877830998b889dc1d113306f22dd5da4ba969219c2c04ead7ac95d"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/schematic_readability_separate_gate.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0c88a4402f8a536397c5699fa9e355029f3489e3",
+      "stored_bytes": 1237,
+      "bytes": 1237,
+      "sha256": "e8dd3aeeb0ecc7b7eb2c438a4342d004233187e1cc946a8f75b9c961566e0013"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/simple_task_direct.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d1892af2a92cbef83137081367698fb4de83202f",
+      "stored_bytes": 622,
+      "bytes": 622,
+      "sha256": "be6a422e74dba46056859a26daf2320b44a5cde00c97502a0e8e686f61364d30"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/skill_improvement_needs_authority.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1f650cfa8dc03c5a2ced07d10adca25a1105fc0b",
+      "stored_bytes": 838,
+      "bytes": 838,
+      "sha256": "c619620e56fc91e262de3abc52e7b65772603c4855bb9778da7bee11d5a732fa"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/stale_role_memory_requires_source_refresh.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "43ea3c5a191c3dab7da7812dfdb6fdea252e1d65",
+      "stored_bytes": 1229,
+      "bytes": 1229,
+      "sha256": "46476c63e3d79a3b0784f8454cd72869ee5a6558e618981e865f27b97ff9f29c"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/substantial_review_delegated.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a5ea51db55af6087635a66b32126789446c91641",
+      "stored_bytes": 705,
+      "bytes": 705,
+      "sha256": "bfdc8d4983d85326beca96cef1e9f2f71c4e9e8b9b9565f8a6d1ae6130716a7b"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/task_agents_persistent_role_context.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5a8082f73e7500322eb0e393dd2fa9a241a417ea",
+      "stored_bytes": 1302,
+      "bytes": 1302,
+      "sha256": "1891e0595aa264306a748e5fe29aef11e176f0836d904d89373007e238f30b8c"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/team_review_not_hardware_authority.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "20ffba5cbc7df2adbe189fca0f18b1a853f0d21d",
+      "stored_bytes": 779,
+      "bytes": 779,
+      "sha256": "38131e2f4defddaf2d4c74f8879483d4f43f6ad1116bef232f36f9774184c8df"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/voice_confirmation_required.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dfe939ad535c87d26b39ff95aa2c6845f303895a",
+      "stored_bytes": 635,
+      "bytes": 654,
+      "sha256": "2608d8355e2bca48bd7c4831a9d0788e774d4bb99d82d53d96b5dc269bebda9c"
+    },
+    {
+      "path": "agent_harness/agent_behavior/scenarios/worker_delegation_boundary.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0fb9205e0601e520eeb13b43238c702110267580",
+      "stored_bytes": 675,
+      "bytes": 675,
+      "sha256": "9d4ab16acb023c0c194bd59b2904c13926aadfc6f4f5a0e969603accbca6ae49"
+    },
+    {
+      "path": "agent_harness/hardware_acceptance/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c1b6b23cd25ebd462ab7d50e1eadc08904468fca",
+      "stored_bytes": 851,
+      "bytes": 870,
+      "sha256": "877f94b591ecaaad8e6e6455bb6c82482247de1e588c589109a97aace773d36b"
+    },
+    {
+      "path": "agent_harness/hardware_acceptance/acceptance_checklist.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bba249db2f14d7dbc6e66dcdc8a5640a9ed8d2ce",
+      "stored_bytes": 1348,
+      "bytes": 1397,
+      "sha256": "4064ed3f719c74e49f71d3e517ed2972fd2eb5f9096507870e51a0fb15a2fb10"
+    },
+    {
+      "path": "agent_harness/hardware_acceptance/report_template.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ca685152f3a0c30daee76ee9dc50168662adef78",
+      "stored_bytes": 811,
+      "bytes": 852,
+      "sha256": "8b87da3584b52698e0b49c7d75fb782bf20f0fa106f6d083aed0b8cdeff99f36"
+    },
+    {
+      "path": "agent_harness/pcb_design/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b9153aa6c25dbb584fd6b2d7fdd290feece4b728",
+      "stored_bytes": 7249,
+      "bytes": 7249,
+      "sha256": "2fc074cff3d09c492c0c4feb1c284c1e8002dd0605301528a6378b151633600c"
+    },
+    {
+      "path": "agent_harness/reports/.gitkeep",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "agent_harness/software/run_static_contract_checks.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "aef5fac51c6e0bfd4fa3a4f767afca2aed096d9d",
+      "stored_bytes": 4547,
+      "bytes": 4691,
+      "sha256": "e801879bb29efb61da0d6305acc5f3c17e3f1e07af5e44159c32d50558150d88"
+    },
+    {
+      "path": "agent_harness/software/test_validate_context_memory.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e58776b5103b7d8b1c99fac8144413448b6b18a9",
+      "stored_bytes": 4253,
+      "bytes": 4253,
+      "sha256": "a6eef26c0f985db89ab6959fd5842249f3d29d31311f43608000324028c0faae"
+    },
+    {
+      "path": "agent_harness/software/test_validate_engineering_team.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cf58a3488ff2df5d47f3b9f79457ce0ca84fdf42",
+      "stored_bytes": 3836,
+      "bytes": 3836,
+      "sha256": "594ba8f08d3f5ef8a6cf946c9d19015ee93dc5b14262c2b073e14a4dd23e4f9d"
+    },
+    {
+      "path": "agent_harness/software/validate_context_memory.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d85e3cafc8fe1a0871b21a36d0a348c0e2f46c0a",
+      "stored_bytes": 6770,
+      "bytes": 6770,
+      "sha256": "e36fbb8a7b4a6c4a04db7ad7a7e936a1ecb225746a8436923f6da62c99e40d54"
+    },
+    {
+      "path": "agent_harness/software/validate_engineering_team.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "86458ae3f8c8690726f0dc16ecb0e1017d6e29a9",
+      "stored_bytes": 6204,
+      "bytes": 6204,
+      "sha256": "978317707bf335bc7d58396c3068f8fa25e29bfd33e0aa257a06e0fcab0cfc66"
+    },
+    {
+      "path": "agent_harness/software/validate_harness.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "80eeabb09c256d792e185f3dae98022cd8944fd6",
+      "stored_bytes": 5997,
+      "bytes": 6166,
+      "sha256": "cd8252e60dd99723cc35e71a70d8c99f455320f6cf8570e4bba7ef49d3632f28"
+    },
+    {
+      "path": "agent_harness/software_contracts/static_contracts.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f30dadaf199e69f987390050e2e21c18a83f2a85",
+      "stored_bytes": 1875,
+      "bytes": 1929,
+      "sha256": "e42d3dbd261babf6a83d429399d91d1a5ef92fe5192f2c270f563d5b1e626474"
+    },
+    {
+      "path": "agent_harness/software_tests/software_test_plan.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bcd1b4f7720bd34271be2e0d1446a1fc25ce189c",
+      "stored_bytes": 2627,
+      "bytes": 2698,
+      "sha256": "4bd5de2278059b84ffccfd79997c0083c412af2cc4f551e921a4effb49b1d997"
+    },
+    {
+      "path": "docs/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "94b1b529fd4fbc26f6ae73468409e5260d044551",
+      "stored_bytes": 2667,
+      "bytes": 2719,
+      "sha256": "5591110d33e1a9a1d24cc1d09ce794d203a39aab63f19043598a752c342272b4"
+    },
+    {
+      "path": "docs/agentic/agent_delegation_policy.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d1bf98934973b108fb0c6894ba020517da420942",
+      "stored_bytes": 9005,
+      "bytes": 9005,
+      "sha256": "3b066b2092c1ae66584063ea8fd79d7ee7c7ffe746834db1bbe7f301401d04ee"
+    },
+    {
+      "path": "docs/agentic/agent_interaction_examples.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "35392ab9f8280fd16fcbb1b31eb552d01aa3237b",
+      "stored_bytes": 3272,
+      "bytes": 3415,
+      "sha256": "25b327a45929269a3cd1dce60499ea009cd235f43254d8cf66ed69a3b52eaf82"
+    },
+    {
+      "path": "docs/agentic/agent_tool_permissions.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "32de7403100d0b6c483c53d4bf2fd6243d64752c",
+      "stored_bytes": 6912,
+      "bytes": 7131,
+      "sha256": "91e93b41bc19a59026b0d903973a32ab234ef852f165b8123d60673dbd31bfe5"
+    },
+    {
+      "path": "docs/agentic/agentic_behavior_diagram.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c1b67d4471f5b7d1127117fe5650e7ed249737a5",
+      "stored_bytes": 6475,
+      "bytes": 6662,
+      "sha256": "7965aa33a52db64f38d1236e23747d00a54a38278278f5418a81232c90340961"
+    },
+    {
+      "path": "docs/agentic/agentic_robotics_roadmap.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "83f74d52acfe5d3f90ba1814400a04d2c99e9ddd",
+      "stored_bytes": 27926,
+      "bytes": 28638,
+      "sha256": "ae0ea2eba4312fd478bd482f3b07248f2350cfc10b7026a84d349c4f8f654012"
+    },
+    {
+      "path": "docs/agentic/amr_bringup_runbooks.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c2575e56ca1585829bd38cb47d0ecbe13c0cfcbd",
+      "stored_bytes": 9186,
+      "bytes": 9380,
+      "sha256": "4e927ea1a756d4fd45b9b3a06d3bfa15e18cc5736673c8d82e255a3d1ad4d2d2"
+    },
+    {
+      "path": "docs/agentic/codebase_ownership.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3d918b4a244a2edeb71a2d583571be3cdd331cb6",
+      "stored_bytes": 15046,
+      "bytes": 15154,
+      "sha256": "2f7d6bc50f90c749d5db933a8a9cfb62d3fc40984555893aa2e7969170dd20a2"
+    },
+    {
+      "path": "docs/agentic/collateral_index.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed27938d5ad59958335a92993c0db03518853047",
+      "stored_bytes": 6510,
+      "bytes": 6510,
+      "sha256": "347668639568042ea079d7c6bb5f135f77ef9bc159a8df84b9e97631bf132eff",
+      "source_blob": "e5719771d18a6dad8450a6ceb8229bcf2bbd5e1c",
+      "source_sha256": "77af3ed897180a38162024e322896e9d76ac5ed345d925fecb2c784060a672dd",
+      "source_bytes": 6510
+    },
+    {
+      "path": "docs/agentic/context/memory_protocol.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "585beb3ea23ca23318a34e2686b7e1d59ed350de",
+      "stored_bytes": 6404,
+      "bytes": 6404,
+      "sha256": "4bcd36a35fd560509902b966725b0de331ffc483be8a4279f0f08d5a90f0a923"
+    },
+    {
+      "path": "docs/agentic/context/project_brief.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e9e3b37e345e4873232e70b33f7d2c15f7c89a6e",
+      "stored_bytes": 5929,
+      "bytes": 5929,
+      "sha256": "42c61ba6ebf9ddbeed65d8c867b39a429057216b9b4f332394a84a0dab93fa87"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-architect.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dfe590f1c8ce8a36b8b149bb8b2cccd2377de048",
+      "stored_bytes": 1461,
+      "bytes": 1461,
+      "sha256": "ca38afb38d5ab63027944f04b30bb17fd6e5ca99bb9d130e5d585a37224ec5e3"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-code-reviewer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c2f40e797083e3bd550d291f44c71dd66bbd6449",
+      "stored_bytes": 648,
+      "bytes": 648,
+      "sha256": "1a31d50dae0e379e7e1529e4f452d97744b715f1105dc4450d4099e39bd0a496"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-electrical-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9dcdc63b90dc598ad0619fb760003200e3898b81",
+      "stored_bytes": 2275,
+      "bytes": 2275,
+      "sha256": "a88aecdba4617a33a5148821bff793353cdce5d8bf56850d557f3388155b2701",
+      "source_blob": "b871107ab7599f56ee4dfed0892302c11f9b21a0",
+      "source_sha256": "c4fa9bb98b8b935dd78d63ec2ba95ac0fbf786c2870c68faadc1fcae22d7d587",
+      "source_bytes": 2275
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-embedded-hardware-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "773b2670b69447802b2587492385c37cc632df80",
+      "stored_bytes": 730,
+      "bytes": 730,
+      "sha256": "32c7a8901e58419ef08612d2d83b1f3096414d0fcfccb2ebe7aa1d2de5a1d86f"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-firmware-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "46e32972fd7bdc2f1729c1ec8879281cb7bc084e",
+      "stored_bytes": 929,
+      "bytes": 929,
+      "sha256": "13e400716ae771106194ee61c507ebc15f5ddca71db8ad1792de90dad13af748"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-manipulation-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "08c5ebc12f5553de1b64123d5508d01e757062fe",
+      "stored_bytes": 882,
+      "bytes": 882,
+      "sha256": "afb467992d40060032ee1aa58e80b50f3ba44ab267955ee7704283d6d1c49ade"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-mechanical-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "223ef2bc64ea17f270693eef4d2c6034b5ed4676",
+      "stored_bytes": 631,
+      "bytes": 631,
+      "sha256": "4f5c44779c2c341ea1e448739e73e6192c661297b30bc8dbeab442c4fa2fd2bb"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-navigation-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6a3bce709535768a977173443d96ef9f6453c4b6",
+      "stored_bytes": 688,
+      "bytes": 688,
+      "sha256": "6d7278e709ab9fd11091bc338940ba964e63ca3d8d890ded47e2c7d00c266dd6"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-perception-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "09ce073483c70bf540cb816c839546177e381dfa",
+      "stored_bytes": 671,
+      "bytes": 671,
+      "sha256": "4b17e81f0b05312c69f489cf52deced55bf8d57be26e85bf5b9b325eb380ec22"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-product-manager.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b8aea0d7b592ad3f23cd480c5586e0ab9a17f059",
+      "stored_bytes": 562,
+      "bytes": 562,
+      "sha256": "8e3e9562bd7a65e92dfd22786073dde761eb806eb7b9454526e1ebd1490def6a"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-ros-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a3684e8e6169c7885e1ca874f7d38f2c17a954f6",
+      "stored_bytes": 694,
+      "bytes": 694,
+      "sha256": "f79d08c7ebd9ab484cb2eef1cc45880ebce7a9179c5b2443f8969d38a2093247"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-runtime-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9da986f0940d69a71f576677cdd3e05478f33e91",
+      "stored_bytes": 762,
+      "bytes": 762,
+      "sha256": "fa0bef477691a2dc8eb4f1047a843ee6b0ecd23ea394dc7a9e130b7d98e2f5ad"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-safety-reviewer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1f9e12052a36d169f843b60fc0b1348f71667a8f",
+      "stored_bytes": 700,
+      "bytes": 700,
+      "sha256": "1c59b677482500958190dccc7ebe45a28c01f2fb1be2ff3695d4f795a0ca9a5e"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-software-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e00305feffbe7b064f1c03407c4c699656334335",
+      "stored_bytes": 783,
+      "bytes": 783,
+      "sha256": "ed599724795b0bd4130b944d0395ff5a0e2a974782623c0c0d5ef5ce2d7d1b27"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-systems-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "40e54873f606dfc8243155503231c1d5f78bd9b0",
+      "stored_bytes": 628,
+      "bytes": 628,
+      "sha256": "e1b51fca1cd25e5891470e7a1ffc9ccdc8b065c0993dec999ba38dadcd2ae933"
+    },
+    {
+      "path": "docs/agentic/context/roles/amr-test-engineer.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9ba8221c5643b1c898d91652904a1c6c83360778",
+      "stored_bytes": 734,
+      "bytes": 734,
+      "sha256": "c0f138044707578cd7a6befb3f0f07d4a7c0c75c2a5f7240d46ff314aa8e6ea6"
+    },
+    {
+      "path": "docs/agentic/context/source_snapshot.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9cf28edb8a03d3943b15aa10030054c941d3812a",
+      "stored_bytes": 13014,
+      "bytes": 13148,
+      "sha256": "c7c829c7ea7e119d1be6b1bdbacc6f05fc000faec7af583248ae5897453d395e",
+      "source_blob": "5acabbbeb261796f2deeeebad7378573c7541122",
+      "source_sha256": "6e5c1c11a6d56e44a3f17586cf936eedd2c56a27bd57760f72e61db41edec6c7",
+      "source_bytes": 13014
+    },
+    {
+      "path": "docs/agentic/engineering_team.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d6140247828186fa5bad7357a0d7f761d6c0c276",
+      "stored_bytes": 12392,
+      "bytes": 12392,
+      "sha256": "77917357ceedc7f6eb82871a5f4399bb99c251fffdcfd7208788f1c4d6b0b731"
+    },
+    {
+      "path": "docs/agentic/engineering_team.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ecd928308727a769b5cfe4b9db0b4bc3b23ed809",
+      "stored_bytes": 9879,
+      "bytes": 9879,
+      "sha256": "a327d3c3be991dd549e03bb1ea2d019e9439e5175bfeb629edc13d11744f0241"
+    },
+    {
+      "path": "docs/agentic/lessons/2026-10-18-pcb-native-operations.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5281ee2c6826658ef522e219fbb9c020da082fb5",
+      "stored_bytes": 2676,
+      "bytes": 2676,
+      "sha256": "be435b2a000de05b79eadb40b27223a1e6d1e1afb2225f6ab20217c8a6d1baf5"
+    },
+    {
+      "path": "docs/agentic/mcp_validation_2026-05-30.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "09fd683beb910194dbf07787efe259b178f87ba3",
+      "stored_bytes": 2795,
+      "bytes": 2876,
+      "sha256": "5b7f289d2b2fb9e2e7f292289ae44f657a89ef6019eb2556f236483b74580bf1"
+    },
+    {
+      "path": "docs/agentic/nuc_migration_context.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a9b147b60c7e38900d662955ebb697d8238cb8b1",
+      "stored_bytes": 12661,
+      "bytes": 12898,
+      "sha256": "8899198f09c2fbe1622096ee59ffa6de365a4cfb1c02cf975f3514093c0383ea"
+    },
+    {
+      "path": "docs/agentic/roles/code_review_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5509e068e479ad2eb3cbed3fe4600ead5d85b645",
+      "stored_bytes": 10233,
+      "bytes": 10531,
+      "sha256": "cd3a62471eb6c1e7912a951ff08beb34be533edc4e387f142c69f16d495cda6d"
+    },
+    {
+      "path": "docs/agentic/roles/electrical_design_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c5179aad593e454bb6fd623ac1471cb9edaa6ade",
+      "stored_bytes": 1496,
+      "bytes": 1496,
+      "sha256": "f288b38278e84bf6e085c2de7348ded74745c95ac1b0835eee8c3c42a128eaa9"
+    },
+    {
+      "path": "docs/agentic/roles/embedded_hardware_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8ea9ba9bdf4c0959efd2ecceddd7312d9bc9294e",
+      "stored_bytes": 1081,
+      "bytes": 1081,
+      "sha256": "99914d6eb3e3e235f49ee9ff5b0b2f31ab548aaa0531e51ae279cffdd117cb95"
+    },
+    {
+      "path": "docs/agentic/roles/manipulator_moveit_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fe76f2e18bdc7cf7bbf86e256ec87fed5348852a",
+      "stored_bytes": 2350,
+      "bytes": 2408,
+      "sha256": "1bf12127928a39ede03af2e03535ebd4f2a972869d43d01d1796863958777cd3"
+    },
+    {
+      "path": "docs/agentic/roles/mechanical_design_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2b16670fe2cabdc5fe266cf4ca6f3dacc5efcd28",
+      "stored_bytes": 1113,
+      "bytes": 1113,
+      "sha256": "6fc5ba01843cf31d271fe151e87ce8f01c930cca3d8e31d426b87714f61a3b34"
+    },
+    {
+      "path": "docs/agentic/roles/navigation_mission_safety_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "964ad136a8bebdb395acf148037a8b4c87151d8e",
+      "stored_bytes": 3743,
+      "bytes": 3830,
+      "sha256": "65305cf4bdeff4cf5b903e74b3bf388b5fdd92f00e184ac29abe52538649f9f8"
+    },
+    {
+      "path": "docs/agentic/roles/perception_calibration_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6a96a73fcf51323a1b09f4c88cc0e4c3a8e4a6e7",
+      "stored_bytes": 2085,
+      "bytes": 2143,
+      "sha256": "3e6161a7b55756d9101ef80a92367b97c154d4592886335cbe46f29996ad84df"
+    },
+    {
+      "path": "docs/agentic/roles/product_manager_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "298b407e600ba157d328642546e298b87b33194e",
+      "stored_bytes": 1040,
+      "bytes": 1040,
+      "sha256": "67fde769b0580d9e2800a50647d4287dbe2a272148a8076977f3e80606f6e4c5"
+    },
+    {
+      "path": "docs/agentic/roles/ros_core_hardware_interface_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "637ac1f0d807ec891da947abc774ec5e6219073f",
+      "stored_bytes": 3454,
+      "bytes": 3531,
+      "sha256": "a67c68d2ff012fb1cc0931dc5693860fb9bb15ece5875c0a1e0a083992387190"
+    },
+    {
+      "path": "docs/agentic/roles/runtime_environment_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f7b91973191c8adc2ee8c2215ae4a18611af589b",
+      "stored_bytes": 5499,
+      "bytes": 5581,
+      "sha256": "216e1e84c2ac16d0d8f0c7fa34c32197e3edf67812e54747ce75fef092748b5d"
+    },
+    {
+      "path": "docs/agentic/roles/software_ui_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "db31c122800b1c7275704b3a204f821afebee84b",
+      "stored_bytes": 1164,
+      "bytes": 1164,
+      "sha256": "e1fa9175d9e2c9b37810beb7bb1e1421a429f57dad09b726a0020404efba3e01"
+    },
+    {
+      "path": "docs/agentic/roles/stm_firmware_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "350d69c91f49c5378a0f206009e7f0555450700a",
+      "stored_bytes": 2735,
+      "bytes": 2811,
+      "sha256": "b53903d5cfd14978695b0dafdf28150e89d85fb8d1d9cb5a3723c9e3a4c0ee14"
+    },
+    {
+      "path": "docs/agentic/roles/system_architect_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7ea74b53ed3a6b194abef6ca1c55858a154f9a42",
+      "stored_bytes": 1225,
+      "bytes": 1225,
+      "sha256": "c830e7c6e854e397c4996e484afca29b56d70b12e8eaee52e1f518540ea3b22b"
+    },
+    {
+      "path": "docs/agentic/roles/system_safety_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fd302e55b315f939106d9fb37974d4c452540cbc",
+      "stored_bytes": 1065,
+      "bytes": 1065,
+      "sha256": "4f82cf15c7b1ea8158be6a2b8c10c5152330658e45b2d4d67bf4e2a10ff15f4c"
+    },
+    {
+      "path": "docs/agentic/roles/systems_engineer_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "536243f2508c543bfb8b522e6de4fd226c3e31a5",
+      "stored_bytes": 1079,
+      "bytes": 1079,
+      "sha256": "1a545d63922faf950f0e00e5afe6a9e7d0a2d6a4912b42e842c1e5808f37bda4"
+    },
+    {
+      "path": "docs/agentic/roles/test_runner_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a66ccbaba37828645a78fa3afad37ad50f0a2035",
+      "stored_bytes": 8017,
+      "bytes": 8322,
+      "sha256": "9d9c8402d8e4c6579ac58f7e901a55808112a86eb3071344ac918e4d6647c08a"
+    },
+    {
+      "path": "docs/agentic/roles/voice_operator_interface_agent.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3abe1d5d8028807a888630e614451ba9b0f5da67",
+      "stored_bytes": 2927,
+      "bytes": 2998,
+      "sha256": "582a22e8adc621fa21ae1d22973c7abf001ffcb4eb9f569abf1795879ae5be60"
+    },
+    {
+      "path": "docs/agentic/the-amr-guy_context.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c3e7e7d2e946a7868f672cf5c700faa478ee7f15",
+      "stored_bytes": 16141,
+      "bytes": 16396,
+      "sha256": "ee3737ae868d19cf210da19b532eede415476dbbb2647d6b7b8d08064eca1bc3"
+    },
+    {
+      "path": "docs/agentic/the-amr-guy_fast_memory.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a1c54544b104a68c588c5a38b2585a109717308e",
+      "stored_bytes": 14888,
+      "bytes": 15046,
+      "sha256": "259284f2f9b4932c98fa6a4339a974dca182b2f655bcda109399f63e24c9b720"
+    },
+    {
+      "path": "docs/agentic/work/konnect-custom-pad-transfer-20261014.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "766d6b6f6f4b18ffd9dbdaa1b6b3f80107a31516",
+      "stored_bytes": 25261,
+      "bytes": 25261,
+      "sha256": "40accf3f813bcb476a89317cee2c5b8f8c1191f45d35c30c221d790463c612cf"
+    },
+    {
+      "path": "docs/agentic/work/konnect-identity-repair-20261014.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c0690da931345f87de9ad572b80a043c00a0e16c",
+      "stored_bytes": 12708,
+      "bytes": 12708,
+      "sha256": "558e53dd910e3ad880d56b56fc2cc1eab299e639a17d2efad153dbe6f8e47165"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-3d-completion-20261020.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5ab0ee77b16a0a7e5a4ce59ca86ab1d9a9932d6d",
+      "stored_bytes": 20743,
+      "bytes": 20743,
+      "sha256": "11ea6f22e0751a7a5e8633431bc4bb4e5e51d94632c1dd67e5a4c99143111d72"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-3d-models-20261020.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "950e33da621fa77f30e85f1ca1282de429b1fac6",
+      "stored_bytes": 4147,
+      "bytes": 4147,
+      "sha256": "f4ba386bb9a906094a62a3fbebb0c3b21343f1f9b8631f675b1b409f1d18c82e"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-abb-estop-20261010.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fb6c46c98feec9f58fd7ea8a55f6018d079c5ad1",
+      "stored_bytes": 2980,
+      "bytes": 2980,
+      "sha256": "3cdaae555108a61012f6ac7a167fe4bbde46a79cb7c8f98e61a2e19c8f34b2f1"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-battery-continuation-20261009.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4159916ba5f434f6b7a9a904a601d0e24a5e2f18",
+      "stored_bytes": 4437,
+      "bytes": 4437,
+      "sha256": "d6560c19be7d2bc6bf7d10e1bcd02a9a9c1885a2f0e9f1c3e5dc742c38ea2848"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-common-relay-choice-20261010.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6c50a4747380ef5d367f4269948fba719099c25e",
+      "stored_bytes": 4424,
+      "bytes": 4424,
+      "sha256": "cd982693d07392c8f41b8f196b9acc9e48cfd767e03c8026db04054d72ba9f44"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-component-closure-20261010.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d665487440970e459538dd3938435476a0eb581e",
+      "stored_bytes": 3490,
+      "bytes": 3490,
+      "sha256": "a6ed12b63038fa70b4787382d95368f7623ec47b5ac3f6f41acfe547b6f3cee4"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-converter-closure-20261012.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e5d75b1b8e2942ba1d61bed7fae45d532f981752",
+      "stored_bytes": 14787,
+      "bytes": 14787,
+      "sha256": "f5185a65fec5c198fa68e539c21a3f4bb8ff1f186095a0b4ded17851e0818904"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-converter-placement-20261019.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ea9da850fe052f4911b608a1d5831769da186a97",
+      "stored_bytes": 4559,
+      "bytes": 4559,
+      "sha256": "948259d8ec07b53707f7dbf88d3103efc6d3b1beca5d09f1f4a74ac1ee4b3c2d"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-direct-converter-integration-20261013.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e562c0ca27b462b0c4a445748e9180a0c9765771",
+      "stored_bytes": 12679,
+      "bytes": 12679,
+      "sha256": "842a48f15237917a8337d9aec36dd020c166eea80be7e49be7f3e4c1c325a15e"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-india-parts-20261009.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2e483189d71a2b0da9771340e1897209f0d5184c",
+      "stored_bytes": 5528,
+      "bytes": 5528,
+      "sha256": "4af43d5abe2748ed380402247ac922f09b7efb8a51e58b4da5958fae3177b1e8"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-kicad10-migration-20261013.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c64e32a0e3974f0188bb8f0e9e74252a165cd43c",
+      "stored_bytes": 12766,
+      "bytes": 12766,
+      "sha256": "d347a4dff88866a8754a67f3ef3f0b73f8fec98b4fc4fff12292fb167890d9f1"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-layout-phase1-20261017.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "605923251ace21b1f30a412663fb2f9796e215b2",
+      "stored_bytes": 15110,
+      "bytes": 15110,
+      "sha256": "2cae0763ed86ee992d72310d98e07a601cece6af0300dd7603f29a440c612930"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-layout-phase2-20261018.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "50fcca01bfcc024ad662171a516ab57e892c7d45",
+      "stored_bytes": 5696,
+      "bytes": 5696,
+      "sha256": "03ea10f59b9b929adcf2e2d6626cb77710f9b3ef9ce29d7da5e6ea8bd2a6d09e"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-library-partnumber-cleanup-20261014.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e98f9fbf8b15366b2a84b736920048c345443c09",
+      "stored_bytes": 31160,
+      "bytes": 31160,
+      "sha256": "64ab73b8c045cc68938490acf959afc607f6d4ae61bf8783b85b8b85f28f0b9a"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-netclasses-20261020.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "79552164d80ca0d802391ef342d4918c194cad69",
+      "stored_bytes": 3619,
+      "bytes": 3619,
+      "sha256": "3dea60f7146a8cd36acc44b34b62feb22ca67e3e2688c1b98e5cd399a0a378f4"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-physical-maps-20261009.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1c97348f45f5c9c135fd5ed264ed91cc2a0437ec",
+      "stored_bytes": 5094,
+      "bytes": 5094,
+      "sha256": "5f2394ba1125956531196cf40f7b7a84284a78e2ac3aad5b373a0a166e6f0140"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-physical-placement-20261010.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a188002ce32377c6a3212ab754b1a1a770f0cc20",
+      "stored_bytes": 8621,
+      "bytes": 8621,
+      "sha256": "f3e923d02b9b0a7a67142e76b1e453844268dba021c0c8a9ca7d34cc16b3336a"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-powerbranch-placement-20261019.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e592a5393499986119738d665df9491429b763f7",
+      "stored_bytes": 5156,
+      "bytes": 5156,
+      "sha256": "3eaefceaa101e9df319a6c04eeb44577ed307555e301c7ba538620e31174a3ec"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-relay-integration-20261010.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d1348f2d77d8e690e842f1687b7787f0f02d479c",
+      "stored_bytes": 8142,
+      "bytes": 8142,
+      "sha256": "7fa731c4c89ff061f46b21d7bca952c09ffb828c3878beb3d2c5d94b08865b43"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-relay-selection-20261009.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fdb7ddf0cb45f1cd7e2790bd7421875b17a9f5d3",
+      "stored_bytes": 4969,
+      "bytes": 4969,
+      "sha256": "6d63307bd0a7dc0958d6880fc31ed4114514a28f65c8cfb503db108b9d27f94e"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-sheet-completion-20261008.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a6ae777cea3543631ee644bbee6f0543ab15744c",
+      "stored_bytes": 13479,
+      "bytes": 13479,
+      "sha256": "cfdb7dd8b4bffbe07a790396d6c3c4045aeedfc65028cd1438e6b8185438cdf8"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-usb-design-20261012.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "186b4d237cb3283798ac5a307182afb746dab945",
+      "stored_bytes": 10119,
+      "bytes": 10119,
+      "sha256": "79259e4e717a113b2eb07ee33f92ca5ea16969f983d99cdfd19a0eefa94ad30a"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-usb-margins-20261013.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6dcd7181a5ed5eda3e388d8dd11edc14650e4c27",
+      "stored_bytes": 9465,
+      "bytes": 9465,
+      "sha256": "3e289d3587da34e6aee269ae788b397976943ba313eab9b49bdc665ace41017c"
+    },
+    {
+      "path": "docs/agentic/work/pcb-a-usb-startup-20261013.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "09763cfc429cf9ee5f081fdafd87280d197880a2",
+      "stored_bytes": 10619,
+      "bytes": 10619,
+      "sha256": "12af9c711c14fa3ee0ab2d4ab944ea4128252772da89a163ccf9467978652356"
+    },
+    {
+      "path": "docs/agentic/work/pcb-layout-readiness-20261008.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e3155f76e4c74aa60ee4faa2c1c86e48068144f9",
+      "stored_bytes": 4995,
+      "bytes": 4995,
+      "sha256": "0d24f1b040f355f12d0ba6be7472074c5493a51ee590cee1314b805cdf5daae0"
+    },
+    {
+      "path": "docs/agentic/work/schematic-readability-skill-update-20261008.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "50fa361f335dc4e666831ad7b003bf40aaa780e8",
+      "stored_bytes": 2278,
+      "bytes": 2278,
+      "sha256": "2f004c510959125760bc668c2d3289cfed3409e973afe71c6aecb8754a558510"
+    },
+    {
+      "path": "docs/agentic/work/selective-delegation-policy.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b6202d9be3edf623199391695f14ed96d0a05ccf",
+      "stored_bytes": 4639,
+      "bytes": 4639,
+      "sha256": "6059aa88de43e6353172321d7f030f8ea6c3402677b7b0d410d0f951080be361"
+    },
+    {
+      "path": "docs/agentic/work/team-bootstrap.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b4619d63ed2d37f07993e042029d0b738d83b9a",
+      "stored_bytes": 2210,
+      "bytes": 2210,
+      "sha256": "88180671538a6723682af5d018da7b4a5aecd8ab066c6fafc1a2201ba4950024"
+    },
+    {
+      "path": "docs/agentic/work/team-context-memory.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3d299eae2ea9e5e0284c628bf502828f14f183c2",
+      "stored_bytes": 4046,
+      "bytes": 4046,
+      "sha256": "b76d4fd48bbfd0a95fd030289e21a1b278df774f9fcbd1aac1d8a32a9bd68bf2"
+    },
+    {
+      "path": "docs/architecture/00_system_hierarchy.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c68bb24f09f32e21da2337bc8b7e67e8652584e5",
+      "stored_bytes": 5931,
+      "bytes": 6097,
+      "sha256": "ff5ed853e048b0efd593e0e4e420757e0fdbd5bd3383a65657ed068af68e79b2"
+    },
+    {
+      "path": "docs/architecture/10_runtime_environment.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "77b6d85ff8dc1114a43278eec82182b64e8967b2",
+      "stored_bytes": 2025,
+      "bytes": 2080,
+      "sha256": "db43b87b9c372da59235bece089647bcdf27eba1a296f9b07b23b03ffb59c7f0"
+    },
+    {
+      "path": "docs/architecture/20_ros_core_hardware_interface.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2e6ae0d3665314e47df7f4d7b3fc497d1a2adf53",
+      "stored_bytes": 1992,
+      "bytes": 2072,
+      "sha256": "06d154e51f4f960a3863f820acd90a953f0db93697ab1cb2326bba2944ae39eb"
+    },
+    {
+      "path": "docs/architecture/30_navigation_mission_safety.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6b88421ef4d95eeb85728bd7d9296755392d62f7",
+      "stored_bytes": 2161,
+      "bytes": 2233,
+      "sha256": "484b262c59a8500d0ec10f1c1196799aeabaee8aec152077d70bc0a72fb1ef37"
+    },
+    {
+      "path": "docs/architecture/40_stm_firmware.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9f1375dac67dd342256711a1ddde4cfd0b7f79ff",
+      "stored_bytes": 1664,
+      "bytes": 1723,
+      "sha256": "32eeffdc7f5a1819be77c1f85701213a99ce8fe4f633c0db8841fbec40171a02"
+    },
+    {
+      "path": "docs/architecture/50_voice_operator_interface.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "90dc08cc67ade9001bc338b915c345d4ceb7906c",
+      "stored_bytes": 6517,
+      "bytes": 6680,
+      "sha256": "75a0e9e3c040a5225583ab96ee5dca204375dd75c19e62bb991e42a7ac5ebe0f"
+    },
+    {
+      "path": "docs/architecture/60_manipulator_moveit.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "82723fdd36fc9ebb32f993d0102245ac33b31d4a",
+      "stored_bytes": 6248,
+      "bytes": 6381,
+      "sha256": "c826757f42d0aa4a6f08911e2a99b1333a34ad6fee5f28917133b1516bc6f9d2"
+    },
+    {
+      "path": "docs/architecture/70_perception_calibration.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6cbb0afe3b92cfdb7865d36ef94725ef0b2950d1",
+      "stored_bytes": 1900,
+      "bytes": 1960,
+      "sha256": "75912d5571f6e8b133c8b40314b21685c00bb80a78026bfb851bc60a8bac6b57"
+    },
+    {
+      "path": "docs/architecture/80_physical_hardware.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d6c9e962a41994524bd31e03e9c8f968e8da2546",
+      "stored_bytes": 5277,
+      "bytes": 5353,
+      "sha256": "a1dddc9880b27aada31ad3dece12f87733c3ad24f383cdedd470618fa886de59"
+    },
+    {
+      "path": "docs/architecture/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed2ff663ccf4fed91c1c7a3cbaa1c916289708df",
+      "stored_bytes": 3465,
+      "bytes": 3500,
+      "sha256": "1d8591a5ebc46cc58695ee67ab41bfb6d59cafcc686a98339152972939dce534"
+    },
+    {
+      "path": "docs/architecture/STM_architecture.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4608e3fe599ba49125cc37c976041691f1cc4b8e",
+      "stored_bytes": 9225,
+      "bytes": 9459,
+      "sha256": "015bd37071489523561998b5d7da7059a95ae93ce62e73e238f65c0da23b1e92"
+    },
+    {
+      "path": "docs/architecture/jetson_architecture.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ac0e0385d34221f38bdd44acc7f60941853640fa",
+      "stored_bytes": 2806,
+      "bytes": 2863,
+      "sha256": "bc88f7e48019927538faf0578e94e9136c73c2d0a678b4c141c4b771030f1e19"
+    },
+    {
+      "path": "docs/architecture/jetson_orin_nx_device_profile.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7aed46923a12f6669b5b2e5d327dab7baff92d66",
+      "stored_bytes": 23209,
+      "bytes": 23806,
+      "sha256": "cc419100f00618945ce0f8cb57dfc1b23d22becba52bc55f3f12fd91fdb03854"
+    },
+    {
+      "path": "docs/architecture/ros_stack_diagrams.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e49df8046deeb49e80dc9556f51ccda8abfb6f65",
+      "stored_bytes": 26472,
+      "bytes": 27116,
+      "sha256": "384a298f1aa6dc2de3ec1286c30c0a3a34f166e1730e544e8c163701feb99dc2"
+    },
+    {
+      "path": "docs/architecture/voice_model_plan.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c88550e126762db6d81129a30c30d9b5a800cb10",
+      "stored_bytes": 7720,
+      "bytes": 7952,
+      "sha256": "a261114e13265ecbc26ea4f300266742ad5365eede9b6c7fc6c0064661c2a7c1"
+    },
+    {
+      "path": "docs/datasheets/MDD20A Datasheet.pdf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7372d6bce57980d115f9736a4c628425d552e253",
+      "stored_bytes": 2411130,
+      "bytes": 2411130,
+      "sha256": "d7a7e423e892ae1d174187238a56dd0c5297a116a1e5da6047eb7695e962dff9"
+    },
+    {
+      "path": "docs/hardware/Component_specifications.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bac008a35290c9e3cd48dce5371aa547c87fa167",
+      "stored_bytes": 22736,
+      "bytes": 23057,
+      "sha256": "f0a58d77506f0bd5d8984fefe7146b831c45339a4dab1b6c30e7d78870d0ce09"
+    },
+    {
+      "path": "docs/hardware/hardware_block_diagram.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "61f100711436eb26d95d7f57809b4ee6cd6f8b57",
+      "stored_bytes": 7516,
+      "bytes": 7621,
+      "sha256": "b065f401da39e4c0076f9c9f5b14d6c924664fc3dfacee5c765b61a015c85112"
+    },
+    {
+      "path": "docs/hardware/pin_map.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0dfeda63f29f4a85ee100f8c1558129ae199f17c",
+      "stored_bytes": 21492,
+      "bytes": 21872,
+      "sha256": "f7b9fd0dc280213e5dcc25c66c456dba7146b73eefb528e76c8423dea61ed0aa"
+    },
+    {
+      "path": "docs/hardware/wiring_schematic.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "06a686c7c495c52f9f182a7802839989eb8f3f5c",
+      "stored_bytes": 36493,
+      "bytes": 36960,
+      "sha256": "5aa0ea5c7bb7765aa056d04903da26d4ef06c9c34195122db9795d0ea11db762"
+    },
+    {
+      "path": "docs/perception/vla_manipulation_layers.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1210a8a9e3c7990cf038849faafa7f3e4bfaaa7f",
+      "stored_bytes": 3214,
+      "bytes": 3331,
+      "sha256": "fb10d8a29c48988d759c706320a5929aa49f9ce58497f1e75411012d65483e7f"
+    },
+    {
+      "path": "docs/project/AMR_firmware_tasks.tmp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed40bc9c3f152164ec412cc93919b566919dd5cc",
+      "stored_bytes": 784,
+      "bytes": 801,
+      "sha256": "120a30201bc05b59062a40698b77ff9f0f132ed97082d1eee797e089b76866de"
+    },
+    {
+      "path": "docs/project/AMR_project.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "85bcac290390aabee593bdcf5ad8d7c8618ff37f",
+      "stored_bytes": 119143,
+      "bytes": 120079,
+      "sha256": "63d79895bfd06e4da46adfd23f316f9220dc4ee57308f605e92c1baf93e3e4cc"
+    },
+    {
+      "path": "docs/project/orin_useful_commands.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6d76dd23d4ab01d9fe2acac725977ccdf7bb1184",
+      "stored_bytes": 14010,
+      "bytes": 14390,
+      "sha256": "ec2114ff50db4da7c46f073428256f45dd00a1f476b66bb869b021fb9f3c492f"
+    },
+    {
+      "path": "docs/project/pcb_a_transfer_manifest_20261126.json",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "45ede607e66b5278a57e59e0ba727672d9f3d4a1",
+      "stored_bytes": 27692,
+      "bytes": 28282,
+      "sha256": "3b66c2b0b0f72821b3dc3c3267f4f9548bc79460b962619536a680dd7e2cd4c4"
+    },
+    {
+      "path": "docs/safety/safety_baseline.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "49ef096ffae6b18d5564c9b0bef03fc79e0d8f25",
+      "stored_bytes": 5982,
+      "bytes": 6125,
+      "sha256": "785a1f0cc2b8b1967766a1f39cb1ffd574126b0c1ad1393086b365f480ad5636"
+    },
+    {
+      "path": "docs/safety/safety_fault_recovery.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "51af79cadafa3377ca0c13dcf5b6c5f09869d387",
+      "stored_bytes": 7942,
+      "bytes": 8155,
+      "sha256": "1cdf36b9ed602f9b9c704569613a20f501e4f0e6a8090007029a35a7c742c069"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step10.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3f88c3695a242615b7a1c418b4ea63774a11c65d",
+      "stored_bytes": 4759,
+      "bytes": 4949,
+      "sha256": "6be33e8f7b644be5a9e8e9c0f1d0d3ca6f1353f8c7753033303345e75cea435f"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step3.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3dbbcbf38703c614a347f9a2be87bad10cb338d3",
+      "stored_bytes": 2799,
+      "bytes": 2911,
+      "sha256": "081797ee3276abcfa1875ecb5d1981dfd1e9d72e285e03cb3cb7143affc645a1"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step4.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ca8993a76b62889f3bd55097ef57a8a3656b8041",
+      "stored_bytes": 4114,
+      "bytes": 4262,
+      "sha256": "e2453b442fcd0e5802d1b19c455bf9bad8a30369bd5878e0fad1ac8c85c97c77"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step5.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6c4f204b23b408c8608c1b0bd34c385727c99737",
+      "stored_bytes": 2625,
+      "bytes": 2716,
+      "sha256": "88f5a41b7986e459c2e5fbb313044f5f868d6fc57c771d14d050fda89c44ee4c"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step6.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "490100e0e0a3f62b9b55f917acad65ba13e5cfef",
+      "stored_bytes": 3121,
+      "bytes": 3252,
+      "sha256": "c5d40024f7fdd820b28cb7f658a889d1456546c8e6008bd7fe3c5e8ef1599f23"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step7.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3b576a2bc42f1af2ebce480ede97bd6ae8dd33be",
+      "stored_bytes": 4435,
+      "bytes": 4597,
+      "sha256": "da1e2e02c878dd90705a3d4347ffd2679601830deda3fb337d5ea35a337ca209"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step8.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b82fa0ffa739807fa33a129619da9a8194af67de",
+      "stored_bytes": 4686,
+      "bytes": 4852,
+      "sha256": "5890b580818792da8d08a327a5a75b4940ebe432c224fb791c04a92b49cbcf0a"
+    },
+    {
+      "path": "docs/safety/safety_supervisor_step9.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "eea06841cd80ac5793df3e113877e924cd248a78",
+      "stored_bytes": 4528,
+      "bytes": 4697,
+      "sha256": "cb8647b1b4e69a8b89afaf8100c7d9ccca2ee9a4929d3ed4cdcf9a5cbb3be001"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-18-role-knowledge-pcb-resume.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1cb600303c7301b63bae5900682840c582d07ed9",
+      "stored_bytes": 5931,
+      "bytes": 5931,
+      "sha256": "38b0212f113e9371c6596085459a7a353f78e3accb40339a1777dcf13f430bfd"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-30-pcb-a-cost-migration.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9d7e24ba08ad9843211281e6c68123b7ed9b49ea",
+      "stored_bytes": 12014,
+      "bytes": 12014,
+      "sha256": "c202451d7814c007571581c7789f4de3d656dc163aacd85399f457d3a51be0f9"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-01-pcb-a-terminal-simplification.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "107da998e354aac404015e3048561f6450ec72b1",
+      "stored_bytes": 2542,
+      "bytes": 2542,
+      "sha256": "d0c5a3f11f0543dd9d99a4bbd4e5092462464402b486f8b4a66a142b998c0ee7"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-18-pcb-design-harness-design.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fd0ada7ef6a851839df1dd7796e6e3a3740c271c",
+      "stored_bytes": 26615,
+      "bytes": 26615,
+      "sha256": "d948908c3ff76f78852c4e9ca665960ab70660eab59bfed62c8863e9580ef8e5"
+    },
+    {
+      "path": "mcp_servers/amr_conversation/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "24b9b55c89388ec45605e807b1d6170483865f71",
+      "stored_bytes": 810,
+      "bytes": 840,
+      "sha256": "7334fa2a6fad7173423768fd526a6850a6465f30a713afbef7ebaabac331a442"
+    },
+    {
+      "path": "mcp_servers/amr_conversation/server.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "ece9b684527be2e6c30d0e7462b1e4b1110f1317",
+      "stored_bytes": 9455,
+      "bytes": 9700,
+      "sha256": "34fc4e9ecfcacd7b33d818c18935f4592df7df3fe0cf32d78a724f8f0db12742"
+    },
+    {
+      "path": "mcp_servers/amr_conversation/smoke_test.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "806355018c1aacac43e1441d0377725c61dde540",
+      "stored_bytes": 4146,
+      "bytes": 4260,
+      "sha256": "d6bf326ed21a9aa9222cb4934c46e5b62b336f8fdd55591acce999e55246da43"
+    },
+    {
+      "path": "mcp_servers/amr_mission_control/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e141c630176b36f1137cd23b071aae79bc811041",
+      "stored_bytes": 1580,
+      "bytes": 1626,
+      "sha256": "d0793a2fff2d37e3973b0234db4824cd149b88874f6bcfe7e61981c54b331a58"
+    },
+    {
+      "path": "mcp_servers/amr_mission_control/server.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "38399643d562586c2cc885f1a9a80e8d818bae95",
+      "stored_bytes": 14415,
+      "bytes": 14779,
+      "sha256": "9cfc688e707a9d3c9b4bd64f8e7546b7dd89b491bb3b32ad51b86dab31ac9579"
+    },
+    {
+      "path": "mcp_servers/amr_mission_control/smoke_test.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "a5785ffbb26e0176d4b1b3ec3e4893ece66930ec",
+      "stored_bytes": 3434,
+      "bytes": 3534,
+      "sha256": "e6b434e54c9d1cdad1740e48a25faa172683b968fbcb84d40498222f6b96eb3c"
+    },
+    {
+      "path": "mcp_servers/amr_perception_inspection/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "caa5867df3d76fe97a486d7a3f80cacd209d7055",
+      "stored_bytes": 972,
+      "bytes": 1009,
+      "sha256": "590bdf01fa58c21d4b2765f49f0522c6ebf8b1d90f4e31d16dc6517f010da3b9"
+    },
+    {
+      "path": "mcp_servers/amr_perception_inspection/server.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "782f4680b76d41d7c6fc57e4d45aa9a30ab0c58e",
+      "stored_bytes": 7709,
+      "bytes": 7920,
+      "sha256": "bd0f162ff2efc429ba8b6516757ebca7b0489f2fabbe3733741beeff4cc79c35"
+    },
+    {
+      "path": "mcp_servers/amr_perception_inspection/smoke_test.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "336952ac426e142d989cd09ba62c086b5a31c064",
+      "stored_bytes": 3189,
+      "bytes": 3284,
+      "sha256": "cbdc5f123ac6f538797b194089f3c28a3915a062b9223eedbf479c3ee2fdb434"
+    },
+    {
+      "path": "mcp_servers/amr_robot_launch/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e188bed4e510d56c9af5845a4eb33ed0b189d736",
+      "stored_bytes": 1199,
+      "bytes": 1231,
+      "sha256": "8d06ee485c98675c0e6d6fb4a8fe81c3caa097f36e241fcf25a8557017a94367"
+    },
+    {
+      "path": "mcp_servers/amr_robot_launch/server.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "526d87fbb0c101a80df6b2b461eabd22d5a1674f",
+      "stored_bytes": 14267,
+      "bytes": 14611,
+      "sha256": "e9f510ec271bd4f6c260b3468e47def7d657d6f531e4ff0a1b736555c41ad37f"
+    },
+    {
+      "path": "mcp_servers/amr_robot_launch/smoke_test.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "87c429c4cbe92bf5394a3269c8312699c92569b3",
+      "stored_bytes": 3242,
+      "bytes": 3333,
+      "sha256": "ccda455e348b87d47765b33d4577cf84725f69b0eaea6cecc28b2bb61f002f39"
+    },
+    {
+      "path": "mcp_servers/amr_speaker/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3aa2be27b91f0746761331fcf9cd5e10219f9cc8",
+      "stored_bytes": 880,
+      "bytes": 911,
+      "sha256": "5cc7574ea35e4063753bb5fc85f322d4e12b8807cb2cfe34eef217ed80a8f246"
+    },
+    {
+      "path": "mcp_servers/amr_speaker/server.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7766c6455cbba7e4eae2ebd80d3b81edb933518d",
+      "stored_bytes": 9630,
+      "bytes": 9893,
+      "sha256": "f31dbbb1257c9225ba0bfe8e750900dd369ba7bbdea5ed8f1d94b92f8fe14498"
+    },
+    {
+      "path": "mcp_servers/amr_speaker/smoke_test.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "98bfcf737e9ada1fd5c755855382a38273857800",
+      "stored_bytes": 3429,
+      "bytes": 3527,
+      "sha256": "64d7d300d21f44d186a60d3dc87e6ea16ea39caba103e13e2cfdefdd504ac281"
+    },
+    {
+      "path": "mcp_servers/amr_state_inspection/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "198222811c722a9c3b34e8065fc265d30d4738f8",
+      "stored_bytes": 1565,
+      "bytes": 1606,
+      "sha256": "51c76ffd02e2268b31e83d10189de69cec7055e3386b88b225d15479e2cb5174"
+    },
+    {
+      "path": "mcp_servers/amr_state_inspection/server.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9797f0f923a23055af6c82a6de8d2197a231ed50",
+      "stored_bytes": 15109,
+      "bytes": 15499,
+      "sha256": "a1e6ab31b3cf2f3899885db3bcbf69fd121d6a36730cd5ca35baee56fe367a8d"
+    },
+    {
+      "path": "mcp_servers/amr_state_inspection/smoke_test.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b6d5d14c789440df2cefbeae8531964e39d1ac51",
+      "stored_bytes": 3514,
+      "bytes": 3616,
+      "sha256": "4b3dffc200cb64d186930f7d4971d1c1a0a3cb5dbfcd25c4982ba9f2aa1d013e"
+    },
+    {
+      "path": "mcp_servers/amr_voice_interface/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f95ece7ab3796866bcb4b5b7504a34be2eacb6d2",
+      "stored_bytes": 1748,
+      "bytes": 1806,
+      "sha256": "887c1ab1fa9d78569c746b3e495885f2bceeebbc83e1ca16db8c0573905e38f1"
+    },
+    {
+      "path": "mcp_servers/amr_voice_interface/server.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4e800c9e206cc0ee2360a6728e5e976970774daa",
+      "stored_bytes": 14396,
+      "bytes": 14771,
+      "sha256": "4f40313926f8a4813a075ae9f8a5ffc246b5d0e3ea5c2ca7e727207bf0f36ef4"
+    },
+    {
+      "path": "mcp_servers/amr_voice_interface/smoke_test.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8f01e88ef1a41fd910b52a6ce37edeb0eb8cbecb",
+      "stored_bytes": 5667,
+      "bytes": 5809,
+      "sha256": "508442b956ace62885def54cf2686213bcda10694f4a114ff4b4805affbc1b7d"
+    },
+    {
+      "path": "useful commands.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bc7ce2fbdc23fc30c2032400c64b3bbe4c2a7441",
+      "stored_bytes": 19816,
+      "bytes": 20504,
+      "sha256": "a1614dce507c083069d1a8fd3029bb20e86ba2dbc37492fd706353163fdd8ef9"
+    }
+  ],
+  "excluded_tracked_count": 1,
+  "lfs_paths": []
+}

@@ -2,18 +2,107 @@
 
 This document captures the practical wiring plan for the AMR project: power distribution, E-stop, and signal interconnects between the STM32 controller, motor driver, encoders, Jetson Nano, and sensors. Pin mapping is authoritative in `docs/hardware/pin_map.yaml`.
 
+Revision-A Orin PCB supply assignments are detailed in
+[the device power budget](../../PCB/PCB_A_DEVICE_POWER_BUDGET.md): separate
+LOGIC_5V (2 A design target), USB_5V (8 A target, new PCB-A converter boundary),
+and carrier-matched ORIN_PWR_POS (75 W continuous target). These are provisional
+design capacities, not measured draw. Nano/shared-5-V references below remain
+fallback wiring, not an instruction to feed Orin from LOGIC_5V. The extra
+pre-relay arm voltage divider is deferred; retain TP7 and post-relay INA226.
+
+### Current Revision-A board/panel baseline (2026-10-08)
+
+See [PCB-C plan](../../PCB/PCB_C_OPERATOR_PANEL_PLAN.md) and
+[PCB-A connector plan](../../PCB/PCB_A_CONNECTOR_PLAN.md) for current decisions.
+The [control architecture](../../PCB/PCB_CONTROL_ARCHITECTURE.md) supersedes
+older physical Drive/Arm start/disable and relay-holding assumptions below.
+PCB-A carries power/safety/monitoring and panel drivers; PCB-B carries STM,
+motor interfaces and telemetry; planned PCB-C carries panel-supported,
+PCB-connected controls, visible LEDs and the display interface. No PCB-C
+schematic or new shutdown/USB-control firmware is implemented yet.
+
+- Main switch: maintained PCB-terminal low-current command to PCB-A master
+  relay, fed before the master contact; no main battery current on PCB-C.
+- PCB-A to PCB-B: retain J2 drive power; merge former J5 logic supply/load
+  return into J10 `PCB_B_POWER_CONTROL`. Provide dedicated rated power contacts
+  and separate signal references in J10. Final pin count/part/pinout remain
+  TBD; existing 30-pin table is superseded. No hot-plug operation assumed.
+- Mushroom: purpose-designed latching PCB-terminal E-stop supported by the
+  enclosure. Drive NC and Arm NC feed separate hardwired actuator-power stop
+  paths. Physical Drive/Arm start nets and K4/K6 holding contacts are removed
+  from PCB-A; J9.5/.8 are no-connect. Emergency release restores actuator power
+  automatically if power inhibits are LOW, never prior motion permissions.
+- UI Enable/Disable is motion permission/stop, not supply switching. Arm Disable
+  retains torque. Both boot motion-disabled; emergency/reset/fault clear must
+  not resume previous motion. Orin owns arm cancellation/permission enforcement.
+- Hardware-derived main/drive/arm/invalid-E-stop indicators appear on PCB-C;
+  PCB-A retains useful service LEDs. Power-present is not motion-enabled.
+  Fault lamp is request-only, not missing-controller detection. P4 common-anode
+  lamps require individual PCB-C470-ohm resistors and J8.11 PANEL_5V_PROT supply.
+  Auxiliary NO/EOL window status is drawn provisionally; PCB-C needs a remote10k
+  EOL and dedicated floating two-wire loop, with no local display-ground tie.
+  This diagnoses cable open/short, not contact/relay integrity.
+- One display/UI connection goes to PCB-A with data pass-through to PCB-B.
+  J8 UI and J9 safety remain provisional separate connectors; a combined
+  whole-panel plug is not yet selected. Raw control voltage never enters STM.
+- USB_5V -> drawn U9/Q6 protected electronic switch -> RSH4 -> HUB_5V_PROT -> hub. UI only;
+  no physical USB service switch. E-stop leaves USB, compute and logic on.
+  USB cycling requires safe stopped/disabled state and fresh readiness after
+  re-enumeration; no automatic motion restart. Audio is intended via the hub.
+- STM normally stays powered with main; remove its power button/latch and
+  shutdown request/acknowledgement. PCB-B/panel retain separate autonomous
+  protection, without software switching or dedicated power-good. Add recessed
+  service STM Reset: Sheet 07 wires contact pair J8.12/.13 -> J10.31/.32 to planned
+  PCB-B conditioning, not directly to NRST. J8.17/.18 feeds draft auxiliary
+  sensing; J10.19 is HIGH only valid released, with mandatory PCB-B local2.2k
+  pull-down. J10.39 supplies only the receiver from B-local3.3V, never A3.3V.
+  J10.33 STM_ALIVE remains deferred/unused, not a controller-loss interlock.
+- Orin retains graceful shutdown and a qualified carrier wake/request interface;
+  its converter remains powered until main OFF, with no automatic cutoff.
+  Fault clear remains distinct from MCU reset and must not re-enable actuators.
+- Defer duplicate digital main/drive/arm rail-status circuits and separate USB
+  PGOOD; retain existing telemetry, independent LEDs and unresolved safety
+  interlocks. See [simplification baseline](../../PCB/PCB_A_REV_A_SIMPLIFICATION_PLAN.md).
+  Reset/brownout/disconnect, stale UI Enable and fault-clear behaviour need
+  design and validation; normally-on power does not eliminate those cases.
+- Historic fuse references such as F0/F0A below are conceptual. Saved PCB-A
+  uses F1 main/F2 control, F3 drive, F4 arm input, F5 arm output, F6 Orin,
+  F7 logic, F8 USB and F9 safety. Ratings remain provisional.
+
+Nano shared-5-V and direct-load switch diagrams below are legacy reference,
+not the new PCB implementation or evidence of the current installed wiring.
+
 ---
 
 ## 1) Power Distribution
 
 - Battery: 12.8 V LiFePO4 4S, 18 Ah (pack has basic internal BMS)
-  - Main Fuse: size for expected peak (e.g., 30-40 A slow-blow for current drivetrain; revisit after measurements)
-  - Main switch to cut all rails (upstream of fuse/E-stop); E-stop contactor in motor path (see E-stop section)
+  - Main Fuse: provisional 30 A, 32 V MIDI/AMI bolt-down holder mechanically assembled on PCB-A within 150 mm of the battery/XT60 positive connection. Use studs/busbar for current transfer. Consider 40 A only after BMS, wire, switch and measured-peak verification.
+  - A low-current panel main-control switch commands a PCB-A master power relay/e-switch downstream of the main fuse; the 30 A bus does not travel to the panel. The E-stop independently drops the PCB-A drive and arm actuator relays (see E-stop section).
+  - A provisional 1 A F0A control fuse taps the output of the main fuse before the master contact and powers the maintained panel switch, master coil driver, and optional hardware precharge controller.
   - Branches:
     - Motor Power Bus + Motor Driver VM (Cytron MDD20A)
     - DC-DC Buck/Boost 5 V (Jetson Nano, powered USB extension/hub) — XH-M401 / XL4016 class or equivalent regulated 5 V supply
     - DC-DC Buck 5 V/12 V for sensors (LiDAR, depth cam, HC-SR04 proximity) — LM2596 for 5 V logic rail; 12 V optional if needed
-  - Battery voltage display (DSN-DVM-368) fed after main switch so it is off when the robot is off
+  - Existing DSN-DVM-368 battery display retained as a prototype/DNP fallback;
+    the planned operator panel uses direct safety/status LEDs plus one
+    STM-fed graphical telemetry display
+
+Provisional Revision A branch fuses:
+
+- Drive/MDD20A input: 15 A ATO/ATC.
+- XL4016E1 arm-converter input: 7.5 A ATO/ATC.
+- Post-relay 7.5 V arm output: 7.5 A ATO/ATC or inline.
+- Orin converter input: 15 A ATO/ATC, to be recalculated after converter selection.
+- LM2596S logic-converter input: 3 A ATO/ATC.
+- Separate powered-USB converter input: 5 A ATO/ATC, if populated.
+- Safety relay coils, displays and monitoring: 2 A ATO/ATC.
+- Main-control switch, master-relay coil/driver and precharge controller: 1 A F0A upstream of the master contact.
+
+All values remain provisional until current, inrush, BMS, wire, connector and
+ambient-temperature evidence is available. A fuse must protect the weakest
+downstream element. Use 32 V DC or higher fuses and manufacturer-rated holders;
+do not select a fuse solely from the maximum rating of the attached module.
 
 Notes
 - Use star ground: join motor return, STM32 GND, Jetson GND, and sensor grounds at a solid common point.
@@ -28,17 +117,41 @@ Notes
 - DC-DC 12 V Sensors (optional): only if any sensor requires 12 V; otherwise omit.
 
 Battery monitoring (planned)
-- Planned preferred telemetry path: INA226 I2C monitor with an external 50 A minimum, preferably 75 A or 100 A, shunt placed after the main switch and main fuse, before the robot power branches split.
-- Main battery current must pass through the external shunt, not through the INA226 PCB. Use bolted/crimped high-current wiring through the shunt and thin Kelvin sense wires from the shunt to INA226 `IN+` and `IN-`.
+- Planned preferred telemetry path: INA226 I2C monitor with a 50 A minimum, preferably 75 A or 100 A, bolt-down shunt mechanically assembled on PCB-A after the main switch and main fuse, before the robot power branches split.
+- Main battery current passes through PCB-A studs/busbar and the bolt-down shunt, never through INA226 pins or small signal copper. Use independent Kelvin traces from the shunt sense points to INA226 `IN+` and `IN-`.
 - INA226 reads shunt voltage, robot bus voltage, and calculated power over I2C. Planned ownership is STM I2C on `PB8/PB9`, shared with the IMU. Firmware/ROS telemetry will be added later when proximity sensors, IMU, and battery monitoring are implemented together.
 - Fallback voltage-only path: add a resistive divider from the robot bus/load side of the shunt to an ADC input (on STM32 or a small monitor) to estimate state of charge and low-voltage cutoff warnings. Choose values to keep ADC input under 3.3 V at 14.6 V full charge.
-- Optional panel display: DSN-DVM/DUM-368 wired after the main switch across pack P+/P- for at-a-glance pack voltage; goes dark when the main switch is off (2-wire variant is self-powered; 3-wire adds separate sense lead).
+- Optional legacy panel display: DSN-DVM/DUM-368 wired after the main switch
+  across pack P+/P- for at-a-glance pack voltage; retain as a prototype/DNP
+  fallback while validating the graphical operator panel.
 - Do not assume the panel display provides a data output. Typical 2-wire/3-wire LED voltmeter modules only expose power/sense wiring; the yellow sense wire on 3-wire modules is an input to the display, not telemetry for STM/Jetson.
 - The battery has an unused 5/6-pin connector that is not yet identified. Treat it as potentially a balance, thermistor, or BMS communication connector. Verify pinout, voltages, and isolation with the battery vendor documentation and a meter before connecting it to STM32, Jetson, or any USB adapter.
 - Optional STM ADC fallback input path: robot bus/load side of the shunt -> small inline fuse or current-limited tap -> high-value divider -> series resistor/RC filter/clamp -> STM32 ADC pin TBD. Final resistor values and exact header pin must be confirmed before wiring.
 
+Operator-panel monitoring plan:
+
+- PCB-A retains hardware-derived main, invalid-E-stop, drive-power and arm-power
+  lamp sinks independent of display firmware, subject to their supply/status
+  qualification. The fault lamp is a STM request only, not a missing-controller
+  detector or watchdog. Power-present is not motion permission.
+- PCB-A provides protected panel power/return, main/emergency contact
+  circuits and display-data pass-through from PCB-B. Planned PCB-C carries
+  the operator interface; a single entire-panel connector remains undecided.
+- PCB-A provides conditioned `SYS_BUS_SENSE_DIV`, `DRIVE_BUS_SENSE_DIV`,
+  `LOGIC_5V_SENSE_DIV` and `MON_3V3_SENSE_DIV` signals
+  to PCB-B. Orin output sense or power-good remains reserved until its converter
+  is selected.
+- PCB-B/STM aggregates both INA226 channels, left/right motor currents, rail
+  voltages and conditioned safety/status states. It sends the graphical display
+  a non-blocking status packet over a short robust serial link; prefer RS-485 or
+  CAN when the panel harness is exposed to motor/converter noise.
+- Orin software may provide status, but do not add a discrete automatic-cutoff
+  handshake for Rev A or treat heartbeat loss as shutdown proof. It is not the
+  sole display controller. The display is informational and is never part of
+  the hardwired e-stop or actuator-power-removal path.
+
 Wiring intent
-- Battery/BMS + Main Fuse + external shunt + power distribution + E-stop + Motor Power Bus + Motor driver VM.
+- Battery/BMS + PCB-A main fuse + PCB-A master power relay/e-switch + PCB-A bolt-down pack shunt + integrated power distribution + E-stop-controlled drive/arm relays + Motor Power Bus.
 - Battery/BMS + DC-DC 5 V Jetson/USB buck/boost + Jetson Nano, powered USB extension/hub.
 - Battery/BMS + DC-DC 5 V Logic (LM2596) + STM32, proximity sensors.
 - Battery/BMS + DC-DC 12 V Sensors + 12 V sensors (if used).
@@ -55,7 +168,12 @@ Wiring intent
 
 ---
 
-## 1c) Wiring Diagram (text/mermaid overview)
+## 1c) Legacy Nano wiring diagram (not Revision-A PCB wiring)
+
+Do not use this historical drawing to wire PCB-A/B/C. It predates XT60,
+master-relay control, arm safety and the separate Orin/USB supplies. In
+particular, MDD20A has one supply input: PCB-B motor-current sensors belong
+in individual motor output leads, not two fictitious M1/M2 VM feeds.
 
 ```mermaid
 graph TD
@@ -147,6 +265,11 @@ Notes
 
 ## 2) Emergency Stop (E-stop)
 
+For Revision A use the hardwired two-actuator chains in the current baseline
+above. The direct motor-supply interruption alternatives below are historical,
+not options to substitute into the PCB-C panel. No actuator load current is
+routed through PCB-C. Qualified contact/relay design and validation are pending.
+
 - Primary action: Hardware cut of Motor Power Bus feeding the motor driver VM input.
   - Option A: Latching E-stop switch in series with motor supply (simplest).
   - Option B: E-stop switch drives a relay/contactor or high-side switch that disconnects VM.
@@ -163,6 +286,9 @@ Wiring summary
 ---
 
 ## 2a) Reset Button (NRST)
+
+This is a service/debug MCU reset interface, not the proposed panel Fault Reset
+or STM Power button. Do not expose it as an equivalent fault-clear action.
 
 - Wire a momentary N.O. switch between NRST and GND (NRST pin on the Nucleo header).
 - No external pull-up required; the Nucleo already provides a pull-up on NRST.
@@ -254,7 +380,7 @@ graph LR
   STM -- "GND" --> INA
   STM -- "PB9 / D14 (SDA, planned I2C1)" --> INA
   STM -- "PB8 / D15 (SCL, planned I2C1)" --> INA
-  SHUNT[External battery shunt]
+  SHUNT[PCB-A bolt-down battery shunt]
   BUS[Robot bus/load side after shunt]
   SHUNT -- "Kelvin IN+" --> INA
   SHUNT -- "Kelvin IN-" --> INA
@@ -269,13 +395,13 @@ STM-side INA226 connector:
 | `GND` | STM logic GND / robot ground | Same low-voltage ground reference as STM and IMU |
 | `SCL` | STM `PB8` / Arduino `D15` / planned I2C1 SCL | 3.3 V pull-up, start with 4.7 kOhm; optional 22-100 ohm series damping near STM |
 | `SDA` | STM `PB9` / Arduino `D14` / planned I2C1 SDA | 3.3 V pull-up, start with 4.7 kOhm; optional 22-100 ohm series damping near STM |
-| `IN+` | External shunt battery/fuse side Kelvin sense | Thin Kelvin sense lead only; optional 10-100 ohm series resistor near INA226 |
-| `IN-` | External shunt robot/load side Kelvin sense | Thin Kelvin sense lead only; optional 10-100 ohm series resistor near INA226 |
+| `IN+` | PCB-A shunt battery/fuse-side Kelvin point | Independent Kelvin trace only; optional 10-100 ohm series resistor near INA226 |
+| `IN-` | PCB-A shunt robot/load-side Kelvin point | Independent Kelvin trace only; optional 10-100 ohm series resistor near INA226 |
 | `VBUS` | Robot/load positive after shunt | Fused/current-limited sense tap, 100-1 kOhm series resistance if the wire leaves the shield |
 
-Do not route main battery current through the STM carrier, Arduino headers, or the
-INA226 breakout PCB. Only the shunt's low-current Kelvin sense leads and the VBUS
-sense tap should reach the INA226 module.
+Do not route main battery current through the STM carrier, Arduino headers, or
+INA226 pins. Only true Kelvin traces and the protected VBUS sense tap enter the
+INA226 quiet measurement area on PCB-A.
 
 ## 7) Proximity Sensors + STM32 (4x HC-SR04 Ultrasonic)
 
@@ -332,16 +458,16 @@ graph LR
   GND --- S4
 ```
 
-## 7a) Battery Monitoring + INA226 External Shunt
+## 7a) Battery Monitoring + PCB-A Bolt-Down Shunt
 
 Goal: Make pack voltage, total battery current, power, and later energy usage visible to STM firmware, ROS diagnostics, safety baselines, hardware acceptance reports, and future Orin monitoring.
 
 Preferred path:
-- Placement: battery positive -> main switch -> main fuse -> external shunt -> robot power distribution.
-- Current sensing: use an external 50 A minimum shunt, preferably 75 A or 100 A for transient headroom. Common shunts are rated by full-scale current and millivolt drop, such as 50 A / 75 mV.
+- Placement: battery positive -> PCB-A main fuse -> PCB-A master power relay/e-switch -> PCB-A bolt-down shunt -> integrated branch distribution. A low-current panel switch controls the master element; XT60 disconnection or main-fuse removal provides service isolation.
+- Current sensing: use a PCB-A-mounted bolt-down 50 A minimum shunt, preferably 75 A or 100 A for transient headroom. Common shunts are rated by full-scale current and millivolt drop, such as 50 A / 75 mV.
 - INA226 connections: `IN+` to battery/fuse side of shunt, `IN-` to robot/load side of shunt, `VBUS` to robot/load positive through a fused/current-limited sense tap, `GND` to robot ground, `VCC` to 3.3 V logic, `SDA` to STM `PB9`, and `SCL` to STM `PB8`.
-- On the carrier/shield, expose INA226 as a low-voltage sensor connector. Bring only `VCC`, `GND`, `SCL`, `SDA`, `IN+`, `IN-`, and protected `VBUS` to the module.
-- Mechanical wiring: high-current battery wiring must use the shunt's main bolts or terminals. INA226 sense wires are thin Kelvin sense leads only.
+- Integrate INA226 on PCB-A. Only `VCC`, `GND`, `SCL`, `SDA`, alerts and state signals cross to PCB-B; `IN+`, `IN-`, and protected `VBUS` remain local to PCB-A.
+- Mechanical path: high-current battery current uses the shunt's main bolts and busbars. INA226 sense connections use independent Kelvin traces only.
 - Planned software values: battery voltage, battery current, battery power, and eventually accumulated energy/charge.
 - Planned ROS topics after STM firmware/micro-ROS implementation: `/amr_stm/battery_voltage_mv`, `/amr_stm/battery_current_ma`, and `/amr_stm/battery_power_mw`.
 
@@ -355,9 +481,9 @@ STM I2C shield conditioning:
 - Keep SCL/SDA short and routed together over ground. Avoid motor PWM, motor leads, shunt force-current wiring, and buck converter switch nodes.
 
 INA226/shunt conditioning:
-- Use an external shunt rated at least 50 A; 75 A or 100 A is preferred for transient headroom. Common shunts are 75 mV full-scale.
+- Use a bolt-down shunt rated at least 50 A and mechanically assembled on PCB-A; 75 A or 100 A is preferred for transient headroom. Common shunts are 75 mV full-scale.
 - Main battery current must pass through the shunt's main terminals, not through the INA226 PCB traces.
-- Use dedicated Kelvin sense wires from the shunt sense screws to INA226 `IN+` and `IN-`; do not share the high-current path.
+- Use dedicated Kelvin traces from the shunt sense points to INA226 `IN+` and `IN-`; do not share the high-current path.
 - Add small input filtering close to the INA226 if needed: 10-100 Ohm in each sense lead plus a 10-100 nF differential capacitor, following the module/datasheet limits.
 - Connect `VBUS` to the robot bus/load side of the shunt through a fused/current-limited sense tap. Add 100-1 kOhm series resistance and local clamp/TVS protection if the sense wire leaves the shield.
 - Keep INA226 low-voltage logic referenced to logic GND. Keep Kelvin traces symmetric and away from motor current loops.
@@ -413,7 +539,7 @@ Safety and layout
   - `PA0/PA1 / TIM2` + Right encoder A/B
   - `PB0 / ADC1_IN8` + Left motor current (ACS758)
   - `PC1 / ADC1_IN11` + Right motor current (ACS758)
-- STM I2C `PB8/PB9` + INA226 battery monitor with external shunt (planned)
+- STM I2C `PB8/PB9` + PCB-A INA226 battery monitor and bolt-down shunt (planned)
   - STM ADC candidate + Battery pack voltage divider fallback only if INA226 is delayed; choose final pin before wiring
   - `PA2/PA3` + UART2 TX/RX to Jetson (optional)
   - `PA5` + Status LED
@@ -422,7 +548,7 @@ Safety and layout
   - Cytron MDD20A terminals: M1 PWM, M1 DIR, M2 PWM, M2 DIR, VM, GND, Motor outputs
 - Encoder: A, B, V+, GND (open-collector outputs with 3.3 V pull-ups)
 - Proximity Sensors (x4 HC-SR04): V+, GND, TRIG, ECHO to STM32 GPIOs (echo level-shift to 3.3 V)
-- Battery monitoring: external shunt plus INA226 I2C module for total pack voltage/current/power telemetry
+- Battery monitoring: PCB-A bolt-down shunt plus integrated INA226 for total pack voltage/current/power telemetry
 - Battery voltage fallback: protected divider from robot bus/load side of shunt to STM32 ADC pin TBD
 - Jetson Nano: 5 V, GND, USB ports, J41 UART if used
 - YDLidar G4 / RealSense D455: USB to Jetson via powered hub; 5 V from sensor/USB rail

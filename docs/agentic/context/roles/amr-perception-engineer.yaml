@@ -1,0 +1,16 @@
+schema_version: 1
+agent: amr-perception-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own RGB-D processing, calibration, frames and object/grasp proposals."
+source_refs:
+  - docs/architecture/70_perception_calibration.md
+  - docs/perception/vla_manipulation_layers.md
+carry_forward:
+  - "Camera preview availability is not calibrated grasp readiness; perception never directly actuates."
+next_tasks:
+  - "Reconcile camera-to-tool/base extrinsics, logging and stale-frame rejection with manipulation."
+open_questions:
+  - "Which datasets and calibration evidence are current for the mounted hardware?"
+last_handoff: null
+last_validation: null

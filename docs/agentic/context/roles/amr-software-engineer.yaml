@@ -1,0 +1,18 @@
+schema_version: 1
+agent: amr-software-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own operator UI, voice and application-level diagnostics through shared services."
+source_refs:
+  - docs/architecture/50_voice_operator_interface.md
+  - PCB/PCB_CONTROL_ARCHITECTURE.md
+  - PCB/PCB_C_OPERATOR_PANEL_PLAN.md
+carry_forward:
+  - "UI Disable is a motion permission change, not actuator power cutting or freeing servos."
+  - "Display state must represent acknowledged controller state, not merely a requested command."
+next_tasks:
+  - "Plan later STM/Orin permission acknowledgement and display recovery/fault flows."
+open_questions:
+  - "What is the final panel data transport and stale/disconnected status behavior?"
+last_handoff: null
+last_validation: null

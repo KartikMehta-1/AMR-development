@@ -1,0 +1,16 @@
+schema_version: 1
+agent: amr-navigation-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own navigation, localization, mission and safety-supervisor behavior."
+source_refs:
+  - docs/architecture/30_navigation_mission_safety.md
+  - docs/safety/safety_fault_recovery.md
+carry_forward:
+  - "Historical mission success and monitor-only safety checkpoints do not prove current readiness."
+next_tasks:
+  - "Keep mission readiness and recovery contracts aligned with the deferred permission architecture."
+open_questions:
+  - "How will missions and recovery handle drive-disable, stale control state and emergency restoration?"
+last_handoff: null
+last_validation: null

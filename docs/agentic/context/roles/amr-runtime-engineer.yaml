@@ -1,0 +1,17 @@
+schema_version: 1
+agent: amr-runtime-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own Docker/runtime profiles, device mounts and controlled deployment preparation."
+source_refs:
+  - docs/architecture/10_runtime_environment.md
+  - docs/architecture/jetson_orin_nx_device_profile.md
+carry_forward:
+  - "Keep Nano/Foxy fallback separate from Orin/Humble; old runbooks may be profile-specific."
+  - "A device path or previous container checkpoint is not live state."
+next_tasks:
+  - "Inspect current profile/config sources and plan required software-only validation without starting containers."
+open_questions:
+  - "What supervised floor acceptance evidence is required before promoting Orin?"
+last_handoff: null
+last_validation: null

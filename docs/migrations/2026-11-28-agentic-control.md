@@ -1,0 +1,7 @@
+# Agentic control and engineering contract migration
+
+Keep MCP servers, their README/smoke-test sources, source-only harnesses, agent/team/role/context documents, architecture and hardware contracts, safety guidance, project records and operator instructions. These references depend on firmware/ROS source and the separate Codex configuration commit. The final two commits must be integrated together so their references are available. Existing migration records are preserved.
+
+The root AGENTS entry point and collateral index now identify the authoritative latest routed PCB working directory. This is a source-location clarification only; permission classes and hardware supervision requirements are unchanged. The dated current project must not be replaced by the older canonical copy. The old laptop handoff itself is historical and omitted from the current tree.
+
+The source handoff already reported 24 stale context snapshot hashes and two failing context-memory tests. Its recorded hash values are preserved unchanged; current PCB path keys and the electrical role source references are remapped to the verified latest working project without refreshing hashes; migration and current source-location changes do not imply context freshness. Report actual current context validation findings separately rather than silently rebaselining. This migration is not hardware readiness, runtime validation or a permission to start missions/actuation.

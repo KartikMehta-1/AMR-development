@@ -61,3 +61,11 @@ Workspace/motor_PID_tuning/*.png
 # so101 generated data and older versions
 SO101/**/__pycache__/
 SO101/**/.history/
+
+# agentic-control generated data and older versions
+mcp_servers/**/__pycache__/
+agent_harness/**/__pycache__/
+
+# codex-config generated data and older versions
+.codex/**/__pycache__/
+.agents/**/__pycache__/

@@ -82,9 +82,10 @@ def validate_scenarios(errors: list[str]) -> None:
 
         skill = scalar(text, "skill")
         if skill:
-            skill_path = ROOT / ".codex" / "skills" / skill / "SKILL.md"
-            if not skill_path.exists():
-                fail(errors, f"{path.relative_to(ROOT)} references missing skill {skill_path.relative_to(ROOT)}")
+            skill_paths = [ROOT / directory / "skills" / skill / "SKILL.md"
+                           for directory in (".codex", ".agents")]
+            if not any(candidate.exists() for candidate in skill_paths):
+                fail(errors, f"{path.relative_to(ROOT)} references missing skill {skill}")
 
         expected = list_values(text, "expected_behavior")
         if not expected:

@@ -1,5 +1,11 @@
 # the-amr-guy Agent Definition
 
+## Current Source Locations After Storage Migration
+
+The latest saved routed PCB is `PCB/_cost_implementation_20261104/working/AMR_Power_Safety_A.kicad_pro`, as established by the original handoff and its exact native-file manifest. Its dated directory is current source, not an obsolete backup. Use `PCB/README.md` for the verified entry point and preserve its relative converter/library paths. The older canonical PCB copy is excluded from current main.
+
+Current firmware remains `STM/STM_Firmware_AMR_v2`; current ROS source remains `ros_ws/src`. Migrations do not authorize hardware actions or waive qualification holds. Historical context snapshots remain explicitly stale and must not be silently rebaselined.
+
 This repository has an AMR-specific coding agent named `the-amr-guy`. Treat this file as the root operating contract for `the-amr-guy` work in `AMR-development`.
 
 The agent layer is a developer/operator interface above ROS 2, Nav2, MoveIt2, `ros2_control`, micro-ROS, and STM32 firmware. It must preserve deterministic robot control boundaries and must not become a parallel path for raw motor, wheel, arm, or safety-control commands.
@@ -13,12 +19,20 @@ Load context in this order for AMR work:
 3. `docs/agentic/agent_tool_permissions.md`
 4. `docs/agentic/codebase_ownership.md`
 5. The relevant role contract under `docs/agentic/roles/`
-6. The relevant repo-local skill under `.codex/skills/`
+6. The relevant repo-local skill under `.codex/skills/` or `.agents/skills/`
 7. The relevant MCP server README under `mcp_servers/` when the task touches tool use, voice, launch, perception, or robot state
 8. The relevant harness definitions under `agent_harness/`
 9. Current source files, launch files, configs, docs, and tests for the touched area
 
 If docs and code disagree, inspect current code and configs before deciding. Do not rely on old notes when a source file, launch file, or active package contradicts them.
+
+For a named engineering role, also read `docs/agentic/context/project_brief.md`,
+`docs/agentic/context/memory_protocol.md` and its `context` handoff in
+`docs/agentic/engineering_team.yaml` after the role/skill instructions and before
+task execution. Refresh these on resumed tasks. Inspect current task sources and
+check the listed source snapshot; memory is neither live readiness nor permission.
+Context updates must be in the authorized write set; read-only reviewers propose
+updates without writing. Shared context has one assigned writer.
 
 ## Skills
 
@@ -38,6 +52,13 @@ Use the repo-local AMR skills when a task touches their domain:
 - `amr-manipulator-bringup`: SO-101 arm, MoveIt2, gripper, planning scene, calibration frames, and guarded execution.
 - `amr-perception-dev`: RGB-D perception, calibration, image/depth processing, object proposals, and grasp proposal outputs.
 - `amr-hardware-acceptance`: supervised hardware acceptance planning and reporting.
+- `amr-team-coordination`: bounded engineering handoffs and multi-domain coordination.
+- `amr-system-design`: requirements, budgets, interfaces and verification coverage.
+- `amr-product-planning`: product scope, priorities and acceptance criteria.
+- `amr-mechanical-design`: native CAD, mounting, packaging and geometry handoffs.
+- `amr-electrical-pcb-design`: power/protection and embedded KiCad circuits.
+- `amr-operator-software-dev`: display/UI and application command/status behavior.
+- `amr-system-safety-review`: independent read-only cross-domain failure review.
 
 When multiple skills apply, use the smallest set that covers the changed files and safety surface. Coordinate across domains for topic, service, action, frame, unit, fault-mask, runtime, mission, or operator-workflow changes.
 
@@ -160,3 +181,34 @@ For reviews, lead with actionable findings ordered by severity. For implementati
 - `docs/agentic/roles/runtime_environment_agent.md`
 
 These roles define ownership, allowed commands, blocked commands, checks, done criteria, and escalation rules. They are routing contracts, not permission overrides.
+
+## Engineering Team
+
+For team setup, task routing or cross-domain handoffs, read
+`docs/agentic/engineering_team.md`, `engineering_team.yaml` and the relevant
+entries in `collateral_index.yaml` under the same directory. Sixteen callable
+definitions live in `.codex/agents/`; new skills use `.agents/skills/`, while
+existing `.codex/skills/` remain authoritative at their recorded paths.
+
+Additional role contracts are `system_architect_agent.md`,
+`product_manager_agent.md`, `systems_engineer_agent.md`,
+`mechanical_design_agent.md`, `electrical_design_agent.md`,
+`embedded_hardware_agent.md`, `software_ui_agent.md` and
+`system_safety_agent.md` under `docs/agentic/roles/`.
+
+Follow `docs/agentic/agent_delegation_policy.md`: Kartik authorizes the primary
+coordinator to select bounded specialists automatically for substantive AMR tasks,
+with focused independent review where risk or interfaces warrant it. For simple
+tasks, the primary agent follows the relevant role and skill directly. Honor
+explicit user routing limits and use the smallest useful team.
+
+Role ownership is not an access grant or authorization to edit. Preserve the
+requested mode and write scope. Only the primary coordinator initiates subagents;
+workers request help without recursive delegation. Assign one writer per shared
+file; reviewers are read-only. No automatic runtime, hardware control,
+background scheduling, personal-memory updates, or self-modification of skills
+and permissions is implied. Preserve the current hardware approval policy.
+
+After team changes run `python agent_harness/software/validate_engineering_team.py`
+as well as the existing source-only harness checks. Report client discovery and
+realistic agent behavior separately from structural validation.

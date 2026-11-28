@@ -22,9 +22,18 @@ This is the first file `the-amr-guy` should read when the user says "AMR", "robo
 - MCP validation checkpoint: on 2026-05-30, all AMR MCP smoke tests passed in the correct environment. Host-safe MCPs passed on the NUC host (`amr_conversation`, `amr_perception_inspection`, `amr_robot_launch`, `amr_speaker`, `amr_voice_interface`). ROS-attached MCPs passed inside `amr_devpc` with Foxy sourced (`amr_state_inspection`, `amr_mission_control`). Live read-only/dry-run checks passed for robot health, safety, localization, navigation, mission state, named places, STM diagnostics, launch preflight, and mission-control `hall` dry-run. See `docs/agentic/mcp_validation_2026-05-30.md`.
 - Firmware: active source is `STM/STM_Firmware_AMR_v2`, not legacy STM folders.
 - ROS workspace: active packages live under `ros_ws/src`.
-- Agent surfaces: root contract `AGENTS.md`, skills in `.codex/skills`, MCP servers in `mcp_servers`, source-only harness in `agent_harness`.
+- Agent surfaces: root contract `AGENTS.md`, existing skills in `.codex/skills`, new engineering skills in `.agents/skills`, callable roles in `.codex/agents`, MCP servers in `mcp_servers`, source-only harness in `agent_harness`.
+- Automatic task routing: `docs/agentic/agent_delegation_policy.md`. Simple tasks stay with the primary agent; substantive work uses bounded specialists and consequential safety/interface work adds focused review. No recursive workers or expanded hardware authority.
+- Engineering team routing and collaterals: `docs/agentic/engineering_team.md`, `engineering_team.yaml` and `collateral_index.yaml`. Definitions do not start persistent agents or grant hardware/external access. Read relevant role/skill sources before scoped work.
 
 ## Current Active Workstream
+
+- Team context: all 16 roles share `docs/agentic/context/project_brief.md` and
+  `memory_protocol.md`, with individual handoffs under `context/roles/` mapped
+  by `engineering_team.yaml`. Read them at task start/resume and inspect current
+  sources. Initial handoffs are orientation only, not specialist validation.
+  `python agent_harness/software/validate_context_memory.py` checks structure and
+  listed source changes without runtime. A passing hash check is not readiness.
 
 - Orin/Humble is now mounted and has reached a live bring-up checkpoint. The hardware container has run LiDAR, STM micro-ROS, ros2_control controllers, `/amr/joint_states`, low-bandwidth D455 preview topics, and NUC dashboard/camera preview over CycloneDDS. Keep NUC+Nano/Foxy as fallback until Orin passes supervised floor acceptance.
 - SO-101 manipulation is active on the Orin path. The Orin Docker image includes MoveIt2, `usb_cam`, and the Feetech Python SDK dependency. The SO-101 controller enumerates reliably through the USB-A hub as `/dev/serial/by-id/usb-1a86_USB_Single_Serial_5A7A058493-if00`; direct USB-C enumeration was not reliable during bring-up. All six STS3215 motors responded.

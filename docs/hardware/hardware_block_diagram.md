@@ -1,5 +1,54 @@
 # AMR Hardware Block Diagram
 
+## Current Revision-A architecture (planned, 2026-10-08)
+
+| Board | Current allocation |
+| --- | --- |
+| PCB-A | XT60 battery entry, master/fuses, drive/arm safety relays, regulators, four INA226 channels (system/arm/Orin/USB), hub power switch and panel status drivers |
+| PCB-B | Nucleo/STM, MDD20A interfaces, two motor-current sensors and sensor I/O, telemetry and display data |
+| PCB-C | Panel-supported main/mushroom, recessed STM Reset, Orin graceful power request, visible LEDs and replaceable display interface |
+
+Details: [PCB-C plan](../../PCB/PCB_C_OPERATOR_PANEL_PLAN.md),
+[control architecture](../../PCB/PCB_CONTROL_ARCHITECTURE.md),
+[connector decisions](../../PCB/PCB_A_CONNECTOR_PLAN.md), and
+[power budget](../../PCB/PCB_A_DEVICE_POWER_BUDGET.md).
+PCB-A-to-PCB-B wiring uses J2 for drive power and planned combined J10
+`PCB_B_POWER_CONTROL` for protected logic power/control/data. Separate J5 is
+retired in the schematic; P4 logical allocation is drawn, physical part/contact
+selection remains pending.
+Display/UI connects once to PCB-A; data passes through to PCB-B. Whether safety
+contacts share that same connector remains open. Safety contacts are hardwired,
+not routed through display logic. Main commands a relay and carries control
+current only. E-stop drops drive and arm, keeping logic/Orin/USB powered.
+USB hub control is UI-only. STM normally stays powered with main; no STM power
+button/latch/shutdown handshake. PCB-B/panel protection is autonomous, without
+software switching. Orin graceful shutdown remains, but no automatic supply
+cutoff. Exact Orin interface and UI fault reset need detailed qualification.
+Defer duplicate digital rail-status circuits and separate USB PGOOD; retain
+telemetry and hardware LEDs. See the
+[simplification baseline](../../PCB/PCB_A_REV_A_SIMPLIFICATION_PLAN.md).
+UI Drive/Arm Enable/Disable controls motion permission only, not actuator power;
+Arm Disable stops and holds with torque. Emergency auxiliary status is conditioned
+to STM; STM disables drive and reports the emergency to the Orin arm owner for
+cancellation and latched motion disable. No automatic resume after startup/reset,
+emergency recovery or fault clear. Automatic power return is approved and drawn;
+controller/link-loss behaviour remains an open design gate. STM Reset is a
+service restart, not fault reset or independent power switching. P4 reset and
+floating DNP Orin contact pass-throughs are drawn; endpoint conditioning remains
+unqualified. The auxiliary window/supervisor/opto draft needs PCB-B local2.2k
+pull-down, B-local3.3V receiver bias on J10.39, remote PCB-C10k EOL and isolated
+two-wire contact return. The five common-anode lamps need PCB-C470-ohm limiters;
+J8.11 is protected5V, not return. Fault lamp is request-only, not a watchdog.
+No new PCB-C schematic, firmware change or hardware validation yet.
+
+## Legacy Nano-era diagram and notes (not Revision-A wiring)
+
+The following drawing is retained only as historical reference. Its T-connector,
+direct-load main/E-stop switch, shared Nano/USB rail and generic power-button
+pin assumptions must not be copied into PCB-A/B/C. The current discharge
+connector is XT60 and the main-control switch is not a guaranteed service
+isolator. Verify the exact Orin carrier before assigning any power-button pins.
+
 ```mermaid
 graph TD
   %% Battery and protections
