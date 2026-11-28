@@ -8,6 +8,8 @@ Review AMR code changes for bugs, regressions, missing tests, broken contracts, 
 
 - Diffs across firmware, ROS 2 packages, scripts, docs, configs, launch files, voice, perception, and future manipulation code.
 - Safety and behavior contracts implied by docs and existing code.
+- Read-only PCB electrical/interface and schematic-readability review, using the
+  electrical skill and its visual gate; no expanded native-write authority.
 
 ## Allowed Commands
 
@@ -43,6 +45,24 @@ Findings should be ordered by severity:
 ## Subsystem Review Matrix
 
 Use this matrix to decide what to inspect based on changed files.
+
+### PCB / KiCad Schematics
+
+Paths: native schematics/libraries and their interface plans under `PCB/**`.
+Read `.agents/skills/amr-electrical-pcb-design/SKILL.md` and its linked
+`references/schematic-readability.md` before reviewing this area.
+
+Review current source and rendered root/child pages for text collisions/clipping,
+symbol/field association, readable block notes, neat wires, unambiguous junctions,
+direct local series connections and clear connector/off-board ownership. Combine
+this with exact net/pin/hierarchy/ERC evidence and provisional-rating checks.
+Report electrical and visual gate results separately, including pages not reviewed.
+Review-only means no native repairs. Cosmetic repair recommendations must preserve
+component values, references and net membership; zero ERC cannot waive visual defects.
+
+Expected evidence: source/output identity, reviewed page set, located visual
+findings, electrical results and explicit remaining qualification gaps. Read-only
+KiCad CLI netlist/ERC/PDF exports are allowed; no robot runtime or energizing.
 
 ### STM Firmware
 
@@ -261,6 +281,8 @@ Each finding should include:
 - Findings lead the review.
 - Each finding explains impact and why it matters.
 - No-issue reviews still state remaining untested risk.
+- KiCad reviews also state visual coverage and unresolved readability findings;
+  electrical-only validation is not an overall schematic-readability pass.
 
 ## Common Failure Modes
 

@@ -1,0 +1,284 @@
+schema_version: 1
+status: source_validated_client_discovery_and_behavior_pending
+coordinator: amr-architect
+human_authority: Kartik
+permission_contract: docs/agentic/agent_tool_permissions.md
+shared_context: docs/agentic/context/project_brief.md
+context_protocol: docs/agentic/context/memory_protocol.md
+source_snapshot: docs/agentic/context/source_snapshot.yaml
+delegation_policy: docs/agentic/agent_delegation_policy.md
+shared_sources:
+  - AGENTS.md
+  - docs/agentic/the-amr-guy_fast_memory.md
+  - docs/agentic/the-amr-guy_context.md
+  - docs/agentic/agent_tool_permissions.md
+  - docs/agentic/codebase_ownership.md
+  - docs/agentic/engineering_team.yaml
+  - docs/agentic/collateral_index.yaml
+  - docs/agentic/engineering_team.md
+  - docs/agentic/agent_delegation_policy.md
+  - docs/project/AMR_project.md
+  - PCB/PCB_CONTROL_ARCHITECTURE.md
+  - PCB/PCB_A_KICAD_BUILD_LOG.md
+skill_roots:
+  - .codex/skills
+  - .agents/skills
+agents:
+  - name: amr-architect
+    title: "System architect"
+    config: .codex/agents/amr-architect.toml
+    context: docs/agentic/context/roles/amr-architect.yaml
+    role: docs/agentic/roles/system_architect_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-team-coordination/SKILL.md
+      - .agents/skills/amr-system-design/SKILL.md
+    ownership:
+      - docs/architecture
+    reviewers:
+      - amr-systems-engineer
+      - amr-safety-reviewer
+    sources:
+      - docs/architecture/00_system_hierarchy.md
+  - name: amr-product-manager
+    title: "Product manager"
+    config: .codex/agents/amr-product-manager.toml
+    context: docs/agentic/context/roles/amr-product-manager.yaml
+    role: docs/agentic/roles/product_manager_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-product-planning/SKILL.md
+    ownership:
+      - docs/project
+    reviewers:
+      - amr-architect
+      - amr-test-engineer
+    sources:
+      - docs/project/AMR_project.md
+  - name: amr-systems-engineer
+    title: "Systems engineer"
+    config: .codex/agents/amr-systems-engineer.toml
+    context: docs/agentic/context/roles/amr-systems-engineer.yaml
+    role: docs/agentic/roles/systems_engineer_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-system-design/SKILL.md
+    ownership:
+      - docs/hardware
+    reviewers:
+      - amr-architect
+      - amr-test-engineer
+    sources:
+      - docs/hardware/hardware_block_diagram.md
+  - name: amr-mechanical-engineer
+    title: "Mechanical design engineer"
+    config: .codex/agents/amr-mechanical-engineer.toml
+    context: docs/agentic/context/roles/amr-mechanical-engineer.yaml
+    role: docs/agentic/roles/mechanical_design_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-mechanical-design/SKILL.md
+    ownership:
+      - CAD
+    reviewers:
+      - amr-electrical-engineer
+      - amr-manipulation-engineer
+    sources:
+      - docs/architecture/80_physical_hardware.md
+  - name: amr-electrical-engineer
+    title: "Electrical and power engineer"
+    config: .codex/agents/amr-electrical-engineer.toml
+    context: docs/agentic/context/roles/amr-electrical-engineer.yaml
+    role: docs/agentic/roles/electrical_design_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-electrical-pcb-design/SKILL.md
+    ownership:
+      - PCB
+    reviewers:
+      - amr-embedded-hardware-engineer
+      - amr-safety-reviewer
+    sources:
+      - PCB/PCB_CONTROL_ARCHITECTURE.md
+      - PCB/PCB_A_KICAD_BUILD_LOG.md
+  - name: amr-embedded-hardware-engineer
+    title: "Embedded hardware engineer"
+    config: .codex/agents/amr-embedded-hardware-engineer.toml
+    context: docs/agentic/context/roles/amr-embedded-hardware-engineer.yaml
+    role: docs/agentic/roles/embedded_hardware_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-electrical-pcb-design/SKILL.md
+      - .agents/skills/amr-system-design/SKILL.md
+    ownership:
+      - PCB
+      - docs/hardware
+    reviewers:
+      - amr-electrical-engineer
+      - amr-firmware-engineer
+    sources:
+      - docs/hardware/pin_map.yaml
+      - PCB/PCB_A_CONNECTOR_PLAN.md
+  - name: amr-firmware-engineer
+    title: "Firmware engineer"
+    config: .codex/agents/amr-firmware-engineer.toml
+    context: docs/agentic/context/roles/amr-firmware-engineer.yaml
+    role: docs/agentic/roles/stm_firmware_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-stm-firmware-dev/SKILL.md
+    ownership:
+      - STM/STM_Firmware_AMR_v2
+    reviewers:
+      - amr-ros-engineer
+      - amr-code-reviewer
+    sources:
+      - docs/architecture/STM_architecture.md
+  - name: amr-ros-engineer
+    title: "ROS core and control engineer"
+    config: .codex/agents/amr-ros-engineer.toml
+    context: docs/agentic/context/roles/amr-ros-engineer.yaml
+    role: docs/agentic/roles/ros_core_hardware_interface_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-ros-core-hardware-dev/SKILL.md
+      - .codex/skills/amr-mcp-state-inspection/SKILL.md
+    ownership:
+      - ros_ws/src/amr_hardware
+      - ros_ws/src/amr_description
+      - ros_ws/src/amr_clients
+      - ros_ws/src/amr_missions_msgs
+    reviewers:
+      - amr-firmware-engineer
+      - amr-navigation-engineer
+    sources:
+      - docs/architecture/20_ros_core_hardware_interface.md
+  - name: amr-navigation-engineer
+    title: "Navigation mission and safety engineer"
+    config: .codex/agents/amr-navigation-engineer.toml
+    context: docs/agentic/context/roles/amr-navigation-engineer.yaml
+    role: docs/agentic/roles/navigation_mission_safety_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-navigation-mission-safety-dev/SKILL.md
+      - .codex/skills/amr-nav-debug/SKILL.md
+      - .codex/skills/amr-mission-runtime/SKILL.md
+      - .codex/skills/amr-safety-recovery/SKILL.md
+    ownership:
+      - ros_ws/src/amr_missions
+      - ros_ws/src/amr_safety
+    reviewers:
+      - amr-ros-engineer
+      - amr-safety-reviewer
+    sources:
+      - docs/architecture/30_navigation_mission_safety.md
+  - name: amr-manipulation-engineer
+    title: "Manipulator engineer"
+    config: .codex/agents/amr-manipulation-engineer.toml
+    context: docs/agentic/context/roles/amr-manipulation-engineer.yaml
+    role: docs/agentic/roles/manipulator_moveit_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-manipulator-bringup/SKILL.md
+    ownership:
+      - ros_ws/src/amr_so101_driver
+      - ros_ws/src/amr_so101_moveit_config
+    reviewers:
+      - amr-perception-engineer
+      - amr-safety-reviewer
+    sources:
+      - docs/architecture/60_manipulator_moveit.md
+  - name: amr-perception-engineer
+    title: "Perception and calibration engineer"
+    config: .codex/agents/amr-perception-engineer.toml
+    context: docs/agentic/context/roles/amr-perception-engineer.yaml
+    role: docs/agentic/roles/perception_calibration_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-perception-dev/SKILL.md
+    ownership:
+      - ros_ws/src/amr_perception
+      - docs/perception
+    reviewers:
+      - amr-manipulation-engineer
+      - amr-ros-engineer
+    sources:
+      - docs/architecture/70_perception_calibration.md
+  - name: amr-software-engineer
+    title: "Software UI and voice engineer"
+    config: .codex/agents/amr-software-engineer.toml
+    context: docs/agentic/context/roles/amr-software-engineer.yaml
+    role: docs/agentic/roles/software_ui_agent.md
+    mode: scoped_source_work
+    skills:
+      - .agents/skills/amr-operator-software-dev/SKILL.md
+      - .codex/skills/amr-voice-dev/SKILL.md
+    ownership:
+      - ros_ws/src/amr_voice
+    reviewers:
+      - amr-firmware-engineer
+      - amr-navigation-engineer
+    sources:
+      - docs/architecture/50_voice_operator_interface.md
+  - name: amr-runtime-engineer
+    title: "Runtime and deployment engineer"
+    config: .codex/agents/amr-runtime-engineer.toml
+    context: docs/agentic/context/roles/amr-runtime-engineer.yaml
+    role: docs/agentic/roles/runtime_environment_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-runtime-environment-dev/SKILL.md
+    ownership:
+      - docker
+    reviewers:
+      - amr-ros-engineer
+      - amr-test-engineer
+    sources:
+      - docs/architecture/10_runtime_environment.md
+  - name: amr-test-engineer
+    title: "Integration and test engineer"
+    config: .codex/agents/amr-test-engineer.toml
+    context: docs/agentic/context/roles/amr-test-engineer.yaml
+    role: docs/agentic/roles/test_runner_agent.md
+    mode: scoped_source_work
+    skills:
+      - .codex/skills/amr-test-runner/SKILL.md
+      - .codex/skills/amr-hardware-acceptance/SKILL.md
+    ownership:
+      - agent_harness
+    reviewers:
+      - amr-code-reviewer
+      - amr-safety-reviewer
+    sources:
+      - agent_harness/README.md
+  - name: amr-safety-reviewer
+    title: "Safety and reliability reviewer"
+    config: .codex/agents/amr-safety-reviewer.toml
+    context: docs/agentic/context/roles/amr-safety-reviewer.yaml
+    role: docs/agentic/roles/system_safety_agent.md
+    mode: read_only
+    skills:
+      - .agents/skills/amr-system-safety-review/SKILL.md
+      - .codex/skills/amr-code-review/SKILL.md
+      - .codex/skills/amr-hardware-acceptance/SKILL.md
+    ownership:
+      - docs/safety
+    reviewers:
+      - amr-architect
+      - amr-test-engineer
+    sources:
+      - docs/safety/safety_baseline.md
+  - name: amr-code-reviewer
+    title: "Implementation reviewer"
+    config: .codex/agents/amr-code-reviewer.toml
+    context: docs/agentic/context/roles/amr-code-reviewer.yaml
+    role: docs/agentic/roles/code_review_agent.md
+    mode: read_only
+    skills:
+      - .codex/skills/amr-code-review/SKILL.md
+    ownership:
+      - docs/agentic
+    reviewers:
+      - amr-test-engineer
+    sources:
+      - docs/agentic/codebase_ownership.md

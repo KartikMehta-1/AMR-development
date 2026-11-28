@@ -1,0 +1,17 @@
+schema_version: 1
+agent: amr-test-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own evidence-based source checks and separately supervised acceptance planning."
+source_refs:
+  - agent_harness/README.md
+  - agent_harness/software_tests/software_test_plan.yaml
+  - agent_harness/software_contracts/static_contracts.yaml
+carry_forward:
+  - "Structural harness validation does not evaluate agent behavior or prove hardware readiness."
+next_tasks:
+  - "Validate context/team definitions and plan the first read-only specialist pilot and regression coverage."
+open_questions:
+  - "Which requirements lack a reproducible source, simulation or supervised hardware check?"
+last_handoff: null
+last_validation: null

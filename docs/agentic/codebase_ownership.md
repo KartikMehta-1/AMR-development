@@ -4,6 +4,11 @@ This document maps repo areas to the current agent structure. It is a routing ai
 
 ## Ownership Status
 
+Callable engineering-role names, existing role aliases and mapped skills are in
+`engineering_team.yaml`; operating rules and access limits are in
+`engineering_team.md`. The roster's broad areas are routing scopes, not exclusive
+write rights. The primary matrix and task-assigned write set resolve shared areas.
+
 - `active`: current source of truth or active development area.
 - `future`: planned area with an owner, but not fully implemented yet.
 - `archived`: retained for reference; changes should be rare and explicitly scoped.
@@ -42,8 +47,8 @@ This document maps repo areas to the current agent structure. It is a routing ai
 | `mcp_servers/amr_speaker` | Voice / Operator Interface Agent | Runtime Environment Agent | active | Spoken-feedback MCP publishing to `/amr_voice/say`; it does not decide robot actions. |
 | `mcp_servers/amr_perception_inspection` | Perception / Calibration Agent | Manipulator / MoveIt Agent | active | Read-only RGB-D/camera/scene/object/grasp proposal MCP. It must not command motion or manipulation. |
 | other `mcp_servers` | Runtime Environment Agent | ROS Core / Hardware Interface Agent | active | New MCP servers need explicit ownership, permission class, and smoke tests before use. |
-| `docs/architecture/README.md` | ROS Core / Hardware Interface Agent | all domain agents | active | Architecture index and agent-owned diagram routing map. |
-| `docs/architecture/00_system_hierarchy.md` | ROS Core / Hardware Interface Agent | all domain agents | active | Top-level communication hierarchy from high-level input to actuators and sensor feedback. Keep this stable and link block-level diagrams from it. |
+| `docs/architecture/README.md` | System Architect | ROS Core / Hardware Interface Agent | active | Cross-domain architecture index; detailed domain architecture stays domain-owned. |
+| `docs/architecture/00_system_hierarchy.md` | System Architect | ROS Core / Hardware Interface Agent | active | Cross-domain communication/control boundaries; domain owners review their contracts. |
 | `docs/architecture/10_runtime_environment.md` | Runtime Environment Agent | ROS Core / Hardware Interface Agent | active | Runtime environment architecture entry point for Docker, dev PC, Nano, and Orin profiles. |
 | `docs/architecture/20_ros_core_hardware_interface.md` | ROS Core / Hardware Interface Agent | STM Firmware Agent | active | ROS core and hardware interface architecture entry point. |
 | `docs/architecture/30_navigation_mission_safety.md` | Navigation / Mission / Safety Agent | ROS Core / Hardware Interface Agent | active | Navigation, mission, localization, and safety architecture entry point. |
@@ -52,22 +57,27 @@ This document maps repo areas to the current agent structure. It is a routing ai
 | `docs/architecture/60_manipulator_moveit.md` | Manipulator / MoveIt Agent | ROS Core / Hardware Interface Agent | active | SO-101 manipulator, MoveIt, guarded execution, and VLA proposal handoff architecture entry point. |
 | `docs/architecture/70_perception_calibration.md` | Perception / Calibration Agent | Manipulator / MoveIt Agent | active | RGB-D perception, calibration, read-only perception MCP, and proposal-output architecture entry point. |
 | `docs/perception` | Perception / Calibration Agent | Manipulator / MoveIt Agent | active | Perception, VLA, dataset, and proposal/execution boundary notes. |
-| `docs/architecture/80_physical_hardware.md` | STM Firmware Agent | Runtime Environment Agent | active | Physical hardware architecture summary that links to detailed hardware docs. |
+| `docs/architecture/80_physical_hardware.md` | Systems Engineer | Electrical / Mechanical / STM Firmware Agents | active | Physical hardware summary; preserve domain source ownership and evidence status. |
 | `docs/architecture/STM_architecture.md` | STM Firmware Agent | ROS Core / Hardware Interface Agent | active | Firmware architecture and micro-ROS contract docs. |
 | `docs/architecture/ros_stack_diagrams.md` | ROS Core / Hardware Interface Agent | Navigation / Mission / Safety Agent | active | ROS graph, topic ownership, TF, and stack wiring. |
 | `docs/architecture/jetson_architecture.md` | Runtime Environment Agent | ROS Core / Hardware Interface Agent | active | Jetson runtime architecture. |
 | `docs/architecture/jetson_orin_nx_device_profile.md` | Runtime Environment Agent | ROS Core / Hardware Interface Agent | active | Orin NX runtime/device profile. |
 | `docs/agentic/agentic_behavior_diagram.md` | Code Review Agent | Test Runner Agent | active | Agentic behavior diagram covering agents, skills, MCP servers, harnesses, shared ROS clients, and robot runtime boundaries. |
-| `docs/hardware` | STM Firmware Agent | Runtime Environment Agent | active | Pin map is STM-owned; hardware block/spec docs may be cross-domain references. |
+| `docs/hardware` | Systems Engineer | Electrical / Embedded Hardware / STM Firmware Agents | active | Shared hardware contracts; pin map remains STM-owned with embedded review, component/power data electrical-owned. |
 | `docs/safety` | Navigation / Mission / Safety Agent | STM Firmware Agent | active | Safety baseline, fault recovery, and safety-supervisor procedures. |
-| `docs/project` | Code Review Agent | all domain agents | active | Project tracker and planning docs. Domain owners update their own sections; review agent checks consistency. |
+| `docs/project` | Product Manager | System Architect / Code Review Agent | active | Domain owners supply evidence; coordinator serializes tracker edits; Kartik owns priorities. |
 | `docs/agentic` | Code Review Agent | Test Runner Agent | active | Agent contracts, permissions, skills roadmap, and this ownership map. |
 | `.codex/skills` | Test Runner Agent | Code Review Agent | active | Repo-local skills. Domain-specific skills should cite the relevant role contract. |
-| future `agent_harness` | Test Runner Agent | Code Review Agent | future | Agent/harness scenarios for software, simulation, and supervised hardware acceptance. |
+| `.agents/skills` | Test Runner Agent | domain owners / Code Review Agent | active | New skills at current documented discovery location; no duplicate existing skills. |
+| `.codex/agents` | System Architect | Test Runner / Code Review Agents | active | Callable definitions; selective-delegation policy governs spawning, not hardware authority. |
+| `docs/agentic/engineering_team*`, `collateral_index.yaml` | System Architect | Test Runner / Code Review Agents | active | Role routing, shared evidence and access instructions; no filesystem ACLs. |
+| `agent_harness` | Test Runner Agent | Code Review Agent | active | Source checks and scenarios; definitions are not executed behavior or hardware tests. |
+| `docs/agentic/agent_delegation_policy.md` | System Architect | Test Runner / Code Review Agents | active | Human-authorized bounded routing; requested modes and hardware gates unchanged. |
+| `docs/agentic/context` | System Architect | owning domain / Test Runner / Code Review Agents | active | Shared briefing and role handoffs; scoped writes only, read-only reviewers propose updates, snapshots are not live readiness. |
 | `models` | Voice / Operator Interface Agent | Runtime Environment Agent | artifact | ASR/TTS/model artifacts. Track model version, source, and runtime requirements. |
 | `Workspace` | Code Review Agent | owning domain agent by topic | archived | Experimental tuning, sensor, and analysis workspace. Promote useful scripts/docs into governed locations before relying on them. |
-| `CAD` | unassigned | Code Review Agent | unassigned | Intentionally not governed for now. Mechanical/CAD ownership can be added later. |
-| `PCB` | unassigned | Code Review Agent | unassigned | Intentionally not governed for now. Electrical/PCB ownership can be added later. |
+| `CAD` | Mechanical Design Engineer | Electrical / Manipulator / Code Review Agents | active | Exact native targets and CAD/Vault approval gates still apply. |
+| `PCB` | Electrical Design Engineer | Embedded Hardware / Safety Review Agents | active | PCB-A power owner; PCB-B controller and allocated PCB-C signal blocks embedded-owned. Assign one writer per sheet/interface. |
 | `.vscode` | Runtime Environment Agent | Code Review Agent | active | Developer environment settings when they affect build/debug workflows. |
 | top-level command/docs files | Runtime Environment Agent | Code Review Agent | active | Includes `useful commands.md`, `Folder_Structure.md`, future `Makefile`, and runtime command docs. |
 

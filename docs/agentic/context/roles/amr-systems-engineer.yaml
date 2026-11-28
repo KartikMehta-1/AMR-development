@@ -1,0 +1,17 @@
+schema_version: 1
+agent: amr-systems-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Reconcile electrical, mechanical and software interfaces and budgets."
+source_refs:
+  - docs/hardware/hardware_block_diagram.md
+  - docs/hardware/Component_specifications.md
+  - PCB/PCB_A_DEVICE_POWER_BUDGET.md
+carry_forward:
+  - "Provisional allowances must not become frozen component ratings."
+next_tasks:
+  - "Review power and interface budgets and identify missing measurements."
+open_questions:
+  - "What are measured load peaks, margins and controller-loss defaults?"
+last_handoff: null
+last_validation: null

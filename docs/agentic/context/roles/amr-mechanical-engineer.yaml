@@ -1,0 +1,15 @@
+schema_version: 1
+agent: amr-mechanical-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own native mechanical packaging, mounting and harness geometry handoffs."
+source_refs:
+  - docs/architecture/80_physical_hardware.md
+carry_forward:
+  - "Inspect exact current native assemblies; OldVersions are historical and dirty CAD must be preserved."
+next_tasks:
+  - "Reconcile board envelopes, panel mounting, cable access and arm clearance with electrical owners."
+open_questions:
+  - "What are the approved board dimensions, mounting patterns and cooling clearances?"
+last_handoff: null
+last_validation: null

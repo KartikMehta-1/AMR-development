@@ -1,0 +1,15 @@
+schema_version: 1
+agent: amr-product-manager
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Maintain scope, priorities and measurable acceptance criteria."
+source_refs:
+  - docs/project/AMR_project.md
+carry_forward:
+  - "Roadmap completion is not a fresh hardware acceptance result."
+next_tasks:
+  - "Turn the current PCB and Orin workstreams into small task packets and acceptance gates."
+open_questions:
+  - "What is the next agreed demonstration and which capabilities are explicitly out of scope?"
+last_handoff: null
+last_validation: null

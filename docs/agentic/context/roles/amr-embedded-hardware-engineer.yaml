@@ -1,0 +1,17 @@
+schema_version: 1
+agent: amr-embedded-hardware-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own controller/sensor interfaces and allocated PCB-B/PCB-C signal circuits."
+source_refs:
+  - docs/hardware/pin_map.yaml
+  - PCB/PCB_A_CONNECTOR_PLAN.md
+  - PCB/PCB_C_OPERATOR_PANEL_PLAN.md
+carry_forward:
+  - "Shared connector and pin-map files have one assigned writer; software permission and power inhibits differ."
+next_tasks:
+  - "Reconcile J9/J10 allocations and PCB-B/PCB-C signal levels with firmware, panel and electrical owners."
+open_questions:
+  - "What are final boot/reset defaults, emergency input conditioning and board-to-board interface contracts?"
+last_handoff: null
+last_validation: null

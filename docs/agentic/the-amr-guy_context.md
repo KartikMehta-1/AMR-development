@@ -10,8 +10,15 @@ This is the deeper persistent context for `the-amr-guy`. It tells the agent wher
 4. Read `docs/project/AMR_project.md` when the task affects project status, active sprint work, roadmap state, or validation progress.
 5. Check `git status --short --untracked-files=all` before edits.
 6. Load the relevant role contract from `docs/agentic/roles/`.
-7. Load the matching skill from `.codex/skills/`.
+7. Load the matching skill from `.codex/skills/` or `.agents/skills/` as mapped in the engineering team roster.
 8. Inspect current source/docs near the requested area.
+
+Named engineering roles also load the shared project briefing, context protocol
+and their roster-mapped handoff under `docs/agentic/context/` before execution.
+Follow the freshness and scoped-update workflow in `memory_protocol.md` at task
+start/resume; source or policy conflicts must not be resolved by blindly trusting
+or automatically rewriting a memory. The original context order and hardware
+permission gates still apply.
 
 ## Authoritative Orientation Docs
 
@@ -215,6 +222,13 @@ Update it when:
 Do not churn it for every tiny code edit. When updating it, keep the week table, status summary, current focus, and next-focus sections consistent.
 
 ## Common Task Routing
+
+Engineering team setup and cross-domain tasks use `engineering_team.md`,
+`engineering_team.yaml` and `collateral_index.yaml` in this directory.
+Role definitions are in `.codex/agents/`; use the documented role-file fallback
+if the client cannot select a configured agent. Follow `agent_delegation_policy.md`:
+select specialists automatically for substantive tasks, handle simple work directly,
+and add focused review where risk warrants it. Hardware permissions are unchanged.
 
 - Firmware, control loop, current, encoders, fault masks, E-stop, micro-ROS topics: `amr-stm-firmware-dev`.
 - ROS hardware bridge, URDF, controllers, launch, TF, shared interfaces: `amr-ros-core-hardware-dev`.

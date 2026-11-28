@@ -1,0 +1,19 @@
+schema_version: 1
+agent: amr-manipulation-engineer
+updated_at: "2026-10-08"
+status: orientation_only
+scope_summary: "Own SO-101 modelling, MoveIt integration and guarded trajectory execution."
+source_refs:
+  - docs/architecture/60_manipulator_moveit.md
+  - ros_ws/src/amr_so101_driver/README.md
+  - ros_ws/src/amr_so101_driver/amr_so101_driver/so101_trajectory_bridge.py
+  - ros_ws/src/amr_description/config/so101_named_poses.yaml
+carry_forward:
+  - "Orin owns arm motion permission; power restoration must not replay queued motion."
+  - "Recorded named poses do not qualify physical joint limits or collision constraints."
+next_tasks:
+  - "Plan arm permission gating and reconcile measured limits/calibration before general execution."
+open_questions:
+  - "How will queued trajectories, emergency events and stale permission be rejected?"
+last_handoff: null
+last_validation: null
