@@ -49,3 +49,11 @@ CAD/1 Assembly/AMR_assembly.stp
 !PCB/_cost_implementation_20261104/
 PCB/_cost_implementation_20261104/*
 !PCB/_cost_implementation_20261104/working/
+
+# ros-software generated data and older versions
+/build/
+ros_ws/build/
+ros_ws/install/
+ros_ws/log/
+Workspace/**/*.psdata
+Workspace/motor_PID_tuning/*.png

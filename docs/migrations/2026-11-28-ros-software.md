@@ -1,0 +1,7 @@
+# Current ROS and supporting software migration
+
+The current software lives under ros_ws/src. Keep the active AMR hardware, description, shared clients, mission, safety, perception, voice and SO101 driver/MoveIt packages. The archived tutorial my_pkg package is excluded. ROS SO101 integration belongs here; the separate SO101 source migration covers upstream model/reference assets.
+
+Runtime maps under ros_ws/maps, including my_new_map and my_hall_save localization/SLAM assets, are inputs and are retained. Package meshes, attribution/licenses, resource markers, launch files and configuration are included. Docker profiles, launch/development scripts, docker-compose.slam.yml and existing VS Code C/C++ settings are included. Source scripts and bench documentation under Workspace are preserved as supporting analysis tools, not promoted to active robot firmware. Raw PicoScope recordings, plot images, build/install/log directories and Python caches are excluded. The obsolete Drive-only kartik_bot workspace is superseded by ros_ws.
+
+All retained source content matches the handoff identities. This is a source-storage migration: no launch defaults, safety boundaries, topics, interfaces or control code were edited. Source-only checks do not establish a Linux ROS build or hardware readiness. Do not run hardware-facing launchers without the existing supervision and readiness checks. Clone outside Drive and follow the documented Docker/ROS profiles. Firmware dependency initialization remains a separate prerequisite for firmware work.
