@@ -1,0 +1,2123 @@
+{
+  "source_commit": "7299c76f633c3a4585887e20a6eff3e21c9a2408",
+  "base_commit": "e1206808b752d7124615a4c35400fe7ae4b8bd0d",
+  "files": [
+    {
+      "path": ".vscode/c_cpp_properties.json",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "265fa3a6fd24d2a6595bfc26752fdb3720528680",
+      "stored_bytes": 489,
+      "bytes": 509,
+      "sha256": "0e7b09d06654e7d66599dd80bc7ad9478464602391a85b2decfd7c745febf1d5"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3dd0f2f48ea461afe0a18a8a44645e8fcbb4a043",
+      "stored_bytes": 581,
+      "bytes": 593,
+      "sha256": "5d1bab4083645bde14586e516517776d3f8880da92ab2657a1b7f1f5dcb9a877"
+    },
+    {
+      "path": "Workspace/python_scripts/check_overshoot.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f393093d22f8683d3c81195e9afa19f8dba03386",
+      "stored_bytes": 4788,
+      "bytes": 4939,
+      "sha256": "4e0ca5400520628b4bb007a78db822d6ee347fd3b6b38d58a8e053b0a788269f"
+    },
+    {
+      "path": "Workspace/python_scripts/pid_tuning_display.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "aacc40bdf01bef57dfa82e12f92af144aeae5918",
+      "stored_bytes": 9537,
+      "bytes": 9825,
+      "sha256": "85b9c2aa5ba289ab93ff7f77509e779b0e7614447780e9ba444bab2488c92111"
+    },
+    {
+      "path": "Workspace/python_scripts/plot_step_compare.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "392d49b9bfcd42bcc8e29b545f2e171bc9f108c0",
+      "stored_bytes": 4846,
+      "bytes": 4992,
+      "sha256": "898aecc011578ce220fec206dfb651c114f34a4897591bcdfafc599d5474449b"
+    },
+    {
+      "path": "Workspace/python_scripts/rpm_position_display.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cfdf6fcc2658353d7904a2f5aba71f4d64089440",
+      "stored_bytes": 5852,
+      "bytes": 6045,
+      "sha256": "1a226cbd4f4af90e1648f8a76aa5db6c4eb6f3ea7fe7992fa444f255a38c552d"
+    },
+    {
+      "path": "Workspace/python_scripts/rpm_position_display_fast.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fe36d113491823d78aa8a8d074ea4e2d2ec95f50",
+      "stored_bytes": 6205,
+      "bytes": 6384,
+      "sha256": "95a2092d8ca652f7b84b2bb9836c1dc8b012238f2a7a3f24431687a3553a7b08"
+    },
+    {
+      "path": "Workspace/sensor_test/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b6e89d54f452cb4b3df6a1e6bc83888915fc97f",
+      "stored_bytes": 2496,
+      "bytes": 2536,
+      "sha256": "d4c90ac78b151273c72b925d73bb8957339a639a43109702c7a540f3df73d147"
+    },
+    {
+      "path": "Workspace/sensor_test/arduino/sensor_ab_benchmark/sensor_ab_benchmark.ino",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "abe592c1d55ac9e044effbfe36c2b55951563cbc",
+      "stored_bytes": 7367,
+      "bytes": 7629,
+      "sha256": "d78408472782fc33458cabb6764fefd4b7ff9ddba8bff4cc4acc676e58508eed"
+    },
+    {
+      "path": "Workspace/sensor_test/test_plan.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "77466d0fe1ddd37dfabd94682a0fe8b86f79cd08",
+      "stored_bytes": 3120,
+      "bytes": 3221,
+      "sha256": "00d81336c9686a63e94b1f333dda51dc2ae87fc7c2dbce73afb07e8910a40663"
+    },
+    {
+      "path": "Workspace/sensor_test/tools/picoscope_linux_setup.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fc090cf07eb0bd72f418c6201682621f80b4b37b",
+      "stored_bytes": 1204,
+      "bytes": 1246,
+      "sha256": "7ceaef84216e938df6aa43726374f2dbfc32379e1a2dec70f37d5b587936d563"
+    },
+    {
+      "path": "Workspace/sensor_test/tools/plot_sensor_benchmark.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "29a342557110ffdc360b85bebc01d229dbc72922",
+      "stored_bytes": 25117,
+      "bytes": 25725,
+      "sha256": "08d8f01ba60745c7ed077a7e09339324bfe20d9ccd13622b4a7833091cb579fe"
+    },
+    {
+      "path": "Workspace/sensor_test/tools/setup_picoscope_linux.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "c5639ca426620cbbf6ceeae8aacf06a3fda2de67",
+      "stored_bytes": 1895,
+      "bytes": 1967,
+      "sha256": "858ec12733647be4e23bac0d00d80c471a8b36c6f400bf94ea695484331748b2"
+    },
+    {
+      "path": "Workspace/sensor_test/wiring_schematic.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e80c3b4ed6fd03511ec0a7d547763e2ab72b74dd",
+      "stored_bytes": 2647,
+      "bytes": 2722,
+      "sha256": "e7896d26425be631886dd04e433825da8b4342bbb971edfcaaedf4da2f6f3d9c"
+    },
+    {
+      "path": "docker-compose.slam.yml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "79b3a5410ad2a44959a438345c9144875c0a8b70",
+      "stored_bytes": 1329,
+      "bytes": 1368,
+      "sha256": "01a12f6d94b95f81dcf4233aa1d117020ecead27d182b01c5b53ad753cb9e434"
+    },
+    {
+      "path": "docker/foxy/Dockerfile",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "46455e5cd974ecdf9f0350791765b9cd04c3ebdb",
+      "stored_bytes": 18889,
+      "bytes": 19422,
+      "sha256": "c004e998b00743a1beecf309f663657e0a69314ff4f50c8f08918eda784c0011"
+    },
+    {
+      "path": "docker/foxy/Dockerfile.devpc",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3d116ad25f510893bcde7e02a6a36c0dd5975be7",
+      "stored_bytes": 1609,
+      "bytes": 1652,
+      "sha256": "180b95a30760f4b46ca6043e3581da88e9f8ea88fe29125639e256d275a090cc"
+    },
+    {
+      "path": "docker/foxy/Dockerfile.jetson",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "56c9aea0aba5ca72e5beb8e04c09f948ce96a90b",
+      "stored_bytes": 116,
+      "bytes": 121,
+      "sha256": "4922fb445caf5096f9fb2823df047c2c237e89f2e2daf00b7c3e75aab332de03"
+    },
+    {
+      "path": "docker/foxy/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bd8f2fbea7b1b4ffd810c7389c136af89c2bab32",
+      "stored_bytes": 2996,
+      "bytes": 3089,
+      "sha256": "6bdcbbfe40fd22e01d9d9678b78f80402d9ecee8a7407e2a86247a74d2b3f1e1"
+    },
+    {
+      "path": "docker/foxy/entrypoint.sh",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "eadc0ffe10a04d70dfb44bdb4ad7206625dbb33f",
+      "stored_bytes": 2926,
+      "bytes": 3004,
+      "sha256": "38ce1754a85d29bfcb1963a0fef067960d0b32a0a4a6d4a470fc0af64ccad171"
+    },
+    {
+      "path": "docker/foxy/rviz/amr_lidar.rviz",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9b7293065f2004ca4a02d159697b2056651974ee",
+      "stored_bytes": 3279,
+      "bytes": 3419,
+      "sha256": "840572548cbf58f02bbc039ad8115853e25209977606240cdd8c5ddcf8f42a8e"
+    },
+    {
+      "path": "docker/nuc-humble-rviz/Dockerfile",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3e131aa34288fd065d6d83c934ffd6ed27179df6",
+      "stored_bytes": 1174,
+      "bytes": 1214,
+      "sha256": "86e13fd69c7450256d1c1cd99d34b2e6d9be1dcb2ab3e83df7b6b2a17a143d43"
+    },
+    {
+      "path": "docker/nuc-humble-rviz/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ea715a867e33c92dd5299ce9fbfd9245efb72c8a",
+      "stored_bytes": 635,
+      "bytes": 665,
+      "sha256": "f933d420120c3b6c9de9bfe70de0f706d0c2618041470a7b692200664a6eaeb8"
+    },
+    {
+      "path": "docker/nuc-humble-rviz/entrypoint.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "fa57b1ced415e8e39d9780a0118803eeb991f694",
+      "stored_bytes": 1681,
+      "bytes": 1744,
+      "sha256": "34dd1682f7bc7619bca4182d0e0e1937e68de1e4dcfde6c1bcbe70ae85763b2a"
+    },
+    {
+      "path": "docker/orin/Dockerfile",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e71a4d38cec8190a83234c3f235b599714e4362f",
+      "stored_bytes": 9271,
+      "bytes": 9492,
+      "sha256": "102b321f1046956d5b8eb8be6a7923d3ea4114ed7098760b4f6d14baaa6a20ae"
+    },
+    {
+      "path": "docker/orin/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9a4eae7fba1db47a76f5832d3c6472f0d02c9c42",
+      "stored_bytes": 3324,
+      "bytes": 3422,
+      "sha256": "f5eda9c3896921d1235c1c2fe50c9f47546dfe29b404bb99ba3ba049c69ff4d1"
+    },
+    {
+      "path": "docker/orin/entrypoint.sh",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "606e11793cdafd7a7ca71d8ee83f53243835d6ee",
+      "stored_bytes": 2909,
+      "bytes": 3007,
+      "sha256": "75ae350b9dc9ccf9f99de704c90ed1f3bc8eb18707f40b8dfb32d93859ad5620"
+    },
+    {
+      "path": "ros_ws/amcl.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b2f5204e051494be52311ebb0b618a1a88eb35c7",
+      "stored_bytes": 1084,
+      "bytes": 1132,
+      "sha256": "6f3b3ed7dee3615854a7728d91ef969c99a4cbf6e588dcdbb80afc89f484171b"
+    },
+    {
+      "path": "ros_ws/maps/my_hall_save.data",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "35f13893f3b0516d0602898bad43cff67424d1d0",
+      "stored_bytes": 1350920,
+      "bytes": 1350920,
+      "sha256": "86449e2537be426850b76a1618d2519898ece1ee16f6814ce2166143a4a5917a"
+    },
+    {
+      "path": "ros_ws/maps/my_hall_save.pgm",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "44c23fbd6d628159557fd6a8cf3146c26c11558f",
+      "stored_bytes": 64599,
+      "bytes": 64599,
+      "sha256": "faa9226774b444eff36e452f2f2554371f52ebf24130ad8e8dda5e722446fadf"
+    },
+    {
+      "path": "ros_ws/maps/my_hall_save.posegraph",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a186022cd6bdb18c2bffa7741ae15635a3217f9b",
+      "stored_bytes": 23882593,
+      "bytes": 23882593,
+      "sha256": "850cabda07417fb01cc8c471647cc7149c768292575607085aae452036572a25"
+    },
+    {
+      "path": "ros_ws/maps/my_hall_save.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a4a43dee6743fd1bc4719ce6ed49d0c3c151bf47",
+      "stored_bytes": 131,
+      "bytes": 138,
+      "sha256": "066063999072b3f768ef9154e84526eb8cd3cef3f2f6a15e055fe66cc248c8bd"
+    },
+    {
+      "path": "ros_ws/maps/my_new_map.pgm",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a51946f6fae3a7549f14e4ec95ff51bdf6d1695d",
+      "stored_bytes": 41455,
+      "bytes": 41455,
+      "sha256": "7e61e4f2c90a72595cb9bafd0f5adcf2758273c3f38d59ffd8eae1816210353e"
+    },
+    {
+      "path": "ros_ws/maps/my_new_map.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4be1f5e0dce594b507e82a565ab22291284edc7f",
+      "stored_bytes": 128,
+      "bytes": 135,
+      "sha256": "7c83fb68b935b516b40c5909cd4c183ff8992b58a6bc1329492957acbeb0cbe7"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/__init__.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7cf11a2470befe85b532e6d9c91c76a60d705d51",
+      "stored_bytes": 38,
+      "bytes": 40,
+      "sha256": "1b831232d98f47a32e4fed942e36daaba1cc7e88e118eeaac3d026a388813f2b"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/common.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "760a6caebf0bbdcd86a92f7bd05bddd54b181e62",
+      "stored_bytes": 3537,
+      "bytes": 3650,
+      "sha256": "40436c71bdee3757b66cea27590df455ffebeb72a79521963c09d4f2a7b6be65"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/localization_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c292dc8f6eb45239f36fea73edd21c8059dd5018",
+      "stored_bytes": 2986,
+      "bytes": 3075,
+      "sha256": "d0aa862e1914686abeb5e6c484332a5e6cc12b28d20dcbce025c2dacf6deecf1"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/mission_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2ff10fcde45f3f50a4c353e9a7f02afb8ce93f90",
+      "stored_bytes": 3982,
+      "bytes": 4091,
+      "sha256": "027b910c11cccfc3f1e11b020f73f11dc68679a481e8b44650756115ef774a0c"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/navigation_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1e62399a1ab17213f45df6a906508aad79480c5d",
+      "stored_bytes": 2819,
+      "bytes": 2899,
+      "sha256": "d982b78d6e054a77f8e42d09ab8d7d7612efb259a8caee17a573feebd0ea1352"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/robot_health_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8645b0ddc1bc40a7410f388ffe638c0aef21f3c1",
+      "stored_bytes": 2081,
+      "bytes": 2143,
+      "sha256": "d11c8e17cdc5245de2fbab49d9095da5e1dad53e992663b49ea2f559f5a44209"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/safety_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e403a42257c879f55d5f05bec461a0c9afd671cb",
+      "stored_bytes": 4538,
+      "bytes": 4651,
+      "sha256": "222264576fbd0da9c95283ef5b6f2715c5ca72e34e1ae39faac6703f9e2f4ba2"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/amr_clients/stm_diagnostics_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2b14968c169613050a21b0f826b095b8736d1095",
+      "stored_bytes": 4305,
+      "bytes": 4414,
+      "sha256": "ba8719390b2e69eb55dfbf32cb41c3873777a3b21bb4e5788fa00e943b0901b3"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ba660b3718d820a308b83292e65f4a0df2ff85e2",
+      "stored_bytes": 944,
+      "bytes": 972,
+      "sha256": "2c1a784760ba8676b7908f97f5d4d67a54c917599dce707b696ea05249738599"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/resource/amr_clients",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/setup.cfg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6eec7a878d8fe276349ee6e3f4eb784a42bc0b43",
+      "stored_bytes": 91,
+      "bytes": 95,
+      "sha256": "3c4d1f7cfc68fffdc2f3585c8607a79a8eb95cffd0e0638b5f0fea917251b958"
+    },
+    {
+      "path": "ros_ws/src/amr_clients/setup.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "97d87f5da89b6fd6fd06458fe30e494a596b75a4",
+      "stored_bytes": 602,
+      "bytes": 623,
+      "sha256": "01e65d6e63ab70a301478a5d2be77f7ce662aa4ab491e3ccac5f0a65c2b7a0d4"
+    },
+    {
+      "path": "ros_ws/src/amr_description/CMakeLists.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4754480e4fa02fe13a024527c940473e4f49e440",
+      "stored_bytes": 225,
+      "bytes": 241,
+      "sha256": "304d86b2c74b465d528dbc949f32256268c31bdca2579e263c9320625ce1bb79"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/amr.rviz",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "710eabeac42233786e2ab95b77fd60f9237908ff",
+      "stored_bytes": 7723,
+      "bytes": 7970,
+      "sha256": "ab745d1e882a72c08b707db030764a1b4789322e9b8390ccb3c847bb89536061"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/nav2_params_amr.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7bdb7a04c36e514c3361b615b02ad4e621efdf8e",
+      "stored_bytes": 9068,
+      "bytes": 9387,
+      "sha256": "9832daaeae7d294ad1a9671033ec81f226de70255c31edb654e558eef50545ed"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/orin_rviz.rviz",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e6df14d9c9bbab72c8552a5becab8c4462c834c6",
+      "stored_bytes": 5158,
+      "bytes": 5361,
+      "sha256": "1ced0904348f2aa724014ddd69b99bdb5ba007c65c0de5dfcb4fd51d07753881"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/ros2_control.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bf2695b6150223edcf08811b95e7acaa6230746c",
+      "stored_bytes": 1121,
+      "bytes": 1154,
+      "sha256": "3e70f3f01aa2c4e53fce3403d3bd1b7220c62047fb16f5bc3c8f71c01ca1a226"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/slam_toolbox_online_async.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "61405acfc1aca9aed2c0231fa53b667f5a976855",
+      "stored_bytes": 2704,
+      "bytes": 2784,
+      "sha256": "1eb90708eaaf17b7dfc1f25e9e723738dec39c0a73a26e4bee1a5580c493d7bd"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/so101_amr.rviz",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7aed3edb4891f62d0b84ce93156687481a1a4359",
+      "stored_bytes": 2741,
+      "bytes": 2854,
+      "sha256": "f6ef2d1abff1be14b34d7052eb1d0ec7e6b6941f8085752c212ebc10e61402bb"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/so101_named_poses.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "77f32965e3ef67c6c36d8826777838b8c5f22da2",
+      "stored_bytes": 3042,
+      "bytes": 3130,
+      "sha256": "e2c49477e00ce93f35dbbb092224b7c27304dd50b10026ce437c3a9e21e5d0ba"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/so101_wrist_webcam.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8860fdf8e4e10aa8899447d67f9d759d525dd8f4",
+      "stored_bytes": 275,
+      "bytes": 286,
+      "sha256": "b5d68fb4d7892b7226f4abe86f88099c339dfeb5d3c566f34229216278026c95"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/ydlidar.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a61317c172a493532d02aef9abfbfa29d5bc1e50",
+      "stored_bytes": 562,
+      "bytes": 587,
+      "sha256": "947b64c8721736e86d58945e9f76e715e5291f50af6559b8d81c3c6b306c61c5"
+    },
+    {
+      "path": "ros_ws/src/amr_description/config/ydlidar_orin.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f9db940a1d1af08486ff7536fa429f785906d913",
+      "stored_bytes": 637,
+      "bytes": 662,
+      "sha256": "8fcfb0a0cfe9b85d9dfc4831c493c37b65f4d5ee4c7c39aa1ee4094762a5c178"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/bringup_nav2.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "08a9d0b8fce17b26991b828b651329bb30347e7e",
+      "stored_bytes": 4809,
+      "bytes": 4937,
+      "sha256": "9844e32dd597bec47e5bb0a439bcf46526b9f368ef24166b9eb84ddaa8acc372"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/bringup_slam_rviz.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6f3e893321bf5db56b995996e3a692edea8a5001",
+      "stored_bytes": 3805,
+      "bytes": 3925,
+      "sha256": "88d7c4b02d021e91dd50da78dfef03d9b598f073d4e5a8ecdba0f43f22a502c4"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/gazebo.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e777e02f5cbadfce74efcfb6aa6ab0c0c7b3229a",
+      "stored_bytes": 3157,
+      "bytes": 3254,
+      "sha256": "6152fc1b7a7e91e8ed00cbcf9350da90fe89ba92e899aa776e935706a55c642a"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/hardware.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e2bc3c5509111eeac6e4449733f2d2503dfe0408",
+      "stored_bytes": 8426,
+      "bytes": 8665,
+      "sha256": "c0e32f391372fbda1cbe6108f1c778462a7b872cf83f965439f3b4829e9b7c41"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/nav2_navigation.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fa5d8a7cace854a26ea8e930ed61bd0dd322948c",
+      "stored_bytes": 4486,
+      "bytes": 4603,
+      "sha256": "89dc9afa6269385594ef95c07dbde91108bf009d34ad5c9164aa4f7b86bc5ae5"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/orin_hardware.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e5dc0100509bb7914af9f5e0cf26bef9ee4d76c4",
+      "stored_bytes": 2093,
+      "bytes": 2139,
+      "sha256": "68d130a64c6218ac9e7c65415e40a6e6b0df11fb3836a587fddc3c51f15a4cab"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/rsp.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7b07e82f1c27a4c2e76c03a43a28ea8073fbe868",
+      "stored_bytes": 1597,
+      "bytes": 1651,
+      "sha256": "f4eca0a47370f64496c70bbeb5e5b32b4fa432c22cb0afa23ebbaf1429af06c6"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/so101_wrist_webcam.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cd891fafef81f89845e9c9c1d907b426200b0a8d",
+      "stored_bytes": 2594,
+      "bytes": 2660,
+      "sha256": "1eeb4ceef43fc8ebbee857f94835996bcced110b3b3d9037858fa8d28aa06d9a"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/view_so101_amr.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6e4e25f7be05af7c3c2fc6b116c23e3cbb1e5ae4",
+      "stored_bytes": 4549,
+      "bytes": 4675,
+      "sha256": "1891bd7e4395b2ea4c8e0a905ed8a3da7420b866159fe3c9279c6cc1fcaf76e5"
+    },
+    {
+      "path": "ros_ws/src/amr_description/launch/view_urdf.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "80ddf09756da26f1e5a875ae0b23916e3bcf9016",
+      "stored_bytes": 1605,
+      "bytes": 1659,
+      "sha256": "a2ed2cf8bf04c9de53fe80a744d3d1575aa4088d82ff4d5353d07f54e2abd941"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/.gitkeep",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/base_motor_holder_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cac2b8dd98d3d8a6dcdf429b36aaa4b576d82041",
+      "stored_bytes": 1877084,
+      "bytes": 1877084,
+      "sha256": "8cd2f241037ea377af1191fffe0dd9d9006beea6dcc48543660ed41647072424"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/base_so101_v2.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed10aa61d1181f8001c908ee5cae5c4f970ba417",
+      "stored_bytes": 471584,
+      "bytes": 471584,
+      "sha256": "bb12b7026575e1f70ccc7240051f9d943553bf34e5128537de6cd86fae33924d"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/motor_holder_so101_base_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9eaf67243a5ffc2dacb3fbd026b4c0620adcdd66",
+      "stored_bytes": 1129384,
+      "bytes": 1129384,
+      "sha256": "31242ae6fb59d8b15c66617b88ad8e9bded62d57c35d11c0c43a70d2f4caa95b"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/motor_holder_so101_wrist_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d0aa18b15a9cd63f41fa4d48e82df7a3b618c75d",
+      "stored_bytes": 1052184,
+      "bytes": 1052184,
+      "sha256": "887f92e6013cb64ea3a1ab8675e92da1e0beacfd5e001f972523540545e08011"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/moving_jaw_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7e8736686592072cf34c7f6e2e6e88f8a3ba60bb",
+      "stored_bytes": 1413584,
+      "bytes": 1413584,
+      "sha256": "785a9dded2f474bc1d869e0d3dae398a3dcd9c0c345640040472210d2861fa9d"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/rotation_pitch_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5c05dee570623f62c4ab7597d76c7bdea20eacea",
+      "stored_bytes": 883684,
+      "bytes": 883684,
+      "sha256": "9be900cc2a2bf718102841ef82ef8d2873842427648092c8ed2ca1e2ef4ffa34"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/sts3215_03a_no_horn_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2a89597702f5ec6849b6b1b894c867b35b98ca42",
+      "stored_bytes": 865884,
+      "bytes": 865884,
+      "sha256": "75ef3781b752e4065891aea855e34dc161a38a549549cd0970cedd07eae6f887"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/sts3215_03a_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fe05403dbfac7a26822b8c8cd0fc3d5288a69fc8",
+      "stored_bytes": 954084,
+      "bytes": 954084,
+      "sha256": "a37c871fb502483ab96c256baf457d36f2e97afc9205313d9c5ab275ef941cd0"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/under_arm_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "480e0583c8bb27ff9affefbebee72b784fb054c8",
+      "stored_bytes": 1975884,
+      "bytes": 1975884,
+      "sha256": "d01d1f2de365651dcad9d6669e94ff87ff7652b5bb2d10752a66a456a86dbc71"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/upper_arm_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9c0f9b275a51f720476e529c92193f4f69d4784c",
+      "stored_bytes": 1303484,
+      "bytes": 1303484,
+      "sha256": "475056e03a17e71919b82fd88ab9a0b898ab50164f2a7943652a6b2941bb2d4f"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/waveshare_mounting_plate_so101_v2.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4dba1f22b01ab9afef2466872fcb3e1efca89e38",
+      "stored_bytes": 62784,
+      "bytes": 62784,
+      "sha256": "e197e24005a07d01bbc06a8c42311664eaeda415bf859f68fa247884d0f1a6e9"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/wrist_roll_follower_so101_v1.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "123ce374ad3efc240e4d7022f31314e59fe4b0c0",
+      "stored_bytes": 1439884,
+      "bytes": 1439884,
+      "sha256": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4"
+    },
+    {
+      "path": "ros_ws/src/amr_description/meshes/so101/assets/wrist_roll_pitch_so101_v2.stl",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ac5172a35e6da3e9fdea21e25803f23cc61e31f1",
+      "stored_bytes": 2699784,
+      "bytes": 2699784,
+      "sha256": "6c7ec5525b4d8b9e397a30ab4bb0037156a5d5f38a4adf2c7d943d6c56eda5ae"
+    },
+    {
+      "path": "ros_ws/src/amr_description/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "aa352ac60deab6fb4368a08f15537f5fb69c8b58",
+      "stored_bytes": 1182,
+      "bytes": 1214,
+      "sha256": "f5dbcff44c881d77c7fbd5ea0c2327d527dd3e683d5600885f9953081b04b57c"
+    },
+    {
+      "path": "ros_ws/src/amr_description/resource/amr_description",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8ef290d8d87224381989e07280aa3c89a94522cd",
+      "stored_bytes": 16,
+      "bytes": 17,
+      "sha256": "f3281211f7691170c342f09b39a126ef59a43cc0b864a820f6f6018c762eb6cc"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/amr.urdf.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4bcad5e77e0cd9cacd818b702befb045cb983798",
+      "stored_bytes": 1206,
+      "bytes": 1238,
+      "sha256": "bec3c35c24a91a9305edf014cf403e57bd9770dbd84fdd7be0d34a8962f2a755"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/base.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "214b5772c621774f4d8c5785c15faf4c30f3ac97",
+      "stored_bytes": 2708,
+      "bytes": 2788,
+      "sha256": "40faddae97c593e0390b0ca512c6c5ccd2fb2b71154c2dad03dfce6deb1d6590"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/camera.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "5f08a0fc26d38e075dfafd40abe339f691328b61",
+      "stored_bytes": 3571,
+      "bytes": 3673,
+      "sha256": "49737a03367b8892fc07673b562dd6363f9c02617cf6ad3ab08d3b7261da4ffa"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/casters.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6d57c384d3b11d42eaef6ef4ab145681aa4779be",
+      "stored_bytes": 2449,
+      "bytes": 2527,
+      "sha256": "9d84d4c131b3d3af52a66f8b168cdba3bff56a6af488f62e13660f933d6a5e17"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/lidar.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2fdedcb6196e02c9527c3cc9f5910e9dff19e48c",
+      "stored_bytes": 2260,
+      "bytes": 2331,
+      "sha256": "55c530458c691d39aeda7ef2ed848afa9051135dd307e31694b79f1c01400e95"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/params.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "da1e46398529aab4c1984d65a9923c6093c5f60f",
+      "stored_bytes": 3609,
+      "bytes": 3677,
+      "sha256": "2f74a376a8f766852a5db6d9d5306da9227e3b50e2a80e0f581ecb3f1d3edbe1"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/ros2_control.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "66cb1ceba67a0c788333f4ee6ac8d3d1145ac2cb",
+      "stored_bytes": 1743,
+      "bytes": 1786,
+      "sha256": "afcbeb18448b50dd82a1b330abe0e9a5322ad7b08e8555e50ec041a248cb3311"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/sensors.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9a92c4239aafc582b46e6f834035a9ff7a5067c6",
+      "stored_bytes": 3436,
+      "bytes": 3540,
+      "sha256": "a2bd11a5f3bf9cf01d5c599535b6c7848e3a2aac549a7c21beb1ba17ac1c5c37"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "101456ae496b0f53ce72a78299a5427758332c29",
+      "stored_bytes": 134,
+      "bytes": 138,
+      "sha256": "04b2747d12b2e62c700ca0b49aaa05c99751555cede158edac9cd6687cf133e2"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101/ATTRIBUTION.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ed905a05d6f76195c9974262c058eb2e19a75686",
+      "stored_bytes": 735,
+      "bytes": 755,
+      "sha256": "c20785de2c37035843e0ad69f15a106307ee4d4883f0f237d5ef6df1afd14b84"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101/LICENSE.Apache-2.0",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "stored_bytes": 11357,
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101/UPSTREAM_README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "44d954daf2ef168fdbfd9c2831d36094a15eceb9",
+      "stored_bytes": 1431,
+      "bytes": 1466,
+      "sha256": "7e68c990f967813b8fec2ea4ac7247ae565e4c2f6dd95aaa21ce4cb1138422cb"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101/so101_new_calib.upstream.urdf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9552a231d8b23bed68ec15779eba620c5d875ec4",
+      "stored_bytes": 16231,
+      "bytes": 16683,
+      "sha256": "651ea00a3efe02a3c984b21a1b52273bd1b320ed635b3eae92fd52e99d0a393b"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101/so101_old_calib.upstream.urdf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c75bb38ea232542c0a36e62834450e8cc4004a0f",
+      "stored_bytes": 15422,
+      "bytes": 15857,
+      "sha256": "ab6a7e640e0bd5db3ebc24b60ce87380e0e08eca150040273f5a5aa679917aef"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/so101_upstream.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e73a4780f752fd26b8ceb0188988fc79209715f4",
+      "stored_bytes": 20906,
+      "bytes": 21382,
+      "sha256": "9cdbe84d7b4774612fcca2defad4545d847da318b880de3c8f88d91b913321a6"
+    },
+    {
+      "path": "ros_ws/src/amr_description/urdf/wheels.xacro",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ff04657c85668b3ffb0e47a493ecd43ba2ff786a",
+      "stored_bytes": 2777,
+      "bytes": 2858,
+      "sha256": "01d37b7ddefe4f1f5ccba9d9e8e12a2e0ef67b4a8771f35669dfbac5a64f37d2"
+    },
+    {
+      "path": "ros_ws/src/amr_description/worlds/amr.world",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "393705e233176839a9641ac342a2a51b194771c5",
+      "stored_bytes": 1172,
+      "bytes": 1221,
+      "sha256": "b09f001c15a5f41f344040a45f299cdcdd27cd942f631cba4636d3421e0eb881"
+    },
+    {
+      "path": "ros_ws/src/amr_description/worlds/obstacles.world",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "35333da438026dbe789acfe3fe64440cd3a368cc",
+      "stored_bytes": 25896,
+      "bytes": 26767,
+      "sha256": "2a92ccf957614117c1e877a13d7d283310dd3847ed9697aebc3a0f91497e4390"
+    },
+    {
+      "path": "ros_ws/src/amr_hardware/CMakeLists.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ebc2de1bebe3ee8f87de2c44eef6910013d9d503",
+      "stored_bytes": 1207,
+      "bytes": 1271,
+      "sha256": "d14289111b0b8c16a87958e74ddefdaebe780cc8e3e21131519388f68b0cb0c5"
+    },
+    {
+      "path": "ros_ws/src/amr_hardware/amr_hardware_plugins.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f99b108d9f899fe557fb35a431af62048c10e212",
+      "stored_bytes": 299,
+      "bytes": 308,
+      "sha256": "221f5175da1ca5af0b27c71dc5f53585f02f45d527b3e1c590d235f35b192da8"
+    },
+    {
+      "path": "ros_ws/src/amr_hardware/include/amr_hardware/amr_hardware.hpp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "1ae02db2903ebb8e51dc040eee9b671e5927140e",
+      "stored_bytes": 2525,
+      "bytes": 2602,
+      "sha256": "abf34e7605535e1cada4e330152267ca6357fdeb0dce8acad7a9846d3c547ed4"
+    },
+    {
+      "path": "ros_ws/src/amr_hardware/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dcc35a5b359b397944d8b9015601325b49c03575",
+      "stored_bytes": 563,
+      "bytes": 583,
+      "sha256": "dc6f0bfec4a9f38a55a1c0cbcf5fb8f7a2aeba9eae30371d10ae46cbfc8b1721"
+    },
+    {
+      "path": "ros_ws/src/amr_hardware/src/amr_hardware.cpp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "806739dc132e260804bab430ac09df32e0670309",
+      "stored_bytes": 7966,
+      "bytes": 8195,
+      "sha256": "b90a72835f405d364640fc5cb85f84e486e66ff5f0a2a029f4ff71541a70d346"
+    },
+    {
+      "path": "ros_ws/src/amr_hardware/src/amr_link_watchdog.cpp",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8a505eac3c9512c536a399caf41a5aae775ff346",
+      "stored_bytes": 4467,
+      "bytes": 4600,
+      "sha256": "7f00fe60dfc2754b24bc790d3758514d712f398ca71b6ef253a248a215a46efa"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/amr_missions/__init__.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/amr_missions/common.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f04e00dda9331f2ea844b10dd5f9ce69e9468c3e",
+      "stored_bytes": 1275,
+      "bytes": 1322,
+      "sha256": "0b43f3dc5acbb72f50f205a116a1fefa2395ae2787555376a9903459d31bca80"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/amr_missions/mission_cli.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7565b1cfde9caf438a6acf90eb071fa7fc665c52",
+      "stored_bytes": 10143,
+      "bytes": 10407,
+      "sha256": "2ae2937a655ea2dc3007b3a1b9078cd233860ab96a80960c32ab5f36f82ecfe6"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/amr_missions/mission_server.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "a6da1a794adb4deea4d001571f211be36e2bb45c",
+      "stored_bytes": 21247,
+      "bytes": 21826,
+      "sha256": "6833662025101d6fe8d81361acb176ad724e45fcadd3c8325ffb15a0679aebd0"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/config/places.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ee5a2ab46bcb9986ff0eb50d8e07fefc04cfc708",
+      "stored_bytes": 236,
+      "bytes": 259,
+      "sha256": "9bcb87bc71b686dc9b67c70e352ba94678ff16a0c058f913d10a9c25c2609965"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b9fb117037e326c5c5f08fab7147d982b6e91594",
+      "stored_bytes": 947,
+      "bytes": 974,
+      "sha256": "04773fe0ac4042f7bd8b4e895f4cef7fe46f579ffaf871f38b5c63450d5d9230"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/resource/amr_missions",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0a58856ac4badf9351c85e310b7daef68dcc1254",
+      "stored_bytes": 13,
+      "bytes": 14,
+      "sha256": "123b58f7fddfb27488681df53a95aa1ff4bc709e2031fe2485438a93d2f52380"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/setup.cfg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "19217bc5baaf65c0cd9ee217a74ba0539501d9cb",
+      "stored_bytes": 94,
+      "bytes": 99,
+      "sha256": "a7870eafb80aa0720fbd34dd707acc5c39ebcee1ec92b1eb1c41873d9d2a8a56"
+    },
+    {
+      "path": "ros_ws/src/amr_missions/setup.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "cc2652ffb830f7a8418e55a0ccc160f3068d3183",
+      "stored_bytes": 783,
+      "bytes": 809,
+      "sha256": "c343e8a43781b203906e956f0e4954b4f1b2265bbc0461966eff5501fb4b8242"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/CMakeLists.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7dac551bb2827159b81db56a711b3c7a218940e0",
+      "stored_bytes": 394,
+      "bytes": 411,
+      "sha256": "67bfa7b6b7b1f5a261741322286c15ebfab702c6d4d646ce7524dd79b790b1de"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/msg/MissionStatus.msg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2db278702cb205450b81443842bafbb3c647529c",
+      "stored_bytes": 152,
+      "bytes": 160,
+      "sha256": "dec44ffd3505f1609e99d659d12fb02b970c97bfc711fc4daf2de06bfe6f7841"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9bc80553ab0bd0a63aeb4f04cd8b027feb19f87f",
+      "stored_bytes": 692,
+      "bytes": 711,
+      "sha256": "676514d630a73f0ed0f82c481956125bf4a5aa917da1988dd606cee38709a4ae"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/srv/GetMissionState.srv",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "be1a307aaa7888d4e1d256022f4bd6eb779bd412",
+      "stored_bytes": 43,
+      "bytes": 45,
+      "sha256": "a3405cce962943730721a48a1543d17fea0ef99ee4ac58b2097546f0ae6d027e"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/srv/GoToNamedPose.srv",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "289ba052badcb4825d12f24eb11fab4e5ce72b75",
+      "stored_bytes": 65,
+      "bytes": 70,
+      "sha256": "b07395eada6f146136af03369031fb6e38ac91a793c9aaec0e87d37c2f46c846"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/srv/ListPlaces.srv",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f0430952d7f680a5013c8222349dec795fdd57d3",
+      "stored_bytes": 20,
+      "bytes": 22,
+      "sha256": "fd6efa702f566e8b9a940b61ce8c50caa088e19f548f9f69509279fad6a75faf"
+    },
+    {
+      "path": "ros_ws/src/amr_missions_msgs/srv/PatrolNamedPoses.srv",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "005630f64d6ab1e98d5c9f462345503a6a10d990",
+      "stored_bytes": 113,
+      "bytes": 121,
+      "sha256": "11d2c7adea79648d4312a36aa176b61b75e6bc9a4d3f28f5c329fecf6484e6df"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/amr_perception/__init__.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4d9c963a8e716ac72c452ef2ee75fccb9dcbecee",
+      "stored_bytes": 60,
+      "bytes": 62,
+      "sha256": "704f19e6afb2eb12c22ae14d07c88b37314f743c3d4029c8a833beb7d7dbf312"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/amr_perception/contracts.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "61d7f1b52c8a7f01ef94fde20e44090bb2496e81",
+      "stored_bytes": 2217,
+      "bytes": 2298,
+      "sha256": "427193a3991ad25e60f6782f04b3f9e7c8fa55af7bcdc5417e863c4618eeb3d0"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/amr_perception/image_rotate_180.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8eed4bb56341b1513f5d137351889f186957d3c8",
+      "stored_bytes": 6526,
+      "bytes": 6683,
+      "sha256": "55e693b077c4720d6378ad85f522656adbf90771864278f09344a14a92d3b601"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ac9a6ea0fd8f8eaabb7bf4914cf01a90ab6862e9",
+      "stored_bytes": 657,
+      "bytes": 678,
+      "sha256": "ddfd976f02f47370813b6d01638f5ca4ec7ba44fc777713f8d5627a3220688c8"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/resource/amr_perception",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/setup.cfg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "7a8ae87a1ad7e445c468188da6416e6a61359bfc",
+      "stored_bytes": 97,
+      "bytes": 101,
+      "sha256": "c4cb22340935c3984fef056ca5a3770762d3827fbeab5ca3163b17a280f3b049"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/setup.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0fa75ff5d8bc199775d0dc2699147267fda23249",
+      "stored_bytes": 712,
+      "bytes": 738,
+      "sha256": "f1998f09086f394147f937d26f91373a7a9baacace2fe9355492711d00d26b18"
+    },
+    {
+      "path": "ros_ws/src/amr_perception/test/test_contracts.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3502a87777853a6719501b7a661349e89d47a55a",
+      "stored_bytes": 768,
+      "bytes": 792,
+      "sha256": "e4da9c682ba073047bf432ab9cf3c06a7f74b34cf216444e1457adadc815a95a"
+    },
+    {
+      "path": "ros_ws/src/amr_safety/amr_safety/__init__.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "ros_ws/src/amr_safety/amr_safety/safety_supervisor.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "dd9756677ff3e4cb0792a8e9d632d554cdc79c0e",
+      "stored_bytes": 13981,
+      "bytes": 14341,
+      "sha256": "3afafbecd6bbf694e693e46ac2c1b662cc856c3b329618cadeb390b06c25ec34"
+    },
+    {
+      "path": "ros_ws/src/amr_safety/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f756ed5e8c2043c825643ce0ad6b1efc43e438fc",
+      "stored_bytes": 677,
+      "bytes": 699,
+      "sha256": "6b88f92ad9a360d02eb3461d7730845fe48bb745453011e4b600a783584f023f"
+    },
+    {
+      "path": "ros_ws/src/amr_safety/resource/amr_safety",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "stored_bytes": 1,
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "ros_ws/src/amr_safety/setup.cfg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e1395d22a45c651d5ed2ee9d56529eee6af15d39",
+      "stored_bytes": 89,
+      "bytes": 93,
+      "sha256": "d04a11edfe6d72d3542742cca2413baa8c30fbf06fc6c3152dc605ab7f9f779e"
+    },
+    {
+      "path": "ros_ws/src/amr_safety/setup.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "b5080d8df3fa8c1c718b204b5693c114595d665b",
+      "stored_bytes": 692,
+      "bytes": 718,
+      "sha256": "2430f0ab90e272bbb6a154c273e261123e83f58d4b44fa0eb03dfa184db8a1c0"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "260a3799d4443e692ccb083b3bee0163fbd4fc1e",
+      "stored_bytes": 2521,
+      "bytes": 2589,
+      "sha256": "a32e39793ac2fa7e43f2d5c1b04d8323765d03930b7cd97db4269fa1795d5212"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/amr_so101_driver/__init__.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "stored_bytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/amr_so101_driver/joint_state_merger.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "407cef30326f7d90af3a5adf61d6c3966ecdda67",
+      "stored_bytes": 2413,
+      "bytes": 2485,
+      "sha256": "6e2ade3c3f1d603a2c186444d17f138f6133d12f7927de9d970458483b4db297"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/amr_so101_driver/so101_trajectory_bridge.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d71cb59d7d920b5a5f766be1339dcf99e8cdea0b",
+      "stored_bytes": 16579,
+      "bytes": 17007,
+      "sha256": "67b3ca880a4d2aa9d8028a2ccf7ecda8235ddf01e1e8bd96578c7fbe85c9f445"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/launch/so101_driver.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d3373252a685040eb591c61f76703e8fcee9855b",
+      "stored_bytes": 2612,
+      "bytes": 2670,
+      "sha256": "935097589a58b356ee83396dca7a69b8ae9362e8ea45ca996ce18cd55eed59f2"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "49ccb8875de8869aba10ff83b2bdb8dccccf5c7f",
+      "stored_bytes": 917,
+      "bytes": 945,
+      "sha256": "6854d105d5f69cedc626d1e4a84e20ecd57eb929ecfc280692096eb88f66ccd9"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/resource/amr_so101_driver",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "stored_bytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/setup.cfg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6a3af15a0f2f4d11d8d34778805c6ed252e509b8",
+      "stored_bytes": 101,
+      "bytes": 105,
+      "sha256": "026fbc03ecdadfe98ebff0b62d85a25b1deee89969916750b1f53f03cb082549"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_driver/setup.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "61b5cf843fa53da1d021c42338cd8c544c195723",
+      "stored_bytes": 901,
+      "bytes": 931,
+      "sha256": "acb5c01c4f7e7adb121e54e42d1864fab6fafcf8680123a2fecc742f46c95bdd"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/CMakeLists.txt",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2a10eee798db6de9cab00e7959f58b6c31801b33",
+      "stored_bytes": 204,
+      "bytes": 217,
+      "sha256": "6ac57b69e8d64eaf871e52477fa8c76d1c1eec02d693495de70c2b73241b4b3c"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/README.md",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "87f0d5e3c2a0d52064317684cfe1d26c75318dba",
+      "stored_bytes": 2562,
+      "bytes": 2634,
+      "sha256": "89cbc3ad61e160f1d31cfa701143794df0102e80414cb934a8b9f1a096f433da"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/config/amr_so101.srdf",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "94403b70b96d2c5ed42170788303c0fcc9b4eed0",
+      "stored_bytes": 5051,
+      "bytes": 5153,
+      "sha256": "955a571a4c17079c903d35b99f6287ab4d1b2c79cdf3d89da4ecacdfed4752ce"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/config/joint_limits.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "2db25bc34c899400d712cec33094e9c6b5c7e127",
+      "stored_bytes": 1301,
+      "bytes": 1350,
+      "sha256": "9c9950aa08c17cc21d9232edae461c8c24c94655e081b287756b842b9fe70218"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/config/kinematics.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d0e9e9279a10f00b10356632aba4fcaa0fca0e6c",
+      "stored_bytes": 184,
+      "bytes": 189,
+      "sha256": "e0c9a28ccec272a1dcd72554f01f0c0ca966f7c4dec1bdf3005f5ce65d334a1a"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/config/moveit_controllers.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "58b6300a7de017a399332fb8094e802559c6a421",
+      "stored_bytes": 428,
+      "bytes": 444,
+      "sha256": "f0cb569f571334237bee70ab27c26df6774ce5311b87347ada411d48a1903919"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/config/ompl_planning.yaml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "58c221a88cb387736df428a0460c657715a9411e",
+      "stored_bytes": 1091,
+      "bytes": 1119,
+      "sha256": "04ba30ac3ca9ca65ae2989aa24c18eea09c54f3b68dfd604b7324b4385548cc4"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/launch/demo.launch.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9f532af84b2f88cdd9ba9d579125c4392930e556",
+      "stored_bytes": 7980,
+      "bytes": 8184,
+      "sha256": "30019cfe04c83cc8f621b7216f781bc48924f1c05a0911181c2918e41626e40c"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "4e54d8458995aeb1e8bace1a1acb0fd088d5f439",
+      "stored_bytes": 1188,
+      "bytes": 1218,
+      "sha256": "a9cab3ae5c18fbf48ad811f5cb80ad4c7e1aac9905241cdfd24a39de446ace89"
+    },
+    {
+      "path": "ros_ws/src/amr_so101_moveit_config/rviz/moveit.rviz",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "9ba0f8f9f98823c8a4e2010505a99788722b692e",
+      "stored_bytes": 3631,
+      "bytes": 3765,
+      "sha256": "121200662df936d9b9ea55e40d524ff6aeb11c88b5243e041524fe4c81c11e56"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/__init__.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "42d160773758128e8dcb442856cf92fd7e119ca2",
+      "stored_bytes": 33,
+      "bytes": 34,
+      "sha256": "a244439408e6ecc84f987f6e6ec87bdbf61264bec019a6319fefad953fd4106f"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/asr.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "22b58d9db05ee1027ca958370d1acc435c876e13",
+      "stored_bytes": 10540,
+      "bytes": 10864,
+      "sha256": "71ac646ffc58529d008e13a9b9813df30dca8741853f8f3032570308191f350d"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/asr_file_cli.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "475ed8662200237518ee33b2ebbea9030d8c78f8",
+      "stored_bytes": 2030,
+      "bytes": 2092,
+      "sha256": "59751ff785ab4641ddc8d9441d662af3c8e76df8001a0217c2d790b94ef95b53"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/audio_devices.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bff04645eed6b5a0de178f03f9f0daa793135e0d",
+      "stored_bytes": 1423,
+      "bytes": 1470,
+      "sha256": "3c34a3d623c7c9c22e0d45bf2efbab3b59d93e5a9cfd51c4c0ecaf393600bfa8"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/command_parser.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3d42766ec613d43ba45adb880837c2988fa28540",
+      "stored_bytes": 7812,
+      "bytes": 8112,
+      "sha256": "a66686f81d09349930bc3d404ebbbfec104ba8930d01c34e210466b42550ed27"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/conversation.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c4ce8d01a840c961aa937cfa20cd749a26a8afa8",
+      "stored_bytes": 6300,
+      "bytes": 6471,
+      "sha256": "44a17421b5d5f9237d3f958ca4844bd1f5bc0620ccd880e7f2c6c144d1b4135e"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/conversation_runtime_node.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "250a27e13fa7440838f34b23d6693ce0b258cdaf",
+      "stored_bytes": 4301,
+      "bytes": 4419,
+      "sha256": "41bc53495340e69fd1d8d4b787e5d8180c03e644f03e5c04c10b727d8609804a"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/intent_client.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f67f8ba66ef8656a1467df0a35da3feafa5251b3",
+      "stored_bytes": 1532,
+      "bytes": 1578,
+      "sha256": "db568a24b93dafe39d9f0710d0b04733359e524d884cb7add84401bbf4f14ac7"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/intent_router.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "511694a6981c669a45de2dac454d712d6918daed",
+      "stored_bytes": 7074,
+      "bytes": 7255,
+      "sha256": "fba6299f9804dcb9789712e6424025ff764f177a2cb6886e226cc4668f69e37d"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/local_chat_cli.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8b9c6e5fbd2a73ceec5cffc7583deaa71aee6701",
+      "stored_bytes": 1096,
+      "bytes": 1132,
+      "sha256": "71aabfbdacd14ac9f299eb2f1e61096e6b3f62773c33fa5ccc37559a88c49637"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/local_llm.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "065b70f1d724b0d05652255a0cf0565666d2490d",
+      "stored_bytes": 9654,
+      "bytes": 9896,
+      "sha256": "4708e8c48f4b6ee963fc13f0ed034ed4d8ff1c129b52a53b36463bda94e8f807"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/push_to_talk_conversation.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "ddd85ba365b9d47cfa2b8d541b628e16215bb644",
+      "stored_bytes": 28859,
+      "bytes": 29553,
+      "sha256": "84d05cfcd6cb5abbb3254282abfb8dff2eff8ed0d810720d4c67f8c038661c1c"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/tts.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "217027ef9bb5602c98747d0857faba18c0d8f636",
+      "stored_bytes": 6834,
+      "bytes": 7025,
+      "sha256": "7caf92e6b44600031d13855d9899c488532078ba73b4801caeee6e4f876c0b5f"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/tts_node.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "d6136ec184fa34a5317b7852f66384d4c9dec8f9",
+      "stored_bytes": 4631,
+      "bytes": 4766,
+      "sha256": "305d0aaa70983312d64065b39e2d0102beb150cfd64b67c3360265ef3f29d18d"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/vad.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "f7cddbeeae90c3405938aacd50928cd16ddf6d8f",
+      "stored_bytes": 2760,
+      "bytes": 2849,
+      "sha256": "12b41fd0c1496c5fa7ad8443681c95a184e56e2cd7d010e17c63591bd5ee8547"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/vad_node.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "25515ac5a07a39a07e0ce2c0735beef4226c6f97",
+      "stored_bytes": 7392,
+      "bytes": 7585,
+      "sha256": "511776722f0685346097d36e99f167f423fc1fa5d3997055a2451c58b722794a"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/voice_pipeline_node.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e93fed28c246abaebf19f753d4204d15b9aa7c29",
+      "stored_bytes": 20617,
+      "bytes": 21100,
+      "sha256": "e8ffd3b20670aa37242249ced0de143e838d87eb2600a4f8c43c1afc55e25879"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/wake_word.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "0acb2806c7a99f20d9f95c4bf61da4d8d890dcdd",
+      "stored_bytes": 2636,
+      "bytes": 2722,
+      "sha256": "a9c0584fcdb61c0b26c40ecaad59f0b7e09e57176577db9287b5a263cc7f9aff"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/amr_voice/wake_word_node.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "c1883e12c92c8a0e312fdb9acf1ac21b34c8979e",
+      "stored_bytes": 7477,
+      "bytes": 7668,
+      "sha256": "477a090e41fe29c853d573e6ae2ec0c65608156ac1558a691965e73479dbfcbb"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/package.xml",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "603770f3d6953d586454a7adf59080116c4e6591",
+      "stored_bytes": 750,
+      "bytes": 772,
+      "sha256": "2fd47ef3b05f626c9599f726fa10f1f89016d345296d77690743141366fbb5c9"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/resource/amr_voice",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "6091daf8bfab9a80474a5b3d12226d94baee5017",
+      "stored_bytes": 10,
+      "bytes": 11,
+      "sha256": "9ec25be045990440f0b577c93623aa85ab26dc587618105f6ee9c486987b8d7f"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/setup.cfg",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "db39f86dac52844e86db0bb7a09610c1d18e617e",
+      "stored_bytes": 88,
+      "bytes": 93,
+      "sha256": "b67826b593b07681fa93eccb4c5bad77a960a3d1716f3aaaa2c9ca56670e1519"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/setup.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "20ef3820e5acddc68739e5aeb01cf6b9be277c8a",
+      "stored_bytes": 1148,
+      "bytes": 1181,
+      "sha256": "e50a10c3fe965da5ff4bc3fda504609ccea11c268724cdf636a0a2def0d9769f"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_asr.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "fbecafe64a22fda6325167ea38d09a858350bded",
+      "stored_bytes": 2919,
+      "bytes": 3010,
+      "sha256": "ebe8f48a1eb268c7e8f56b4230f15234205df990b72616cbb39c0ed7e9ff71ec"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_command_parser.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "798e64c3ece508aaf5d4218de2e69347348274ac",
+      "stored_bytes": 914,
+      "bytes": 943,
+      "sha256": "cef6d779177e045e63b2182c73e3c75ae7d383d1e651afdfe766e116ce4eac0a"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_conversation.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "528bda373cf0abb99646f6a7c7752f2220f2c3ac",
+      "stored_bytes": 1527,
+      "bytes": 1574,
+      "sha256": "766f46f42e70cb1654ae4903cb2374b350ff17d0c89ae648fe53970d2c85be3d"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_intent_router.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "350ae9bdd8636ea839d6bfce1b5c9761f22ebcc9",
+      "stored_bytes": 1328,
+      "bytes": 1368,
+      "sha256": "b913f8b9a5d2a7c0be4b3b430442ad3d32a332eb633f68b2ac34ec629ee492e5"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_local_llm.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "8aa8fc454c724275cb963823e87a92ef7d5a45b7",
+      "stored_bytes": 3095,
+      "bytes": 3188,
+      "sha256": "480b86e31487794c63e0c0b4afe0ceefc4010eac1bb82b30f8f2497189ede715"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_push_to_talk_conversation.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "83e7705834c1ab8b62a5b12ba79325212d2b1a4a",
+      "stored_bytes": 3887,
+      "bytes": 4010,
+      "sha256": "64cb64cba45cfb650752ae1b10f26d74a4b53a25b4d4269083cf6b52bf535c6e"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_tts.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "3fd2771ec00c8a3b24a0fca44303061d845dd646",
+      "stored_bytes": 1321,
+      "bytes": 1354,
+      "sha256": "786c142d96f43d4c5858939aeee862fb848be7971f2a866a3057dbcb27bff4fc"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_vad.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "e7d1e56810de54cf6d765a3a4ac5c2b1c06374db",
+      "stored_bytes": 757,
+      "bytes": 780,
+      "sha256": "14afa4a6c5972cd6485c1a7b3259820a55c8eeee0e4aa6d9b9a5f37c13e2ffad"
+    },
+    {
+      "path": "ros_ws/src/amr_voice/test/test_wake_word.py",
+      "mode": "100644",
+      "kind": "blob",
+      "blob": "bc2cb8332ce6f806013d5292ef85ee80a3d17476",
+      "stored_bytes": 754,
+      "bytes": 777,
+      "sha256": "12ac7d25157a3de4e54f1dd62d1859beeef347e30a8a6747d88fd73f18b7adae"
+    },
+    {
+      "path": "scripts/amr_baseline_probe.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "2ead5e1721bfb6d562e3ae7601b47a763f43ef9b",
+      "stored_bytes": 13685,
+      "bytes": 14033,
+      "sha256": "fc752325287ad7d653931ff9bf9c951f9f43c7539161fca3e37f65bd1105de8f"
+    },
+    {
+      "path": "scripts/amr_camera_preview_viewer.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "b5d4397b34f0d5bb88e63c369f71185e35e3e17b",
+      "stored_bytes": 2421,
+      "bytes": 2495,
+      "sha256": "058dcd4cc19cc3344b1c73db5b008cf8dfa35d04f081a798574a875e0d9ba220"
+    },
+    {
+      "path": "scripts/amr_decode_faults.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "ccdf1e94e6e59afc9cd32401be30a4673ae137e6",
+      "stored_bytes": 2699,
+      "bytes": 2793,
+      "sha256": "a208909655b8eaf9efb320b52dc8b22cfd41e1ef690338a8c62abad5ae19f338"
+    },
+    {
+      "path": "scripts/amr_existing_container_tmux.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "f001f0c5b3a9c92a302f218e74adfc00216dfbae",
+      "stored_bytes": 8472,
+      "bytes": 8701,
+      "sha256": "5f83deb89b81654f4b579248728b78b3b68ba4e17aadf15689d58f7267b2be4b"
+    },
+    {
+      "path": "scripts/amr_graph_monitor.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "4ea955074e122cd3129cffe594c247df0156229e",
+      "stored_bytes": 6087,
+      "bytes": 6288,
+      "sha256": "f2739422d41b49eb80cd4f0f6111e87c7d22c15e14e2cd1bb969dcbe0f9de4d6"
+    },
+    {
+      "path": "scripts/amr_micro_ros_tmux.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "f66c61f13e108c0865631561546c7fd57b4f8d31",
+      "stored_bytes": 5738,
+      "bytes": 5879,
+      "sha256": "2a361ab7d61ed20cea11df610114fd1837fefec730cdba8f5d519f4e8e5cee37"
+    },
+    {
+      "path": "scripts/amr_mission_status_monitor.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "3c82dc8ac347ad93375156f4c16de92e77011112",
+      "stored_bytes": 6688,
+      "bytes": 6866,
+      "sha256": "cfd6f5c9acab2586bf9dbabb7f8bbcd3cff1a4c304719e393a2f282e4690b4cf"
+    },
+    {
+      "path": "scripts/amr_orin_dashboard_monitor.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "5259b10bc05ebf93b92c43565d2e8139d0903589",
+      "stored_bytes": 15139,
+      "bytes": 15523,
+      "sha256": "aa121308ffc04a87cc426db0f484dd68545ca51982777bfaf00dbae20d57f22a"
+    },
+    {
+      "path": "scripts/amr_remote_monitor_cmd.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "e6cccc5bda5968e59de235b33e88f44e4e7547d3",
+      "stored_bytes": 12299,
+      "bytes": 12601,
+      "sha256": "abdc86cd808adf6421103f2e80468f7a5f52ad05bba38e18d68c1309f28a002e"
+    },
+    {
+      "path": "scripts/amr_safety_recover.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "e948156601220546eaf43ea55651e2ebff963aa7",
+      "stored_bytes": 11223,
+      "bytes": 11526,
+      "sha256": "966b7558d5b683d7873f45a50be4d5862b2170187d944e36b6c7951e3c810056"
+    },
+    {
+      "path": "scripts/amr_safety_status_monitor.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "2ca94ef2ee87bd5e09f09ade57b44ec8c1db3edf",
+      "stored_bytes": 10501,
+      "bytes": 10795,
+      "sha256": "50d1650d41b5ab018029fed5481d53ce50c0683855c65d0f706d2eb8b8547a6b"
+    },
+    {
+      "path": "scripts/amr_scan_sanitizer.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "f5f6b6806d62d385ce0f37455bbbed38538ce331",
+      "stored_bytes": 1648,
+      "bytes": 1705,
+      "sha256": "7cc0a9c8488f77ef78c1a3e09f0686073c94a2711467317089e4d121302c9209"
+    },
+    {
+      "path": "scripts/amr_static_map_publisher.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "8ab4637aaeff1ba8461d5c9730cc5cd14b60742b",
+      "stored_bytes": 3783,
+      "bytes": 3901,
+      "sha256": "4241c6f13a7c1b36af034bd399c1ee8a4da6e2cbe77269455d5b0932790de6f0"
+    },
+    {
+      "path": "scripts/amr_teleop_keyboard.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "d0c874ad54b60335d546471a14a0dee94182e5ca",
+      "stored_bytes": 3636,
+      "bytes": 3793,
+      "sha256": "42f984f5a40796380e079e6e1d86c0ae1e2f0a59c733745f9bc114a8cef2aefc"
+    },
+    {
+      "path": "scripts/amr_wait_for_localization.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "94775cb292329076dc61e9d5c36851dd3d1203a4",
+      "stored_bytes": 4380,
+      "bytes": 4507,
+      "sha256": "82aeb3d730964a60e2b4908baf868ba9bbafb0e228e465e12c9f68d6d9f4fa24"
+    },
+    {
+      "path": "scripts/amr_wait_for_map.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "b3fc493046ec5a3a2b7aacbc53997d9e8f3c78b0",
+      "stored_bytes": 2376,
+      "bytes": 2445,
+      "sha256": "ef8fdba52c071430445c0f0e7ce9f090a5d274aea0947dedb9c4bb6fdf878d98"
+    },
+    {
+      "path": "scripts/check_amr_orin_udp.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "4495a7b619ba0aa2afb9a85388d89be76de257ed",
+      "stored_bytes": 2188,
+      "bytes": 2249,
+      "sha256": "39392488cbfa37436912e79037eb1bc9376d5021b004272ce2f0462b2dddb897"
+    },
+    {
+      "path": "scripts/configure_amr_voice_audio.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "d59179738cf5e9f81f425d5bc39b445e8a738b1a",
+      "stored_bytes": 876,
+      "bytes": 898,
+      "sha256": "859764f84230d2ad6e0ec305f7eccf8259d7f885b8d1089550d2006782589eaa"
+    },
+    {
+      "path": "scripts/free_so101_servos.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "989ec0314e55ff398b6d2c300fa3fa94f62e3a7d",
+      "stored_bytes": 396,
+      "bytes": 403,
+      "sha256": "72440f4f0d3c3151f2fcab7d0948d6546b97a6480baf987049df5d639c96139c"
+    },
+    {
+      "path": "scripts/open_amr_camera_preview.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "a4e281bd223277ca837ef069d3ad07866ee00859",
+      "stored_bytes": 1099,
+      "bytes": 1132,
+      "sha256": "276b0cb0f38547ed8ef5958d0fb4a540a384f5575824b9fb21553b299798fe00"
+    },
+    {
+      "path": "scripts/open_amr_devpc_full.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "838672ebf6416465d40976f2134887f17382d31c",
+      "stored_bytes": 258,
+      "bytes": 267,
+      "sha256": "e202bb266b4b92d93391e648f2a2d7190351b328e6f8eb6602ea5b32c0dc8e63"
+    },
+    {
+      "path": "scripts/open_amr_devpc_localization.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "af2efad21e71cf78517558008d42a6cee0e09b65",
+      "stored_bytes": 6768,
+      "bytes": 6966,
+      "sha256": "f4e464e817d48c890b414e9f6faa8f7de24bce34161e1bbbca58ac6a2cdcd9b9"
+    },
+    {
+      "path": "scripts/open_amr_devpc_navigation.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "5fdcbe304009f26bee2cda572a84d00ecc8dca29",
+      "stored_bytes": 20128,
+      "bytes": 20605,
+      "sha256": "71a50d66106e67d546487fd708ea3ff1150813fa5abdde1916e4685a0b9fbd3e"
+    },
+    {
+      "path": "scripts/open_amr_devpc_slam.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "756195d92d58a93b5daaff6d411cc13b29f25880",
+      "stored_bytes": 11769,
+      "bytes": 12112,
+      "sha256": "9890653965bb30dcf964588dc079e7b12f98464be3343376d12c6090bb7dcce4"
+    },
+    {
+      "path": "scripts/open_amr_monitor.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "b7a0865e52f2057463474711a83e4547fe376830",
+      "stored_bytes": 4366,
+      "bytes": 4491,
+      "sha256": "716e67ab6f0dd1a48e611db8c0c8d44f3956e4bfb576cc7a4264d9ec47b090c8"
+    },
+    {
+      "path": "scripts/open_amr_orin_dashboard.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "1bb83078ecee92209c22b875b4f131957e403bb7",
+      "stored_bytes": 8213,
+      "bytes": 8375,
+      "sha256": "b4e30d21e7af2efc14a556ffaf17ae4dd8a3fc47d79adbb170413652f734b994"
+    },
+    {
+      "path": "scripts/open_amr_orin_rviz.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "6be8f645e5e97504f648dd3f530e717c3b652cf3",
+      "stored_bytes": 2852,
+      "bytes": 2925,
+      "sha256": "b7ecfeabcdb21f0fb3262565152a2f136aa6963a292e2b3873557fc84f48e4d8"
+    },
+    {
+      "path": "scripts/open_amr_orin_teleop.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "3997d07716ab7a8575e4c120f56c64ca1ca37627",
+      "stored_bytes": 2870,
+      "bytes": 2943,
+      "sha256": "c89453947fa57683fd4118b1a0fc6da8fcd0d8454f959aa967822f4884c4f735"
+    },
+    {
+      "path": "scripts/open_amr_voice_conversation.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "918b1fb4cf132cb5f22c1446bbbc045d837e6880",
+      "stored_bytes": 3534,
+      "bytes": 3602,
+      "sha256": "8c9e34f6c08b0c84894fa7512012b508e0ab4a0853d275798ff7ea78105144ad"
+    },
+    {
+      "path": "scripts/open_amr_voice_push_to_talk.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "0956cec923d33eff257ecc9a9f1c665e936fb26f",
+      "stored_bytes": 2847,
+      "bytes": 2897,
+      "sha256": "3ad34859fd76db5d13e7cb1e2269e59964dbf13e8d1d0e0ac1e0e7cdf9c490e7"
+    },
+    {
+      "path": "scripts/open_so101_joint_teleop.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "2f4f6ae9e760218570002375f19a3fa895207ac0",
+      "stored_bytes": 505,
+      "bytes": 517,
+      "sha256": "edce83f6fd42185d1fe912fdec8b49d60b259081c4c4b239ebc23cd1dafec911"
+    },
+    {
+      "path": "scripts/open_so101_named_pose.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "75a453af0fe958a6409fe5866549515c1591cf12",
+      "stored_bytes": 503,
+      "bytes": 515,
+      "sha256": "c789f00cb609f65c8dc68b9a7c6b0c809ddc80b56dfb67eb96482a23e9ebc9db"
+    },
+    {
+      "path": "scripts/open_so101_wrist_roll_teleop.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "5e3ed65087a8d39997939c75f30cc0089bbbae26",
+      "stored_bytes": 510,
+      "bytes": 522,
+      "sha256": "3ceb73b9bb06f13bf979f02f4084b0faf7cdefc26f368c19d9e8d57b955d37a3"
+    },
+    {
+      "path": "scripts/run_amr_conversation_bridge.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "869b9392cdb6331723d54f1f0b3a24c0beed9a40",
+      "stored_bytes": 5402,
+      "bytes": 5563,
+      "sha256": "791105956237944eb8c17a3f08741776dfdac1e6a40992562350686d8ca531c9"
+    },
+    {
+      "path": "scripts/run_amr_voice_conversation_once.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "544eea1a72db154f33b01a12ecf593b86cf4e67a",
+      "stored_bytes": 6179,
+      "bytes": 6362,
+      "sha256": "c1cc745f9d2fab4ae96b08b5749a926d5c9f80ee099a85927fbd11594f6d18ac"
+    },
+    {
+      "path": "scripts/run_amr_voice_push_to_talk.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "0e62f2faea23aa57bc86cc295c34df08112874d1",
+      "stored_bytes": 3731,
+      "bytes": 3787,
+      "sha256": "9bdd61ae02eea6a3e432688119a9926466770ad639ee8e71b09631e740b654ed"
+    },
+    {
+      "path": "scripts/run_qwen_chat.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "a63c117491fbdf0721e97b327ff5acd79d235928",
+      "stored_bytes": 855,
+      "bytes": 882,
+      "sha256": "7b0b68bc1d98accef6a03e487c4e812fa775f7a84ca0fc9edded03773b87f65c"
+    },
+    {
+      "path": "scripts/setup_faster_whisper.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "119c72f3e8420cb531df54a1df2028ada7358784",
+      "stored_bytes": 746,
+      "bytes": 775,
+      "sha256": "e3f6f7449ef7adbbb7cc7e811d92e4f4d4a1d6516d60195f0e7b1a58346e2d4b"
+    },
+    {
+      "path": "scripts/setup_piper_runtime.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "f4f5f2c30c6a0b2ae3116fd4d391ae870c91427a",
+      "stored_bytes": 944,
+      "bytes": 974,
+      "sha256": "db7bee1b619994fa33f270a699574845f1a75c05e45d0211518596c0d0d0b61a"
+    },
+    {
+      "path": "scripts/setup_piper_voice.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "867a94aad687e14cd08e1c19910fba20e179fc24",
+      "stored_bytes": 1080,
+      "bytes": 1117,
+      "sha256": "6a732a3194ee2dcc3de880a15a9503c60ca48716f362b163e6005d740d4d4aa5"
+    },
+    {
+      "path": "scripts/setup_qwen_llama_cpp.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "2e70dd3afbc2f953688908d364107a61c3b2bd9e",
+      "stored_bytes": 806,
+      "bytes": 831,
+      "sha256": "07c585aefcb03b9911beebebec0c9b9632b19854a706d85863fb91b0c281d38a"
+    },
+    {
+      "path": "scripts/setup_whisper_cpp.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "0ea707836dda21370672a45f388869b4c8e8b8d9",
+      "stored_bytes": 1162,
+      "bytes": 1201,
+      "sha256": "db3d6435e6ac87e4b0ad7f483c9ca059fb5b57e7c9675a01a0bb3898fde22567"
+    },
+    {
+      "path": "scripts/so101_joint_teleop.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "ef7f426b832b0f04d58307f7119135a2f5e76a61",
+      "stored_bytes": 9324,
+      "bytes": 9605,
+      "sha256": "7f2797317d8caf5bd23a645c291fbb0f5620832b5e608781ed6154b55ad15939"
+    },
+    {
+      "path": "scripts/so101_named_pose.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "b6507015f3bd9b216c573aeb4bc2fde8b2ab8041",
+      "stored_bytes": 5091,
+      "bytes": 5233,
+      "sha256": "e54325fb623d336932ee51074dd159daca069adfe1f5bf5b057dbc0c2873bcb8"
+    },
+    {
+      "path": "scripts/so101_wrist_roll_teleop.py",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "2e44f2759c849a62fa7c1a5c7fcfab3fbd781bc4",
+      "stored_bytes": 6396,
+      "bytes": 6599,
+      "sha256": "36544fde5e550269ddb0d41ef5fbf83ffacd5ad401b556728c91a3e51c403996"
+    },
+    {
+      "path": "scripts/start_qwen_server.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "3512632b8f102f5528bc688961e7e7f874bcdf0c",
+      "stored_bytes": 1466,
+      "bytes": 1500,
+      "sha256": "129dfe7e9bb17181c67658e8d7fb03fab8583a16ea97f4da92ee1ec77c74d6b8"
+    },
+    {
+      "path": "scripts/stop_qwen_server.sh",
+      "mode": "100755",
+      "kind": "blob",
+      "blob": "5d0eb8a242b45060a5a460f45ef6c5afdd4613de",
+      "stored_bytes": 476,
+      "bytes": 487,
+      "sha256": "4d60fe8de4766480f9dc9759ceb192dc28749cce313b415dd11b71c010598a47"
+    }
+  ],
+  "excluded_tracked_count": 7,
+  "lfs_paths": []
+}
