@@ -1,15 +1,9 @@
-# Current AMR PCB projects
+# Current AMR PCB source
 
-Open the corresponding KiCad project:
+The latest saved routed main board is `PCB/_cost_implementation_20261104/working/AMR_Power_Safety_A.kicad_pro`. The dated parent directory is a current working project, not an obsolete backup. Its native board SHA-256 is `16c8762f832202b746ecf5ccd4e2363bc0c849039a039d4099624c0fdae56dbf`. Open this project in KiCad 10.
 
-- `AMR_Power_Safety_A/AMR_Power_Safety_A/AMR_Power_Safety_A.kicad_pro`: current main power/safety board.
-- `AMR_USB_Converter/USB_5V_Daughtercard_DRAFT.kicad_pro`: current USB daughtercard draft.
-- `AMR_Orin_Converter/Orin_12V_Daughtercard_DRAFT.kicad_pro`: current Orin daughtercard draft.
+`AMR_USB_Converter` and `AMR_Orin_Converter` contain the related current daughtercard drafts and referenced libraries. Retain this relative directory structure. All 97 native files in `docs/project/pcb_a_transfer_manifest_20261126.json` are verified against the original saved handoff blobs. Local symbols, footprints, schematic sheets, rules, model assets and their licenses are included.
 
-Current project schematics, board layouts, rules, local symbols, footprints and 3D models are retained byte-for-byte. Top-level engineering notes retain requirements, design decisions and outstanding holds. Historical source snapshots, backups, personal settings, caches, build tools and generated review artifacts are excluded. The legacy `AMR_pcb` project and distinct legacy Drive settings are intentionally omitted.
+Older `AMR_Power_Safety_A/AMR_Power_Safety_A` and legacy `AMR_pcb` source copies, historical review dumps, backups, caches and development tools are excluded. Existing historical commits remain available without rewriting history. Top-level engineering notes may contain historical links; recover omitted evidence from source handoff commit 7299c76f633c3a4585887e20a6eff3e21c9a2408.
 
-Some engineering notes reference historical evidence omitted from this working tree. Previously tracked evidence remains at commit 7299c76f633c3a4585887e20a6eff3e21c9a2408 on branch codex/laptop-handoff-20261126. This migration does not rewrite existing Git history.
-
-The current main project has existing KiCad 9 absolute standard-library paths and both KiCad 9 and 10 standard model variables. Install matching standard libraries or remap those paths in KiCad. All referenced local project libraries and models are retained.
-
-See `migration-2026-11-28/manifest.json` for source identities. Clone this repository outside Google Drive to resume PCB work. This is a storage migration, not an electrical or fabrication approval; current routing and hardware qualification holds remain.
+Two stock-library entries still use KiCad 9 Windows installation paths, and models reference both KICAD9_3DMODEL_DIR and KICAD10_3DMODEL_DIR. Install/remap the corresponding standard libraries in KiCad. Native files were not edited during migration. This is not an electrical, routing or manufacturing readiness approval. Clone outside Google Drive to resume work.
