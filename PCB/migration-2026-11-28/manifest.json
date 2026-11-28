@@ -787,20 +787,8 @@
       "bytes": 15333,
       "sha256": "b04ec9218bcd0a32220657a0a437dce89db3fd1a046459536e0ae6d4b412077f",
       "blob": "fe556b409335a56c1e3b666678d614d692c4e333"
-    },
-    {
-      "path": "PCB/audit-3d-models.cjs",
-      "bytes": 2110,
-      "sha256": "b52f381f614ee1e6498e475caa26e7e51cdf27af69f2e9aded32f547b2adac4f",
-      "blob": "539da1decdd650f537614be761c20ce60e281bdd"
-    },
-    {
-      "path": "PCB/calculate-routing-sizes.cjs",
-      "bytes": 2162,
-      "sha256": "92b4c13e879b469f516b7e8578d599c801e42c0044ac287ea2f30bb85d9952dd",
-      "blob": "dd16239228f5b4a16dfa89e18e70fbc3e444fe57"
     }
   ],
   "drive": [],
-  "scope": "Latest working PCB projects only. Older designs, backups, Drive snapshots and historical generated artifacts excluded by user request."
+  "scope": "Latest working PCB projects and engineering notes only; no older designs, backups, legacy Drive snapshots or exploratory helper tools."
 }
