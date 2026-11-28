@@ -6,10 +6,11 @@
       "path": "CAD/1 Assembly/AMR_assembly.iam",
       "mode": "100644",
       "kind": "blob",
-      "blob": "3fe53e18fcbc77e31f93b1d6a4296a43d21a7288",
-      "stored_bytes": 62338560,
+      "blob": "cbb54c7acfa1bd5f43d95e208b1f79b2dd7033f1",
+      "stored_bytes": 133,
       "bytes": 62338560,
-      "sha256": "3d8e29bccc3b73f35ca67f219e51a8080f8ce595a523f6cf3c6c7500d1a2c263"
+      "sha256": "3d8e29bccc3b73f35ca67f219e51a8080f8ce595a523f6cf3c6c7500d1a2c263",
+      "source_blob": "3fe53e18fcbc77e31f93b1d6a4296a43d21a7288"
     },
     {
       "path": "CAD/2 Sub-assembly/PCB enclosure.iam",
@@ -474,10 +475,11 @@
       "path": "CAD/4 Boughtouts/P3766-P3768SKU4-P3767ENVELOPE.stp",
       "mode": "100644",
       "kind": "blob",
-      "blob": "dba4aa64478440d99f5df02dfc46a3975991f811",
-      "stored_bytes": 74004141,
+      "blob": "d9c01a4941d3417d577ebd7b5d0c1e40b120188f",
+      "stored_bytes": 133,
       "bytes": 74004141,
-      "sha256": "02dafef626d5ac6ee029d1ead431d6096c27c7c51fef6b49d5189e1765fb9d2f"
+      "sha256": "02dafef626d5ac6ee029d1ead431d6096c27c7c51fef6b49d5189e1765fb9d2f",
+      "source_blob": "dba4aa64478440d99f5df02dfc46a3975991f811"
     },
     {
       "path": "CAD/4 Boughtouts/amass-xt60e1-m-1/AMASS-XT60E1-M-Male [New Versioin].jpg",
@@ -4496,6 +4498,8 @@
   ],
   "excluded_tracked_count": 48,
   "lfs_paths": [
-    "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM STL.STL"
+    "CAD/4 Boughtouts/logitech-c310-hd-webcam-2.snapshot.6/Logitech C310 HD WEB CAM STL.STL",
+    "CAD/1 Assembly/AMR_assembly.iam",
+    "CAD/4 Boughtouts/P3766-P3768SKU4-P3767ENVELOPE.stp"
   ]
 }

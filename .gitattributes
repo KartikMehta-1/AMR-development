@@ -24,3 +24,5 @@ sym-lib-table -text
 *.fcstd -text
 *.3mf -text
 *.igs -text
+"CAD/1 Assembly/AMR_assembly.iam" filter=lfs diff=lfs merge=lfs -text
+"CAD/4 Boughtouts/P3766-P3768SKU4-P3767ENVELOPE.stp" filter=lfs diff=lfs merge=lfs -text
