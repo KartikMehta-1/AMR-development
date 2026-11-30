@@ -16,6 +16,7 @@ Load context in this order for AMR work:
 
 1. `docs/agentic/the-amr-guy_fast_memory.md`
 2. `docs/agentic/the-amr-guy_context.md`
+   - For cross-machine continuation, also read `docs/agentic/context/hp_laptop_handoff_2026-11-30.md` (dated source locations, recovery blockers and setup steps).
 3. `docs/agentic/agent_tool_permissions.md`
 4. `docs/agentic/codebase_ownership.md`
 5. The relevant role contract under `docs/agentic/roles/`
