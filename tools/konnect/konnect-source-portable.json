@@ -1,0 +1,2178 @@
+{
+  "prepared": "2026-11-26",
+  "upstream": "https://github.com/mixelpixx/Konnect.git",
+  "base_commit": "6bbe3e4f890ba1d37c0e5d5f38ccd03d90958c9e",
+  "archive": "konnect-source-portable.zip",
+  "archive_sha256": "a03785635979ed7cded3a86926374ce9fa932756d1fdf43dc0f98c3940121631",
+  "untracked_authored_files": [
+    "LOCAL_CUSTOM_PAD_STAGING_FIX.md",
+    "LOCAL_IDENTITY_REPAIR.md",
+    "LOCAL_LIBRARY_METADATA_CLEANUP.md",
+    "crates/konnect-core/tests/fixtures/pcb_a_pack_entry_metadata_kicad10.README.md",
+    "crates/konnect-core/tests/fixtures/pcb_a_pack_entry_metadata_kicad10.kicad_sch",
+    "crates/konnect-core/tests/fixtures/ti_rdf0022a_makerland.README.md",
+    "crates/konnect-core/tests/fixtures/ti_rdf0022a_makerland_kicad10.kicad_mod"
+  ],
+  "excluded": [
+    ".git/",
+    ".test-state/",
+    "ignored build outputs"
+  ],
+  "files": [
+    {
+      "path": ".cargo/config.toml",
+      "bytes": 43,
+      "sha256": "df3e376eed90336463324efda55065f8309b010ed994c550e74d06d63870c10b"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 264,
+      "sha256": "4f6002bff52ddc3616e8fc142631b03866aafc807540aeed806b7dbf3da25a83"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 1221,
+      "sha256": "46944b2b711c7910360d7aa7bd40d0c08db0bc810373eab46207409953f9b37a"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "bytes": 1916,
+      "sha256": "c6bfc34e919ebb46f7ea20264a1953829c5d49173082a231ae6d01ad62eaf763"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 4471,
+      "sha256": "c3b82837c1bf40f44e894d15c03aa869539dbd49be1cbee3c6e42e2bb1cb0130"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 7659,
+      "sha256": "e6863b0a6c1cd158451fea2cf14185da3a3368fec746c6c906a0d3fe3703f93a"
+    },
+    {
+      "path": ".github/workflows/e2e-kicad.yml",
+      "bytes": 4370,
+      "sha256": "5199c5718b01083a633165cee7cb4a2146d7dadae43624e5f6ebeecd8ddd70ee"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "bytes": 10510,
+      "sha256": "86642b6d595ebe8fbd6ca56d580dba4d7e46d3ee37de78d115f4269aeccf4798"
+    },
+    {
+      "path": ".github/workflows/wontfix-review-window.yml",
+      "bytes": 4793,
+      "sha256": "ee965f77a295edaebda68f34f7628cfd9ab4e5f1f2b89c8d0684c62b0108f64a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 2582,
+      "sha256": "b2b98705acf128146d84706fd1192f6f4a66c53811a7cf43d7fc0edfb77ebd08"
+    },
+    {
+      "path": "COMMERCIAL.md",
+      "bytes": 2489,
+      "sha256": "275355c5dc5a93d034669b7bebcccc9a79bf92aa6f1a5d6d4988841494722bee"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 12455,
+      "sha256": "b9f1039025cff9bdc56256e22052f0b8d9dc9ce885b6fc813f11667112206603"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 136418,
+      "sha256": "518946667a76a6bbdb7c7f9082ddccc215c8bb3d512dc236c6364a7bc7cecb7c"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 3141,
+      "sha256": "2433c705fca3c4191220dd9de6228e9d57f9f893e2e213175e8016d034451f1f"
+    },
+    {
+      "path": "DEV.md",
+      "bytes": 35285,
+      "sha256": "dc6c9f29a051d301814ccdb805ab9aca1609d26ccba6181316373dbb52c154ee"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "bytes": 15212,
+      "sha256": "44cca2d8a542abedfee79b971fd50b8b490cefa84d451ecc5683134fc7fd17a2"
+    },
+    {
+      "path": "KiCAD-MCP-Server-rust.svg",
+      "bytes": 102115,
+      "sha256": "b12cc780a33d60bd22896eb43ff5971fc792df6bdedac83eb1a396325f819140"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35184,
+      "sha256": "e0eedba615d5cd1b986afb6c5b3a4b1ae33713e7e9dc74d19daec5e3221f9d2e"
+    },
+    {
+      "path": "LOCAL_CUSTOM_PAD_STAGING_FIX.md",
+      "bytes": 7142,
+      "sha256": "f1f716aafbee8ab1083c222c9c2a2c478692ec5c035af6470ac6620609f6b6ad"
+    },
+    {
+      "path": "LOCAL_IDENTITY_REPAIR.md",
+      "bytes": 7815,
+      "sha256": "8d7aea70a98b754a53ee7b4a36ee06a278373339e0f2c54843a20d1e60e590e6"
+    },
+    {
+      "path": "LOCAL_LIBRARY_METADATA_CLEANUP.md",
+      "bytes": 16972,
+      "sha256": "0b1051a00dbe23855e8002ac24fec0a7932d5b5fe9bdc6509546ae044866fdec"
+    },
+    {
+      "path": "README.md",
+      "bytes": 18139,
+      "sha256": "c86137d917d0c0bd1f32522b7ca5b027d3d1fdf2f4156804da0759277675b7c3"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 10786,
+      "sha256": "f63229991aa4899ed6954b5087cf483beee3004a7361bdef254d8b962ae5b1f5"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 2230,
+      "sha256": "6bb5fe954c3ba6edbd98e231f4ad4056c7fe17dd3c7eb53086c287a7fcc364c3"
+    },
+    {
+      "path": "crates/konnect-core/Cargo.toml",
+      "bytes": 1116,
+      "sha256": "b92e9f613a6fce2ea56b1c89ba74c4fadbc357d1b464121b2bd160d5d6ba4291"
+    },
+    {
+      "path": "crates/konnect-core/build.rs",
+      "bytes": 3144,
+      "sha256": "db63d7bc7254436dcee3b5968e5a3a31af8b6b47f149147328a951af8f7029be"
+    },
+    {
+      "path": "crates/konnect-core/src/config_resolution.rs",
+      "bytes": 7138,
+      "sha256": "11e49a38c49be65e3653ff70551ee620eece5c086f04d54d4b0167dc660ecf03"
+    },
+    {
+      "path": "crates/konnect-core/src/design_hash.rs",
+      "bytes": 7958,
+      "sha256": "8696977443cf9f2849ccfbf22de4bcbb28059c2b33decfeff56345f5a3695400"
+    },
+    {
+      "path": "crates/konnect-core/src/freerouting_mcp.rs",
+      "bytes": 36314,
+      "sha256": "c05ede691daebb148e3952689aa526e9ba2f45a6ab1e0f8230ecea132e803d69"
+    },
+    {
+      "path": "crates/konnect-core/src/gates.rs",
+      "bytes": 5152,
+      "sha256": "492b557b146be229cfeab7d44361f1a232b7a81168c301a4633b5f14b96ca520"
+    },
+    {
+      "path": "crates/konnect-core/src/guidance.rs",
+      "bytes": 779,
+      "sha256": "645a6f5dea896cbc9174a97c5e48e28f7c0a064eb14ef1a878f0c333a2d7048e"
+    },
+    {
+      "path": "crates/konnect-core/src/kicad_install.rs",
+      "bytes": 13995,
+      "sha256": "fb52df952e32b444278f5dfa02ddaeea9dc6c25be836e2c2606575fb6fcc5c36"
+    },
+    {
+      "path": "crates/konnect-core/src/lib.rs",
+      "bytes": 401,
+      "sha256": "52376de062d7d52e4fc00861152c97ff55ffbe5e15d0fa1eaa3603ec009ec363"
+    },
+    {
+      "path": "crates/konnect-core/src/mcp/error.rs",
+      "bytes": 14899,
+      "sha256": "352b72aa432f7549a51d64aa9ed6eb79605b813c7879dd86b93ea4b6658daa28"
+    },
+    {
+      "path": "crates/konnect-core/src/mcp/handler.rs",
+      "bytes": 119716,
+      "sha256": "7b2b02964acc2191e8d3e15eee5d575db90ac63a1674d326a8bede4fd2875c65"
+    },
+    {
+      "path": "crates/konnect-core/src/mcp/mod.rs",
+      "bytes": 70,
+      "sha256": "017de21919411aa214da6ad8e47b3448643a3ff176af3fa15f9fa47bbad5e565"
+    },
+    {
+      "path": "crates/konnect-core/src/mcp/protocol.rs",
+      "bytes": 7773,
+      "sha256": "99c857f86776caa3ccd50cc3f9718aee90690ecd45514835107a8d022fd35f44"
+    },
+    {
+      "path": "crates/konnect-core/src/mcp/server.rs",
+      "bytes": 905,
+      "sha256": "5e2acf745b277cb977cbffcc940e7d8c1b51f16662ced265ab5f91d962565d9c"
+    },
+    {
+      "path": "crates/konnect-core/src/native_specctra_bridge.rs",
+      "bytes": 14086,
+      "sha256": "06aaf1e5acf39c2e1c403b7fd85210c1db9f47d1ce0e86a755ed843c503e9914"
+    },
+    {
+      "path": "crates/konnect-core/src/observability.rs",
+      "bytes": 16306,
+      "sha256": "47dae08d3ee83a6ee76fb8f2d311c9161b55eaddea74f87272e0beacbd80435d"
+    },
+    {
+      "path": "crates/konnect-core/src/outcome.rs",
+      "bytes": 8837,
+      "sha256": "6304debfb2690b6b08cca792042d9e56cfde59c15c03961edee82e55777f13d0"
+    },
+    {
+      "path": "crates/konnect-core/src/router/meta_tools.rs",
+      "bytes": 38400,
+      "sha256": "372e90284202d10a500612a115688a3aff6b62ce86f8c0a489a8ffbc7653406b"
+    },
+    {
+      "path": "crates/konnect-core/src/router/mod.rs",
+      "bytes": 15817,
+      "sha256": "f9deb6a38cda6c9d4ce6c3f3540f3e1a1d941c3e4794453fb33c0136421749bd"
+    },
+    {
+      "path": "crates/konnect-core/src/router/registry.rs",
+      "bytes": 7801,
+      "sha256": "6997ccf9f236aa11295e9181bb2fa8aedf44a11cbb4cd0e0a7d1f48f514a09d7"
+    },
+    {
+      "path": "crates/konnect-core/src/runtime_info.rs",
+      "bytes": 16638,
+      "sha256": "3c3b794c883142a10209a780d979df9504bcbe47b3a9f3c539fdcf5573df2190"
+    },
+    {
+      "path": "crates/konnect-core/src/specctra.rs",
+      "bytes": 70842,
+      "sha256": "01e048852b59eaacd4524f4cb887cc0f80ee955e0f73b38991c696212132b37f"
+    },
+    {
+      "path": "crates/konnect-core/src/specctra_ses.rs",
+      "bytes": 38965,
+      "sha256": "f11139452af42b7f5c75bff8f2eb498ea8c91ce0b4e04b649c2e96bc480ed48f"
+    },
+    {
+      "path": "crates/konnect-core/src/test_support.rs",
+      "bytes": 7062,
+      "sha256": "9b879d3ad755df112c013f150d35f250be0678dbaf6337c1030cd39e4dfc0a3d"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/board_session.rs",
+      "bytes": 3151,
+      "sha256": "0bf5ee43322ac809df3721df05657396576da94d8d30bc166e1796f070d5be9c"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/board_source.rs",
+      "bytes": 19171,
+      "sha256": "705205c397259cd155d2004aacaf371ae08af85fc012831ee046a080622fe10a"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/board_source_contract_tests.rs",
+      "bytes": 41324,
+      "sha256": "98375ea2b9ea16ef597aeeab052775bd79336f138da0f7a0167a91ff7056dc55"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/board_stackup.rs",
+      "bytes": 54819,
+      "sha256": "97d6d68cc780f73d0ef8044060205ef26b0204ba4d44c5c29835b08d3ee48267"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/cli.rs",
+      "bytes": 153479,
+      "sha256": "9e50a41ead18f7777f179aac86fae7fdb2cf324daa83a842c1b4d8a1d0d0fe68"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/config.rs",
+      "bytes": 49014,
+      "sha256": "3778d2ae366355d5dee9eb99e42175eaa00621edf7e06215ae86b9821f293000"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/cross_probe.rs",
+      "bytes": 19757,
+      "sha256": "8b832d9a1a4d46123d52de1cfbcc034bcc17900aedde556af697135ca7eb1aba"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/design_review.rs",
+      "bytes": 116224,
+      "sha256": "fe4f1c3740924e8ef30670e3d4b2e5bc1e91548d48789b48935055fe43d436c4"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/drc.rs",
+      "bytes": 38052,
+      "sha256": "97524a9ffb205c67348b18ae8bd1c8a6386806fea471135aa49363c84de62a12"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/editor_navigation.rs",
+      "bytes": 71018,
+      "sha256": "ea2270f75b88f71735da2e069a94a0672de61f77a6e2eec6f529773856b70197"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/footprint_graphics.rs",
+      "bytes": 62830,
+      "sha256": "4da49fb11741cc45ecbc8e54743fe6c76e37a19ba11a285ffb2c94ecaa34c765"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/footprint_metadata.rs",
+      "bytes": 23561,
+      "sha256": "ffe44341f7b440e3308ee4a934fdee6fb647c1d464771862566f7b2370daf0aa"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/footprint_models.rs",
+      "bytes": 25294,
+      "sha256": "1586def374a95bbffc9bf2b43a425d1b605f9ebea2d24cba924708b4e5aa6d9e"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/integration.rs",
+      "bytes": 91649,
+      "sha256": "f016003998e20c48fd1bee33d233f4bd9cbe7978c987b02b4e1fc661a0430211"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/jlcpcb_cpl_corrections_v1.json",
+      "bytes": 558,
+      "sha256": "350c1e2b7a7014319112e80f3bdef6b3bbc081e50b767fd2ca09ca7396858c2a"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/jlcpcb_midpoints.rs",
+      "bytes": 27675,
+      "sha256": "936b3c4961f80b972b04c6454c7bb7fa6cf0b1722eb2eac070ffddb002036bc0"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/library.rs",
+      "bytes": 412437,
+      "sha256": "33b9d7f9a1945200b2b9af427a83006df3743262b69e6c19521654a5de055e23"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/live_board.rs",
+      "bytes": 11212,
+      "sha256": "f1c6dfb667d1893a9ac1590f6827528232a238b2614606dc5b2017aa7a8e795a"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/manufacturing.rs",
+      "bytes": 93795,
+      "sha256": "b7f43e9ff0d1e3e611fc15d11c171f6abf81dfa3b8217d3220b707ab95985729"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/mod.rs",
+      "bytes": 120199,
+      "sha256": "27563fff75083ac4eafad934b2f825652695e2212a196d13a95893046fdeb73f"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/navigation_target.rs",
+      "bytes": 24141,
+      "sha256": "94c4bc3fb71e1324d18e4ef9a8cef281a3fa5d2b8758a8f814e7dad409bd399b"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/pcb_board.rs",
+      "bytes": 227852,
+      "sha256": "e4b88c3beb218e479fad9ceeb8c21486fb8472f86c12ebad3e0df5307249c46a"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/pcb_components.rs",
+      "bytes": 310838,
+      "sha256": "d77aaf0a4f4cde995757739750c1bcdd94063ca0ebcbb73b8cc57e0b4bf1b90b"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/pcb_export.rs",
+      "bytes": 61290,
+      "sha256": "b90e5b148fc471cb983b0986db16de3976177cc8dae3571d7d5780d5869668ed"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/pcb_footprint_update.rs",
+      "bytes": 175372,
+      "sha256": "d7c8fa8610f1c5d8d5ec68029149a79a4679f65a2a1d255926c4c5a229e5f0db"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/pcb_routing.rs",
+      "bytes": 148883,
+      "sha256": "85c592cbe680c0a6982934d1fdb13ad1036dcf711013961491330a289c8b8921"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/pcb_sync.rs",
+      "bytes": 288806,
+      "sha256": "3d29eb35cb26f5dd8d8059af5715b2dcba10279f406f84c94313a4c0a8e001c0"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/placed_footprint_models.rs",
+      "bytes": 16690,
+      "sha256": "84c7f743cc5afbb57b1aebb652b977e7d1982fdc1abe8679d7232d4716f1b8c7"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/placement.rs",
+      "bytes": 201767,
+      "sha256": "94d7c9c43b9be193504d531ee694af03ec10c1e3bcf30ac2f6ff6c5b03acc894"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/placement/plan_status.rs",
+      "bytes": 2510,
+      "sha256": "5f2af2266d2fe860c313bd2b896863c8875ed6458382ad35f0c4026ba8489695"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/project.rs",
+      "bytes": 65290,
+      "sha256": "c9c57c1602029b343e813780b77bffa96f281c8bd2e466e28da3ee1484a187c4"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_analysis.rs",
+      "bytes": 85551,
+      "sha256": "5a40691dd0600d072f0082c01abfb5ad3d944271c15b8b6f555badf4e7839b63"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_annotate.rs",
+      "bytes": 89521,
+      "sha256": "21d17f9b0581712627c22e09e2aaf58e59d72d58c50989601de87e73c307300b"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_batch.rs",
+      "bytes": 186781,
+      "sha256": "459ad13af8ce2f39cb9782509ca10f7ba839e7f8a316147a99c3798c4a86c23f"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_bus.rs",
+      "bytes": 23601,
+      "sha256": "c4663296028a48826751d14ed3c74ea0e720333a54386376b7865b5b0f569c8f"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_components.rs",
+      "bytes": 367596,
+      "sha256": "e1a396fea66069e2731fd7a6168a2de3fa4de2e7719be5d135dce4e133fb1833"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_connectivity.rs",
+      "bytes": 59158,
+      "sha256": "39268ebc3bae188b8eab6f2f6bca338d71f8209e4bdb7243782fbaf1647504b9"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_export.rs",
+      "bytes": 79742,
+      "sha256": "4bfc6e75e3fb1796cd0e76f3de31d7803ada9581f49cb2642eeba851a66c7f63"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_hierarchy.rs",
+      "bytes": 201292,
+      "sha256": "aba3067d015c3d302435883ebe8aeb8089e233e5936b17d8889a77edbff627e4"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/sch_wiring.rs",
+      "bytes": 193600,
+      "sha256": "3b47053fa9a9fce604a1c4ca32d237642c87a32c19b8d6e05875af110f70e31f"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/schematic_builder.rs",
+      "bytes": 24036,
+      "sha256": "ebb30cb74c952441212e72a23ca8171c07c895fa9c68b201157e721d8ad0b972"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/schematic_placement_tests.rs",
+      "bytes": 51263,
+      "sha256": "5a0245be5e0b1b1bc678cb64b38a967a7df41aeeb2abeb3c2c76332fd9d0ea16"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/svg_import.rs",
+      "bytes": 13356,
+      "sha256": "96b0f79dfb39ac441df1790bb758ec9242072406f447727b87ada2f7a5766223"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/templates.rs",
+      "bytes": 38456,
+      "sha256": "db1072ad16c056b16ef7e27b467c248e5bfba71ac3443c58f2eb63ee6f3a75be"
+    },
+    {
+      "path": "crates/konnect-core/src/tools/verification.rs",
+      "bytes": 87223,
+      "sha256": "b3bc8ee1003dab0a1966db261719a813a5400bc11c233a7063e2af59e76267b5"
+    },
+    {
+      "path": "crates/konnect-core/tests/conformance_test.rs",
+      "bytes": 10779,
+      "sha256": "b68369b5f604808600d3a64e36c47ff04b69609dc42c50774c340f1a26e863aa"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/annotate_duplicates.README.md",
+      "bytes": 2018,
+      "sha256": "11c562bb6b58950cd830b21016aa835eb733ec69b22f1a4dfca371d735ab0867"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/annotate_duplicates.kicad_keep_existing.kicad_sch",
+      "bytes": 12006,
+      "sha256": "d1362b8858c6ed2a29b2dabe567a49f513ec591d91436adad57cd77f4ab0c52c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/annotate_duplicates.kicad_reset.kicad_sch",
+      "bytes": 12006,
+      "sha256": "ab38f8c0c87f8acee66c892c62d46fbf767b486fb4b59720cf3a098b40a67f4b"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/annotate_duplicates.kicad_sch",
+      "bytes": 11928,
+      "sha256": "18bfb0240c51cbc998305874212be39088532f53ca427b1b9fec3870d66c4bf6"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/batch_connect_facing_kicad10.README.md",
+      "bytes": 1964,
+      "sha256": "8e97e1678ea63a804dd0a436bdfbd29beac066995825d961e91ebbf6884a623c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/batch_connect_facing_kicad10.kicad_sch",
+      "bytes": 5025,
+      "sha256": "660ee186cc5b4e6faabab80465f3501b05ba95548b8d06f6d0984c9d3522d888"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/batch_connect_kicad10.README.md",
+      "bytes": 3619,
+      "sha256": "215e976aa861c16cd9cda615342e3287a0e720a5f072b06c8fc4548b8813144e"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/batch_connect_kicad10.kicad_sch",
+      "bytes": 11734,
+      "sha256": "882c6bb4652a2e167c592237c0301552611e347d461f7cb940074311b056ce1c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/board_only_footprint.ipc.README.md",
+      "bytes": 2589,
+      "sha256": "a21fec86b7fecc2df4951888bc24ae63e3da049e80e064e4fd5eb5021db3a84f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/board_only_footprint.ipc.bin",
+      "bytes": 1797,
+      "sha256": "8414ee3543f0a66974d1bfccfbad52f8d9988210583bd00c386b7e6d2a141d3f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/board_only_shared_reference.ipc.README.md",
+      "bytes": 4919,
+      "sha256": "c22f41b1cb4d0f0bbe365cfecd24b1b2febe154f74c7559e4c581703ff70fd85"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/board_only_shared_reference.ipc.bin",
+      "bytes": 2063,
+      "sha256": "043057c452014882d854c5d237e9f59799c29b1c5fbc2272b99f0e1eb1455f18"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/board_source_divergence_kicad10.README.md",
+      "bytes": 4144,
+      "sha256": "94060e5f7bd9e1f009f196878c778c1b8a07ee71032fcd0b1fb9710c7df55449"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/board_source_divergence_kicad10.kicad_pcb",
+      "bytes": 5138,
+      "sha256": "845e3021a55aa0a9ee95fc8407fe2c455a5a1cf292977c28ee6422e66be47f42"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/bus_connectivity_kicad10.README.md",
+      "bytes": 1074,
+      "sha256": "c4168a5c85f3b2d9670039c4b479bb1d8b2799d7afe2ded21cbdcf28b3246c85"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/bus_connectivity_kicad10.kicad_sch",
+      "bytes": 1271,
+      "sha256": "e463c8adbb39ba7c9ef024e0e061e5085844cb9d9402259c0fe2f5331aa0603b"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/c_0603_1608metric_kicad10.kicad_mod",
+      "bytes": 1928,
+      "sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/component_fields_kicad10.README.md",
+      "bytes": 1867,
+      "sha256": "6b5ff077ab4640e8268ba756d9f2e8667a3325f2fb17a0a65bdb0e30a56c1848"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/component_fields_kicad10.kicad_sch",
+      "bytes": 14930,
+      "sha256": "80d57b769749c8b9828be52a09ad947e7a0aa55715e404805f80b70d688d9f54"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/custom_pads_kicad10.README.md",
+      "bytes": 1802,
+      "sha256": "ccc6b3c5e00cbb55adb7cfcd5c756b0d1c7fd581ca72db02ac889228f572b43c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/custom_pads_texas_rje0020a_kicad10.kicad_mod",
+      "bytes": 10182,
+      "sha256": "e4aad731d0feb660e124b6dab43122d5c4f25a5d0ed5c4d9ce4e6dcc477a4e0c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/custom_pads_vqfn20_kicad10.kicad_mod",
+      "bytes": 10422,
+      "sha256": "2be5b256050d408f3d707c409194581fd448e2f255cbe672c463c80c87058a19"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/derived_lib_name.kicad_sch",
+      "bytes": 4982,
+      "sha256": "c1b73f8d8c81da80a009caad85513484753f6f7497e3b1145e4a9a8d3b89feee"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/drc_ownership_j1.README.md",
+      "bytes": 5268,
+      "sha256": "6a186e2131aa7b93847aba1f3af624c6844fe343af50d9fe3568174b96456ddc"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/drc_ownership_j1.drc.json",
+      "bytes": 6596,
+      "sha256": "54ef817f82132cc94d9352cac3164e9624c81962b700e960bc863c58a723cc0f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/drc_ownership_j1.kicad_pcb",
+      "bytes": 13608,
+      "sha256": "e885d30bb2f54d51abd3f0925e100a730c8352da8f7df101d66b15564b9373c3"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/drc_report_kicad10.json",
+      "bytes": 3192,
+      "sha256": "915b1ed2a0198aee5618a63e620cb374195e1c6a862dc052890b0c78b90629e4"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/ecc83_multiunit.kicad_sch",
+      "bytes": 55220,
+      "sha256": "8a2d0359a0f3e647378034d84ab72b09dd7aa42f8b1f5e7fa0ff28ae369beee9"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/erc_coordinate_scale.README.md",
+      "bytes": 8436,
+      "sha256": "4b4cbe452b1b5f4309b6275292592e5764a02a6e9a1b32458b7fe731799fb96f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/erc_coordinate_scale_kicad10_0_6.json",
+      "bytes": 8285,
+      "sha256": "47c968feb53c8b1b39da40894a18c325c36b2fd7e03ee86603fc043c4dc1439a"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/erc_coordinate_scale_kicad10_0_6.rpt",
+      "bytes": 1786,
+      "sha256": "8f7d0bcb716629fd927b28d96e9602596696e5c9a3e3eb16b3ce4c4c7195e441"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/erc_coordinate_scale_kicad10_0_7.json",
+      "bytes": 8266,
+      "sha256": "68e494eb4a420f08bbb6d367194cd5d464ded40ce95b7860334c0c32cd5cf473"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/erc_coordinate_scale_kicad10_0_7.rpt",
+      "bytes": 1786,
+      "sha256": "4d193a8402fa47a524b31885d0e894ff961e75d210fc4d74acf39460720599ab"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/erc_coordinate_scale_kicad10_branch.json",
+      "bytes": 8266,
+      "sha256": "b778a2d684403ba137d47d42b7136e2af46518a440be69a77a2f39d2cfc91c28"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/freerouting_issue269_minimal_v2_3_0.README.md",
+      "bytes": 513,
+      "sha256": "ba02efa4a7f06b2bb8c8896e7b539f051e7add689c8df35f81d72472dc05d5af"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/freerouting_issue269_minimal_v2_3_0.dsn",
+      "bytes": 2345,
+      "sha256": "b61e7ad17395af4af3549962c96d489479b579b59921a0b8e254f596073e4f22"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/freerouting_issue368_no_gui_v2_3_0.README.md",
+      "bytes": 588,
+      "sha256": "0badca5a8ab811a828e302d661e5380fc818208a81e4fc17663a85a549725084"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/freerouting_issue368_no_gui_v2_3_0.ses",
+      "bytes": 830,
+      "sha256": "9fc019fb963904e23c4008c568270c14daa844dd65accf1e4d103fd38caa38a1"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/issue_474_copper_zone_0.ipc.bin",
+      "bytes": 26354,
+      "sha256": "5f51b869a89e672a0305793bf5e985e94f9048b0cc981c5aa7b8741ab22820bd"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/issue_474_ipc.README.md",
+      "bytes": 1105,
+      "sha256": "585c477a3e24404316f8bcda1292d1dcea6d48e342ccc2b1c4231377cb59ff84"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/issue_474_r1.ipc.bin",
+      "bytes": 1253,
+      "sha256": "9695adad272918049217a38d90f2c8f47d085651df279e9bed276c21657eda34"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/issue_474_zone_0.ipc.bin",
+      "bytes": 184,
+      "sha256": "5c776472650e7493e0540fd0451aea3c7b0e9f8e6586cec12dd1b7b2d3593bda"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/jlcpcb_midpoints/README.md",
+      "bytes": 2236,
+      "sha256": "64d988ae69aa9385dda2e4969bf271169c2150e5aefaaeb58bac3195507deba8"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/jlcpcb_midpoints/boxes.pb",
+      "bytes": 1412,
+      "sha256": "250cd29a5249b9d6cd878924cec727bb13e7219fe319a472b76f3795a1051110"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/jlcpcb_midpoints/footprints.pb",
+      "bytes": 41581,
+      "sha256": "e36478a16640efd128622e57bf659d277fd5ea271811d24beeed527c0f78b314"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/jlcpcb_midpoints/midpoints.kicad_pcb",
+      "bytes": 41183,
+      "sha256": "f896411128742319375684cc9bf39f810baf27f74769f6d3b5720630ce3d04c5"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/junction_reconcile.kicad_sch",
+      "bytes": 6595,
+      "sha256": "a739c541855cc1d32e8620c96cc0fd0b05da62ce7e8eabde0f5487876149a204"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/junction_sheet_pin.kicad_sch",
+      "bytes": 4788,
+      "sha256": "4d32d55dfe123b19fb0d582044117de4dc0b4e7929cc26b5506b8d9792fed5b7"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/multichannel_channel_strip.kicad_sch",
+      "bytes": 286727,
+      "sha256": "95257d33bfc58daa696e6228d6a19f4b8aaebfdf5293e02c3e11f71d4fa6313d"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/multichannel_mixer.kicad_pro",
+      "bytes": 15916,
+      "sha256": "807c61189a57affdecbf94b59ce69559e3efb56abaad0ac638fdd1c27e64cb7c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/multichannel_mixer.kicad_sch",
+      "bytes": 180797,
+      "sha256": "95d79da90c27ca4600071da822b864603f1004751bf7e0e8fcfc3a2810f2a061"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/no_connect_carry_kicad10.README.md",
+      "bytes": 5411,
+      "sha256": "6dce7c21d533c98b9441284415e8866406f03ba90f7700d9db912ff434bc5d43"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/no_connect_carry_kicad10.kicad_sch",
+      "bytes": 8066,
+      "sha256": "4ba801ab650918aad767b8d4c8201eb57a80a4506fb398fe1e9e35d6e8c46503"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pad_zone_connect_first_none_kicad10.kicad_mod",
+      "bytes": 2420,
+      "sha256": "0e151812231fc5b5fc2104fa376049d5356aca0e32e66e81d974b0bc8ef83354"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pad_zone_connect_inherited_kicad10.kicad_mod",
+      "bytes": 2400,
+      "sha256": "2d79ad0db57fde3c6c4992173bc9730984af0bdd527a0552a15ebcd199881ff8"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pad_zone_connect_kicad10.README.md",
+      "bytes": 2113,
+      "sha256": "7161dd5cc6302d5f3122c8925653393f243804186322f569d4b3ef136ec4bb97"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pad_zone_connect_kicad10.kicad_mod",
+      "bytes": 2460,
+      "sha256": "07c8b7321230d7e6bd608d241bf45f5ac6c679eb6cd945f5e084346dff734185"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pad_zone_connect_thermal_kicad10.kicad_mod",
+      "bytes": 2460,
+      "sha256": "ea2c71bbbd3e20f9ebcdb579e6819ca67fbe3d61617a3d0a04fc7b47def87b6a"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pcb_a_pack_entry_metadata_kicad10.README.md",
+      "bytes": 1166,
+      "sha256": "9297e71bb7367914e9f1be04d26e0eb262fdc2e0a39b752ff0bc013ce957b2f5"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/pcb_a_pack_entry_metadata_kicad10.kicad_sch",
+      "bytes": 88645,
+      "sha256": "b4919e8cbd33a61267a42ad0445c9ad6315cfbfd45d2dee9b2e5db1c2ee898f0"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/positions_jlcpcb_issue518_kicad10.README.md",
+      "bytes": 657,
+      "sha256": "27eb7143f49842c1a8aec89e2a1fe71e521d33169c1d85221c8d1781a5de8896"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/positions_jlcpcb_issue518_kicad10.csv",
+      "bytes": 868,
+      "sha256": "e76c61e7d65a8d9d20a4254cb15f29d4821281e881eeb73c4c8f56c869cf409a"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/positions_pic_programmer_kicad10.README.md",
+      "bytes": 677,
+      "sha256": "ffbda0b366fa50848a01f545b0cdb551ec2dde949e2309661f3261f87266fe6b"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/positions_pic_programmer_kicad10.csv",
+      "bytes": 5517,
+      "sha256": "a17e541406b93c871370cd2675921966474267f1fa118962b6efa12672f5f803"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/power_rail.kicad_sch",
+      "bytes": 975,
+      "sha256": "272ce3538282f20917befa4d23e540269899931241c4fba18e04f5615f65d02a"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/power_symbol_on_pin.kicad_sch",
+      "bytes": 883,
+      "sha256": "380c72f6b3027fde5bfa2641323ac018336f9bc1ebb7cffb08c042735455b236"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/project_ownership/README.md",
+      "bytes": 1096,
+      "sha256": "c525b015d8aee736dcc1599f1139e0dce3b95c9d448f52d6534b02be9ef207a6"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/project_ownership/ampli_ht.kicad_sch",
+      "bytes": 103628,
+      "sha256": "4d0335e6b09bbdfe5de1766fc697c5e053652cd86aa8511aac6c335a21fa4514"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/project_ownership/complex_hierarchy.kicad_pro",
+      "bytes": 17609,
+      "sha256": "5fd37556fb32ca1e3ea1ed8376c4dd9a8e3929621c2976aa28c07b39e1842cd8"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/project_ownership/complex_hierarchy.kicad_sch",
+      "bytes": 61765,
+      "sha256": "67c637f279e1feb2aa9c02784ed3fd567c1d7d825a0aba7a24c699a6e258f88f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/reference_prefix_kicad10/Device.kicad_sym",
+      "bytes": 2106,
+      "sha256": "db1dd3eb60dbcc9e239d107e2d123ee253aefdd841186076e9df39444d4e11c7"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/reference_prefix_kicad10/README.md",
+      "bytes": 1408,
+      "sha256": "ebe1e0daaeb6bf02021cc249352c165ea9e58031b3fca1c65468c722b24c0504"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/reference_prefix_kicad10/power.kicad_sym",
+      "bytes": 1863,
+      "sha256": "5308c8c77530d5ba458ca658925119069cb6cb8ad6fbf424d88afb1fdb4e3ef1"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/rotate_fields_kicad10.README.md",
+      "bytes": 4915,
+      "sha256": "2f1cce56dd0f0a24de1df3079784eadcbd4721561e13e2a1f2f1dbe684080778"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/rotate_fields_kicad10.kicad_sch",
+      "bytes": 22564,
+      "sha256": "a4118f325e0228d830b5581dd2b716d17008f14f18a8c4b246ba9a33d412ae08"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/rotate_junctions_kicad10.README.md",
+      "bytes": 3771,
+      "sha256": "8b1733816206d0e5213c62a663c7d7dd76ac1990f65bff791c7f80d961f39dc0"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/rotate_junctions_kicad10.kicad_sch",
+      "bytes": 8794,
+      "sha256": "b92e78543a8ed869fe3a6712ad0a11ec730c17db732f2923f33f81fef10ed46c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/sheet_pin_edges/README.md",
+      "bytes": 1564,
+      "sha256": "e0757dca09b701cf336bf324f6b58c0d5897eadb8cbcb1617a27cc730c5ab1b2"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/sheet_pin_edges/child.kicad_sch",
+      "bytes": 5693,
+      "sha256": "8f464cfd78f0f63dacb583e220ed2a29f817f251051c13c40d4d0337ad5de45c"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/sheet_pin_edges/sheet_pin_edges.kicad_sch",
+      "bytes": 1401,
+      "sha256": "c8b6c1f821e725a88d9d167ef0f5f5bc9faaed5aea6d77e80a131148e87843e4"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/single_pin_nets.README.md",
+      "bytes": 3547,
+      "sha256": "5efb2eeccaf41d05225bcbd1667dfe78cab56a35c7953be96ac502ee68c89e3a"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/single_pin_nets.kicad_sch",
+      "bytes": 30209,
+      "sha256": "3f39db81fa25c6c575a48d54e87ad2bef8cf03ce6e6d7acb9870d473071f7409"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/single_pin_nets_child.kicad_sch",
+      "bytes": 10549,
+      "sha256": "4b2fa20600b6f00afe48743525ed40dbae5bf101f650d552725218cbaa1353ae"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/six_layer_power_planes_kicad10.README.md",
+      "bytes": 1522,
+      "sha256": "ebcd7786bb0fc9eb8b4eca9840b864b592d32d207e5a8a46c56568aa6a0c1a6f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/six_layer_power_planes_kicad10.kicad_pcb",
+      "bytes": 2666,
+      "sha256": "e076b5c51041eee53d22f7b3ab1473597fef140d692f10a32eb850e7e1027ab5"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/socket_kicad10.kicad_mod",
+      "bytes": 2623,
+      "sha256": "6ccf5d8a7b4b6b28a4fe23914031ff01c2ad8ec66d381363f60c1a94f58ceb16"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors.README.md",
+      "bytes": 1061,
+      "sha256": "59f6486f9d0a26dbf0bba60c951866c730cd3949af76c784c3b1bc0af8eb2d51"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors.kicad_pcb",
+      "bytes": 5245,
+      "sha256": "bc325fdd3f03d03ea4591b72e25b83b78444050b41786f5e1a8cffdec1721058"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors.native-kicad-10.dsn",
+      "bytes": 1452,
+      "sha256": "c550c714036074a0e38417f3349d9e61c73eff251e8458d5ab8c566ea54c5616"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors_locked.README.md",
+      "bytes": 1087,
+      "sha256": "a5639d4a59e2d898e906fc1fb4f8fbf0acc5bc91f4c1515bd393d530c2919eb3"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors_locked.freerouting-2.3.0.ses",
+      "bytes": 1190,
+      "sha256": "f31bda1c7dff45fd37d3244c76715aefed0bbcfde9940ebcbd8013fa91d5273d"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors_locked.kicad_pcb",
+      "bytes": 5571,
+      "sha256": "7b2e306b167d5af24107be975749370a2e1205f656241e30f2c70ce54c1ce30a"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors_locked.native-kicad-10.dsn",
+      "bytes": 1712,
+      "sha256": "68ca31a4ce26a930a29ae725622e71298622b5c9e02bd56840ede1cf684cefa6"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors_locked_arc.kicad_pcb",
+      "bytes": 5751,
+      "sha256": "3cffc165a4fb03755a84a2c7a44043cd0d797e6ec1fcc6c71da329a38e3bf634"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/specctra_two_resistors_locked_arc.native-kicad-10.dsn",
+      "bytes": 1791,
+      "sha256": "4e1b93020525b3de2ce9aab0ee5eb753af2d6f68001cad063d9c62ad0d1a32e2"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/structural_scans_kicad10.README.md",
+      "bytes": 1353,
+      "sha256": "cb044115d01b82f6755452703b347e8bf0500971b69ad75c66452a2090fd5eee"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/structural_scans_kicad10.kicad_sch",
+      "bytes": 7519,
+      "sha256": "869c646f06ed5ce0c3510a6baa22f19697ee7e0b26a701c268dd22f99adb55a0"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/test.kicad_pcb",
+      "bytes": 2218,
+      "sha256": "48d328f3a928ed49b6ee45ba074c10a5453222ba8c2e6912e0ef24954af73ccf"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/test.kicad_sch",
+      "bytes": 2144,
+      "sha256": "e01c5b583e33739775f58afc083fd05ecc2068070f51b9d92833b030d748cf37"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/ti_rdf0022a_makerland.README.md",
+      "bytes": 938,
+      "sha256": "d4fef7d4020f17efcce3f406a3782befddc38f5d1c8247374b7f80f32db62afd"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/ti_rdf0022a_makerland_kicad10.kicad_mod",
+      "bytes": 14852,
+      "sha256": "2c05b003169d8f8267cabc898fc02c4cdcf39eb48403cb0d6865f0c11b5fe7bf"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/trace_point_kicad10.README.md",
+      "bytes": 3347,
+      "sha256": "c1326bc72201a8d17cc0f60505c5b3771f73cbaddecf23631a78b6878d6fd9cf"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/trace_point_kicad10.kicad_sch",
+      "bytes": 15468,
+      "sha256": "aa0a18113e57c5aa4dfe872525353be01444b6fb31b3a074625eefe1d17a4e20"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/two_name_nets.README.md",
+      "bytes": 4987,
+      "sha256": "ac056028cc1894b5146b41b3cb03bcb10ca0e1356860dc01c0c931e2ad56538f"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/two_name_nets.kicad_sch",
+      "bytes": 50751,
+      "sha256": "f9022b1158c64385f3b137bb1dd48ea5e1614e7135ef72502d9812e0481f1aa9"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/unassigned_footprint.README.md",
+      "bytes": 1056,
+      "sha256": "29ce2e5246be8bce022e0fdeee7388da465f7983e5f608a159f58da903d3d4fb"
+    },
+    {
+      "path": "crates/konnect-core/tests/fixtures/unassigned_footprint.net",
+      "bytes": 5654,
+      "sha256": "4056557bf9fcb319bf1992d4dd9775012e3b16f1b3de5d33e74c615f80705e71"
+    },
+    {
+      "path": "crates/konnect-core/tests/integration_test.rs",
+      "bytes": 14278,
+      "sha256": "871e5f8006deed88b5f8efa3ed01da79caa0729a955edfa85400a869113ce5ec"
+    },
+    {
+      "path": "crates/konnect-ipc/Cargo.toml",
+      "bytes": 978,
+      "sha256": "10c40383681c81c959c676f4a92b46a2bdca0d05d4104f63554329a66f1e9c7d"
+    },
+    {
+      "path": "crates/konnect-ipc/build.rs",
+      "bytes": 4857,
+      "sha256": "b45c6771a5aa7ba04988d7a809bde7f4335f23a525ecafbace8cdf0b0a06bdd8"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/board/board.proto",
+      "bytes": 4443,
+      "sha256": "d387364240cad8a9fea5f112685c52eca83135d4d3a185a473293fb8f183b810"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/board/board_commands.proto",
+      "bytes": 14395,
+      "sha256": "df291c4714db24af27adc6aedefd69e5be4e2eb122718b8454da0ae4aa483c91"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/board/board_types.proto",
+      "bytes": 29647,
+      "sha256": "769ddaeb3bdcd4d395e91483360fdbffc7bfc49d65ad76e83a2e30266fb7446a"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/commands/base_commands.proto",
+      "bytes": 2734,
+      "sha256": "bdaa0394c14959a6605bbdc934544e2e41a5a64bca09380b2ce0ff643a7ce49c"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/commands/editor_commands.proto",
+      "bytes": 11854,
+      "sha256": "2d1690c0ba619b6f2782726f05182cdab09e120c977f4e5f9373f738c1249a2d"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/commands/project_commands.proto",
+      "bytes": 2671,
+      "sha256": "0f3cd108c4448198dc69fe4a6f05c04b9b17882eb9fc3598c95c95036bbc395a"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/envelope.proto",
+      "bytes": 3231,
+      "sha256": "e90be5d6a2724fa1ea14eb8b17a92f0145b26abd5e1714d3416794ad07ff4647"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/types/base_types.proto",
+      "bytes": 12376,
+      "sha256": "150271c030114e09f29b39e063f2cbaf2d46a4897cea398ff55f8937a6f25d10"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/types/enums.proto",
+      "bytes": 2963,
+      "sha256": "fa53c9fd194377a719d00068aaf8217e876ac3934e97b75fe4722714887be996"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/common/types/project_settings.proto",
+      "bytes": 3292,
+      "sha256": "3bc168233f0494b67377838d0510666eeb37188e11e6a120d2a3e1c1371dd66f"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/schematic/schematic_commands.proto",
+      "bytes": 890,
+      "sha256": "4b4201163ad02499e28086e1a5a185e8399fd7745d656420a99102d0079c303e"
+    },
+    {
+      "path": "crates/konnect-ipc/proto/schematic/schematic_types.proto",
+      "bytes": 2016,
+      "sha256": "3ed2bf81e8d80803f18dee7f8d19d00644c27a0062b69a08e87943b5556b4f48"
+    },
+    {
+      "path": "crates/konnect-ipc/src/builders.rs",
+      "bytes": 48033,
+      "sha256": "8fd01943d2595da4f4ecdd9919721d67baf37b25e897470c6eab6fb0c648200c"
+    },
+    {
+      "path": "crates/konnect-ipc/src/client.rs",
+      "bytes": 283654,
+      "sha256": "a6cfbaa7c1caa7d9d2b3bfd36822e18bea0227f2af12ee353790327b7ca08013"
+    },
+    {
+      "path": "crates/konnect-ipc/src/endpoint.rs",
+      "bytes": 1436,
+      "sha256": "62994a72cc7b9e7f59c27d35b3b7d68a8fd30d6b7a0442960e72c3f3ad9dd97a"
+    },
+    {
+      "path": "crates/konnect-ipc/src/gen.rs",
+      "bytes": 1056,
+      "sha256": "d2392bddcfc58e9e1d2bc51c765ca30f5455ad31aaff4c62333e4d22bc87bb4e"
+    },
+    {
+      "path": "crates/konnect-ipc/src/lib.rs",
+      "bytes": 502,
+      "sha256": "013961bd94413eabc78158c63753b2e879c808b70a0a9c7d4221b2e09e7f6304"
+    },
+    {
+      "path": "crates/konnect-ipc/src/socket.rs",
+      "bytes": 21014,
+      "sha256": "1a01093f4b71118863d24e4578bccadf7f9bb67c8330189e2c7ed7841f251e82"
+    },
+    {
+      "path": "crates/konnect-ipc/src/transform.rs",
+      "bytes": 20572,
+      "sha256": "0b8148c74085c192235d5e97c9e6fd2ba14bee96f3c572978430fc078bb3e57a"
+    },
+    {
+      "path": "crates/konnect-ipc/src/types.rs",
+      "bytes": 27617,
+      "sha256": "8eea2bb7b5cd3bdf834aad087fdbe84ed346d81613f7a1ae9d4ed31cffad550c"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/common/mod.rs",
+      "bytes": 3651,
+      "sha256": "4a92c80cfeb94abd1a2c333021ac9ad9b84890f5237530a7e91fb7a122fd8d99"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/fixtures/board_only_shared_reference.kicad_pcb",
+      "bytes": 6264,
+      "sha256": "92960ea93c1ae2dcc183450141a04d7ac6001bc856c0e2bf69a6aec2a3c34bf4"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/fixtures/four_layer_stackup_kicad10.README.md",
+      "bytes": 3111,
+      "sha256": "1d6942b8b050d305c5c891d6a2ef4cda75b7bb258586c37bad54fdab0789ab68"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/fixtures/four_layer_stackup_kicad10.ipc.bin",
+      "bytes": 510,
+      "sha256": "72eff21ff72bae92d6e3a36927a1e1ddab35e02179d505a72ea9a8596049c763"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/fixtures/four_layer_stackup_kicad10.kicad_pcb",
+      "bytes": 3277,
+      "sha256": "308f2755808cd9b3aea50ce13ce55e3d10db15c95d5ab2edeac6248d35aba4c3"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/fixtures/live_ipc.kicad_pcb",
+      "bytes": 13624,
+      "sha256": "f417078eca94d14e30b15579aa16e218f23c361f2301f808253080d8d349b5ed"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/flip_footprint_test.rs",
+      "bytes": 32499,
+      "sha256": "7857dc64910d98aa5694615f87938c6025874588f96483263431b4d9771b702d"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/footprint_transform_test.rs",
+      "bytes": 25486,
+      "sha256": "ecf957efc696af1993b45a4c55bed706fc6f3f53df446af35c30767e03b816eb"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/live_kicad_test.rs",
+      "bytes": 52882,
+      "sha256": "c1d7b4195df51a7e7de291500d61c9357ff91848df698c33045c8b9353f577f0"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/mock_server_test.rs",
+      "bytes": 125559,
+      "sha256": "f91be82901687538de7ab2d755be2bf25662dcb7c6fb4d2019879e482bdf41b8"
+    },
+    {
+      "path": "crates/konnect-ipc/tests/unreachable_reasons.rs",
+      "bytes": 8409,
+      "sha256": "626396cd76b2923b2a40e14a636c5cfb148773dd1bce4366c33efbac50650ef3"
+    },
+    {
+      "path": "crates/konnect-render/Cargo.toml",
+      "bytes": 411,
+      "sha256": "9a7107c30a677f01528bcc2a39be99baf8c99aaf15523c50c367c07b5127a025"
+    },
+    {
+      "path": "crates/konnect-render/src/lib.rs",
+      "bytes": 11442,
+      "sha256": "57cb32a61b3c005455540fd2876a38e87212a6b52700f09d956067cefcf641e7"
+    },
+    {
+      "path": "crates/konnect-render/tests/fixtures/placement_fixture.svg",
+      "bytes": 131773,
+      "sha256": "660236bc0e66cedfaaea6a887669fb73a8fdb64ae4733e0e973c2538ed303c6f"
+    },
+    {
+      "path": "crates/konnect-render/tests/kicad_svg_test.rs",
+      "bytes": 1293,
+      "sha256": "e72d940ed89d412bb50e3df1c2435ef1841906f39f2d115a0d185de2640b370f"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/Cargo.toml",
+      "bytes": 468,
+      "sha256": "1edb2f5e50a7ad086ab500f7379b3b4fb1ae2c1d8056d194e75ca612186e73c5"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/error.rs",
+      "bytes": 618,
+      "sha256": "a2a7c0a3a768ca6b086fe034c2aced14cdd0be2add7559dfc5003f2d4c6a4851"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/lib.rs",
+      "bytes": 602,
+      "sha256": "a6af43163966a8c7bb17f56cfb4f790ab7d01f9a6665266121c7aa2308739487"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/library.rs",
+      "bytes": 45677,
+      "sha256": "6528f396a5eb9298c54343c32eb57cb6524e5e16709e7fb4d51d7dc7376a2b65"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/schematic/label.rs",
+      "bytes": 12282,
+      "sha256": "e0aeea6a07de467e6bbdee1cbcd3570427ab378dd59965c5cabfdf7808467dcf"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/schematic/misc.rs",
+      "bytes": 4640,
+      "sha256": "5db02fc3391bdaf37c2b349b0cc221b2714d44d6a3af7c4b4a04c3a196ed9e94"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/schematic/mod.rs",
+      "bytes": 25104,
+      "sha256": "0fbeff3f1775001ce491e21cae67afa5bd3b0cb2e351b63dd39323ef55995df7"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/schematic/sheet.rs",
+      "bytes": 24687,
+      "sha256": "4a5b85160c7507fbaa0627825c9609eefb1e012c61b6be16e7d78e72d138b1c8"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/schematic/symbol.rs",
+      "bytes": 25441,
+      "sha256": "857ea5eb1c305dacaa0576b407163fcf5ecf4cb7ae30311b47bdb99dd7c2620b"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/schematic/wire.rs",
+      "bytes": 5462,
+      "sha256": "d98510495619eb7199a5625c14450d3c8b0f1b8f1fba5c327a1c5560420dc254"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/sexp/mod.rs",
+      "bytes": 3558,
+      "sha256": "168f6c43f14d3ad278dee2fc7c6871198b8303d2b6433d4e46f1ecf0993152ff"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/sexp/parser.rs",
+      "bytes": 3129,
+      "sha256": "ec9583912251edb53a8053aed767b26801e5e5dfee0b3353ffd0d727bea30905"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/sexp/writer.rs",
+      "bytes": 4537,
+      "sha256": "f3316506c96648e758a5eff3bf6e06e03fef7b162958c1eed9ed6a8a87263ca8"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/src/types.rs",
+      "bytes": 4729,
+      "sha256": "f7db60172acd84978ccceed942adc2aeb7df638f04422be5450a363ad35c1997"
+    },
+    {
+      "path": "crates/konnect-schematic-editor/tests/integration.rs",
+      "bytes": 26179,
+      "sha256": "f5fb795e1e7353933ba26622fbf02e736c9aa2a9626d1f894586916d2a1ae322"
+    },
+    {
+      "path": "crates/konnect-sexp/Cargo.toml",
+      "bytes": 485,
+      "sha256": "83404d4f71a2d07b56f1f33af34d20d31232120bbbfc0e9a593ee55c4914cfa3"
+    },
+    {
+      "path": "crates/konnect-sexp/src/board.rs",
+      "bytes": 90976,
+      "sha256": "04b74bbcf49ea9204a4e8184954fecd442861246d200a2a4a6c1eebb05d28395"
+    },
+    {
+      "path": "crates/konnect-sexp/src/command.rs",
+      "bytes": 58824,
+      "sha256": "f5c4ea365d2639d9479b24ce966206532d7fb2dbcb646e06ed4f05a673362ee0"
+    },
+    {
+      "path": "crates/konnect-sexp/src/error.rs",
+      "bytes": 2021,
+      "sha256": "70dd7a695527ca44fe28bcc850f097901e601e90e8a51a8c510846f28bd078ea"
+    },
+    {
+      "path": "crates/konnect-sexp/src/geometry.rs",
+      "bytes": 29159,
+      "sha256": "db3ada058d8ed2cf05180cb7544bb891c96b20b6186eb46e1ea7ea6037a32f88"
+    },
+    {
+      "path": "crates/konnect-sexp/src/layers.rs",
+      "bytes": 10733,
+      "sha256": "111e22062f93d379a13cb9186c5affd528313d66d14aa8f29f34e932c85bdd0a"
+    },
+    {
+      "path": "crates/konnect-sexp/src/lib.rs",
+      "bytes": 942,
+      "sha256": "154b1597d6f29c8aadd352eddbc8a670cbff422dee4ede9fc33339b3611df628"
+    },
+    {
+      "path": "crates/konnect-sexp/src/net.rs",
+      "bytes": 13757,
+      "sha256": "7640d946fcfa2d3d56466118017d65de5a1c219ef9d453c0fabe46209804da73"
+    },
+    {
+      "path": "crates/konnect-sexp/src/parser.rs",
+      "bytes": 9402,
+      "sha256": "f5fa553a4a98cd6c2cfba347a5c3c039f0b20ff0d27f9e834bf159e65bf14cbd"
+    },
+    {
+      "path": "crates/konnect-sexp/src/schematic.rs",
+      "bytes": 66259,
+      "sha256": "6c1b96fbc76ae888eafc2c5017dd0fd5f6e6c979b300b5fff1b7d2942cbef417"
+    },
+    {
+      "path": "crates/konnect-sexp/src/transaction.rs",
+      "bytes": 50842,
+      "sha256": "f88b138418459de6b5fd06b032ae14598c10202dd6d98d1b10ee934a786baad4"
+    },
+    {
+      "path": "crates/konnect-sexp/src/writer.rs",
+      "bytes": 66145,
+      "sha256": "f1913174e6dc2bd6217fb00ce9e32c467c02b6ee5477c3f9957da2a5a2659f15"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/board_fixtures.rs",
+      "bytes": 39021,
+      "sha256": "41c8e7bb873af1f1393e08fe2ce4d37e82125b7c4c9b7acfb12ee05f61b565d0"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/RoyalBlue54L-NFC-Antenna.kicad_pcb",
+      "bytes": 150996,
+      "sha256": "93b36325256f10a1bcd2e023d4ed47edecf3c38ce2a1ee99111dd839f763dab2"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/ecc83-pp.kicad_pcb",
+      "bytes": 165034,
+      "sha256": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/gr_poly_outline.README.md",
+      "bytes": 1849,
+      "sha256": "34ffc75ecaf5daf4d8eca24cc37e1beefe4ab75225a13709bc0addf9c315438e"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/gr_poly_outline.kicad_pcb",
+      "bytes": 2431,
+      "sha256": "92c849c90a2c57293c75605d92b60275e617c552c6b395ccc68ba2d10c455f07"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/kicad10_repaired_hierarchy.kicad_sch",
+      "bytes": 984,
+      "sha256": "a9661469d132141f691e53f20c72859c12205255a53a360942956084b838352a"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/pic_programmer.kicad_pcb",
+      "bytes": 664680,
+      "sha256": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/placement/README.md",
+      "bytes": 1099,
+      "sha256": "1fe5f2eabcef36b32a75590e4b140e4e8ff37f0ad2a86bc211c1857725308ec1"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/placement/placement_fixture.kicad_pcb",
+      "bytes": 36055,
+      "sha256": "e515084f88f593e4469d88eb1e75b7139f4f41e803f58f9761f6c7b9be51aea8"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/placement/placement_fixture.kicad_pro",
+      "bytes": 9110,
+      "sha256": "3518fa6ef727bc8b51076e7de9147951eaa8237db35196cd7e604b3337ef26e1"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/placement/placement_fixture.kicad_sch",
+      "bytes": 27199,
+      "sha256": "e60e60ada8c8a6c62a1ba9ea456dce4921404c68d7e61b5b24cd07c64bc38fc7"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/variants/README.md",
+      "bytes": 3196,
+      "sha256": "7fe838489ce4f46a340866ae65e2ba07ef74f3091d4689120e18cc94dbbe1ef1"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/variants/bom_default.golden.csv",
+      "bytes": 192,
+      "sha256": "0e9b7e00c23df5bc81e400aa60a8973546ba1d8039a573316d5f74b2ff23a62d"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/variants/bom_lite.golden.csv",
+      "bytes": 194,
+      "sha256": "9721283d0f08e8c56af487c63ba31121611a9370f436d0be5c65ce70a2f80715"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/variants/ecc83-pp.kicad_pro",
+      "bytes": 15555,
+      "sha256": "f731cb1c651ba2fccad0e3affc278083c9a44bf32981c0855d69a010e3dc1381"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/variants/ecc83-pp.kicad_sch",
+      "bytes": 58859,
+      "sha256": "20fad856237d16aabf6a9246898ad9478b02ff13fdb2023c18e168602738f802"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/zone_outline_elements.README.md",
+      "bytes": 1486,
+      "sha256": "23aa2f8e7a560570fbb0d5bfa167f86f7ecd8b216b5f2ed236374e43e5539533"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/fixtures/zone_outline_elements.kicad_pcb",
+      "bytes": 4848,
+      "sha256": "c4ac6477bc9b13076d6e98f80be0b4bc57e08f11c73c1920e1ec80be967c83e4"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/proptest_parser.rs",
+      "bytes": 9934,
+      "sha256": "a0dff6c23e78be897f176320f5d9bcc1b0f559255b20e755f9247ff1f1f72747"
+    },
+    {
+      "path": "crates/konnect-sexp/tests/variant_fixture_test.rs",
+      "bytes": 4181,
+      "sha256": "09111b584bbe55d8e7527c735b3921d43c47da1b33a8881fdd3b7dc7f4ba0066"
+    },
+    {
+      "path": "crates/konnect-vcs/Cargo.toml",
+      "bytes": 351,
+      "sha256": "4b5366b9079b19488d89520699b928a43a52618873eeac2dcd263f0c805f4f41"
+    },
+    {
+      "path": "crates/konnect-vcs/src/lib.rs",
+      "bytes": 3182,
+      "sha256": "a45efd742fd372e9487bb3598e1c46a753b565d9b378147f42ce6c065694bfce"
+    },
+    {
+      "path": "crates/konnect/Cargo.toml",
+      "bytes": 920,
+      "sha256": "3fe4ce0e807caae0157dad1ee2fbca673f49fe5949fd3061bf0098abd8784219"
+    },
+    {
+      "path": "crates/konnect/assets/agents/kicad-design-review-agent.md",
+      "bytes": 4269,
+      "sha256": "da9400bcae56f4503701969f5621c5660f7dedfb4a9e7ef03717b187c4a086b1"
+    },
+    {
+      "path": "crates/konnect/assets/agents/kicad-schematic-build-agent.md",
+      "bytes": 5672,
+      "sha256": "8132cf87981553612685767a6ffbed11e8f089ad3d3659b4eaa341efb597759d"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-library/SKILL.md",
+      "bytes": 20998,
+      "sha256": "e44654b841a3518987ced82f1059ef39ef5bbf753a7d148bd3481d6d20184808"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-manufacture/SKILL.md",
+      "bytes": 9078,
+      "sha256": "560bee138d58f99ab6b2e7e70b623f7cd5617f8216db9c0233e13367afcbe377"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-manufacture/references/gerber-layers.md",
+      "bytes": 2482,
+      "sha256": "68522cbcca3d2ecac7a1b8d48b7035805c37ebe24260fe020dfec7f651b97a5a"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-manufacture/references/jlcpcb-rules.md",
+      "bytes": 3663,
+      "sha256": "a020844a69768ee69f02d1cdd2847d3bb86d5cab6352c30d49eeac46bf8226e3"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-pcb/SKILL.md",
+      "bytes": 22916,
+      "sha256": "3d96f63c2b49dd56967cc3b9d5bc788e0a1536fa72ffdd5c3c5d6a3e1bfdd4e8"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-pcb/references/design-rules.md",
+      "bytes": 2302,
+      "sha256": "54b330c182c69e7c1255f643308c7c0671392bc0262aed6b5cbce763218efb35"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-pcb/references/layer-reference.md",
+      "bytes": 2630,
+      "sha256": "1bacf7c17bc732f903ef9c35743da5e845b1c17740d20bc57b53f8893355aa4b"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-pcb/references/trace-width-table.md",
+      "bytes": 3022,
+      "sha256": "58f2dfbaf916c898494708374010cb7c93e34fccff3eea1eccf3aa66d81c6432"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-review/SKILL.md",
+      "bytes": 13207,
+      "sha256": "e1c78b4eccb96c5f4404062a3749bea1a72753af7e23dc79812abd8004347536"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-review/references/design-checklist.md",
+      "bytes": 3232,
+      "sha256": "b62292e2cd2a97d13bdf1873acb1605f54859cdd3b3f57bd4907b38a1fd4a1ad"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-review/references/error-taxonomy.md",
+      "bytes": 3027,
+      "sha256": "173e00deaba499f6babaadaef00816be4c8b46114d998b9659a9b4aad297e5f2"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-schematic/SKILL.md",
+      "bytes": 16617,
+      "sha256": "2c920ca7bf454fd1ec54e166fd901130f746c8f0a1a0229cf095140b23520643"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-schematic/references/common-lib-ids.md",
+      "bytes": 4406,
+      "sha256": "14224348a571d57046ddca8f0652046761f183ac771217f8f709706d1bb965c7"
+    },
+    {
+      "path": "crates/konnect/assets/skills/kicad-schematic/references/wiring-patterns.md",
+      "bytes": 4343,
+      "sha256": "5c246b79788ab1490315cdc7ff8f05837c7486c27107ee1d9b93630bfe4086b8"
+    },
+    {
+      "path": "crates/konnect/assets/skills/konnect/SKILL.md",
+      "bytes": 8519,
+      "sha256": "ef3c272b4a18eac9fa7ab4c851db397000ed5bbdccf1883159f544b06a087645"
+    },
+    {
+      "path": "crates/konnect/src/config.rs",
+      "bytes": 24571,
+      "sha256": "2d4ba41ef7512b56a42ea1cc4685107dfc231f8aacb6c544a4957d874f80d136"
+    },
+    {
+      "path": "crates/konnect/src/ffi.rs",
+      "bytes": 6300,
+      "sha256": "97c355b36088c8f5c60b4c50d6e64fa7066a230a311591b6e65fb2fbde8cd224"
+    },
+    {
+      "path": "crates/konnect/src/install.rs",
+      "bytes": 92398,
+      "sha256": "ae76e2b296911e860edcb0edf9e9a1acc0344d71bbd55287ce27bb1437fb01ea"
+    },
+    {
+      "path": "crates/konnect/src/lib.rs",
+      "bytes": 272,
+      "sha256": "1203643467310c4470cbff407951153e857b7fe286ae1e3793487e5d2dfcf4e0"
+    },
+    {
+      "path": "crates/konnect/src/main.rs",
+      "bytes": 16405,
+      "sha256": "0b0fc8be452b9d13bb27cf4e4c28cb8a02a24a48e1a14943615886dedc55488d"
+    },
+    {
+      "path": "crates/konnect/src/manifest.rs",
+      "bytes": 6663,
+      "sha256": "b13b1e88d88a3c464fa75f904b8c8897ccd8fbec15941149d724263aace615f2"
+    },
+    {
+      "path": "crates/konnect/src/run_registry.rs",
+      "bytes": 24767,
+      "sha256": "4d68b4378b8aa68dc69a7b0b8a7425560b49517badcfc78517c74aa5709725b8"
+    },
+    {
+      "path": "crates/konnect/src/transaction_cli.rs",
+      "bytes": 3756,
+      "sha256": "ee0de0c055e88aec51ec3d56e2b8d5ae27f78c5663df7bfbae3c1d29916d14f1"
+    },
+    {
+      "path": "crates/konnect/src/transport/http.rs",
+      "bytes": 4271,
+      "sha256": "eb01cdb842a432e6bba6d45d8c573b388d5450afca3503a4625fc90e7fa10e97"
+    },
+    {
+      "path": "crates/konnect/src/transport/mod.rs",
+      "bytes": 31,
+      "sha256": "2cd52660a05dec7211b566f66522d217889d1cf8aeda1939035c3e7214dd82ed"
+    },
+    {
+      "path": "crates/konnect/src/transport/stdio.rs",
+      "bytes": 3744,
+      "sha256": "4a0d40467600f89d2124b2d6d028d96a907be5ac4f6a949f2474b3cb415c2d93"
+    },
+    {
+      "path": "crates/konnect/tests/asset_references.rs",
+      "bytes": 36005,
+      "sha256": "f327b80dc6e340f6be2d025d6d2c6b753f8d26e699440d1bbf4c5e74528946ca"
+    },
+    {
+      "path": "crates/konnect/tests/doc_tool_counts.rs",
+      "bytes": 13524,
+      "sha256": "411d1b8ec0f330a762c178413580858eb0946bfba49a9216e6e38ba4cbf0d22d"
+    },
+    {
+      "path": "crates/konnect/tests/e2e_kicad.rs",
+      "bytes": 21701,
+      "sha256": "3e6ba17f7f55614f1d6115a6d1f72a681b821a437d7cd53494cc1810a2c988fd"
+    },
+    {
+      "path": "crates/konnect/tests/live_kicad_tools.rs",
+      "bytes": 27959,
+      "sha256": "544dce1b10f69eaaa388149f177d284edb8b7d3f7365e208f55103c570a69751"
+    },
+    {
+      "path": "crates/konnect/tests/protocol_http.rs",
+      "bytes": 9535,
+      "sha256": "6e524fa3c63abae7ea85b30c22d7b983824ea8234f6f53e9815610496d2d8e6a"
+    },
+    {
+      "path": "crates/konnect/tests/protocol_stdio.rs",
+      "bytes": 33831,
+      "sha256": "a5fa73a6420aac12b242c4b24f11b5cdc343933e5d76b5065de9dc5d0cb8f6cb"
+    },
+    {
+      "path": "crates/konnect/tests/release_workflow_contract.rs",
+      "bytes": 4442,
+      "sha256": "29eed68d2972fa133557d59c145e9c21ebed0ad24807a811fb4bedf8d87f728a"
+    },
+    {
+      "path": "crates/konnect/tests/schema_migrations.rs",
+      "bytes": 1863,
+      "sha256": "2a343e593a766979a14b8ea5464890b24dac34dd34959842e6fdfd67003eab6b"
+    },
+    {
+      "path": "crates/konnect/tests/schema_parameter_usage.rs",
+      "bytes": 25657,
+      "sha256": "77e4b1397dd7317b0831814654fcb390e07aa751c1dce21a1028e615b4748372"
+    },
+    {
+      "path": "crates/konnect/tests/startup_cli.rs",
+      "bytes": 4149,
+      "sha256": "69bccd163f7c45c0847da3d4fb3eeb58de7cc4d86747d0fc4491661bc640b1d9"
+    },
+    {
+      "path": "crates/konnect/tests/transaction_cli.rs",
+      "bytes": 2864,
+      "sha256": "c0619f805e177923db7a73008003856eaa5aa59c30ba85e6620e1b22c42aeb11"
+    },
+    {
+      "path": "crates/schematic-viewer/.gitignore",
+      "bytes": 236,
+      "sha256": "84eb4a6c2026a65a40904e19b3bf00eee58c3dcbd6b27182e457b10c6be5916a"
+    },
+    {
+      "path": "crates/schematic-viewer/Cargo.lock",
+      "bytes": 120035,
+      "sha256": "53d1ecf37e73f6cbcd1e5832aa7b0204113e8fb258d2abe44dd948cc972899d8"
+    },
+    {
+      "path": "crates/schematic-viewer/Cargo.toml",
+      "bytes": 803,
+      "sha256": "93522a68ee331f42bd8ca4cb6aa11d5f2168468a30806468c85205b308a1fbde"
+    },
+    {
+      "path": "crates/schematic-viewer/build.rs",
+      "bytes": 43,
+      "sha256": "7d6cdbc1f57d6524b848d02ade919e0099f603cca94dc9f4ed814b6e0cf0aaa4"
+    },
+    {
+      "path": "crates/schematic-viewer/capabilities/default.json",
+      "bytes": 547,
+      "sha256": "8c42c36ac3dc988a752e404da0896920e8793df4f3e4555b469e470d4c7f2aed"
+    },
+    {
+      "path": "crates/schematic-viewer/frontend/index.html",
+      "bytes": 20703,
+      "sha256": "73851adac8e67fa34b86de9da03f6b2a6bf82864ed8e88cb707fe19740a49f82"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/128x128.png",
+      "bytes": 12548,
+      "sha256": "1352f04936c8fc0d5f4c80e4e98e2ae54d4daf4395518f6535f1ff1eecb5dd25"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/128x128@2x.png",
+      "bytes": 36170,
+      "sha256": "d070380fe13e52c8453f86337241d88c1ea0657efad6e9f15a3155d7cf76d813"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/32x32.png",
+      "bytes": 1415,
+      "sha256": "b1d2a9ea778e17ef98465ee2b627dc246b1379de8d54212566cde4a3f4f888b7"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/64x64.png",
+      "bytes": 4115,
+      "sha256": "8a9f8202bef3aaf9a890cfca0fa0b7bd636e9c80c6164e15b6cf58f3d6ce5ccf"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square107x107Logo.png",
+      "bytes": 9252,
+      "sha256": "984082d43f7d86a7c677158c8e6319394fa00902fd5118bd03d2bfbf1e500342"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square142x142Logo.png",
+      "bytes": 14290,
+      "sha256": "74941bdaecad75e86455b69133bc708fa3490bf96c9f995c40594ea89bd46aa3"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square150x150Logo.png",
+      "bytes": 15846,
+      "sha256": "b1ff1fd3da7e8257d0e26c3063c94558b70fe8aaeeae8b8a6310b7148562a90c"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square284x284Logo.png",
+      "bytes": 42356,
+      "sha256": "3cc60700e1aa2e839dc09d6f9cc2304830c1fe31a6e10b8de2ee6ddb0f7d0ffc"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square30x30Logo.png",
+      "bytes": 1252,
+      "sha256": "dee9110708b359c01d9dcd49c55811615769dfe9c315d559bfb5447f34dd5145"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square310x310Logo.png",
+      "bytes": 48307,
+      "sha256": "0aefb1ce3c7e8341d84e6fe52eb5c548529927e69c42fbcd4667ab485168ce13"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square44x44Logo.png",
+      "bytes": 2238,
+      "sha256": "1a949996a08ad4f891a6c3d520d48f256be3e6d4279eec3bad6f406b63125791"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square71x71Logo.png",
+      "bytes": 4661,
+      "sha256": "b171c021edfa9d0941a94edde0bf3faa86c071c5a96f8f52cf565cd389e019c8"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/Square89x89Logo.png",
+      "bytes": 6974,
+      "sha256": "c75d337a9863575304622d5b14e34aea49dcc2da861a90e5793e3a94fb2b4825"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/StoreLogo.png",
+      "bytes": 2841,
+      "sha256": "277dc0ab0fd43b8f32b46d9b658c0de57a5338c3b7c1388b9243988ccc2c9062"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-anydpi-v26/ic_launcher.xml",
+      "bytes": 265,
+      "sha256": "7fe18cc0bcab884b6cd485758b8e5b3665737390fb8a35dabd37149aae83e1ee"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-hdpi/ic_launcher.png",
+      "bytes": 2753,
+      "sha256": "9f66a896fc4277380ce9cdec535435bc0825ded0a0573681dd64c793d6a0d3d0"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-hdpi/ic_launcher_foreground.png",
+      "bytes": 17896,
+      "sha256": "ae0eac761309b823992cb19f334b5696b6b21853424468605d4042f30969afd1"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-hdpi/ic_launcher_round.png",
+      "bytes": 2919,
+      "sha256": "8cc70aa236e06b4c4be1f79f5fe3049a1448817021dde711d0e02136ab5b0711"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-mdpi/ic_launcher.png",
+      "bytes": 2538,
+      "sha256": "d8f9722d6b0fadb1e58471a0a8a46a71013810ea963898ad5f033a57a61b1a00"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-mdpi/ic_launcher_foreground.png",
+      "bytes": 9453,
+      "sha256": "ea52a57bbfb344cfac6feeaa049803aa6f56e6ace333f104a4ad145d94d121c1"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-mdpi/ic_launcher_round.png",
+      "bytes": 2803,
+      "sha256": "f1506c63729f44f2aba4dc76027123f453d3966f28f68ad828d45b32f1a031c4"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xhdpi/ic_launcher.png",
+      "bytes": 7904,
+      "sha256": "6049037829cbd6fd6da9868e75b8ce94919fada439bf871dbf921e5269d1fe19"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xhdpi/ic_launcher_foreground.png",
+      "bytes": 26631,
+      "sha256": "3ea78ec6b7c20f4ed3a96d5f82d5d17faa8d9e561e406fc4ebf1d681f42e6080"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xhdpi/ic_launcher_round.png",
+      "bytes": 8538,
+      "sha256": "0ae14a5a52ea60d3eb3356b2b600a139b053b90ad4401ab13b5bd7aba2cab75c"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xxhdpi/ic_launcher.png",
+      "bytes": 15033,
+      "sha256": "e64a2a2c8985a5eadf102c3698206986c01554abf555728650208b77f26578b8"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xxhdpi/ic_launcher_foreground.png",
+      "bytes": 51845,
+      "sha256": "3133b066c80939cae4bf5c336eb45731bb3a46f62ba5382e93c9e151de887693"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xxhdpi/ic_launcher_round.png",
+      "bytes": 16148,
+      "sha256": "bbf37dac429e58868c3d6fa7235b71d4e665fad00abc1b15974799f26f2cc894"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xxxhdpi/ic_launcher.png",
+      "bytes": 23790,
+      "sha256": "1cc909c1448965108b1dc4c2089da4af0f349d211b29f1f878309cadb77a760e"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "bytes": 78645,
+      "sha256": "29c23344f355e14a3d2e6ecb9f50b506d3db96b1457e3be8735ef3b75005d613"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/mipmap-xxxhdpi/ic_launcher_round.png",
+      "bytes": 24360,
+      "sha256": "301f19af98d7efbc20b86c73495c89e9b51c3257127c75ed67767cd75ff38350"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/android/values/ic_launcher_background.xml",
+      "bytes": 118,
+      "sha256": "388946bbba99e5a1b91750343f8dbdfd11692d51afb8ba5ea28d7e5ad13b4d79"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/icon.icns",
+      "bytes": 568356,
+      "sha256": "4f9c83c39e3c74e3b00bd0b3f598816c481ad9ab646d88d0722468a851e88ba8"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/icon.ico",
+      "bytes": 45780,
+      "sha256": "c4fca9e7024543a33eccbbc0a636830b7cb789e51c7b9a6caca593b4cde1fa0a"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/icon.png",
+      "bytes": 103020,
+      "sha256": "4146e7b1f85966a55f94a28fb3f1d0107f1266fa3db6e93a5e782602777dd67b"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-20x20@1x.png",
+      "bytes": 646,
+      "sha256": "8cbeddcc4e313e928208d5cdd48684776ab1c49798fad1bdb28ab1bf04d57a31"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-20x20@2x-1.png",
+      "bytes": 1684,
+      "sha256": "582ebf90cbd88f34bb51983d90f765e119ab2f3975cf6f12218d5467a016c51a"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-20x20@2x.png",
+      "bytes": 1684,
+      "sha256": "582ebf90cbd88f34bb51983d90f765e119ab2f3975cf6f12218d5467a016c51a"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-20x20@3x.png",
+      "bytes": 3216,
+      "sha256": "dd0ac78af8d0ae93e50b5b0a14a1b79cbce104dbec26f77cf1e6f80b61abe714"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-29x29@1x.png",
+      "bytes": 1013,
+      "sha256": "f1a8679c48d69b5bd5f515b05f202b8435cecea2d218677c7704edc00e9f2e34"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-29x29@2x-1.png",
+      "bytes": 3092,
+      "sha256": "87ef338fe9d929199e715f1f2b4c035c1dafe43dbfa535a528694e21e3fa0da1"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-29x29@2x.png",
+      "bytes": 3092,
+      "sha256": "87ef338fe9d929199e715f1f2b4c035c1dafe43dbfa535a528694e21e3fa0da1"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-29x29@3x.png",
+      "bytes": 5724,
+      "sha256": "8b2c0b2bab4066c19226b6a3cc94ccce121576505ea23ae18a4ed3f58b7d6968"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-40x40@1x.png",
+      "bytes": 1684,
+      "sha256": "582ebf90cbd88f34bb51983d90f765e119ab2f3975cf6f12218d5467a016c51a"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-40x40@2x-1.png",
+      "bytes": 5020,
+      "sha256": "aa890e84013f8e97e642e5efc5f2cb1affb1608e4e3befa3125cdcb23531c00c"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-40x40@2x.png",
+      "bytes": 5020,
+      "sha256": "aa890e84013f8e97e642e5efc5f2cb1affb1608e4e3befa3125cdcb23531c00c"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-40x40@3x.png",
+      "bytes": 8700,
+      "sha256": "18689eb30becb74c64bd2f30f5852a02c05fd0fd70bc4b77b04ec67efc406a6a"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-512@2x.png",
+      "bytes": 213022,
+      "sha256": "0f6d97bbcb747f6590e3f258a44df652b44388cfbe8728d270459a8b1b4ddafe"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-60x60@2x.png",
+      "bytes": 8700,
+      "sha256": "18689eb30becb74c64bd2f30f5852a02c05fd0fd70bc4b77b04ec67efc406a6a"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-60x60@3x.png",
+      "bytes": 16788,
+      "sha256": "a3e9dbfca8e0a06b4fc147713835ced62686c4658e3e5773dac2abd61927f820"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-76x76@1x.png",
+      "bytes": 4668,
+      "sha256": "3c4a064f68068218f37befdf70e43e9fe397d7c41cd743c13a8f2057468ab957"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-76x76@2x.png",
+      "bytes": 13210,
+      "sha256": "7fcd3fa42faeb1c42cb512151583d83a71d0044511275a8f25c790c4fcce649c"
+    },
+    {
+      "path": "crates/schematic-viewer/icons/ios/AppIcon-83.5x83.5@2x.png",
+      "bytes": 14938,
+      "sha256": "7ae176e59efad536a4d8ca5944d2502fc79951c6c9e5930defa16279981632aa"
+    },
+    {
+      "path": "crates/schematic-viewer/src/main.rs",
+      "bytes": 52505,
+      "sha256": "91126f3ef5b9e5bbbb2bc2626441e02303fcdbc6093df07091c2eeca80462f12"
+    },
+    {
+      "path": "crates/schematic-viewer/tauri.conf.json",
+      "bytes": 556,
+      "sha256": "a2c7e6c70c1499e4f536e35b610c01a43f59779c8eec61b0bdfe605253010b00"
+    },
+    {
+      "path": "deny.toml",
+      "bytes": 1615,
+      "sha256": "8117f653f1601c2253821189b5920b3d8c8994bb629f61d7e6348453fe554382"
+    },
+    {
+      "path": "docs/API_MIGRATIONS.md",
+      "bytes": 117026,
+      "sha256": "2f29fa866b891f10df828984458ecea8524948e3f423a9bec9b06fdd1fb41578"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 7620,
+      "sha256": "c174b2c539ae2970c4e8e67b50ad60cd0008eb8cbf1001e1cc5613a29005e670"
+    },
+    {
+      "path": "docs/ARCHITECTURE_DIAGRAMS.md",
+      "bytes": 4559,
+      "sha256": "6f745140d273b6bf653937388402b5d36fb2e504b5de60b2a166ae256badd612"
+    },
+    {
+      "path": "docs/BRANCH_AND_PULL_REQUEST_WORKFLOW.md",
+      "bytes": 13584,
+      "sha256": "595d6f328ff53bc20f163b02fae68e89b30bcaf05138e77f77b44400a781ba23"
+    },
+    {
+      "path": "docs/DEVELOPER_OVERVIEW.md",
+      "bytes": 3149,
+      "sha256": "6d77e14f0e2e1cf3293b65eb03d6719415e9350cf667b75c7eeafa198369c1fe"
+    },
+    {
+      "path": "docs/DEVELOPING_TOOLS.md",
+      "bytes": 5058,
+      "sha256": "7d7b2d0022ce7f51d4b7de17dbe801114097cefc2e26c01a487edd793d08dd8a"
+    },
+    {
+      "path": "docs/DRC_SYNCHRONIZATION.md",
+      "bytes": 5108,
+      "sha256": "45a04b5091a3ec716ae1adc00728b8cf8d5882b87725c6bc28ac59ae168a4186"
+    },
+    {
+      "path": "docs/JLCPCB_CPL_CORRECTIONS.md",
+      "bytes": 4646,
+      "sha256": "aa502c9bf0fcb24af8a9e19ca3ddf37e493195122992a8f41cb4b05d451767d7"
+    },
+    {
+      "path": "docs/KICAD_INTEGRATION.md",
+      "bytes": 12726,
+      "sha256": "d347de7fb2e373189970d9e9fc1e1ab26895a788720543eb99976778bbaeda0a"
+    },
+    {
+      "path": "docs/KICAD_NETCLASS_DEFAULTS.md",
+      "bytes": 7196,
+      "sha256": "d27e4f2d8a0de428c1e1a3c6e8aa1f228d40dda2908e5a3de24aa4f505a778d5"
+    },
+    {
+      "path": "docs/NAMING_CONVENTIONS.md",
+      "bytes": 7042,
+      "sha256": "1e322bcf5ee0a58d98dac25a9b6a8836fe8eaab61f167d5ee7b76d56ff5351c9"
+    },
+    {
+      "path": "docs/PROJECT_OWNERSHIP.md",
+      "bytes": 6483,
+      "sha256": "e868f7e71e9499a4805377ceb64699c4a85690799a077eaaf98c5c65db20bbbb"
+    },
+    {
+      "path": "docs/RELIABILITY_CONTRACT.md",
+      "bytes": 10248,
+      "sha256": "6433d25eb9777efb17b1c966fa2abf2cdeb1cd28b278560c2e2f3728da42fc6d"
+    },
+    {
+      "path": "docs/TESTING_AND_RELEASE.md",
+      "bytes": 6117,
+      "sha256": "30d7ea67afee533cb699adc54f34c759bb9c69084dff057a65bea1c1a25a0206"
+    },
+    {
+      "path": "docs/TOOL_SYSTEM.md",
+      "bytes": 4781,
+      "sha256": "440923286df8a3907482b8aa14d713681cd0b213fd78142b66b8d0f4424ab1ba"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "bytes": 30241,
+      "sha256": "a157554dd73230a1cf3fb9f3c191dc52b4040ce478fcc47a064e7cb00c1c1a09"
+    },
+    {
+      "path": "docs/reliability-legacy-inventory.json",
+      "bytes": 2191,
+      "sha256": "682d5681114a143481f64ba155011ec97ffa7bd71a971088eb599b15b5594f53"
+    },
+    {
+      "path": "examples/claude_desktop_config.example.json",
+      "bytes": 703,
+      "sha256": "37af7735130a4b80d9d65e25fe8af6d3d3854d8d01e33c35e6d93bb3e6093a13"
+    },
+    {
+      "path": "examples/mcp.example.json",
+      "bytes": 527,
+      "sha256": "f8480b803fafc2f6c956e0fe07ea37b151a7a63e64373de4466f031a6f6be77f"
+    },
+    {
+      "path": "flake.lock",
+      "bytes": 1156,
+      "sha256": "681eacc6ce93531f91c1b7aa6c06deea9be82c66abb00e78ab9ca05f2a086343"
+    },
+    {
+      "path": "flake.nix",
+      "bytes": 4255,
+      "sha256": "a279ddbbfef281189fa7628e4518d889870a9ee95698883ea6a691b07c9c6c4a"
+    },
+    {
+      "path": "packaging/build-pcm.ps1",
+      "bytes": 5616,
+      "sha256": "f842fee902c2002743f32affdbd004a1aaeb9e3bed60069e2f7f10ae0ad0fc90"
+    },
+    {
+      "path": "packaging/build-pcm.sh",
+      "bytes": 7804,
+      "sha256": "e114b06ff4075b47f3ec78a4f446e7371364d0e57d929997d168569ac476606c"
+    },
+    {
+      "path": "packaging/metadata.json",
+      "bytes": 1135,
+      "sha256": "e0518a0191178545ecd0fc67f0d9359a1155d7462eb3ced7af64ddb26b9827be"
+    },
+    {
+      "path": "packaging/resources/icon.png",
+      "bytes": 9511,
+      "sha256": "ecf4160cc4047017b57ba358ced72f4f31447ff7dd6b0625b092fdef3f4c8399"
+    },
+    {
+      "path": "packaging/schema/packages.v1.schema.json",
+      "bytes": 14304,
+      "sha256": "d3cc2e0b131d9a8f3d3c005e2792b4855b182dfc55fb44699b1dfe285a6ea571"
+    },
+    {
+      "path": "packaging/validate-pcm.py",
+      "bytes": 6640,
+      "sha256": "1600a908fd0f62e5a016956feaf9a509ef141e64782705c181c612164b6271dd"
+    },
+    {
+      "path": "plugin/__init__.py",
+      "bytes": 9493,
+      "sha256": "c395abbbf1ede2707e766a446c107e7ccff1a6720649d5e051fb9fb07bc081ea"
+    },
+    {
+      "path": "plugin/native_bridge.py",
+      "bytes": 10780,
+      "sha256": "8faee4f033b939cd3cc2dff9e1b43f237a6cee29e242d9dbdba60afafc68c9db"
+    },
+    {
+      "path": "plugin/plugin.json",
+      "bytes": 541,
+      "sha256": "07db147e9bba96a8fdc50e05d23b672175bd5e046de27ddf3985b72fa4cd6ea6"
+    },
+    {
+      "path": "plugin/settings_dialog.py",
+      "bytes": 15865,
+      "sha256": "2c05885492cf340e21b3358cf7e0702a21b0309c8cdfb55658558eadfba0e1fa"
+    },
+    {
+      "path": "plugin/tests/test_kicad_detection.py",
+      "bytes": 3266,
+      "sha256": "47266bbf9fae7924f979eb83d93360472887980fb599ce99f91a0481ff56441a"
+    },
+    {
+      "path": "plugin/tests/test_native_bridge.py",
+      "bytes": 4312,
+      "sha256": "98098d5a56e5b29f72f969777bf7ffc338df4f044e8940b4fbd2eabdf3cf2cf9"
+    },
+    {
+      "path": "plugin/tests/test_pid_lifecycle.py",
+      "bytes": 4178,
+      "sha256": "ca68fe79e7001b416c8767386f7316d207f76041dc409177601c1d1b2eb9bbbc"
+    },
+    {
+      "path": "resources/images/KiCAD-MCP-Server-rust.svg",
+      "bytes": 102115,
+      "sha256": "b12cc780a33d60bd22896eb43ff5971fc792df6bdedac83eb1a396325f819140"
+    },
+    {
+      "path": "resources/images/KiCAD-MCP-Server.svg",
+      "bytes": 105491,
+      "sha256": "1aaf2889bc991c196e380c684961c7d1440564bba806ba60c5ca4792625f7ff7"
+    },
+    {
+      "path": "resources/images/KiCAD-MCP-Server_only_css.svg",
+      "bytes": 102093,
+      "sha256": "c196a13848b9edd309a41b339ec1a1c75f43102fffb9654c9a845778a291e1c4"
+    },
+    {
+      "path": "resources/images/KiCAD-MCP-Server_opt.svg",
+      "bytes": 19084,
+      "sha256": "9b3f7aaaa24e108a859589ce8a90e01714c7c86e8a1c545cc75bef82f49320e5"
+    },
+    {
+      "path": "rust-toolchain.toml",
+      "bytes": 436,
+      "sha256": "9df1b3c01d04fc57341fddb9ed027e90726a9be8283744138e4f00d48adc873b"
+    },
+    {
+      "path": "tool-directory.md",
+      "bytes": 58688,
+      "sha256": "91526aa12b50966c6c24890abcf70f8fe33987b0c7d752db117ca3d23469ca6e"
+    },
+    {
+      "path": "xtask/Cargo.toml",
+      "bytes": 151,
+      "sha256": "ea687f4324cba15afddfa40e3acd98754e1659fadb383c663ce6b4450ca72c3e"
+    },
+    {
+      "path": "xtask/src/main.rs",
+      "bytes": 9435,
+      "sha256": "093b8567c9ad535f7ed1e89cf199cfaeab075270c7d43acf56a0948bfae9ccab"
+    }
+  ]
+}
