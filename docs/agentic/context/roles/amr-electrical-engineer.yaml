@@ -1,6 +1,6 @@
 schema_version: 1
 agent: amr-electrical-engineer
-updated_at: "2026-10-18"
+updated_at: "2026-11-30"
 status: task_handoff
 scope_summary: "Own PCB-A distribution, protection, regulation and safety circuits."
 source_refs:
@@ -21,14 +21,12 @@ source_refs:
   - agent_harness/pcb_design/README.md
   - docs/agentic/lessons/2026-10-18-pcb-native-operations.md
 carry_forward:
-  - "Current saved board7e632e0e...7d64 has211footprints/638pads; seven native poses independently accepted with474unrouted/23outside-outline parts. No fabrication readiness."
+  - "Historical October placement checkpoint: seven poses were accepted on board 7e632e0e...7d64. PCB/README.md identifies the later routed design and transfer manifest."
   - "External KiCad edits require a closed editor and verified backup."
   - "Use the PCB operating harness and evidence-linked lessons; geometry/DRC alone missed native unit-map loss. Native GUI exceptions are task-scoped."
-  - "Normal editor-close/settings accounting remains pending after physical Escape. Existing full reopened snapshot is source-bound evidence; do not blindly repeat211pad/graphic calls."
 next_tasks:
-  - "Qualify U4,C16,C17,R30,R31,C19,TP9,TP13 placement as a compact quiet block; hold other203refs and accepted U3 core."
-  - "Then finish F7/U5/U6 and remaining logic support, complete Orin/USB blocks, and close mechanical/current/stackup inputs before routing."
+  - "Resume from the saved routed project identified in PCB/README.md. Inspect its current state and the requested scope before choosing the next design task."
 open_questions:
   - "Which ratings and physical power-cut failure cases remain unqualified?"
-last_handoff: docs/agentic/work/pcb-a-layout-phase1-20261017.md
+last_handoff: PCB/README.md
 last_validation: docs/superpowers/plans/2026-10-18-role-knowledge-pcb-resume.md

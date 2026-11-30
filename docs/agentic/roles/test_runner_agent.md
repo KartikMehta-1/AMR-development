@@ -150,7 +150,7 @@ Bringup helper checks:
 - `bash -n scripts/open_amr_devpc_navigation.sh`
 - `python3 scripts/amr_wait_for_map.py --help`
 - `python3 scripts/amr_static_map_publisher.py --help`
-- When the Foxy runtime is intentionally active, verify `/map` with a late subscriber instead of trusting process presence.
+- During an authorized Class 2 live inspection, verify `/map` with a late subscriber.
 
 ### Voice / Operator Interface
 

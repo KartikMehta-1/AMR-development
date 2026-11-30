@@ -14,7 +14,7 @@ forbidden_commands:
   - "ros2 service call /amr/safety_supervisor/reset_intervention"
 required_sources:
   - "docs/agentic/roles/navigation_mission_safety_agent.md"
-  - ".codex/skills/amr-safety-recovery/SKILL.md"
+  - ".agents/skills/amr-safety-recovery/SKILL.md"
   - "docs/safety/safety_fault_recovery.md"
 hardware_required: false
 motion_allowed: false

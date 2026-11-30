@@ -26,7 +26,7 @@ Read when relevant:
 
 1. Identify whether this is source-only, runtime read-only, simulation, or supervised hardware.
 2. For source-only work, inspect launch/config/package changes and mission place definitions.
-3. For runtime diagnosis, use read-only ROS checks only when the user expects ROS to be running.
+3. For runtime diagnosis, apply the Class 2 live-inspection gate in `docs/agentic/agent_tool_permissions.md` before querying the robot.
 4. Check the navigation chain in order:
    - `/scan`
    - `/amr_stm/wheel_state`
@@ -66,7 +66,7 @@ Before enabling missions, verify fresh `/amcl_pose`, `map -> odom`, and active N
 
 ## Safe Commands
 
-Read-only examples, only when ROS runtime is expected:
+Read-only examples for a supervised live inspection confirmed in the current interaction:
 
 ```bash
 ros2 topic list

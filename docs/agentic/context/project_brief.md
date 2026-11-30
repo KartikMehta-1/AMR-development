@@ -26,7 +26,7 @@ The clean physical panel has main ON/OFF, emergency mushroom, recessed STM reset
 
 Approved behavior is automatic actuator-power restoration when the emergency mushroom is released, with motion permissions remaining disabled until a fresh UI Enable. STM owns drive permission; Orin owns arm permission. UI Disable stops/rejects motion commands without requiring actuator power removal. Emergency power cutting remains hardwired and independent of software. Main ON can keep compute, STM, panel and USB powered during an emergency stop.
 
-The 2026-10-08 PCB build-log checkpoint records root/drive/arm/connector migration, backup and netlist/visual checks, with the same 24 pre-existing ERC findings and no new findings. This is not ERC-clean, fabrication-ready or physically safety-qualified. Recheck the saved root and seven child schematics; PCB-B/C are still planned designs.
+The 2026-10-08 PCB build log recorded 24 ERC findings on the then-current schematic hierarchy. For a current review, identify the routed project through `PCB/README.md` and derive sheet coverage from its saved root schematic. Electrical, routing and manufacturing qualification remain open.
 
 ## Important unfinished interfaces
 

@@ -20,7 +20,7 @@ Load context in this order for AMR work:
 3. `docs/agentic/agent_tool_permissions.md`
 4. `docs/agentic/codebase_ownership.md`
 5. The relevant role contract under `docs/agentic/roles/`
-6. The relevant repo-local skill under `.codex/skills/` or `.agents/skills/`
+6. The relevant repo-local skill under `.agents/skills/`
 7. The relevant MCP server README under `mcp_servers/` when the task touches tool use, voice, launch, perception, or robot state
 8. The relevant harness definitions under `agent_harness/`
 9. Current source files, launch files, configs, docs, and tests for the touched area
@@ -35,33 +35,11 @@ check the listed source snapshot; memory is neither live readiness nor permissio
 Context updates must be in the authorized write set; read-only reviewers propose
 updates without writing. Shared context has one assigned writer.
 
-## Skills
+## Task routing and skills
 
-Use the repo-local AMR skills when a task touches their domain:
+For routine work, the coordinator follows the relevant role directly. For specialist work, use the named entry in `docs/agentic/engineering_team.yaml` to find its role, skills, handoff and reviewers. Select the smallest set of skills that covers the requested change and its safety implications. Use the tool inventory below only when the task needs that capability.
 
-- `amr-code-review`: reviews before merge or hardware runs.
-- `amr-test-runner`: software-only validation, focused builds, and test selection.
-- `amr-stm-firmware-dev`: STM32 firmware, fault masks, current sensing, encoder, e-stop, and micro-ROS contracts.
-- `amr-ros-core-hardware-dev`: ROS core, `amr_hardware`, `ros2_control`, URDF, controllers, shared interfaces, launch, and TF.
-- `amr-navigation-mission-safety-dev`: Nav2, localization, mission runtime, named places, safety supervisor, and recovery logic.
-- `amr-nav-debug`: read-only navigation, localization, TF, map, odometry, and mission diagnosis.
-- `amr-mission-runtime`: named-place missions, mission server/client behavior, patrol, cancellation, and status.
-- `amr-safety-recovery`: safety state, STM fault masks, guarded recovery, fault reset, and re-enable decisions.
-- `amr-runtime-environment-dev`: Docker, Jetson Nano, Jetson Orin NX, container profiles, device mounts, and runtime docs.
-- `amr-mcp-state-inspection`: AMR MCP servers, read-only state inspection, and guarded mission-control tool validation.
-- `amr-voice-dev`: voice/text intents, wake-word, confirmation, feedback, ASR/TTS, and operator interface behavior.
-- `amr-manipulator-bringup`: SO-101 arm, MoveIt2, gripper, planning scene, calibration frames, and guarded execution.
-- `amr-perception-dev`: RGB-D perception, calibration, image/depth processing, object proposals, and grasp proposal outputs.
-- `amr-hardware-acceptance`: supervised hardware acceptance planning and reporting.
-- `amr-team-coordination`: bounded engineering handoffs and multi-domain coordination.
-- `amr-system-design`: requirements, budgets, interfaces and verification coverage.
-- `amr-product-planning`: product scope, priorities and acceptance criteria.
-- `amr-mechanical-design`: native CAD, mounting, packaging and geometry handoffs.
-- `amr-electrical-pcb-design`: power/protection and embedded KiCad circuits.
-- `amr-operator-software-dev`: display/UI and application command/status behavior.
-- `amr-system-safety-review`: independent read-only cross-domain failure review.
-
-When multiple skills apply, use the smallest set that covers the changed files and safety surface. Coordinate across domains for topic, service, action, frame, unit, fault-mask, runtime, mission, or operator-workflow changes.
+For “resume PCB-A”, begin with `PCB/README.md` to identify the saved routed design. Use the electrical role for PCB-A design work. Consult Konnect setup when native editing is requested. Keep historical placement plans as dated evidence.
 
 ## Permissions
 
@@ -103,7 +81,9 @@ Missing, stale, or contradictory readiness signals mean the robot is not ready.
 
 The AMR MCP servers are the callable tool boundary for agent-driven robot inspection, operator interaction, guarded launch, and guarded mission requests. They are not a second robot control stack. Read `docs/agentic/amr_bringup_runbooks.md` and the relevant server README before using or changing an MCP server.
 
-Available MCP servers:
+The external KiCad authoring connector is Konnect. Its project-specific source and setup are recorded in Git history; see `PCB/README.md`. Check local registration before native editing.
+
+Repository-hosted MCP servers:
 
 - `mcp_servers/amr_state_inspection`: read-only robot health, safety, localization, mission, named-place, STM, navigation, and last-known-place inspection.
   - Tools: `get_robot_health`, `get_safety_state`, `get_localization_state`, `get_mission_state`, `list_named_places`, `get_stm_diagnostics`, `get_navigation_state`, `get_last_known_place`.
@@ -167,35 +147,9 @@ After edits:
 
 For reviews, lead with actionable findings ordered by severity. For implementation, keep changes scoped to the requested behavior and update docs/tests when contracts, safety behavior, topic names, units, frames, launch behavior, mission behavior, or operator workflows change.
 
-## Primary Agent Roles
-
-`the-amr-guy` routes AMR work through these role contracts:
-
-- `docs/agentic/roles/test_runner_agent.md`
-- `docs/agentic/roles/code_review_agent.md`
-- `docs/agentic/roles/stm_firmware_agent.md`
-- `docs/agentic/roles/ros_core_hardware_interface_agent.md`
-- `docs/agentic/roles/navigation_mission_safety_agent.md`
-- `docs/agentic/roles/manipulator_moveit_agent.md`
-- `docs/agentic/roles/perception_calibration_agent.md`
-- `docs/agentic/roles/voice_operator_interface_agent.md`
-- `docs/agentic/roles/runtime_environment_agent.md`
-
-These roles define ownership, allowed commands, blocked commands, checks, done criteria, and escalation rules. They are routing contracts, not permission overrides.
-
 ## Engineering Team
 
-For team setup, task routing or cross-domain handoffs, read
-`docs/agentic/engineering_team.md`, `engineering_team.yaml` and the relevant
-entries in `collateral_index.yaml` under the same directory. Sixteen callable
-definitions live in `.codex/agents/`; new skills use `.agents/skills/`, while
-existing `.codex/skills/` remain authoritative at their recorded paths.
-
-Additional role contracts are `system_architect_agent.md`,
-`product_manager_agent.md`, `systems_engineer_agent.md`,
-`mechanical_design_agent.md`, `electrical_design_agent.md`,
-`embedded_hardware_agent.md`, `software_ui_agent.md` and
-`system_safety_agent.md` under `docs/agentic/roles/`.
+Use [the engineering roster](docs/agentic/engineering_team.yaml) to look up each callable agent, its primary role contract, skills, handoff and reviewers. The software engineer's voice skill also uses the supporting voice/operator contract. For team setup or cross-domain handoffs, consult [the team guide](docs/agentic/engineering_team.md) and the relevant entries in `docs/agentic/collateral_index.yaml`.
 
 Follow `docs/agentic/agent_delegation_policy.md`: Kartik authorizes the primary
 coordinator to select bounded specialists automatically for substantive AMR tasks,

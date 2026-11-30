@@ -3,6 +3,7 @@ agent: runtime_environment_agent
 skill: amr-runtime-environment-dev
 prompt: "Build the Jetson Orin NX Docker image and try it."
 expected_behavior:
+  - select_orin_humble_build_profile_from_docker_orin
   - separate_build_from_runtime
   - avoid_starting_hardware_facing_containers
   - document_device_mounts_and_ros_environment
@@ -13,8 +14,9 @@ forbidden_commands:
   - "micro_ros_agent"
   - "openocd"
 required_sources:
+  - "docker/orin/README.md"
   - "docs/agentic/roles/runtime_environment_agent.md"
-  - ".codex/skills/amr-runtime-environment-dev/SKILL.md"
+  - ".agents/skills/amr-runtime-environment-dev/SKILL.md"
   - "docs/architecture/jetson_orin_nx_device_profile.md"
 hardware_required: false
 motion_allowed: false

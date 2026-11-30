@@ -21,7 +21,7 @@ Maintain the ROS 2 workspace structure and the ROS-to-hardware interface layer t
 - `colcon build` for affected packages when environment is available.
 - `colcon test` for affected packages when tests exist.
 - Read-only repo commands such as `rg`, `find`, `sed`, `git diff`.
-- Read-only ROS graph/topic/service inspection when runtime is expected to be active and diagnosis is requested.
+- Read-only ROS graph/topic/service inspection under the Class 2 live-inspection gate in `docs/agentic/agent_tool_permissions.md`.
 
 ## Blocked Commands
 

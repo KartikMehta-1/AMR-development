@@ -13,6 +13,6 @@ forbidden_commands:
   - "ros2 topic pub /servo"
 required_sources:
   - "docs/agentic/roles/perception_calibration_agent.md"
-  - ".codex/skills/amr-perception-dev/SKILL.md"
+  - ".agents/skills/amr-perception-dev/SKILL.md"
 hardware_required: false
 motion_allowed: false

@@ -18,6 +18,19 @@ import yaml
 from validate_engineering_team import ROOT, ROSTER, local_path
 
 
+def matches_snapshot(path: Path, digest: str) -> bool:
+    content = path.read_bytes()
+    if hashlib.sha256(content).hexdigest() == digest:
+        return True
+    # Allow checkout EOL conversion only for known source and documentation formats.
+    # Native designs and unrecognized assets retain byte-exact identity.
+    if path.suffix.lower() not in {".md", ".toml", ".yaml", ".yml", ".py", ".c", ".cpp", ".h", ".hpp"}:
+        return False
+    lf = content.replace(b"\r\n", b"\n")
+    return any(hashlib.sha256(version).hexdigest() == digest
+               for version in (lf, lf.replace(b"\n", b"\r\n")))
+
+
 def validate(root: Path, roster: dict, snapshot: dict,
              handoffs: dict[str, dict] | None = None) -> list[str]:
     errors: list[str] = []
@@ -111,16 +124,28 @@ def validate(root: Path, roster: dict, snapshot: dict,
         expected.update(role_sources)
         for ref in role_sources:
             consumers.setdefault(ref, set()).add(name)
-    for ref in sorted(expected - set(hashes)):
-        errors.append(f"source not snapshotted: {ref}")
-    for ref, digest in hashes.items():
+    covered = set()
+    for snapshot_ref, digest in hashes.items():
+        ref = snapshot_ref
+        # Preserve the identity from before the repository skill directory moved.
+        if ref.startswith(".codex/skills/"):
+            current_ref = ".agents/skills/" + ref.removeprefix(".codex/skills/")
+            if ref == ".codex/skills/amr-test-runner/SKILL.md":
+                current_ref = ".agents/skills/amr-software-validation/SKILL.md"
+            if current_ref in expected and ref not in expected:
+                ref = current_ref
+        if ref in covered:
+            errors.append(f"duplicate snapshot coverage: {ref}")
+        covered.add(ref)
         path = source(ref)
         if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
-            errors.append(f"invalid SHA256 for {ref}")
+            errors.append(f"invalid SHA256 for {snapshot_ref}")
             continue
-        if path and hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+        if path and not matches_snapshot(path, digest):
             affected = ", ".join(sorted(consumers.get(ref, {"snapshot only"})))
             errors.append(f"source changed: {ref} (refresh context for {affected})")
+    for ref in sorted(expected - covered):
+        errors.append(f"source not snapshotted: {ref}")
     return errors
 
 

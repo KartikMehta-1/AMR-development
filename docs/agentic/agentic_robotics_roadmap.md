@@ -367,8 +367,8 @@ Create project-specific skills as repeatable playbooks for future agent sessions
 First implementation target:
 
 ```text
-.codex/skills/
-  amr-test-runner/
+.agents/skills/
+  amr-software-validation/
     SKILL.md   # initial version added 2026-05-09
   amr-code-review/
     SKILL.md   # initial version added 2026-05-09
@@ -383,7 +383,7 @@ First implementation target:
 Second implementation target:
 
 ```text
-.codex/skills/
+.agents/skills/
   amr-nav-debug/
     SKILL.md   # initial version added 2026-05-09
   amr-safety-recovery/
@@ -395,7 +395,7 @@ Second implementation target:
 Later implementation target:
 
 ```text
-.codex/skills/
+.agents/skills/
   amr-manipulator-bringup/
     SKILL.md   # initial version added 2026-05-09
   amr-perception-dev/
@@ -410,67 +410,67 @@ Later implementation target:
 
 Implemented skills:
 
-- `.codex/skills/amr-nav-debug/SKILL.md`
+- `.agents/skills/amr-nav-debug/SKILL.md`
   - Source files: Nav2 params, launch files, `docs/architecture/ros_stack_diagrams.md`, mission logs.
   - Tasks: inspect TF, AMCL readiness, `/scan`, `/odom`, Nav2 lifecycle, mission status.
   - Done criteria: root-cause summary plus reproducible checks.
 
-- `.codex/skills/amr-safety-recovery/SKILL.md`
+- `.agents/skills/amr-safety-recovery/SKILL.md`
   - Source files: `amr_safety`, fault docs, safety recovery script, safety baseline logs.
   - Tasks: decode faults, inspect supervisor state, decide whether reset/re-enable is allowed.
   - Done criteria: clear operator recovery path and no hidden automatic re-enable.
 
-- `.codex/skills/amr-mission-runtime/SKILL.md`
+- `.agents/skills/amr-mission-runtime/SKILL.md`
   - Source files: `amr_missions`, `places.yaml`, mission CLI/server, mission status messages.
   - Tasks: add mission commands, validate named places, diagnose mission failures.
   - Done criteria: parser/client/server behavior tested without requiring hardware when possible.
 
-- `.codex/skills/amr-manipulator-bringup/SKILL.md`
+- `.agents/skills/amr-manipulator-bringup/SKILL.md`
   - Source files: SO-101 URDF/MoveIt files, `amr_so101_driver`, arm driver configs, calibration docs.
   - Tasks: bench-safe named poses, joint limits, planning scene, collision checks, guarded execution.
   - Done criteria: sim or bench smoke test before any hardware execution.
 
-- `.codex/skills/amr-hardware-acceptance/SKILL.md`
+- `.agents/skills/amr-hardware-acceptance/SKILL.md`
   - Source files: baseline probes, safety reports, mission monitor scripts, acceptance criteria.
   - Tasks: run or interpret idle, motion, localization, mission, and safety recovery checks.
   - Done criteria: timestamped pass/fail report with known limitations.
 
-- `.codex/skills/amr-test-runner/SKILL.md`
+- `.agents/skills/amr-software-validation/SKILL.md`
   - Source files: package manifests, test folders, launch/config files, Docker docs, future `Makefile`.
   - Tasks: run focused software tests, summarize failures, separate hardware-required checks from software checks.
   - Done criteria: reproducible command list and pass/fail report.
 
-- `.codex/skills/amr-code-review/SKILL.md`
+- `.agents/skills/amr-code-review/SKILL.md`
   - Source files: changed files, relevant docs/contracts, nearby tests.
   - Tasks: review changes for regressions, safety risks, missing validation, broken topic/service contracts.
   - Done criteria: severity-ordered findings with file/line references.
 
-- `.codex/skills/amr-stm-firmware-dev/SKILL.md`
+- `.agents/skills/amr-stm-firmware-dev/SKILL.md`
   - Source files: STM firmware source, pin map, fault docs, STM architecture docs.
   - Tasks: implement bounded firmware changes, preserve safety contracts, document validation plan.
   - Done criteria: firmware build/check result and updated docs for behavior changes.
 
-- `.codex/skills/amr-ros-core-hardware-dev/SKILL.md`
+- `.agents/skills/amr-ros-core-hardware-dev/SKILL.md`
   - Source files: `amr_hardware`, `amr_description`, shared messages/services, ros2_control configs, ROS stack docs.
   - Tasks: implement ROS interface and hardware bridge changes, preserve topic/frame/controller contracts, verify build/smoke checks.
   - Done criteria: focused `colcon` build/test result and documented interface impact.
 
-- `.codex/skills/amr-navigation-mission-safety-dev/SKILL.md`
+- `.agents/skills/amr-navigation-mission-safety-dev/SKILL.md`
   - Source files: `amr_missions`, `amr_safety`, Nav2/SLAM/AMCL configs, mission/safety scripts, ROS stack and safety docs.
   - Tasks: implement navigation, mission, safety, localization, and recovery changes with guardrails.
   - Done criteria: focused `colcon` build/test result.
 
-- `.codex/skills/amr-voice-dev/SKILL.md`
+- `.agents/skills/amr-voice-dev/SKILL.md`
   - Source files: `amr_voice`, `amr_missions`, safety/localization checks.
   - Tasks: add parser/interface behavior with confirmation and safety guards.
   - Done criteria: parser tests and dry-run behavior.
 
-- `.codex/skills/amr-perception-dev/SKILL.md`
+- `.agents/skills/amr-perception-dev/SKILL.md`
   - Source files: perception packages once added, calibration docs, camera/depth logs.
   - Tasks: add image/depth processing, calibration checks, object/grasp proposal outputs.
   - Done criteria: structured outputs with frame/timestamp/confidence handling.
 
-- `.codex/skills/amr-runtime-environment-dev/SKILL.md`
+- `.agents/skills/amr-runtime-environment-dev/SKILL.md`
   - Source files: Dockerfiles, compose files, Jetson runtime docs, Orin NX profile docs, top-level runtime command docs.
   - Tasks: develop Docker/runtime environment changes while separating build-only, read-only, simulation, and hardware-facing workflows. Use Foxy Docker for the current Nano/dev PC workflow; use Humble only for explicit Orin migration profiles.
   - Done criteria: documented runtime scope, safe command list, and explicit hardware-facing exclusions.

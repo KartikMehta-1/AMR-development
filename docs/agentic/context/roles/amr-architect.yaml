@@ -1,6 +1,6 @@
 schema_version: 1
 agent: amr-architect
-updated_at: "2026-10-18"
+updated_at: "2026-11-30"
 status: task_handoff
 scope_summary: "Maintain architecture boundaries and reconcile cross-domain decisions."
 source_refs:
@@ -15,9 +15,9 @@ carry_forward:
   - "Use task-scoped agents with persistent roster skills, shared role handoffs and linked domain checks; no private memory, background workers or automatic training."
   - "2026-10-18 maintenance implements policy and PCB operating guidance only; the full PCB evidence CLI remains pending."
 next_tasks:
-  - "Resume PCB-A from accepted seven-part placement; coordinate the U4 regulator/sensing block and remaining converter placement without runtime."
+  - "Resume from the saved routed project identified in PCB/README.md. Inspect its current state and the requested scope before choosing the next design task."
 open_questions:
   - "Which interface decisions block the next PCB design gate?"
   - "What distinct findings, available usage and rework does selective delegation produce on real engineering tasks?"
-last_handoff: docs/superpowers/plans/2026-10-18-role-knowledge-pcb-resume.md
+last_handoff: PCB/README.md
 last_validation: docs/superpowers/plans/2026-10-18-role-knowledge-pcb-resume.md

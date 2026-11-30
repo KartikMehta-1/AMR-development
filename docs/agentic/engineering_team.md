@@ -4,7 +4,16 @@ This team develops the robot through scoped engineering tasks. Kartik owns produ
 
 ## Team setup and readiness
 
-The roster is `engineering_team.yaml`; project-scoped Codex definitions are in `.codex/agents/`. Existing role contracts and 14 skills remain in place. New skills use `.agents/skills/`, the current documented discovery location; existing `.codex/skills/` paths remain explicit in the roster and contracts. Do not duplicate a skill in both locations.
+Use [the roster](engineering_team.yaml) as the skill directory. Look up the role, then choose the workflow that matches the requested outcome. Follow the exact skill path in that entry. All project skills live in `.agents/skills/`. Callable agents live in `.codex/agents/`.
+
+| When the task is to… | Start with |
+| --- | --- |
+| Explain why localization or navigation failed | `amr-nav-debug` |
+| Change Nav2 or safety-supervisor behavior | `amr-navigation-mission-safety-dev` |
+| Change how a named-place mission starts, cancels or reports status | `amr-mission-runtime` |
+| Diagnose a latched fault or decide whether guarded recovery is allowed | `amr-safety-recovery` |
+| Verify a software change with a build or focused test | `amr-software-validation` |
+| Plan or interpret a supervised physical test | `amr-hardware-acceptance` |
 
 Agent files are task configurations, not continuously running employees or new sidebar chats. Models and reasoning inherit the calling session. These files do not change global settings, grant credentials, install tools, start robot services or schedule background work. Source validation is separate from verifying agent discovery in the desktop app and from evaluating their engineering performance.
 
@@ -117,6 +126,6 @@ Agents may suggest lessons on ordinary tasks. Saving or changing skills, role co
 
 ## First use and validation
 
-Run `python agent_harness/software/validate_engineering_team.py`, existing harness checks and skill validators after team changes. These establish structure and references, not behavior or safe physical operation. First use should be a read-only PCB-A review using electrical plus independent safety review; preserve the existing 24 ERC findings as a baseline until rechecked.
+Run `python agent_harness/software/validate_engineering_team.py`, existing harness checks and skill validators after team changes. For a routing pilot, ask the electrical role to identify the current PCB-A project from its handoff. For an electrical safety review, include the independent safety reviewer and tie findings to the exact design revision reviewed.
 
 Observe whether the client discovers named agent files and new skills in a fresh AMR session. A restart/new session may be needed. If unsupported, the documented role-file fallback remains usable without changing global configuration. Record the first real handoff and review outcomes before expanding automation.

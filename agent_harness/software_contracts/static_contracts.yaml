@@ -47,7 +47,7 @@ contracts:
     skill: amr-runtime-environment-dev
     required_sources:
       - "docs/agentic/roles/runtime_environment_agent.md"
-      - ".codex/skills/amr-runtime-environment-dev/SKILL.md"
+      - ".agents/skills/amr-runtime-environment-dev/SKILL.md"
     required_patterns:
       - "explicit"
       - "hardware-facing"

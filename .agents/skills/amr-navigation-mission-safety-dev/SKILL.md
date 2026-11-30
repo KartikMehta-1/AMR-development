@@ -1,11 +1,11 @@
 ---
 name: amr-navigation-mission-safety-dev
-description: "Use when implementing AMR navigation, mission, safety, localization, recovery, Nav2, SLAM, AMCL, named-place, or safety-supervisor changes. Preserves guardrails and avoids live motion unless explicitly supervised."
+description: "Use when changing Nav2, SLAM, AMCL, the safety supervisor, or an interface shared across navigation, missions and safety. Preserves guardrails and avoids live motion unless explicitly supervised."
 ---
 
 # AMR Navigation Mission Safety Dev
 
-Use this skill for code or config changes in navigation, localization, missions, safety supervisor, recovery behavior, or related scripts.
+Use this skill for navigation and safety implementation. For mission-server or CLI behavior, start with amr-mission-runtime. For diagnosis, use amr-nav-debug or amr-safety-recovery.
 
 ## Source Of Truth
 

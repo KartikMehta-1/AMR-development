@@ -1,6 +1,6 @@
 ---
 name: amr-runtime-environment-dev
-description: "Use when developing AMR runtime environment, Docker, compose, Jetson Nano, upcoming Jetson Orin NX images, container device mounts, ROS environment variables, build/run scripts, or runtime docs. Must not start hardware-facing containers or launches without explicit confirmation."
+description: "Use when developing AMR runtime environment, Docker, compose, Jetson Nano, Jetson Orin NX images, container device mounts, ROS environment variables, build/run scripts, or runtime docs. Must not start hardware-facing containers or launches without explicit confirmation."
 ---
 
 # AMR Runtime Environment Dev
@@ -34,9 +34,9 @@ Read when relevant:
 
 ## AMR Bringup Boundary
 
-- Current physical AMR uses Jetson Nano + ROS 2 Foxy containers, not Humble.
+- Select the target profile from the runtime role. For Orin NX/Humble use `docker/orin/README.md` and its referenced configuration.
 - Hardware-facing container launches require explicit supervised confirmation.
-- Prefer the project launch scripts for repeatable execution, but understand and verify their contract:
+- For the Nano/Foxy fallback, verify the project launch scripts against this contract:
   - dev PC container: `amr_devpc`, image `amr/ros2-foxy-devpc:amd64`, repo mounted at `/workspaces/AMR-development`.
   - Jetson container: `amr_foxy`, image `amr/ros2-foxy-jetson:arm64`, workspace mounted at `/workspaces/ros_ws`.
   - Runtime env inside containers: unset `CYCLONEDDS_URI`, set `RMW_IMPLEMENTATION=rmw_fastrtps_cpp`, source Foxy and the workspace overlay.

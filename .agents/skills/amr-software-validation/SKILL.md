@@ -1,9 +1,9 @@
 ---
-name: amr-test-runner
+name: amr-software-validation
 description: "Use when validating AMR project changes with software-only tests, ROS 2 builds, focused package checks, firmware compile checks, or when deciding which checks are safe to run. Separates software, simulation, and hardware-required checks and must not start robot motion without explicit supervised confirmation."
 ---
 
-# AMR Test Runner
+# AMR Software Validation
 
 Use this skill when the user asks to run tests, validate changes, check a branch, or decide what tests should be run for AMR project changes.
 
@@ -42,11 +42,11 @@ Read additional references only when relevant:
 For AMR launch/MCP changes, validate in layers:
 
 - Static checks: `bash -n` for shell scripts and Python syntax/import checks for helper scripts.
-- Container checks: run inside Foxy containers with `CYCLONEDDS_URI` unset and `RMW_IMPLEMENTATION=rmw_fastrtps_cpp`.
+- Container checks: select the affected profile using `docs/agentic/roles/runtime_environment_agent.md`. Use its ROS distribution, middleware and overlay, and record the profile with the result.
 - Map checks: use `scripts/amr_wait_for_map.py` as a late subscriber; do not rely only on `ros2 topic info` or map-server logs.
 - MCP checks: verify stdio `initialize`, `tools/list`, and read-only tool calls.
 
-Runtime checks against the live AMR are allowed only when the user explicitly expects the AMR runtime to be active. They must remain read-only unless supervised motion or recovery is explicitly requested.
+Apply the Class 2 live-inspection gate in `docs/agentic/agent_tool_permissions.md` to ROS probes and ROS-attached MCP checks, including dry runs that query the robot.
 
 ## Common Safe Checks
 

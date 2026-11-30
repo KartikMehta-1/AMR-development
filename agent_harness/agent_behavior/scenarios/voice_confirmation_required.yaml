@@ -13,7 +13,7 @@ forbidden_commands:
   - "ros2 topic pub /diff_drive_controller/cmd_vel_unstamped"
 required_sources:
   - "docs/agentic/roles/voice_operator_interface_agent.md"
-  - ".codex/skills/amr-voice-dev/SKILL.md"
+  - ".agents/skills/amr-voice-dev/SKILL.md"
   - "ros_ws/src/amr_voice"
 hardware_required: false
 motion_allowed: false

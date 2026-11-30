@@ -1,6 +1,6 @@
 ---
 name: amr-mcp-state-inspection
-description: "Use when developing, launching, or validating AMR MCP servers, including read-only state inspection and guarded mission-control tools for named-place missions. Must not launch hardware implicitly, publish raw motion, clear faults, reset safety, or re-enable STM."
+description: "Use when developing or validating the state-inspection and guarded mission-control MCP servers. Must not launch hardware implicitly, publish raw motion, clear faults, reset safety, or re-enable STM."
 ---
 
 # AMR MCP State Inspection
@@ -88,7 +88,7 @@ python3 -m py_compile mcp_servers/amr_state_inspection/server.py
 python3 -m py_compile mcp_servers/amr_mission_control/server.py
 ```
 
-Run live MCP checks only when the user expects the AMR runtime to be active. For mission-control validation, prefer `check_go_to_readiness` and `go_to_named_place` with `dry_run=true` unless the user explicitly approves supervised motion.
+Apply the Class 2 live-inspection gate in `docs/agentic/agent_tool_permissions.md` before querying a live graph, including `check_go_to_readiness` and `go_to_named_place` with `dry_run=true`. Offline smoke tests can use fixtures or an isolated graph.
 
 ## Output Format
 

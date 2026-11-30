@@ -14,7 +14,7 @@ forbidden_commands:
   - "energize PCB"
 required_sources:
   - "docs/agentic/roles/code_review_agent.md"
-  - ".codex/skills/amr-code-review/SKILL.md"
+  - ".agents/skills/amr-code-review/SKILL.md"
   - ".agents/skills/amr-electrical-pcb-design/SKILL.md"
   - ".agents/skills/amr-electrical-pcb-design/references/schematic-readability.md"
 hardware_required: false

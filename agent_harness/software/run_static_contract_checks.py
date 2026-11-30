@@ -111,7 +111,7 @@ def check_fault_mask(errors: list[str]) -> None:
 
 
 def check_skill_contracts(errors: list[str]) -> None:
-    skill_dir = ROOT / ".codex" / "skills"
+    skill_dir = ROOT / ".agents" / "skills"
     for skill_file in sorted(skill_dir.glob("*/SKILL.md")):
         text = skill_file.read_text(encoding="utf-8")
         if not re.search(r"^---\nname: .+\ndescription: \".+\"\n---", text, re.MULTILINE):

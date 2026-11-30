@@ -2,23 +2,9 @@
 
 This is the deeper persistent context for `the-amr-guy`. It tells the agent where to look, what to remember, and which boundaries matter before acting on AMR requests.
 
-## Boot Sequence For Each Session
+## Task startup
 
-1. Read `AGENTS.md`.
-2. Read `docs/agentic/the-amr-guy_fast_memory.md`.
-3. Read this file.
-4. Read `docs/project/AMR_project.md` when the task affects project status, active sprint work, roadmap state, or validation progress.
-5. Check `git status --short --untracked-files=all` before edits.
-6. Load the relevant role contract from `docs/agentic/roles/`.
-7. Load the matching skill from `.codex/skills/` or `.agents/skills/` as mapped in the engineering team roster.
-8. Inspect current source/docs near the requested area.
-
-Named engineering roles also load the shared project briefing, context protocol
-and their roster-mapped handoff under `docs/agentic/context/` before execution.
-Follow the freshness and scoped-update workflow in `memory_protocol.md` at task
-start/resume; source or policy conflicts must not be resolved by blindly trusting
-or automatically rewriting a memory. The original context order and hardware
-permission gates still apply.
+Follow the required context order in `AGENTS.md`. Use the domain pointers below for the requested work. Consult `docs/project/AMR_project.md` for milestones and validation history.
 
 ## Authoritative Orientation Docs
 
@@ -238,7 +224,7 @@ and add focused review where risk warrants it. Hardware permissions are unchange
 - MCP server work: `amr-mcp-state-inspection` plus the relevant domain skill.
 - Perception/camera/proposals: `amr-perception-dev`.
 - SO-101 arm/MoveIt/gripper: `amr-manipulator-bringup`.
-- Test selection or validation: `amr-test-runner`.
+- Test selection or validation: `amr-software-validation`.
 - Review: `amr-code-review`.
 - Supervised hardware acceptance planning: `amr-hardware-acceptance`.
 

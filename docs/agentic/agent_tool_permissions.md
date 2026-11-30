@@ -65,7 +65,7 @@ Required mitigation:
 
 ### Class 2 - Read-Only Robot/ROS Diagnostics
 
-Allowed only when the robot/ROS runtime is expected to be running, but these tools must not command motion:
+Obtain explicit supervised confirmation in the current interaction before inspecting a live robot graph, including through a ROS-attached dry run. Reading saved logs, offline reports and source files uses the repository inspection permissions.
 
 - List ROS nodes, topics, services, actions.
 - Read topic samples.

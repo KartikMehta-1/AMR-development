@@ -67,8 +67,7 @@ write rights. The primary matrix and task-assigned write set resolve shared area
 | `docs/safety` | Navigation / Mission / Safety Agent | STM Firmware Agent | active | Safety baseline, fault recovery, and safety-supervisor procedures. |
 | `docs/project` | Product Manager | System Architect / Code Review Agent | active | Domain owners supply evidence; coordinator serializes tracker edits; Kartik owns priorities. |
 | `docs/agentic` | Code Review Agent | Test Runner Agent | active | Agent contracts, permissions, skills roadmap, and this ownership map. |
-| `.codex/skills` | Test Runner Agent | Code Review Agent | active | Repo-local skills. Domain-specific skills should cite the relevant role contract. |
-| `.agents/skills` | Test Runner Agent | domain owners / Code Review Agent | active | New skills at current documented discovery location; no duplicate existing skills. |
+| `.agents/skills` | Test Runner Agent | domain owners / Code Review Agent | active | All project skill workflows and supporting references. |
 | `.codex/agents` | System Architect | Test Runner / Code Review Agents | active | Callable definitions; selective-delegation policy governs spawning, not hardware authority. |
 | `docs/agentic/engineering_team*`, `collateral_index.yaml` | System Architect | Test Runner / Code Review Agents | active | Role routing, shared evidence and access instructions; no filesystem ACLs. |
 | `agent_harness` | Test Runner Agent | Code Review Agent | active | Source checks and scenarios; definitions are not executed behavior or hardware tests. |

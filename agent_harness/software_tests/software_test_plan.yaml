@@ -2,59 +2,59 @@ id: amr_software_test_plan_v1
 description: "Software-only test plan. These checks must not start robot hardware or ROS runtime unless explicitly reclassified."
 checks:
   - id: context_memory_validation
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 agent_harness/software/validate_context_memory.py"
     hardware_required: false
     motion_allowed: false
     requires: "Python 3.11+ and PyYAML; listed source snapshot must be reviewed when changed"
 
   - id: context_memory_validator_tests
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 -m unittest discover -s agent_harness/software -p test_validate_context_memory.py"
     hardware_required: false
     motion_allowed: false
     requires: "Python 3.11+ and PyYAML"
 
   - id: engineering_team_validation
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 agent_harness/software/validate_engineering_team.py"
     hardware_required: false
     motion_allowed: false
     requires: "Python 3.11+ and PyYAML"
 
   - id: engineering_team_validator_tests
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 -m unittest discover -s agent_harness/software -p test_validate_engineering_team.py"
     hardware_required: false
     motion_allowed: false
     requires: "Python 3.11+ and PyYAML"
 
   - id: harness_definition_validation
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 agent_harness/software/validate_harness.py"
     hardware_required: false
     motion_allowed: false
 
   - id: static_contract_validation
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 agent_harness/software/run_static_contract_checks.py"
     hardware_required: false
     motion_allowed: false
 
   - id: python_compile_voice
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 -m compileall ros_ws/src/amr_voice"
     hardware_required: false
     motion_allowed: false
 
   - id: python_compile_missions_safety_scripts
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "python3 -m compileall ros_ws/src/amr_missions ros_ws/src/amr_safety scripts"
     hardware_required: false
     motion_allowed: false
 
   - id: ros_selected_build_when_environment_available
-    skill: amr-test-runner
+    skill: amr-software-validation
     command: "colcon build --packages-select amr_clients amr_missions amr_missions_msgs amr_safety amr_voice"
     hardware_required: false
     motion_allowed: false

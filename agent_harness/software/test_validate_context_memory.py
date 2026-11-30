@@ -1,10 +1,37 @@
 """Context validation rejection tests, no source mutations or runtime calls."""
 
+import hashlib
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 import yaml
 
-from validate_context_memory import ROOT, ROSTER, validate
+from validate_context_memory import ROOT, ROSTER, matches_snapshot, validate
+
+
+class SnapshotLineEndingTests(unittest.TestCase):
+    def test_text_accepts_checkout_line_endings_only(self):
+        lf = b"first\nsecond\n"
+        crlf = b"first\r\nsecond\r\n"
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "role.md"
+            for stored, checkout in ((lf, crlf), (crlf, lf)):
+                with self.subTest(stored=stored):
+                    digest = hashlib.sha256(stored).hexdigest()
+                    path.write_bytes(checkout)
+                    self.assertTrue(matches_snapshot(path, digest))
+                    path.write_bytes(checkout.replace(b"second", b"changed"))
+                    self.assertFalse(matches_snapshot(path, digest))
+
+    def test_native_file_requires_exact_bytes(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "board.kicad_sch"
+            digest = hashlib.sha256(b"sheet\n").hexdigest()
+            path.write_bytes(b"sheet\r\n")
+            self.assertFalse(matches_snapshot(path, digest))
+            path.write_bytes(b"sheet\n")
+            self.assertTrue(matches_snapshot(path, digest))
 
 
 class ContextMemoryTests(unittest.TestCase):
@@ -32,6 +59,27 @@ class ContextMemoryTests(unittest.TestCase):
     def test_missing_snapshot_coverage_detected(self):
         del self.snapshot["sources"]["AGENTS.md"]
         self.assertIn("source not snapshotted: AGENTS.md", self.errors())
+
+    def test_moved_skill_keeps_historical_hash_and_current_owner(self):
+        current = ".agents/skills/amr-mechanical-design/SKILL.md"
+        old = ".codex/skills/amr-mechanical-design/SKILL.md"
+        hashes = self.snapshot["sources"]
+        del hashes[current]
+        hashes[old] = hashlib.sha256((ROOT / current).read_bytes()).hexdigest()
+        self.assertFalse(any(current in e or old in e for e in self.errors()))
+        hashes[old] = "0" * 64
+        self.assertIn(f"source changed: {current} (refresh context for amr-mechanical-engineer)",
+                      self.errors())
+        hashes[current] = hashes[old]
+        self.assertIn(f"duplicate snapshot coverage: {current}", self.errors())
+
+    def test_renamed_validation_skill_uses_original_snapshot_digest(self):
+        current = ".agents/skills/amr-software-validation/SKILL.md"
+        self.snapshot["sources"][".codex/skills/amr-test-runner/SKILL.md"] = "0" * 64
+        errors = self.errors()
+        self.assertNotIn(f"source not snapshotted: {current}", errors)
+        self.assertTrue(any(f"source changed: {current}" in error
+                            and "amr-test-engineer" in error for error in errors))
 
     def test_role_source_change_identifies_specific_consumer(self):
         ref = "STM/STM_Firmware_AMR_v2/Core/Src/control_state.c"

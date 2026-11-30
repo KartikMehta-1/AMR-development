@@ -1,10 +1,14 @@
 # Kartik's AMR Project Tracker (49 Weeks)
 **File:** `AMR_project.md`  
 **Owner:** Kartik Mehta  
-**Last Updated:** 2026-11-26
+**Last Updated:** 2026-11-30
 **Scope:** STM32 low-level control, Jetson Nano/Orin NX high-level compute, motor drivers, current sensing (ACS758 x2), FreeRTOS, ROS2 + Gazebo, SLAM & Navigation; eventual goal is a fully autonomous AMR with one mounted SO-101 manipulator that can pick/place small objects using state-of-the-art VLA/VLM/LLM-based policies.
 
 ## Week-by-Week Plan (canonical view)
+
+2026-11-30 skill consolidation. All 21 project skills now live under `.agents/skills/`. The former `amr-test-runner` workflow is `amr-software-validation`.
+
+2026-11-30 agent setup checkpoint. The engineering roster maps 16 roles to 21 skills. PCB-A resume instructions now use [the routed-board entry point](../../PCB/README.md), which also locates the project-specific Konnect source in the transfer commit.
 
 2026-11-26 laptop-transfer checkpoint prepared. The latest saved manual PCB-A
 placement/routing is in `PCB/_cost_implementation_20261104/working`, which has
